@@ -653,10 +653,16 @@
       "example_toeic": "We look forward to welcoming all corporate clients to our grand opening.",
       "trap_note": "Bẫy kinh điển Part 5: 80% thí sinh nhìn thấy 'to' liền chọn V nguyên mẫu (A) — cứ gặp 'look forward to' là chọn ngay đuôi -ing!",
       "source": "mistake_auto",
-      "srs_stage": 1,
-      "next_review_date": "2026-12-31",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-02",
       "created_at": "2026-12-30",
-      "review_history": []
+      "review_history": [
+        {
+          "date": "2026-12-30",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
     },
     {
       "id": "VOC-031",
@@ -692,10 +698,16 @@
       "example_toeic": "Our company is fully committed to delivering every package on schedule.",
       "trap_note": "Thuộc lòng bộ 3 'to + V-ing' siêu hay thi TOEIC: look forward to / be committed to / be dedicated to + V-ing!",
       "source": "mistake_auto",
-      "srs_stage": 1,
-      "next_review_date": "2026-12-31",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-02",
       "created_at": "2026-12-30",
-      "review_history": []
+      "review_history": [
+        {
+          "date": "2026-12-30",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
     },
     {
       "id": "VOC-033",
@@ -790,10 +802,16 @@
       "example_toeic": "The estimates submitted by local contractors are similar.",
       "trap_note": "Tìm động từ chính trước. Nếu câu đã có động từ chính và sau chỗ trống có 'by' thì chọn V-ed.",
       "source": "mistake_auto",
-      "srs_stage": 1,
-      "next_review_date": "2026-12-31",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-02",
       "created_at": "2026-12-30",
-      "review_history": []
+      "review_history": [
+        {
+          "date": "2026-12-30",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
     },
     {
       "id": "VOC-039",
@@ -829,10 +847,16 @@
       "example_toeic": "Employees whose contracts end in May should contact HR.",
       "trap_note": "Nhìn từ ngay sau chỗ trống: động từ thì chọn who, danh từ không có mạo từ thì chọn whose.",
       "source": "mistake_auto",
-      "srs_stage": 1,
-      "next_review_date": "2026-12-31",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-02",
       "created_at": "2026-12-30",
-      "review_history": []
+      "review_history": [
+        {
+          "date": "2026-12-30",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
     },
     {
       "id": "GRM-007",
@@ -896,10 +920,16 @@
       "example_toeic": "Passengers traveling to Osaka should go to Gate 12.",
       "trap_note": "Hỏi: danh từ tự làm hay được làm? Tự làm thì V-ing, được làm (thường có 'by') thì V-ed.",
       "source": "mistake_auto",
-      "srs_stage": 1,
-      "next_review_date": "2026-12-31",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-02",
       "created_at": "2026-12-30",
-      "review_history": []
+      "review_history": [
+        {
+          "date": "2026-12-30",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
     },
     {
       "id": "VOC-042",

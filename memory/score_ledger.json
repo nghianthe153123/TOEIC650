@@ -22,9 +22,9 @@
     "listening_parts_covered": 4,
     "reading_parts_covered": 3,
     "listening_estimate": 330,
-    "reading_estimate": 345,
-    "total_estimate": 675,
-    "confidence_band": "655 - 695 (±20)",
+    "reading_estimate": 350,
+    "total_estimate": 680,
+    "confidence_band": "660 - 700 (±20)",
     "gap_to_650": 0,
     "recent_form_penalty": {
       "listening": 0,
@@ -1757,6 +1757,51 @@
       "exam_id": "LIS-P3-CLONE-12",
       "part": "part3",
       "tag": "part3_4_gist_detail",
+      "band": 650,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P5-3012-G",
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P5-3012-G",
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 650,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P5-3012-G",
+      "part": "part5",
+      "tag": "relative_clauses_participles",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P5-3012-G",
+      "part": "part5",
+      "tag": "relative_clauses_participles",
+      "band": 650,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P5-3012-G",
+      "part": "part5",
+      "tag": "relative_clauses_participles",
       "band": 650,
       "correct": true,
       "uncertain": false

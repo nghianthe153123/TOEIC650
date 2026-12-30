@@ -3,8 +3,8 @@
 - **Cập nhật lần cuối**: `2026-12-30`
 - **Mục tiêu**: **TOEIC 650+** (Listening ~345 | Reading ~305) — Giao diện Phòng Thi Tương Tác Trực Tiếp (CBT)
 - **Giai đoạn hiện tại**: `ADAPTIVE_TRAINING`
-- **Đánh giá điểm hiện tại**: **🎯 ĐIỂM ƯỚC TÍNH CÔNG TÂM: 675 / 990** (Khoảng tin cậy: `655 - 695 (±20)`)
-  - Listening: `330 / 495` (80 câu) | Reading: `345 / 495` (80 câu)
+- **Đánh giá điểm hiện tại**: **🎯 ĐIỂM ƯỚC TÍNH CÔNG TÂM: 680 / 990** (Khoảng tin cậy: `660 - 700 (±20)`)
+  - Listening: `330 / 495` (80 câu) | Reading: `350 / 495` (80 câu)
   - Khoảng cách tới mục tiêu 650: `0` điểm
 
 ## 🧠 Đặc điểm & Yêu cầu Giải thích của Học viên
@@ -20,6 +20,7 @@
 ## 💪 Điểm mạnh đã xác nhận
 - Từ loại (N/V/Adj/Adv) (2/2 câu gần nhất)
 - Thì & Chủ động/Bị động (4/5 câu gần nhất)
+- Mệnh đề quan hệ & Rút gọn phân từ (8/10 câu gần nhất)
 - Part 1: Tả hành động người & Trạng thái vật (4/4 câu gần nhất)
 - Part 2: Câu hỏi Wh- (Who/When/Where/Why/How) (4/4 câu gần nhất)
 - Part 2: Câu trả lời gián tiếp & Bẫy đồng âm (9/10 câu gần nhất)
