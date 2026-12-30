@@ -1,133 +1,129 @@
 {
-  "exam_id": "CLONE-R7-01",
-  "title": "Đọc Part 7 — Thuê xe đạp",
+  "exam_id": "L550-P4",
+  "title": "Nghe Part 4 — Lời nhắn từ quản lý tòa nhà",
   "initial_tab": "exam",
-  "instructions": "4 câu, đọc 2 văn bản: bảng giá và email. Chưa chắc thì bấm Phân vân (?).",
-  "time_limit_sec": 300,
-  "audio_script": [],
-  "passage": {
-    "label": "Questions 1-4 refer to the following information and e-mail.",
-    "content": "City Bike Rental • Prices\n\nRegular bike: $10 per day\nElectric bike: $25 per day\nChild seat: $5 per day\nHelmet: free with every bike\n\nWe can bring your bike to your hotel for $20. There is no charge if you pick it up at our shop.\n\nOur shop is open from 8 a.m. to 6 p.m. If you return a bike after 6 p.m., you must pay an extra $10.\n\n──────────────\n\nFrom: Laura Chen\nTo: City Bike Rental\nSubject: Saturday rental\n\nHello,\n\nI would like to rent one regular bike this Saturday. I also need a helmet and a child seat for my son. My hotel is only five minutes from your shop, so I will pick up the bike myself at 9 a.m. We have dinner plans at 5:30 p.m., so I will return it before then.\n\nCan I pay by credit card?\n\nLaura Chen"
-  },
+  "instructions": "Đọc trước 3 câu hỏi rồi bấm phát audio. Chưa chắc thì bấm Phân vân (?).",
+  "time_limit_sec": 180,
+  "audio_script": [
+    {
+      "speaker": "N",
+      "text": "Questions 1 through 3 refer to the following telephone message.",
+      "pause_ms": 900
+    },
+    {
+      "speaker": "F",
+      "text": "Good afternoon, residents of Birch Court. This is a message from your building manager.",
+      "pause_ms": 500
+    },
+    {
+      "speaker": "F",
+      "text": "A technician will be here on Friday to replace a part in the east elevator. The work was originally scheduled for Thursday, but the part won't arrive until Thursday evening.",
+      "pause_ms": 500
+    },
+    {
+      "speaker": "F",
+      "text": "While the repairs are in progress, please use the elevator near the laundry room.",
+      "pause_ms": 500
+    },
+    {
+      "speaker": "F",
+      "text": "If you need help moving heavy items that day, call the front desk in advance so we can arrange assistance.",
+      "pause_ms": 500
+    }
+  ],
+  "passage": null,
   "questions": [
     {
       "num": 1,
-      "part": "part7",
-      "tag": "part7_paraphrase_inference",
+      "part": "part4",
+      "tag": "part3_4_gist_detail",
       "band": 550,
-      "prompt": "Why will Ms. Chen pick up the bike herself?",
+      "hide_option_text_until_submit": false,
+      "prompt": "Who is the message intended for?",
       "options": [
-        "A. The shop does not offer delivery.",
-        "B. She lives in the city.",
-        "C. Her hotel is near the shop.",
-        "D. She wants to try the bike first."
+        "A. People living in a building",
+        "B. Elevator technicians",
+        "C. New managers",
+        "D. Delivery drivers"
       ],
-      "answer": "C",
-      "explanation_vi": "Lý do đứng ngay trước 'so': 'My hotel is only five minutes from your shop, so I will pick up the bike myself'. 'only five minutes from' (chỉ cách năm phút) được nói lại thành 'near' (gần).",
-      "full_sentence_vi": "Vì sao Chen sẽ tự đến lấy xe? Vì khách sạn gần cửa hàng. Câu chốt: 'My hotel is only five minutes from your shop, so I will pick up the bike myself at 9 a.m.' (Khách sạn của tôi chỉ cách cửa hàng năm phút, nên tôi sẽ tự đến lấy xe lúc 9 giờ sáng).",
+      "answer": "A",
+      "explanation_vi": "Câu hỏi lời nhắn dành cho ai thì nghe lời chào đầu tiên: 'Good afternoon, residents of Birch Court'. 'residents' (cư dân) được nói lại thành 'people living in a building'. Quản lý tòa nhà là người nói, không phải người nghe.",
+      "full_sentence_vi": "Lời nhắn dành cho ai? Những người sống trong tòa nhà. Câu chốt: 'Good afternoon, residents of Birch Court' (Xin chào cư dân tòa nhà Birch Court).",
       "options_vi": [
-        "A. Cửa hàng không giao xe. Sai: cửa hàng có giao xe đến khách sạn với giá 20 đô la.",
-        "B. Khách sống trong thành phố. Sai: Chen đang ở khách sạn.",
-        "C. Khách sạn gần cửa hàng. Đúng.",
-        "D. Khách muốn thử xe trước. Sai: email không nói.",
-        "Từ khác: rental = việc cho thuê, pick up = đến lấy, delivery = giao hàng."
+        "A. Những người sống trong tòa nhà. Đúng.",
+        "B. Thợ sửa thang máy. Sai: thợ là người sẽ đến sửa.",
+        "C. Quản lý mới. Sai: quản lý là người nói.",
+        "D. Tài xế giao hàng. Sai: bài chỉ nói một linh kiện sẽ được giao đến.",
+        "Từ khác: intended for = dành cho, elevator = thang máy, technician = thợ kỹ thuật."
       ],
       "key_vocab": {
-        "type": "collocation",
-        "term": "only five minutes from ≈ near",
-        "meaning": "chỉ cách năm phút, tức là ở gần",
-        "example": "The hotel is only five minutes from the station.",
-        "trap": "Câu hỏi Why: tìm 'so' hoặc 'because' trong bài, lý do nằm ngay cạnh."
+        "type": "vocab",
+        "term": "resident",
+        "meaning": "(n) cư dân, người sống ở một nơi",
+        "example": "All residents of the building must use the west entrance.",
+        "trap": "Câu hỏi 'Who is the message for?': nghe lời chào đầu bài, đừng nhầm người nói với người nghe."
       }
     },
     {
       "num": 2,
-      "part": "part7",
-      "tag": "part7_scanning_detail",
+      "part": "part4",
+      "tag": "part3_4_gist_detail",
       "band": 550,
-      "prompt": "What will Ms. Chen get for free?",
+      "hide_option_text_until_submit": false,
+      "prompt": "Why was the work postponed?",
       "options": [
-        "A. A child seat",
-        "B. Hotel delivery",
-        "C. An electric bike",
-        "D. A helmet"
+        "A. The manager is away.",
+        "B. A required part will arrive late.",
+        "C. The laundry room is closed.",
+        "D. A technician is ill."
       ],
-      "answer": "D",
-      "explanation_vi": "Bước 1: email cho biết Chen cần xe thường, mũ bảo hiểm và ghế trẻ em. Bước 2: tra bảng giá, chỉ có 'Helmet: free with every bike' (mũ bảo hiểm miễn phí kèm mỗi xe).",
-      "full_sentence_vi": "Chen sẽ được nhận miễn phí thứ gì? Một chiếc mũ bảo hiểm. Câu chốt: 'Helmet: free with every bike' (Mũ bảo hiểm: miễn phí kèm mỗi chiếc xe).",
+      "answer": "B",
+      "explanation_vi": "Lý do nằm sau 'but': 'The work was originally scheduled for Thursday, but the part won't arrive until Thursday evening'. 'won't arrive until' nghĩa là mãi đến lúc đó mới tới. 'part' ở đây là linh kiện.",
+      "full_sentence_vi": "Vì sao việc sửa chữa bị hoãn? Vì một linh kiện cần dùng đến muộn. Câu chốt: 'The work was originally scheduled for Thursday, but the part won't arrive until Thursday evening' (Việc sửa ban đầu được đặt lịch vào thứ Năm, nhưng đến tối thứ Năm linh kiện mới tới).",
       "options_vi": [
-        "A. Ghế trẻ em. Sai: ghế giá 5 đô la mỗi ngày.",
-        "B. Giao xe đến khách sạn. Sai: dịch vụ này giá 20 đô la và Chen không dùng.",
-        "C. Xe đạp điện. Sai: xe điện giá 25 đô la và Chen thuê xe thường.",
-        "D. Mũ bảo hiểm. Đúng.",
-        "Từ khác: helmet = mũ bảo hiểm, child seat = ghế trẻ em, electric = chạy điện."
+        "A. Quản lý đi vắng. Sai: bài không nhắc đến.",
+        "B. Một linh kiện cần dùng đến muộn. Đúng.",
+        "C. Phòng giặt đóng cửa. Sai: phòng giặt chỉ dùng để chỉ vị trí thang máy khác.",
+        "D. Thợ kỹ thuật bị ốm. Sai: bài không nhắc đến.",
+        "Từ khác: postpone = hoãn lại, part = linh kiện, originally = ban đầu, replace = thay thế."
       ],
       "key_vocab": {
-        "type": "collocation",
-        "term": "free ≈ at no charge",
-        "meaning": "miễn phí",
-        "example": "A helmet is free with every bike.",
-        "trap": "Trong bài, 'free' và 'no charge' cùng nghĩa. Nhớ đọc xem cái nào miễn phí và có điều kiện gì."
+        "type": "vocab",
+        "term": "postpone",
+        "meaning": "(v) hoãn lại, dời sang lúc sau",
+        "example": "The meeting was postponed until Friday.",
+        "trap": "Nghe 'originally scheduled for ..., but ...' thì biết lịch đã đổi. Lý do nằm ngay sau 'but'."
       }
     },
     {
       "num": 3,
-      "part": "part7",
-      "tag": "part7_paraphrase_inference",
-      "band": 650,
-      "prompt": "How much will Ms. Chen most likely pay in total?",
-      "options": [
-        "A. $10",
-        "B. $15",
-        "C. $25",
-        "D. $35"
-      ],
-      "answer": "B",
-      "explanation_vi": "Lập danh sách yêu cầu trong email rồi tra từng giá: xe thường 10 đô la, mũ bảo hiểm 0, ghế trẻ em 5 đô la. Tự đến lấy nên phí giao là 0. Trả xe trước 5 giờ 30 chiều, trước 6 giờ, nên không có phí trả muộn. Tổng: 10 + 5 = 15 đô la.",
-      "full_sentence_vi": "Nhiều khả năng Chen sẽ trả tổng cộng bao nhiêu? 15 đô la. Câu chốt: 'Regular bike: $10 per day' (Xe thường: 10 đô la mỗi ngày) và 'Child seat: $5 per day' (Ghế trẻ em: 5 đô la mỗi ngày).",
-      "options_vi": [
-        "A. 10 đô la. Sai: mới tính tiền xe, quên ghế trẻ em.",
-        "B. 15 đô la. Đúng: 10 tiền xe cộng 5 tiền ghế.",
-        "C. 25 đô la. Sai: đã cộng thêm 10 đô la phí trả muộn, mà Chen trả xe sớm.",
-        "D. 35 đô la. Sai: đã cộng thêm 20 đô la phí giao xe, mà Chen tự đến lấy.",
-        "Từ khác: per day = mỗi ngày, in total = tổng cộng, most likely = nhiều khả năng nhất."
-      ],
-      "key_vocab": {
-        "type": "collocation",
-        "term": "additional charge ≈ extra charge",
-        "meaning": "phụ phí, tiền phải trả thêm",
-        "example": "There is an extra charge if you return the bike late.",
-        "trap": "Với mỗi khoản phí, hỏi: điều kiện này có đúng với người viết email không? Không đúng thì không cộng."
-      }
-    },
-    {
-      "num": 4,
-      "part": "part7",
-      "tag": "part7_scanning_detail",
+      "part": "part4",
+      "tag": "part3_4_gist_detail",
       "band": 550,
-      "prompt": "What does Ms. Chen ask about?",
+      "hide_option_text_until_submit": false,
+      "prompt": "What should listeners do if they need help with heavy items?",
       "options": [
-        "A. A way to pay",
-        "B. The price of a helmet",
-        "C. The address of the shop",
-        "D. A place to have dinner"
+        "A. Wait by the east elevator",
+        "B. Visit the laundry room",
+        "C. Contact a supplier",
+        "D. Phone the front desk beforehand"
       ],
-      "answer": "A",
-      "explanation_vi": "Câu hỏi duy nhất trong email là 'Can I pay by credit card?' (Tôi có thể trả bằng thẻ tín dụng không?). Hỏi về thẻ tín dụng là hỏi về cách trả tiền.",
-      "full_sentence_vi": "Chen hỏi về điều gì? Về cách trả tiền. Câu chốt: 'Can I pay by credit card?' (Tôi có thể trả bằng thẻ tín dụng không?).",
+      "answer": "D",
+      "explanation_vi": "Nghe ngay sau 'If you need help': 'call the front desk in advance'. 'call' được nói lại thành 'phone' (gọi điện), 'in advance' thành 'beforehand' (trước).",
+      "full_sentence_vi": "Người nghe nên làm gì nếu cần giúp chuyển đồ nặng? Gọi trước cho quầy lễ tân. Câu chốt: 'If you need help moving heavy items that day, call the front desk in advance' (Nếu hôm đó cần giúp chuyển đồ nặng, hãy gọi trước cho quầy lễ tân).",
       "options_vi": [
-        "A. Cách trả tiền. Đúng.",
-        "B. Giá mũ bảo hiểm. Sai: Chen chỉ nói cần mũ, không hỏi giá.",
-        "C. Địa chỉ cửa hàng. Sai: Chen đã biết cửa hàng cách khách sạn năm phút.",
-        "D. Nơi ăn tối. Sai: Chen chỉ nói có hẹn ăn tối, không hỏi chỗ ăn.",
-        "Từ khác: credit card = thẻ tín dụng, address = địa chỉ."
+        "A. Đợi cạnh thang máy phía đông. Sai: thang này đang sửa.",
+        "B. Đến phòng giặt. Sai: phòng giặt chỉ là mốc để tìm thang máy khác.",
+        "C. Liên hệ nhà cung cấp. Sai: bài không yêu cầu.",
+        "D. Gọi điện trước cho quầy lễ tân. Đúng.",
+        "Từ khác: heavy item = đồ nặng, front desk = quầy lễ tân, supplier = nhà cung cấp, assistance = sự giúp đỡ."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "pay by credit card ≈ a way to pay",
-        "meaning": "trả bằng thẻ tín dụng, một cách trả tiền",
-        "example": "You can pay by credit card or in cash.",
-        "trap": "Câu hỏi 'What does ... ask about?': tìm câu có dấu hỏi trong email."
+        "term": "in advance ≈ beforehand",
+        "meaning": "trước, từ trước",
+        "example": "Please call the front desk in advance.",
+        "trap": "Đáp án lặp lại từ trong bài (east elevator, laundry room) hay là bẫy. Hãy bám vào câu ngay sau 'If you need ...'."
       }
     }
   ]

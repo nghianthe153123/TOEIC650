@@ -3,9 +3,10 @@
 - **Cập nhật lần cuối**: `2026-12-30`
 - **Mục tiêu**: **TOEIC 650+** (Listening ~345 | Reading ~305) — Giao diện Phòng Thi Tương Tác Trực Tiếp (CBT)
 - **Giai đoạn hiện tại**: `ADAPTIVE_TRAINING`
-- **Đánh giá điểm hiện tại**: **🎯 ĐIỂM ƯỚC TÍNH CÔNG TÂM: 660 / 990** (Khoảng tin cậy: `640 - 680 (±20)`)
-  - Listening: `325 / 495` (64 câu) | Reading: `335 / 495` (80 câu)
-  - Khoảng cách tới mục tiêu 650: `0` điểm
+- **Đánh giá điểm hiện tại**: **🎯 ĐIỂM ƯỚC TÍNH CÔNG TÂM: 640 / 990** (Khoảng tin cậy: `620 - 660 (±20)`)
+  - Listening: `305 / 495` (67 câu) | Reading: `335 / 495` (80 câu)
+  - Khoảng cách tới mục tiêu 650: `10` điểm
+  - Đã trừ vì phong độ gần đây kém: Nghe `-5` | Đọc `-0` (hết trừ khi làm tốt trở lại)
 
 ## 🧠 Đặc điểm & Yêu cầu Giải thích của Học viên
 - Từ vựng hiện còn khá yếu và dễ hoang mang/mất bình tĩnh khi gặp từ không biết trong đề.
@@ -27,4 +28,4 @@
 - *(Chưa phát hiện lỗ hổng lớn — tiếp tục làm đề tương tác để phân hóa)*
 
 ## 📌 Kho Từ vựng & Ngữ pháp cần ôn (SRS Vault)
-- Tổng số mục đã lưu: `62` | Đến hạn ôn hôm nay: `0` | Đã thành thạo: `0`
+- Tổng số mục đã lưu: `67` | Đến hạn ôn hôm nay: `0` | Đã thành thạo: `0`

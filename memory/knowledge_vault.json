@@ -1060,6 +1060,76 @@
       "next_review_date": "2026-12-31",
       "created_at": "2026-12-30",
       "review_history": []
+    },
+    {
+      "id": "VOC-054",
+      "type": "vocab",
+      "term": "resident",
+      "meaning_vi": "(n) cư dân, người sống ở một nơi",
+      "example_toeic": "All residents of the building must use the west entrance.",
+      "trap_note": "Cách nhớ: đuôi -ent chỉ người, giống student = người học. resident = người ở. Động từ gốc: reside = cư trú.",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": [],
+      "updated_at": "2026-12-30"
+    },
+    {
+      "id": "VOC-055",
+      "type": "vocab",
+      "term": "postpone",
+      "meaning_vi": "(v) hoãn lại, dời sang lúc sau (gần nghĩa: delay, put off)",
+      "example_toeic": "They had to postpone the meeting until Friday.",
+      "trap_note": "Cách nhớ: post = sau, pone = đặt. Đặt ra sau tức là hoãn lại. Khác với cancel = hủy hẳn.",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": [],
+      "updated_at": "2026-12-30"
+    },
+    {
+      "id": "VOC-056",
+      "type": "collocation",
+      "term": "in advance ≈ beforehand",
+      "meaning_vi": "trước, từ trước",
+      "example_toeic": "Please call the front desk in advance.",
+      "trap_note": "Cách nhớ: beforehand có chữ 'before' = trước. Hai từ thay nhau được: call in advance = call beforehand = gọi trước.",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": [],
+      "updated_at": "2026-12-30"
+    },
+    {
+      "id": "VOC-057",
+      "type": "vocab",
+      "term": "intended",
+      "meaning_vi": "(adj) dành cho, nhằm cho (hay gặp: be intended for + người)",
+      "example_toeic": "This message is intended for all employees.",
+      "trap_note": "Cách nhớ: bỏ chữ 'intended' đi câu vẫn hiểu được. 'Who is the message intended for?' = 'Who is the message for?' = Lời nhắn dành cho ai?",
+      "source": "user_saved",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": [],
+      "updated_at": "2026-12-30"
+    },
+    {
+      "id": "VOC-058",
+      "type": "vocab",
+      "term": "postponed",
+      "meaning_vi": "(v, quá khứ của postpone) bị hoãn, bị dời sang lúc sau",
+      "example_toeic": "The meeting was postponed until Friday.",
+      "trap_note": "Cách nhớ: post = sau (p.m. = post meridiem = sau buổi trưa), pone = đặt. Đặt ra sau tức là hoãn lại.",
+      "source": "user_saved",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": [],
+      "updated_at": "2026-12-30"
     }
   ]
 }

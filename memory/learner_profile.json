@@ -20,7 +20,7 @@
   },
   "diagnostic": {
     "completed": true,
-    "listening_completed": 64,
+    "listening_completed": 67,
     "listening_required": 12,
     "reading_completed": 83,
     "reading_required": 16,
@@ -28,7 +28,7 @@
       "part1": 3,
       "part2": 24,
       "part3": 23,
-      "part4": 14,
+      "part4": 17,
       "part5": 58,
       "part6": 12,
       "part7": 13
@@ -62,7 +62,7 @@
     "part4": {
       "name": "Talks",
       "weight_in_section": 0.3,
-      "attempts": 14,
+      "attempts": 17,
       "correct": 10,
       "uncertain": 0,
       "mastery": "developing"
@@ -195,7 +195,7 @@
     "part3_4_gist_detail": {
       "label": "Part 3-4: Bắt ý chính & Chi tiết Paraphrase",
       "category": "listening",
-      "attempts": 37,
+      "attempts": 40,
       "correct": 26,
       "uncertain": 0,
       "status": "developing",
@@ -239,7 +239,9 @@
   ],
   "weaknesses": [],
   "next_session_plan": {
-    "focus": "36 mục SRS đến hạn ngày 2026-12-31. Mở đầu bằng đề Part 5 gồm 5 câu có srs_id: GRM-002, GRM-003, VOC-050, VOC-048, VOC-039. Sau đó L550-P4 (3 câu nghe), rồi Part 6 mức 550-650 luyện từ nối và điền câu. Thêm 1-2 câu Part 1 vì mới có 3 câu.",
-    "pending_drill_tags": []
+    "focus": "Vừa hoàn thành \"Nghe Part 4 — Lời nhắn từ quản lý tòa nhà\" (0/3). Lượt tới cần giao bài tương tự củng cố: part3_4_gist_detail.",
+    "pending_drill_tags": [
+      "part3_4_gist_detail"
+    ]
   }
 }

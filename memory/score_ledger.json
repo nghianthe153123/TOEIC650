@@ -13,7 +13,7 @@
   },
   "current_evaluation": {
     "status": "OFFICIAL_ESTIMATE",
-    "listening_count": 64,
+    "listening_count": 67,
     "reading_count": 80,
     "listening_required_prelim": 12,
     "reading_required_prelim": 16,
@@ -21,16 +21,16 @@
     "reading_required_official": 20,
     "listening_parts_covered": 4,
     "reading_parts_covered": 3,
-    "listening_estimate": 325,
+    "listening_estimate": 305,
     "reading_estimate": 335,
-    "total_estimate": 660,
-    "confidence_band": "640 - 680 (±20)",
-    "gap_to_650": 0,
+    "total_estimate": 640,
+    "confidence_band": "620 - 660 (±20)",
+    "gap_to_650": 10,
     "recent_form_penalty": {
-      "listening": 0,
+      "listening": 5,
       "reading": 0
     },
-    "reason": "Điểm ước tính chính thức theo trọng số ETS, đã hiệu chỉnh độ khó câu hỏi và khấu trừ câu phân vân/đoán (?)."
+    "reason": "Điểm ước tính chính thức theo trọng số ETS, đã hiệu chỉnh độ khó câu hỏi và khấu trừ câu phân vân/đoán (?). Đã trừ 5 điểm phần Nghe vì 12 câu gần nhất kém hơn mức năng lực ước tính."
   },
   "attempts": [
     {
@@ -1354,6 +1354,33 @@
       "tag": "part7_scanning_detail",
       "band": 550,
       "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "L550-P4",
+      "part": "part4",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "L550-P4",
+      "part": "part4",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "L550-P4",
+      "part": "part4",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "correct": false,
       "uncertain": false
     }
   ],
