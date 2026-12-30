@@ -1,133 +1,190 @@
 {
-  "exam_id": "CLONE-R6-01",
-  "title": "Đọc Part 6 — Email về sửa bãi đỗ xe",
+  "exam_id": "CLONE-V5-09",
+  "title": "Đọc Part 5 — Động từ đi với danh từ",
   "initial_tab": "exam",
-  "instructions": "4 câu điền vào email. Đọc cả câu ngay sau chỗ trống rồi mới chọn. Chưa chắc thì bấm Phân vân (?).",
-  "time_limit_sec": 300,
+  "instructions": "6 câu điền từ. Nhìn danh từ ngay sau chỗ trống. Chưa chắc thì bấm Phân vân (?).",
+  "time_limit_sec": 240,
   "audio_script": [],
-  "passage": {
-    "label": "Questions 1-4 refer to the following e-mail.",
-    "content": "To: All employees\nFrom: Building Office\nSubject: Parking lot repairs\n\nThe parking lot behind our building will close on Monday for repairs. During the work, employees can use the garage on Pine Street. If you need a space there, please (1) _____ one by Friday. Spaces that are not reserved will be given to visitors.\n\nSome employees told us that the garage is too far from the office. (2) _____, we will run a free shuttle bus every morning and evening. (3) _____ You can download it from the company website.\n\nThe repairs should be finished by May 15. (4) _____, bad weather may cause a delay. We will send an update if the date changes.\n\nBuilding Office"
-  },
+  "passage": null,
   "questions": [
     {
       "num": 1,
-      "part": "part6",
+      "part": "part5",
       "tag": "vocab_business_collocation",
-      "band": 550,
-      "prompt": "Which word or phrase best fits blank (1)?",
+      "band": 450,
+      "prompt": "All new employees must _______ a training session on Monday morning.",
       "options": [
-        "A. attend",
-        "B. deliver",
-        "C. reserve",
-        "D. repair"
+        "A. operate",
+        "B. attend",
+        "C. repair",
+        "D. extend"
       ],
-      "answer": "C",
-      "explanation_vi": "'one' ở đây là 'a space' (một chỗ đỗ xe). Câu ngay sau nói những chỗ 'not reserved' (chưa được đặt trước) sẽ dành cho khách. Vậy nhân viên cần 'reserve' (đặt trước) một chỗ.",
-      "full_sentence_vi": "Nếu bạn cần một chỗ đỗ ở đó, vui lòng đặt trước trước thứ Sáu.",
+      "answer": "B",
+      "explanation_vi": "Danh từ sau chỗ trống là 'a training session' (một buổi đào tạo). Với buổi học, cuộc họp, sự kiện thì dùng 'attend' (tham dự).",
+      "full_sentence_vi": "Tất cả nhân viên mới phải tham dự một buổi đào tạo vào sáng thứ Hai.",
       "options_vi": [
-        "A. attend: tham dự (cuộc họp, sự kiện). Sai: không đi với chỗ đỗ xe.",
-        "B. deliver: giao hàng. Sai nghĩa.",
-        "C. reserve: đặt trước. Đúng: khớp với 'not reserved' ở câu sau.",
-        "D. repair: sửa chữa. Sai: đây là bẫy lặp từ 'repairs' ở câu đầu; nhân viên không sửa chỗ đỗ xe.",
-        "Từ khác: parking lot = bãi đỗ xe, garage = nhà để xe, space = chỗ trống, visitor = khách."
+        "A. operate: vận hành (máy móc). Sai: buổi đào tạo không phải máy.",
+        "B. attend: tham dự. Đúng.",
+        "C. repair: sửa chữa (đồ hỏng). Sai nghĩa.",
+        "D. extend: kéo dài, gia hạn. Sai: nhân viên mới không kéo dài buổi đào tạo.",
+        "Từ khác: employee = nhân viên, training session = buổi đào tạo."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "reserve a space",
-        "meaning": "đặt trước một chỗ",
-        "example": "Please reserve a parking space by Friday.",
-        "trap": "Manh mối nằm ở câu ngay sau: 'not reserved'. Đừng chọn từ chỉ vì nó đã xuất hiện trong bài."
+        "term": "attend + a meeting / session / event",
+        "meaning": "tham dự cuộc họp, buổi học, sự kiện",
+        "example": "All new employees must attend a training session.",
+        "trap": "attend chỉ đi với sự kiện. Không dùng cho chỗ ngồi, phòng hay máy móc. Không có giới từ 'to' phía sau."
       }
     },
     {
       "num": 2,
-      "part": "part6",
-      "tag": "prepositions_conjunctions",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
       "band": 550,
-      "prompt": "Which word or phrase best fits blank (2)?",
+      "prompt": "Ms. Tran called the restaurant to _______ a table for six people.",
       "options": [
-        "A. For example",
-        "B. As a result",
-        "C. By contrast",
-        "D. Otherwise"
+        "A. extend",
+        "B. attend",
+        "C. reserve",
+        "D. operate"
       ],
-      "answer": "B",
-      "explanation_vi": "Câu trước nêu vấn đề: nhà để xe quá xa. Câu sau nêu việc công ty làm vì vấn đề đó: chạy xe buýt miễn phí. Nguyên nhân rồi đến kết quả thì dùng 'As a result' (vì vậy).",
-      "full_sentence_vi": "Một số nhân viên nói rằng nhà để xe quá xa văn phòng. Vì vậy, chúng tôi sẽ chạy xe buýt đưa đón miễn phí mỗi sáng và tối.",
+      "answer": "C",
+      "explanation_vi": "Danh từ là 'a table' (một bàn ăn). Giữ chỗ trước ở nhà hàng, khách sạn, bãi đỗ xe thì dùng 'reserve' (đặt trước).",
+      "full_sentence_vi": "Tran đã gọi cho nhà hàng để đặt trước một bàn cho sáu người.",
       "options_vi": [
-        "A. For example: ví dụ. Sai: xe buýt không phải ví dụ về việc nhà để xe ở xa.",
-        "B. As a result: vì vậy, kết quả là. Đúng.",
-        "C. By contrast: trái lại. Sai: chỉ dùng khi so sánh hai thứ trái ngược nhau.",
-        "D. Otherwise: nếu không thì. Sai: câu trước không nêu yêu cầu hay điều kiện.",
-        "Từ khác: far from = xa, free = miễn phí, shuttle bus = xe buýt đưa đón."
+        "A. extend: kéo dài, gia hạn (thời gian). Sai: không đi với bàn ăn.",
+        "B. attend: tham dự (sự kiện). Sai: bàn ăn không phải sự kiện.",
+        "C. reserve: đặt trước (chỗ, bàn, phòng). Đúng.",
+        "D. operate: vận hành (máy móc). Sai nghĩa.",
+        "Từ khác: restaurant = nhà hàng, table = bàn."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "as a result",
-        "meaning": "vì vậy, kết quả là",
-        "example": "The garage is far away. As a result, we will run a shuttle bus.",
-        "trap": "Tự hỏi: câu sau là kết quả, trái ngược hay ví dụ của câu trước? Kết quả hoặc cách xử lý thì chọn as a result, in response, therefore."
+        "term": "reserve + a table / room / seat / space",
+        "meaning": "đặt trước bàn, phòng, ghế, chỗ đỗ xe",
+        "example": "She called to reserve a table for six people.",
+        "trap": "Danh từ là một chỗ (bàn, phòng, ghế) thì chọn reserve. Gần nghĩa với book."
       }
     },
     {
       "num": 3,
-      "part": "part6",
-      "tag": "part6_context_insertion",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
       "band": 550,
-      "prompt": "Which sentence best fits blank (3)?",
+      "prompt": "Please call our office to _______ an appointment with Dr. Lee.",
       "options": [
-        "A. The garage is open every day.",
-        "B. Please drive slowly near the building.",
-        "C. The office will close early on Friday.",
-        "D. We have also made a timetable for the bus."
+        "A. schedule",
+        "B. operate",
+        "C. deliver",
+        "D. expand"
       ],
-      "answer": "D",
-      "explanation_vi": "Câu ngay sau là 'You can download it' (bạn có thể tải nó về). 'it' phải là thứ tải về được. Chỉ đáp án D có thứ đó: 'a timetable' (lịch chạy xe).",
-      "full_sentence_vi": "Chúng tôi cũng đã lập lịch chạy xe buýt. Bạn có thể tải lịch này từ trang web của công ty.",
+      "answer": "A",
+      "explanation_vi": "Danh từ là 'an appointment' (một cuộc hẹn). Chọn ngày giờ cho cuộc hẹn, cuộc họp, lượt giao hàng thì dùng 'schedule' (đặt lịch), giống 'schedule a pickup' ở đề trước.",
+      "full_sentence_vi": "Vui lòng gọi cho văn phòng của chúng tôi để đặt lịch hẹn với bác sĩ Lee.",
       "options_vi": [
-        "A. Nhà để xe mở cửa mỗi ngày. Sai: không thể tải nhà để xe về.",
-        "B. Vui lòng lái xe chậm gần tòa nhà. Sai: không có thứ gì để tải về.",
-        "C. Văn phòng sẽ đóng cửa sớm vào thứ Sáu. Sai: không liên quan đến xe buýt và không có thứ gì để tải về.",
-        "D. Chúng tôi cũng đã lập lịch chạy xe buýt. Đúng: 'it' là 'timetable'.",
-        "Từ khác: timetable = lịch chạy xe, download = tải về."
+        "A. schedule: đặt lịch. Đúng.",
+        "B. operate: vận hành (máy móc). Sai nghĩa.",
+        "C. deliver: giao hàng. Sai: cuộc hẹn không phải món hàng.",
+        "D. expand: mở rộng (quy mô). Sai: không đi với cuộc hẹn.",
+        "Từ khác: appointment = cuộc hẹn, office = văn phòng."
       ],
       "key_vocab": {
-        "type": "vocab",
-        "term": "timetable",
-        "meaning": "(n) lịch chạy xe, thời gian biểu (gần nghĩa với schedule)",
-        "example": "You can download the bus timetable from our website.",
-        "trap": "Câu điền cả câu: hỏi 'it / this / these' ở câu ngay sau là cái gì, rồi chọn đáp án có đúng thứ đó."
+        "type": "collocation",
+        "term": "schedule + an appointment / a meeting / a pickup",
+        "meaning": "đặt lịch hẹn, lịch họp, lịch lấy hàng",
+        "example": "Please call us to schedule an appointment.",
+        "trap": "schedule là chọn ngày giờ, reserve là giữ một chỗ."
       }
     },
     {
       "num": 4,
-      "part": "part6",
-      "tag": "prepositions_conjunctions",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
       "band": 550,
-      "prompt": "Which word or phrase best fits blank (4)?",
+      "prompt": "Workers must wear safety glasses while they _______ this machine.",
       "options": [
-        "A. However",
-        "B. Therefore",
-        "C. For example",
-        "D. Similarly"
+        "A. attend",
+        "B. reserve",
+        "C. extend",
+        "D. operate"
       ],
-      "answer": "A",
-      "explanation_vi": "Câu trước nói việc sửa sẽ xong trước ngày 15 tháng Năm. Câu sau nói thời tiết xấu có thể làm chậm. Hai ý ngược nhau nên dùng 'However' (tuy nhiên).",
-      "full_sentence_vi": "Việc sửa chữa dự kiến xong trước ngày 15 tháng Năm. Tuy nhiên, thời tiết xấu có thể gây chậm trễ.",
+      "answer": "D",
+      "explanation_vi": "Danh từ là 'this machine' (cái máy này). Với máy móc, thiết bị thì dùng 'operate' (vận hành). Kính bảo hộ cũng là manh mối cho thấy họ đang chạy máy.",
+      "full_sentence_vi": "Công nhân phải đeo kính bảo hộ trong khi vận hành máy này.",
       "options_vi": [
-        "A. However: tuy nhiên. Đúng: hai ý ngược nhau.",
-        "B. Therefore: vì vậy. Sai: thời tiết xấu không phải kết quả của việc sửa xong.",
-        "C. For example: ví dụ. Sai: câu sau không phải ví dụ của câu trước.",
-        "D. Similarly: tương tự. Sai: hai ý không giống nhau.",
-        "Từ khác: finish = hoàn thành, weather = thời tiết, delay = sự chậm trễ, update = tin cập nhật."
+        "A. attend: tham dự (sự kiện). Sai: máy không phải sự kiện.",
+        "B. reserve: đặt trước. Sai: đặt trước thì không cần đeo kính bảo hộ.",
+        "C. extend: kéo dài, gia hạn. Sai nghĩa.",
+        "D. operate: vận hành. Đúng.",
+        "Từ khác: safety glasses = kính bảo hộ, wear = đeo, while = trong khi."
       ],
       "key_vocab": {
-        "type": "vocab",
-        "term": "however",
-        "meaning": "tuy nhiên (nối hai câu có ý ngược nhau)",
-        "example": "The work should end in May. However, bad weather may cause a delay.",
-        "trap": "Câu trước là tin tốt, câu sau là tin xấu (hoặc ngược lại) thì chọn however. Câu sau là kết quả thì chọn therefore, as a result."
+        "type": "collocation",
+        "term": "operate + a machine / equipment",
+        "meaning": "vận hành máy móc, thiết bị",
+        "example": "Wear safety glasses while you operate this machine.",
+        "trap": "Danh từ là machine, equipment, vehicle thì chọn operate."
+      }
+    },
+    {
+      "num": 5,
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 450,
+      "prompt": "The store will _______ your new desk to your home on Thursday.",
+      "options": [
+        "A. attend",
+        "B. deliver",
+        "C. reserve",
+        "D. operate"
+      ],
+      "answer": "B",
+      "explanation_vi": "Danh từ là 'your new desk' (cái bàn mới) và có 'to your home' (đến nhà bạn). Đưa hàng đến một nơi thì dùng 'deliver ... to'.",
+      "full_sentence_vi": "Cửa hàng sẽ giao cái bàn mới đến nhà bạn vào thứ Năm.",
+      "options_vi": [
+        "A. attend: tham dự (sự kiện). Sai nghĩa.",
+        "B. deliver: giao hàng. Đúng: deliver + món hàng + to + nơi nhận.",
+        "C. reserve: đặt trước. Sai: không đi với 'to your home'.",
+        "D. operate: vận hành (máy móc). Sai nghĩa.",
+        "Từ khác: store = cửa hàng, desk = bàn làm việc."
+      ],
+      "key_vocab": {
+        "type": "collocation",
+        "term": "deliver + món hàng + to + nơi nhận",
+        "meaning": "giao hàng đến đâu",
+        "example": "The store will deliver your desk to your home.",
+        "trap": "Thấy món hàng kèm 'to + địa điểm' thì nghĩ đến deliver, send, ship."
+      }
+    },
+    {
+      "num": 6,
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 550,
+      "prompt": "The hotel is very busy in summer, so guests should _______ their rooms early.",
+      "options": [
+        "A. reserve",
+        "B. attend",
+        "C. deliver",
+        "D. repair"
+      ],
+      "answer": "A",
+      "explanation_vi": "Danh từ là 'their rooms' (phòng). Khách sạn đông khách vào mùa hè nên khách cần 'reserve' (đặt trước) sớm.",
+      "full_sentence_vi": "Khách sạn rất đông vào mùa hè, vì vậy khách nên đặt phòng trước từ sớm.",
+      "options_vi": [
+        "A. reserve: đặt trước. Đúng.",
+        "B. attend: tham dự (sự kiện). Sai: phòng không phải sự kiện.",
+        "C. deliver: giao hàng. Sai nghĩa.",
+        "D. repair: sửa chữa. Sai: khách không sửa phòng.",
+        "Từ khác: busy = đông khách, bận, guest = khách, early = sớm."
+      ],
+      "key_vocab": {
+        "type": "collocation",
+        "term": "reserve + a table / room / seat / space",
+        "meaning": "đặt trước bàn, phòng, ghế, chỗ đỗ xe",
+        "example": "Guests should reserve their rooms early.",
+        "trap": "Danh từ là một chỗ (bàn, phòng, ghế) thì chọn reserve, không chọn attend."
       }
     }
   ]

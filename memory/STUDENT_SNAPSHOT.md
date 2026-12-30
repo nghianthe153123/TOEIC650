@@ -4,7 +4,7 @@
 - **Mục tiêu**: **TOEIC 650+** (Listening ~345 | Reading ~305) — Giao diện Phòng Thi Tương Tác Trực Tiếp (CBT)
 - **Giai đoạn hiện tại**: `ADAPTIVE_TRAINING`
 - **Đánh giá điểm hiện tại**: **🎯 ĐIỂM ƯỚC TÍNH CÔNG TÂM: 670 / 990** (Khoảng tin cậy: `650 - 690 (±20)`)
-  - Listening: `330 / 495` (58 câu) | Reading: `340 / 495` (70 câu)
+  - Listening: `330 / 495` (58 câu) | Reading: `340 / 495` (76 câu)
   - Khoảng cách tới mục tiêu 650: `0` điểm
 
 ## 🧠 Đặc điểm & Yêu cầu Giải thích của Học viên
@@ -13,7 +13,7 @@
 
 ## 🎯 Kế hoạch & Bàn giao cho Phiên học Tiếp theo
 1. **Ôn tập SRS đến hạn hôm nay**: `0` mục cần đưa vào đề thi kiểm tra độ thuần thục.
-2. **Trọng tâm bàn giao từ phiên trước**: Vừa hoàn thành "Đọc Part 6 — Email về sửa bãi đỗ xe" (3/4). Lượt tới cần giao bài tương tự củng cố: vocab_business_collocation.
+2. **Trọng tâm bàn giao từ phiên trước**: Vừa hoàn thành "Đọc Part 5 — Động từ đi với danh từ" (5/6). Lượt tới cần giao bài tương tự củng cố: vocab_business_collocation.
 
 ## 💪 Điểm mạnh đã xác nhận
 - Từ loại (N/V/Adj/Adv) (2/2)
@@ -23,7 +23,7 @@
 - Part 7: Suy luận & Đồng nghĩa trong ngữ cảnh (2/2)
 
 ## ⚠️ Điểm yếu & Lỗ hổng ưu tiên rèn luyện
-- Từ vựng & Cụm từ thương mại cốt lõi (Đúng 15/26, Phân vân 2)
+- *(Chưa phát hiện lỗ hổng lớn — tiếp tục làm đề tương tác để phân hóa)*
 
 ## 📌 Kho Từ vựng & Ngữ pháp cần ôn (SRS Vault)
-- Tổng số mục đã lưu: `57` | Đến hạn ôn hôm nay: `0` | Đã thành thạo: `0`
+- Tổng số mục đã lưu: `59` | Đến hạn ôn hôm nay: `0` | Đã thành thạo: `0`

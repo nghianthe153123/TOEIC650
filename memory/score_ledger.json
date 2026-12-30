@@ -14,7 +14,7 @@
   "current_evaluation": {
     "status": "OFFICIAL_ESTIMATE",
     "listening_count": 58,
-    "reading_count": 70,
+    "reading_count": 76,
     "listening_required_prelim": 12,
     "reading_required_prelim": 16,
     "listening_required_official": 15,
@@ -1181,6 +1181,60 @@
       "exam_id": "CLONE-R6-01",
       "part": "part6",
       "tag": "prepositions_conjunctions",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "CLONE-V5-09",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 450,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "CLONE-V5-09",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "CLONE-V5-09",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 550,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "CLONE-V5-09",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "CLONE-V5-09",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 450,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "CLONE-V5-09",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
       "band": 550,
       "correct": true,
       "uncertain": false
