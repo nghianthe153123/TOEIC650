@@ -1,45 +1,14 @@
 {
-  "exam_id": "P3-3012-R1",
-  "attempt_id": "d5c2b094-74e5-41db-897a-efe99a136979",
-  "opened_at": "2026-12-30T11:52:30.748Z",
+  "exam_id": "P3-3012-S1",
+  "attempt_id": "c96c5f06-16ca-490c-a480-c05b0e7c0985",
+  "opened_at": "2026-12-30T12:06:13.422Z",
   "mode": "drill",
   "source": "ai_generated",
-  "title": "Nghe Part 3 — Máy photocopy và tài liệu tập huấn",
+  "title": "Nghe câu ngắn · Ai làm việc gì · 550",
   "initial_tab": "exam",
-  "instructions": "Từ cần biết: photocopier = máy photocopy; materials = tài liệu; training session = buổi tập huấn; receptionist = nhân viên lễ tân; set up = chuẩn bị, sắp xếp; front desk = quầy lễ tân. Đọc trước 3 câu hỏi rồi bấm phát audio.",
-  "time_limit_sec": 240,
-  "audio_script": [
-    {
-      "speaker": "N",
-      "text": "Questions 1 through 3 refer to the following conversation.",
-      "pause_ms": 900
-    },
-    {
-      "speaker": "F",
-      "text": "Hi, Daniel. I wanted to copy the materials for this afternoon's training session, but the photocopier on our floor is being repaired.",
-      "pause_ms": 600
-    },
-    {
-      "speaker": "M",
-      "text": "Oh, that's bad timing. What are you going to do?",
-      "pause_ms": 600
-    },
-    {
-      "speaker": "F",
-      "text": "I'll use the machine on the second floor. Could you ask the receptionist to set up the meeting room?",
-      "pause_ms": 600
-    },
-    {
-      "speaker": "M",
-      "text": "Sure. I need to call back a client before two o'clock, and then I'll go down to the front desk.",
-      "pause_ms": 600
-    },
-    {
-      "speaker": "F",
-      "text": "Perfect. The session starts at three, so we have enough time.",
-      "pause_ms": 600
-    }
-  ],
+  "instructions": "Từ khóa trước khi nghe • caterer – đơn vị phục vụ tiệc • agenda – chương trình họp • conference room – phòng họp • reserve – đặt chỗ • invoice – hóa đơn • lead a tour – dẫn đoàn tham quan. Mỗi câu có một đoạn nghe ngắn riêng. Đọc câu hỏi trước, rồi nghe xem ai là người làm việc đó.",
+  "time_limit_sec": 150,
+  "audio_script": [],
   "passage": null,
   "questions": [
     {
@@ -47,32 +16,42 @@
       "part": "part3",
       "tag": "part3_4_gist_detail",
       "band": 550,
-      "srs_id": "VOC-069",
+      "srs_id": "GRM-010",
       "srs_skill": "listen",
-      "hide_option_text_until_submit": false,
-      "prompt": "What problem does the woman mention?",
+      "audio_lines": [
+        {
+          "speaker": "F",
+          "text": "Could you ask the caterer to bring extra chairs on Monday?",
+          "pause_ms": 600
+        },
+        {
+          "speaker": "M",
+          "text": "Sure. I'll do that this afternoon.",
+          "pause_ms": 500
+        }
+      ],
+      "prompt": "What does the woman want the man to do?",
       "options": [
-        "A. Some materials are missing.",
-        "B. A training session was canceled.",
-        "C. Some equipment is out of service.",
-        "D. A meeting room is too small."
+        "A. Bring extra chairs",
+        "B. Order some food",
+        "C. Speak with a caterer",
+        "D. Change a meeting date"
       ],
       "answer": "C",
-      "explanation_vi": "Vấn đề nằm sau từ 'but': 'the photocopier on our floor is being repaired'. 'photocopier' (từ cụ thể) được đổi thành 'some equipment' (từ chung), 'is being repaired' (đang được sửa) thành 'out of service' (ngừng hoạt động).",
-      "full_sentence_vi": "Người phụ nữ nhắc đến vấn đề gì? Một thiết bị đang ngừng hoạt động. Câu chốt: 'the photocopier on our floor is being repaired' (máy photocopy ở tầng chúng ta đang được sửa).",
+      "explanation_vi": "Could you ask the caterer to bring...: người nam chỉ chuyển lời, còn bên phục vụ tiệc mới mang ghế. Bẫy A dùng lại nguyên cụm bring extra chairs nhưng sai người làm.",
+      "full_sentence_vi": "Người nữ muốn người nam làm gì? — Nói chuyện với đơn vị phục vụ tiệc. Câu chốt: \"Anh nhờ bên phục vụ tiệc mang thêm ghế vào thứ Hai được không?\"",
       "options_vi": [
-        "A. Thiếu một số tài liệu. Sai: có nhắc 'materials' nhưng tài liệu không bị thiếu, chỉ là chưa photo được.",
-        "B. Buổi tập huấn bị hủy. Sai: buổi tập huấn vẫn bắt đầu lúc ba giờ.",
-        "C. Một thiết bị đang ngừng hoạt động. Đúng.",
-        "D. Phòng họp quá nhỏ. Sai: bài không nói về kích thước phòng.",
-        "Từ khác: missing = bị thiếu, bị mất; cancel = hủy; equipment = thiết bị."
+        "A. Mang thêm ghế: việc của bên phục vụ tiệc",
+        "B. Đặt đồ ăn: không được nhắc tới, chỉ gợi từ caterer",
+        "C. Nói chuyện với đơn vị phục vụ tiệc (Đúng)",
+        "D. Đổi ngày họp: Monday chỉ là ngày mang ghế"
       ],
       "key_vocab": {
-        "type": "collocation",
-        "term": "be being repaired ≈ out of service",
-        "meaning": "đang được sửa, tức là đang ngừng hoạt động",
-        "example": "The photocopier on our floor is being repaired.",
-        "trap": "Đáp án hay đổi từ cụ thể (photocopier) thành từ chung (equipment). Câu hỏi về vấn đề: nghe kỹ phần sau 'but'."
+        "type": "grammar",
+        "term": "ask someone to do something",
+        "meaning": "nhờ hoặc yêu cầu ai làm gì",
+        "example": "Could you ask the caterer to bring extra chairs?",
+        "trap": "Người đứng sau ask là người thực hiện hành động sau to."
       }
     },
     {
@@ -80,32 +59,40 @@
       "part": "part3",
       "tag": "part3_4_gist_detail",
       "band": 550,
-      "srs_id": "GRM-010",
-      "srs_skill": "listen",
-      "hide_option_text_until_submit": false,
-      "prompt": "What does the woman ask the man to do?",
-      "options": [
-        "A. Speak to a receptionist",
-        "B. Set up a meeting room",
-        "C. Copy some materials",
-        "D. Repair a machine"
+      "audio_lines": [
+        {
+          "speaker": "M",
+          "text": "I'll print the agendas. Could you have Dana book the conference room?",
+          "pause_ms": 600
+        },
+        {
+          "speaker": "F",
+          "text": "No problem. She's at her desk now.",
+          "pause_ms": 500
+        }
       ],
-      "answer": "A",
-      "explanation_vi": "Nghe giọng nữ sau 'Could you': 'Could you ask the receptionist to set up the meeting room?'. Người đàn ông chỉ chuyển lời cho lễ tân. Người chuẩn bị phòng là lễ tân, vì người đứng sau 'ask' mới làm việc sau 'to'.",
-      "full_sentence_vi": "Người phụ nữ nhờ người đàn ông làm gì? Nói chuyện với nhân viên lễ tân. Câu chốt: 'Could you ask the receptionist to set up the meeting room?' (Anh nhờ lễ tân chuẩn bị phòng họp giúp tôi được không?).",
+      "prompt": "What will Dana most likely do?",
+      "options": [
+        "A. Print some documents",
+        "B. Reserve a meeting space",
+        "C. Clean an office",
+        "D. Write an agenda"
+      ],
+      "answer": "B",
+      "explanation_vi": "Have Dana book = nhờ Dana đặt phòng. Book the conference room được đổi thành reserve a meeting space. In chương trình họp là việc người nam tự làm (I'll print).",
+      "full_sentence_vi": "Dana có thể sẽ làm gì? — Đặt một chỗ họp. Câu chốt: \"Tôi sẽ in chương trình họp. Chị nhờ Dana đặt phòng họp được không?\"",
       "options_vi": [
-        "A. Nói chuyện với nhân viên lễ tân. Đúng.",
-        "B. Chuẩn bị phòng họp. Sai: đây là việc của lễ tân, không phải của người đàn ông.",
-        "C. Photo tài liệu. Sai: người phụ nữ tự làm, 'I'll use the machine on the second floor'.",
-        "D. Sửa máy. Sai: máy đang được người khác sửa.",
-        "Từ khác: speak to = nói chuyện với; copy = photo, sao chép; repair = sửa chữa."
+        "A. In tài liệu: việc người nam tự làm",
+        "B. Đặt một chỗ họp (Đúng)",
+        "C. Dọn văn phòng: không được nhắc tới",
+        "D. Viết chương trình họp: chỉ nói in, không nói viết"
       ],
       "key_vocab": {
         "type": "grammar",
-        "term": "ask someone to do something",
-        "meaning": "nhờ hoặc yêu cầu ai làm gì",
-        "example": "Could you ask the receptionist to set up the meeting room?",
-        "trap": "Người đứng sau ask là người thực hiện hành động sau to. Phân biệt người chuyển lời với người làm việc."
+        "term": "have someone do something",
+        "meaning": "nhờ hoặc giao ai làm gì",
+        "example": "Could you have Dana book the conference room?",
+        "trap": "Sau have + người là động từ nguyên mẫu, không có to. Người đó là người làm việc."
       }
     },
     {
@@ -113,32 +100,81 @@
       "part": "part3",
       "tag": "part3_4_gist_detail",
       "band": 550,
-      "srs_id": "VOC-070",
-      "srs_skill": "listen",
-      "hide_option_text_until_submit": false,
-      "prompt": "What does the man say he will do before two o'clock?",
+      "audio_lines": [
+        {
+          "speaker": "M",
+          "text": "Did the client call this morning?",
+          "pause_ms": 600
+        },
+        {
+          "speaker": "F",
+          "text": "Yes, he asked me to send the invoice again. I'll do it after lunch.",
+          "pause_ms": 500
+        }
+      ],
+      "prompt": "What will the woman do after lunch?",
       "options": [
-        "A. Go to the front desk",
-        "B. Attend a training session",
-        "C. Visit a client",
-        "D. Return a phone call"
+        "A. Meet with a client",
+        "B. Pay an invoice",
+        "C. Order a meal",
+        "D. Send a document again"
       ],
       "answer": "D",
-      "explanation_vi": "Chờ đúng mốc 'before two o'clock': 'I need to call back a client before two o'clock'. 'call back' (gọi lại) được nói lại thành 'return a phone call'. Việc đến quầy lễ tân nằm sau 'and then', tức là làm sau đó.",
-      "full_sentence_vi": "Người đàn ông nói sẽ làm gì trước hai giờ? Gọi điện lại. Câu chốt: 'I need to call back a client before two o'clock' (Tôi cần gọi lại cho một khách hàng trước hai giờ).",
+      "explanation_vi": "He asked me to send...: người được nhờ là me, tức người nữ, và cô nói I'll do it. Invoice được đổi thành a document. Lunch chỉ là mốc thời gian.",
+      "full_sentence_vi": "Người nữ sẽ làm gì sau bữa trưa? — Gửi lại một tài liệu. Câu chốt: \"Anh ấy nhờ tôi gửi lại hóa đơn. Tôi sẽ làm việc đó sau bữa trưa.\"",
       "options_vi": [
-        "A. Đến quầy lễ tân. Sai: việc này làm sau khi gọi điện, 'and then I'll go down to the front desk'.",
-        "B. Dự buổi tập huấn. Sai: buổi tập huấn bắt đầu lúc ba giờ.",
-        "C. Đến gặp khách hàng. Sai: có nghe 'client' nhưng là gọi điện, không phải đến gặp.",
-        "D. Gọi điện lại. Đúng.",
-        "Từ khác: client = khách hàng; attend = tham dự; front desk = quầy lễ tân."
+        "A. Gặp khách hàng: khách chỉ gọi điện",
+        "B. Thanh toán hóa đơn: cô gửi, không trả tiền",
+        "C. Gọi món ăn: bẫy từ lunch",
+        "D. Gửi lại một tài liệu (Đúng)"
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "call back ≈ return a call",
-        "meaning": "gọi lại",
-        "example": "I need to call back a client before two o'clock.",
-        "trap": "Trong câu hỏi có mốc giờ (before two o'clock) thì chờ đúng mốc đó trong bài, đáp án nằm cùng câu. Việc sau 'and then' là việc làm sau."
+        "term": "send the invoice again ≈ resend a document",
+        "meaning": "gửi lại hóa đơn, tức là gửi lại một tài liệu",
+        "example": "He asked me to send the invoice again.",
+        "trap": "Đáp án hay đổi từ cụ thể (invoice) thành từ chung (document)."
+      }
+    },
+    {
+      "num": 4,
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "audio_lines": [
+        {
+          "speaker": "M",
+          "text": "My manager wants me to lead the tour tomorrow. Please tell the driver to come at eight.",
+          "pause_ms": 600
+        },
+        {
+          "speaker": "F",
+          "text": "All right. I have his number.",
+          "pause_ms": 500
+        }
+      ],
+      "prompt": "What does the man ask the woman to do?",
+      "options": [
+        "A. Contact a driver",
+        "B. Lead a tour",
+        "C. Call a manager",
+        "D. Arrive at eight o'clock"
+      ],
+      "answer": "A",
+      "explanation_vi": "Please tell the driver to come: người nữ báo cho tài xế, còn tài xế mới là người đến lúc tám giờ. Dẫn đoàn là việc của người nam (wants me to lead).",
+      "full_sentence_vi": "Người nam nhờ người nữ làm gì? — Liên hệ với tài xế. Câu chốt: \"Quản lý muốn tôi dẫn đoàn tham quan ngày mai. Chị báo tài xế đến lúc tám giờ nhé.\"",
+      "options_vi": [
+        "A. Liên hệ với tài xế (Đúng)",
+        "B. Dẫn đoàn tham quan: việc của người nam",
+        "C. Gọi cho quản lý: quản lý là người giao việc",
+        "D. Đến lúc tám giờ: việc của tài xế"
+      ],
+      "key_vocab": {
+        "type": "grammar",
+        "term": "tell someone to do something",
+        "meaning": "bảo hoặc báo ai làm gì",
+        "example": "Please tell the driver to come at eight.",
+        "trap": "Người đứng sau tell là người làm việc sau to, không phải người được nhờ chuyển lời."
       }
     }
   ]

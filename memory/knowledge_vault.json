@@ -1358,7 +1358,7 @@
       "term": "ask someone to do something",
       "meaning_vi": "nhờ hoặc yêu cầu ai làm gì",
       "example_toeic": "Could you ask the security guard to unlock that door?",
-      "trap_note": "Người đứng sau ask là người thực hiện hành động sau to. Phân biệt người chuyển lời với người làm việc.",
+      "trap_note": "Người đứng sau ask là người thực hiện hành động sau to.",
       "source": "mistake_auto",
       "srs_stage": 1,
       "next_review_date": "2026-12-31",
@@ -1373,8 +1373,86 @@
           "skill": "listen",
           "helped": true,
           "new_context": true
+        },
+        {
+          "date": "2026-12-30",
+          "result": "fail",
+          "new_stage": 1,
+          "due": false,
+          "confidence": null,
+          "skill": "listen",
+          "helped": true,
+          "new_context": true
         }
       ]
+    },
+    {
+      "id": "GRM-011",
+      "type": "grammar",
+      "term": "have someone do something",
+      "meaning_vi": "nhờ hoặc giao ai làm gì",
+      "example_toeic": "Could you have Dana book the conference room?",
+      "trap_note": "Sau have + người là động từ nguyên mẫu, không có to. Người đó là người làm việc.",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
+    },
+    {
+      "id": "GRM-012",
+      "type": "grammar",
+      "term": "tell someone to do something",
+      "meaning_vi": "bảo hoặc báo ai làm gì",
+      "example_toeic": "Please tell the driver to come at eight.",
+      "trap_note": "Người đứng sau tell là người làm việc sau to, không phải người được nhờ chuyển lời.",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
+    },
+    {
+      "id": "VOC-071",
+      "type": "vocab",
+      "term": "caterer",
+      "meaning_vi": "đơn vị phục vụ tiệc, bên cung cấp đồ ăn cho sự kiện",
+      "example_toeic": "The caterer will bring lunch at noon.",
+      "trap_note": "Caterer là người hoặc công ty phục vụ, không phải món ăn.",
+      "source": "user_saved",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": [],
+      "updated_at": "2026-12-30"
+    },
+    {
+      "id": "VOC-072",
+      "type": "vocab",
+      "term": "reserve",
+      "meaning_vi": "đặt chỗ trước",
+      "example_toeic": "Please reserve a table for six.",
+      "trap_note": "Đáp án hay đổi book thành reserve.",
+      "source": "user_saved",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": [],
+      "updated_at": "2026-12-30"
+    },
+    {
+      "id": "VOC-073",
+      "type": "vocab",
+      "term": "invoice",
+      "meaning_vi": "hóa đơn (bên bán gửi để yêu cầu thanh toán)",
+      "example_toeic": "The supplier sent the invoice yesterday.",
+      "trap_note": "Send an invoice là gửi hóa đơn, pay an invoice là trả tiền.",
+      "source": "user_saved",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": [],
+      "updated_at": "2026-12-30"
     }
   ]
 }

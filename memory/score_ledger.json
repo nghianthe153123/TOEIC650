@@ -26,7 +26,7 @@
         {
           "reason": "practice",
           "label": "bài học hoặc củng cố",
-          "questions": 3
+          "questions": 7
         }
       ],
       "toeic_estimate": null,
@@ -147,7 +147,7 @@
     },
     "mastery": {
       "listening": {
-        "weighted_accuracy": 69.2,
+        "weighted_accuracy": 68.1,
         "missing_parts": [],
         "few_answers": [
           "part1"
@@ -184,11 +184,11 @@
             "label": "Part 3 (hội thoại)",
             "window": 60,
             "weight": 39,
-            "correct": 35,
-            "total": 53,
+            "correct": 36,
+            "total": 57,
             "uncertain": 0,
-            "accuracy": 66,
-            "adjusted_accuracy": 66,
+            "accuracy": 63.2,
+            "adjusted_accuracy": 63.2,
             "stimuli": 1,
             "unknown_stimuli": 50
           },
@@ -256,12 +256,12 @@
     },
     "recent_form": {
       "listening": {
-        "correct": 7,
+        "correct": 5,
         "total": 12,
-        "accuracy": 58.3,
-        "expected": 67.4,
-        "shortfall": 9.1,
-        "warning": false
+        "accuracy": 41.7,
+        "expected": 68.9,
+        "shortfall": 27.2,
+        "warning": true
       },
       "reading": {
         "correct": 12,
@@ -321,7 +321,7 @@
       },
       "unknown_skill": 29,
       "assisted_reviews": 0,
-      "early_reviews": 22
+      "early_reviews": 23
     },
     "mock": {
       "results": [],
@@ -329,6 +329,29 @@
       "valid": 0,
       "average": null,
       "ready": false
+    },
+    "forecast": {
+      "evidence": {
+        "level": "low",
+        "label": "thấp",
+        "tests": 0,
+        "why": "chủ yếu là bài luyện có hỗ trợ; 7/7 Part chưa đủ 10 câu kiểm tra độc lập, chưa có đề 200 câu nào"
+      },
+      "summary": {
+        "tests": 0,
+        "listening": null,
+        "reading": null
+      },
+      "toeic": {
+        "enabled": false,
+        "tests": 0,
+        "needed": {
+          "tests": 5,
+          "mean_error": 5,
+          "bias": 3
+        },
+        "reason": "mới có 0/5 đề vừa đối chiếu được vừa có bảng quy đổi riêng"
+      }
     }
   },
   "attempts": [
@@ -2384,6 +2407,83 @@
       "uncertain": false,
       "confidence": null,
       "time_sec": 6
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P3-3012-S1",
+      "attempt_id": "c96c5f06-16ca-490c-a480-c05b0e7c0985",
+      "num": 1,
+      "question_id": "Q-7046e306b670",
+      "stimulus_id": null,
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "choice": "A",
+      "answer": "C",
+      "correct": false,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 134,
+      "term": "ask someone to do something",
+      "suggested_cause": null,
+      "confirmed_cause": null
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P3-3012-S1",
+      "attempt_id": "c96c5f06-16ca-490c-a480-c05b0e7c0985",
+      "num": 2,
+      "question_id": "Q-6c66477f5ecc",
+      "stimulus_id": null,
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "choice": "A",
+      "answer": "B",
+      "correct": false,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 36,
+      "term": "have someone do something",
+      "suggested_cause": null,
+      "confirmed_cause": "vocab"
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P3-3012-S1",
+      "attempt_id": "c96c5f06-16ca-490c-a480-c05b0e7c0985",
+      "num": 3,
+      "question_id": "Q-d93633efb817",
+      "stimulus_id": null,
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "choice": "D",
+      "answer": "D",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 15
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P3-3012-S1",
+      "attempt_id": "c96c5f06-16ca-490c-a480-c05b0e7c0985",
+      "num": 4,
+      "question_id": "Q-4ea179236aee",
+      "stimulus_id": null,
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "choice": "D",
+      "answer": "A",
+      "correct": false,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 25,
+      "term": "tell someone to do something",
+      "suggested_cause": null,
+      "confirmed_cause": null
     }
   ],
   "history_snapshots": [
@@ -3279,6 +3379,42 @@
       "assistance": {
         "plays": {
           "shared": 2
+        },
+        "hints": 0,
+        "transcript_views": 0
+      },
+      "mock": null,
+      "audio_incidents": [],
+      "void_questions": [],
+      "rules_version": "v2",
+      "blank_questions": []
+    },
+    {
+      "attempt_id": "c96c5f06-16ca-490c-a480-c05b0e7c0985",
+      "exam_id": "P3-3012-S1",
+      "date": "2026-12-30",
+      "title": "Nghe câu ngắn · Ai làm việc gì · 550",
+      "mode": "drill",
+      "channel": "mcp",
+      "graded_by": "stored_exam",
+      "question_source": "ai_generated",
+      "started_at": "2026-12-30T12:06:13.422Z",
+      "submitted_at": "2026-12-30T12:09:44.775Z",
+      "recorded_at": "2026-12-30T12:09:44.779Z",
+      "conditions": null,
+      "timing": {
+        "total_sec": 210,
+        "active_sec": 210,
+        "stimulus_sec": 0,
+        "limit_sec": 150,
+        "timed_out": false
+      },
+      "assistance": {
+        "plays": {
+          "q1": 2,
+          "q2": 2,
+          "q3": 1,
+          "q4": 2
         },
         "hints": 0,
         "transcript_views": 0
