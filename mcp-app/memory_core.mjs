@@ -5,8 +5,9 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-export const WORKSPACE_ROOT = 'c:\\TOEIC650';
+export const WORKSPACE_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const MEMORY_DIR = path.join(WORKSPACE_ROOT, 'memory');
 export const PROFILE_PATH = path.join(MEMORY_DIR, 'learner_profile.json');
 export const VAULT_PATH = path.join(MEMORY_DIR, 'knowledge_vault.json');
