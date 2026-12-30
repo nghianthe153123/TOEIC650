@@ -1,8 +1,8 @@
 {
-  "exam_id": "LIS-P3-UP-08",
-  "title": "Nghe Part 3 — Đơn đặt ghế văn phòng",
+  "exam_id": "LIS-P3-CLONE-09",
+  "title": "Nghe Part 3 — Đón khách từ Nhật Bản",
   "initial_tab": "exam",
-  "instructions": "Từ cần biết: sold out = hết hàng; expect = chờ, mong đợi; advertise = quảng cáo; confirm = xác nhận; in writing = bằng văn bản; discount = giảm giá. Đọc trước 3 câu hỏi rồi bấm phát audio.",
+  "instructions": "Từ cần biết: client = khách hàng; pick up = đón; van = xe chở khách cỡ nhỏ; book = đặt trước; check in = nhận phòng; delay = sự chậm trễ. Câu 2 hỏi việc người đàn ông tự làm, câu 3 hỏi việc anh ấy nhờ người khác.",
   "time_limit_sec": 240,
   "audio_script": [
     {
@@ -11,39 +11,34 @@
       "pause_ms": 900
     },
     {
+      "speaker": "F",
+      "text": "David, our clients from Japan will arrive at the airport at four o'clock tomorrow.",
+      "pause_ms": 600
+    },
+    {
       "speaker": "M",
-      "text": "Good afternoon. This is Kevin from Bright Office Supplies. I'm calling about the twelve chairs you ordered last week.",
-      "pause_ms": 500
+      "text": "Right. I'll pick them up with the company van.",
+      "pause_ms": 600
     },
     {
       "speaker": "F",
-      "text": "Oh, yes. We were expecting them this morning. Is something wrong?",
-      "pause_ms": 500
+      "text": "Thanks. What about their hotel?",
+      "pause_ms": 600
     },
     {
       "speaker": "M",
-      "text": "I'm afraid so. The blue ones are sold out, and we won't get any more until next month. We do have the same chair in gray, though.",
-      "pause_ms": 500
+      "text": "I booked three rooms yesterday. But we should have dinner together after they check in. Could you find a restaurant near the hotel?",
+      "pause_ms": 600
     },
     {
       "speaker": "F",
-      "text": "Hmm. Our new office opens on Monday, so we can't wait that long. Gray will be fine.",
-      "pause_ms": 500
+      "text": "Sure. How many people will there be?",
+      "pause_ms": 600
     },
     {
       "speaker": "M",
-      "text": "Great. I'll change the order right away, and the chairs will arrive on Friday. Could you send me an e-mail to confirm the new color?",
-      "pause_ms": 500
-    },
-    {
-      "speaker": "F",
-      "text": "Of course. And since this isn't the color we ordered, could we get a discount?",
-      "pause_ms": 500
-    },
-    {
-      "speaker": "M",
-      "text": "Yes. I'll take ten percent off the total price.",
-      "pause_ms": 500
+      "text": "Eight, including you and me.",
+      "pause_ms": 600
     }
   ],
   "passage": null,
@@ -52,93 +47,93 @@
       "num": 1,
       "part": "part3",
       "tag": "part3_4_gist_detail",
-      "band": 650,
+      "band": 550,
       "hide_option_text_until_submit": false,
-      "prompt": "Why is the man calling?",
+      "prompt": "What are the speakers discussing?",
       "options": [
-        "A. To advertise a sale",
-        "B. To report a problem with an order",
-        "C. To ask for directions",
-        "D. To cancel a meeting"
+        "A. A visit by some clients",
+        "B. A company trip",
+        "C. The price of a hotel",
+        "D. A flight delay"
       ],
-      "answer": "B",
-      "explanation_vi": "Người đàn ông nói 'I'm calling about the twelve chairs you ordered'. Khi được hỏi có chuyện gì không, anh ấy đáp 'I'm afraid so. The blue ones are sold out'. Ghế đã đặt bị hết hàng, tức là đơn hàng gặp vấn đề.",
-      "full_sentence_vi": "Vì sao người đàn ông gọi điện? Để báo đơn hàng gặp vấn đề. Câu chốt: 'I'm calling about the twelve chairs you ordered last week... The blue ones are sold out' (Tôi gọi về mười hai chiếc ghế chị đặt tuần trước... Ghế màu xanh đã hết hàng).",
+      "answer": "A",
+      "explanation_vi": "Câu hỏi về chủ đề thì nghe câu đầu: 'our clients from Japan will arrive at the airport at four o'clock tomorrow'. Cả bài nói về việc đón khách, khách sạn và bữa tối cho khách.",
+      "full_sentence_vi": "Hai người đang nói về chuyện gì? Về chuyến thăm của một số khách hàng. Câu chốt: 'our clients from Japan will arrive at the airport at four o'clock tomorrow' (khách hàng từ Nhật Bản sẽ đến sân bay lúc bốn giờ ngày mai).",
       "options_vi": [
-        "A. Để quảng cáo đợt giảm giá. Sai: giảm giá là do người phụ nữ hỏi ở cuối bài.",
-        "B. Để báo đơn hàng gặp vấn đề. Đúng.",
-        "C. Để hỏi đường. Sai: bài không nhắc đến.",
-        "D. Để hủy cuộc họp. Sai: bài không nhắc đến.",
-        "Từ khác: office supplies = văn phòng phẩm, I'm afraid so = tôi e là vậy, directions = chỉ đường."
+        "A. Chuyến thăm của một số khách hàng. Đúng.",
+        "B. Chuyến đi chơi của công ty. Sai: khách đến thăm, không phải công ty đi chơi.",
+        "C. Giá phòng khách sạn. Sai: có nhắc khách sạn nhưng không nói giá.",
+        "D. Chuyến bay bị trễ. Sai: bài không nói chuyến bay trễ.",
+        "Từ khác: discuss = bàn về, visit = chuyến thăm, arrive = đến nơi."
       ],
       "key_vocab": {
-        "type": "collocation",
-        "term": "sold out",
-        "meaning": "hết hàng",
-        "example": "The blue chairs are sold out.",
-        "trap": "'I'm afraid so' là cách báo tin không vui. Nghe câu này thì vấn đề nằm ngay phía sau."
+        "type": "vocab",
+        "term": "client",
+        "meaning": "(n) khách hàng (của công ty, dịch vụ)",
+        "example": "Our clients will arrive tomorrow.",
+        "trap": "Câu hỏi 'What are the speakers discussing?': nghe câu đầu tiên và xem cả bài xoay quanh chuyện gì."
       }
     },
     {
       "num": 2,
       "part": "part3",
       "tag": "part3_4_gist_detail",
-      "band": 650,
+      "band": 550,
       "hide_option_text_until_submit": false,
-      "prompt": "Why does the woman agree to take the gray chairs?",
+      "prompt": "What does the man say he will do?",
       "options": [
-        "A. They are larger.",
-        "B. She prefers the color.",
-        "C. They are made of better material.",
-        "D. She needs the chairs soon."
+        "A. Find a restaurant",
+        "B. Cook dinner",
+        "C. Drive to the airport",
+        "D. Rent a van"
       ],
-      "answer": "D",
-      "explanation_vi": "Lý do đứng trước 'so': 'Our new office opens on Monday, so we can't wait that long. Gray will be fine'. Văn phòng mở cửa thứ Hai, không đợi được, tức là cần ghế sớm.",
-      "full_sentence_vi": "Vì sao người phụ nữ đồng ý lấy ghế màu xám? Vì cần ghế sớm. Câu chốt: 'Our new office opens on Monday, so we can't wait that long' (Văn phòng mới của chúng tôi mở cửa vào thứ Hai, nên không thể đợi lâu như vậy).",
+      "answer": "C",
+      "explanation_vi": "Câu này hỏi việc người đàn ông TỰ làm, nên nghe sau 'I'll': 'I'll pick them up with the company van'. Lái xe công ty đi đón khách ở sân bay chính là 'drive to the airport'.",
+      "full_sentence_vi": "Người đàn ông nói mình sẽ làm gì? Lái xe đến sân bay. Câu chốt: 'I'll pick them up with the company van' (Tôi sẽ đón họ bằng xe của công ty).",
       "options_vi": [
-        "A. Ghế to hơn. Sai: bài nói cùng loại ghế, chỉ khác màu.",
-        "B. Người phụ nữ thích màu này hơn. Sai: màu đặt ban đầu là xanh.",
-        "C. Ghế làm bằng chất liệu tốt hơn. Sai: bài không nhắc đến.",
-        "D. Người phụ nữ cần ghế sớm. Đúng.",
-        "Từ khác: gray = màu xám, prefer = thích hơn, material = chất liệu, wait = đợi."
+        "A. Tìm nhà hàng. Sai: đây là việc anh ấy nhờ người phụ nữ.",
+        "B. Nấu bữa tối. Sai: họ ăn ở nhà hàng.",
+        "C. Lái xe đến sân bay. Đúng.",
+        "D. Thuê xe. Sai: anh ấy dùng xe của công ty, không thuê.",
+        "Từ khác: rent = thuê, drive = lái xe."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "can't wait that long ≈ need something soon",
-        "meaning": "không đợi lâu như vậy được, tức là cần sớm",
-        "example": "We can't wait that long. We need the chairs by Friday.",
-        "trap": "Câu hỏi Why: lấy phần ngay trước 'so'. Đừng chọn lý do nghe hợp lý mà bài không nói."
+        "term": "pick someone up at the airport ≈ drive to the airport",
+        "meaning": "đón ai ở sân bay",
+        "example": "I'll pick them up at the airport.",
+        "trap": "Câu hỏi 'say he will do' hỏi việc TỰ làm: nghe sau 'I'll'."
       }
     },
     {
       "num": 3,
       "part": "part3",
       "tag": "part3_4_gist_detail",
-      "band": 650,
+      "band": 550,
       "hide_option_text_until_submit": false,
       "prompt": "What does the man ask the woman to do?",
       "options": [
-        "A. Change the order",
-        "B. Visit the store",
-        "C. Confirm a choice in writing",
-        "D. Pay a delivery fee"
+        "A. Pick up the clients",
+        "B. Book hotel rooms",
+        "C. Call the airport",
+        "D. Choose a place to eat"
       ],
-      "answer": "C",
-      "explanation_vi": "Người đàn ông nhờ, nên nghe giọng nam sau 'Could you': 'Could you send me an e-mail to confirm the new color?'. Gửi email là làm bằng văn bản ('in writing'), màu mới là lựa chọn ('a choice'). Còn đổi đơn hàng là việc anh ấy tự làm: 'I'll change the order'.",
-      "full_sentence_vi": "Người đàn ông nhờ người phụ nữ làm gì? Xác nhận lựa chọn bằng văn bản. Câu chốt: 'Could you send me an e-mail to confirm the new color?' (Chị gửi email xác nhận màu mới giúp tôi được không?).",
+      "answer": "D",
+      "explanation_vi": "Câu này hỏi việc NHỜ người kia làm, nên nghe sau 'Could you': 'Could you find a restaurant near the hotel?'. Tìm nhà hàng được nói lại thành 'choose a place to eat'. Đón khách là việc anh ấy tự làm, còn khách sạn thì anh ấy đã đặt hôm qua.",
+      "full_sentence_vi": "Người đàn ông nhờ người phụ nữ làm gì? Chọn chỗ ăn. Câu chốt: 'Could you find a restaurant near the hotel?' (Chị tìm một nhà hàng gần khách sạn giúp tôi được không?).",
       "options_vi": [
-        "A. Đổi đơn hàng. Sai: người đàn ông tự làm, 'I'll change the order'.",
-        "B. Đến cửa hàng. Sai: bài không nhắc đến.",
-        "C. Xác nhận lựa chọn bằng văn bản. Đúng.",
-        "D. Trả phí giao hàng. Sai: bài chỉ nói giảm mười phần trăm.",
-        "Từ khác: choice = lựa chọn, delivery fee = phí giao hàng, take ten percent off = giảm mười phần trăm."
+        "A. Đón khách. Sai: người đàn ông tự làm, 'I'll pick them up'.",
+        "B. Đặt phòng khách sạn. Sai: anh ấy đã đặt hôm qua, 'I booked three rooms yesterday'.",
+        "C. Gọi cho sân bay. Sai: bài không nhắc đến.",
+        "D. Chọn chỗ ăn. Đúng.",
+        "Từ khác: near = gần, including = bao gồm, choose = chọn."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "send an e-mail to confirm ≈ confirm in writing",
-        "meaning": "gửi email xác nhận, xác nhận bằng văn bản",
-        "example": "Could you confirm the new color in writing?",
-        "trap": "Ngay trước câu nhờ thường có 'I'll ...' để gài bẫy. Chỉ lấy phần sau 'Could you'."
+        "term": "find a restaurant ≈ choose a place to eat",
+        "meaning": "tìm nhà hàng, chọn chỗ ăn",
+        "example": "Could you find a restaurant near the hotel?",
+        "trap": "Ba loại việc trong một bài: 'I'll ...' là sẽ tự làm, 'I booked ...' là đã làm xong, 'Could you ...?' là nhờ người kia. Câu hỏi 'ask' chỉ lấy loại cuối."
       }
     }
   ]

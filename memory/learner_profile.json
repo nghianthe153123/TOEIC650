@@ -22,14 +22,14 @@
   },
   "diagnostic": {
     "completed": true,
-    "listening_completed": 87,
+    "listening_completed": 90,
     "listening_required": 12,
     "reading_completed": 87,
     "reading_required": 16,
     "parts_covered": {
       "part1": 4,
       "part2": 28,
-      "part3": 35,
+      "part3": 38,
       "part4": 20,
       "part5": 58,
       "part6": 16,
@@ -56,7 +56,7 @@
     "part3": {
       "name": "Conversations",
       "weight_in_section": 0.39,
-      "attempts": 35,
+      "attempts": 38,
       "correct": 24,
       "uncertain": 0,
       "mastery": "developing"
@@ -197,7 +197,7 @@
     "part3_4_gist_detail": {
       "label": "Part 3-4: Bắt ý chính & Chi tiết Paraphrase",
       "category": "listening",
-      "attempts": 55,
+      "attempts": 58,
       "correct": 37,
       "uncertain": 0,
       "status": "developing",
@@ -242,7 +242,7 @@
   ],
   "weaknesses": [],
   "next_session_plan": {
-    "focus": "Vừa hoàn thành \"Nghe Part 3 — Đơn đặt ghế văn phòng\" (2/3). Lượt tới cần giao bài tương tự củng cố: part3_4_gist_detail.",
+    "focus": "Vừa hoàn thành \"Nghe Part 3 — Đón khách từ Nhật Bản\" (0/3). Lượt tới cần giao bài tương tự củng cố: part3_4_gist_detail.",
     "pending_drill_tags": [
       "part3_4_gist_detail"
     ]
