@@ -1310,6 +1310,16 @@
           "date": "2026-12-30",
           "result": "fail",
           "new_stage": 1
+        },
+        {
+          "date": "2026-12-30",
+          "result": "pass_confident",
+          "new_stage": 1,
+          "due": false,
+          "confidence": null,
+          "skill": "listen",
+          "helped": true,
+          "new_context": true
         }
       ]
     },
@@ -1329,6 +1339,16 @@
           "date": "2026-12-30",
           "result": "fail",
           "new_stage": 1
+        },
+        {
+          "date": "2026-12-30",
+          "result": "pass_confident",
+          "new_stage": 1,
+          "due": false,
+          "confidence": null,
+          "skill": "listen",
+          "helped": true,
+          "new_context": true
         }
       ]
     },
@@ -1343,7 +1363,18 @@
       "srs_stage": 1,
       "next_review_date": "2026-12-31",
       "created_at": "2026-12-30",
-      "review_history": []
+      "review_history": [
+        {
+          "date": "2026-12-30",
+          "result": "fail",
+          "new_stage": 1,
+          "due": false,
+          "confidence": null,
+          "skill": "listen",
+          "helped": true,
+          "new_context": true
+        }
+      ]
     }
   ]
 }

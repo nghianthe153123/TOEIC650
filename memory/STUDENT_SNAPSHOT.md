@@ -4,9 +4,11 @@
 - **Mục tiêu**: **TOEIC 650+** (Listening ~345 | Reading ~305) — Giao diện Phòng Thi Tương Tác Trực Tiếp (CBT)
 - **Giai đoạn hiện tại**: `ADAPTIVE_TRAINING`
 - **Đánh giá theo mô hình V2** (ba chỉ số riêng, chưa quy đổi sang thang 990):
-  - **Kiểm tra độc lập**: Chưa có dữ liệu kiểm tra độc lập. Không tính: 200 câu lượt cũ, không rõ điều kiện làm bài.
+  - **Kiểm tra độc lập**: Chưa có dữ liệu kiểm tra độc lập. Không tính: 200 câu lượt cũ, không rõ điều kiện làm bài; 3 câu bài học hoặc củng cố.
   - **Mức thành thạo**: Nghe: đúng 69,2% (Part 1 còn ít câu). Đọc: đúng 77,1%. Tính cả bài có gợi ý và bài làm lại, không phải điểm thi.
-  - **Khả năng ghi nhớ**: Sau 1 ngày: nhớ 16/29 lượt. Chưa tách riêng đọc, nghe và vận dụng.
+  - **Khả năng ghi nhớ**: Sau 1 ngày: nhớ 16/29 lượt. 29 lượt cũ không rõ là đọc, nghe hay vận dụng.
+  - **Thi thử đủ 200 câu**: Chưa có đề nào.
+  - **Mức bằng chứng**: Thấp, vì chủ yếu là bài luyện có hỗ trợ; 7/7 Part chưa đủ 10 câu kiểm tra độc lập, chưa có đề 200 câu nào. Chưa đối chiếu dự đoán với đề nào. Chưa dự đoán điểm TOEIC: mới có 0/5 đề vừa đối chiếu được vừa có bảng quy đổi riêng.
   - **Phong độ gần đây**: Không có cảnh báo.
   - Mô hình cũ V1 (chốt 2026-12-30): 685/990. Chỉ để xem lại lịch sử, không phải điểm hiện tại.
 
@@ -20,6 +22,9 @@
 1. **Ôn tập SRS đến hạn hôm nay**: `0` mục cần đưa vào đề thi kiểm tra độ thuần thục.
 2. **Trọng tâm bàn giao từ phiên trước**: Tiếp tục P3-3012-R1 chưa nộp, mức 550, 1 hội thoại về máy photocopy và tài liệu tập huấn, 6 từ khóa, VOC-069 GRM-010 VOC-070. Sau đó Part 5 gồm VOC-050 VOC-048 VOC-039 VOC-058 VOC-049, luyện thêm provided that và as long as, rồi R550-P7 không gợi ý. 49 mục đến hạn 31/12/2026, chia nhỏ. Part 1 mới 4 câu, cần ảnh mới. 5 mục ngữ pháp đã ôn hẹn 02/01/2027.
 
+## 🔧 Lỗi cần sửa trước
+- Sai 5 trong 10 câu gần nhất: Part 3-4: Bắt ý chính & Chi tiết Paraphrase, "ask someone to do something". Cách sửa: không nghe ra (học viên xác nhận), nghe lại cụm từ trong câu ngắn mới, sau đó mới nghe cả đoạn
+
 ## 💪 Điểm mạnh đã xác nhận
 - Từ loại (N/V/Adj/Adv) (2/2 câu gần nhất)
 - Thì & Chủ động/Bị động (4/5 câu gần nhất)
@@ -32,7 +37,7 @@
 - Part 7: Suy luận & Đồng nghĩa trong ngữ cảnh (5/6 câu gần nhất)
 
 ## ⚠️ Điểm yếu & Lỗ hổng ưu tiên rèn luyện
-- *(Chưa phát hiện lỗ hổng lớn — tiếp tục làm đề tương tác để phân hóa)*
+- Part 3-4: Bắt ý chính & Chi tiết Paraphrase (Đúng 5/10 câu gần nhất, Phân vân 0)
 
 ## 📌 Kho Từ vựng & Ngữ pháp cần ôn (SRS Vault)
 - Tổng số mục đã lưu: `80` | Đến hạn ôn hôm nay: `0` | Đã thành thạo: `0`

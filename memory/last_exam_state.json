@@ -1,8 +1,12 @@
 {
-  "exam_id": "LIS-P3-CLONE-12",
-  "title": "Nghe Part 3 — Ở cửa hàng máy tính",
+  "exam_id": "P3-3012-R1",
+  "attempt_id": "d5c2b094-74e5-41db-897a-efe99a136979",
+  "opened_at": "2026-12-30T11:52:30.748Z",
+  "mode": "drill",
+  "source": "ai_generated",
+  "title": "Nghe Part 3 — Máy photocopy và tài liệu tập huấn",
   "initial_tab": "exam",
-  "instructions": "Từ cần biết: screen = màn hình; device = thiết bị; examine = kiểm tra, xem xét; refund = hoàn tiền; provide = cung cấp; contact information = thông tin liên hệ. Đọc trước 3 câu hỏi rồi bấm phát audio.",
+  "instructions": "Từ cần biết: photocopier = máy photocopy; materials = tài liệu; training session = buổi tập huấn; receptionist = nhân viên lễ tân; set up = chuẩn bị, sắp xếp; front desk = quầy lễ tân. Đọc trước 3 câu hỏi rồi bấm phát audio.",
   "time_limit_sec": 240,
   "audio_script": [
     {
@@ -11,28 +15,28 @@
       "pause_ms": 900
     },
     {
+      "speaker": "F",
+      "text": "Hi, Daniel. I wanted to copy the materials for this afternoon's training session, but the photocopier on our floor is being repaired.",
+      "pause_ms": 600
+    },
+    {
       "speaker": "M",
-      "text": "Hello. I bought this laptop here last month, and now the screen doesn't turn on.",
+      "text": "Oh, that's bad timing. What are you going to do?",
       "pause_ms": 600
     },
     {
       "speaker": "F",
-      "text": "I'm sorry to hear that. Do you have the receipt with you?",
+      "text": "I'll use the machine on the second floor. Could you ask the receptionist to set up the meeting room?",
       "pause_ms": 600
     },
     {
       "speaker": "M",
-      "text": "I left it at home, but I have a photo of it on my phone.",
+      "text": "Sure. I need to call back a client before two o'clock, and then I'll go down to the front desk.",
       "pause_ms": 600
     },
     {
       "speaker": "F",
-      "text": "That's fine. I'll check the laptop now. It will take about twenty minutes. Could you write your name and phone number on this form?",
-      "pause_ms": 600
-    },
-    {
-      "speaker": "M",
-      "text": "Sure. Can I borrow a pen?",
+      "text": "Perfect. The session starts at three, so we have enough time.",
       "pause_ms": 600
     }
   ],
@@ -43,92 +47,98 @@
       "part": "part3",
       "tag": "part3_4_gist_detail",
       "band": 550,
+      "srs_id": "VOC-069",
+      "srs_skill": "listen",
       "hide_option_text_until_submit": false,
-      "prompt": "What is the man's problem?",
+      "prompt": "What problem does the woman mention?",
       "options": [
-        "A. A store is closed.",
-        "B. A device is not working.",
-        "C. A price is too high.",
-        "D. A delivery is late."
+        "A. Some materials are missing.",
+        "B. A training session was canceled.",
+        "C. Some equipment is out of service.",
+        "D. A meeting room is too small."
       ],
-      "answer": "B",
-      "explanation_vi": "Vấn đề nằm ở câu đầu: 'I bought this laptop here last month, and now the screen doesn't turn on'. 'laptop' (từ cụ thể) được đổi thành 'a device' (từ chung), 'doesn't turn on' thành 'is not working'.",
-      "full_sentence_vi": "Người đàn ông gặp vấn đề gì? Một thiết bị không hoạt động. Câu chốt: 'I bought this laptop here last month, and now the screen doesn't turn on' (Tôi mua chiếc máy tính này ở đây tháng trước, giờ màn hình không lên).",
+      "answer": "C",
+      "explanation_vi": "Vấn đề nằm sau từ 'but': 'the photocopier on our floor is being repaired'. 'photocopier' (từ cụ thể) được đổi thành 'some equipment' (từ chung), 'is being repaired' (đang được sửa) thành 'out of service' (ngừng hoạt động).",
+      "full_sentence_vi": "Người phụ nữ nhắc đến vấn đề gì? Một thiết bị đang ngừng hoạt động. Câu chốt: 'the photocopier on our floor is being repaired' (máy photocopy ở tầng chúng ta đang được sửa).",
       "options_vi": [
-        "A. Cửa hàng đóng cửa. Sai: họ đang nói chuyện trong cửa hàng.",
-        "B. Một thiết bị không hoạt động. Đúng.",
-        "C. Giá quá cao. Sai: bài không nhắc đến giá.",
-        "D. Hàng giao trễ. Sai: bài không nhắc đến giao hàng.",
-        "Từ khác: turn on = bật lên, delivery = việc giao hàng."
+        "A. Thiếu một số tài liệu. Sai: có nhắc 'materials' nhưng tài liệu không bị thiếu, chỉ là chưa photo được.",
+        "B. Buổi tập huấn bị hủy. Sai: buổi tập huấn vẫn bắt đầu lúc ba giờ.",
+        "C. Một thiết bị đang ngừng hoạt động. Đúng.",
+        "D. Phòng họp quá nhỏ. Sai: bài không nói về kích thước phòng.",
+        "Từ khác: missing = bị thiếu, bị mất; cancel = hủy; equipment = thiết bị."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "doesn't turn on ≈ is not working",
-        "meaning": "không bật lên được, không hoạt động",
-        "example": "The screen doesn't turn on.",
-        "trap": "Đáp án đổi từ cụ thể (laptop) thành từ chung (device)."
+        "term": "be being repaired ≈ out of service",
+        "meaning": "đang được sửa, tức là đang ngừng hoạt động",
+        "example": "The photocopier on our floor is being repaired.",
+        "trap": "Đáp án hay đổi từ cụ thể (photocopier) thành từ chung (equipment). Câu hỏi về vấn đề: nghe kỹ phần sau 'but'."
       }
     },
     {
       "num": 2,
       "part": "part3",
       "tag": "part3_4_gist_detail",
-      "band": 650,
+      "band": 550,
+      "srs_id": "GRM-010",
+      "srs_skill": "listen",
       "hide_option_text_until_submit": false,
-      "prompt": "What does the woman say she will do?",
+      "prompt": "What does the woman ask the man to do?",
       "options": [
-        "A. Examine a product",
-        "B. Call a manager",
-        "C. Give a refund",
-        "D. Take a photo"
+        "A. Speak to a receptionist",
+        "B. Set up a meeting room",
+        "C. Copy some materials",
+        "D. Repair a machine"
       ],
       "answer": "A",
-      "explanation_vi": "Hỏi việc người phụ nữ TỰ làm, nên nghe giọng nữ sau 'I'll': 'I'll check the laptop now'. 'check' (kiểm tra) được nói lại thành 'examine', 'laptop' thành 'a product' (sản phẩm).",
-      "full_sentence_vi": "Người phụ nữ nói mình sẽ làm gì? Kiểm tra một sản phẩm. Câu chốt: 'I'll check the laptop now' (Tôi sẽ kiểm tra máy tính ngay).",
+      "explanation_vi": "Nghe giọng nữ sau 'Could you': 'Could you ask the receptionist to set up the meeting room?'. Người đàn ông chỉ chuyển lời cho lễ tân. Người chuẩn bị phòng là lễ tân, vì người đứng sau 'ask' mới làm việc sau 'to'.",
+      "full_sentence_vi": "Người phụ nữ nhờ người đàn ông làm gì? Nói chuyện với nhân viên lễ tân. Câu chốt: 'Could you ask the receptionist to set up the meeting room?' (Anh nhờ lễ tân chuẩn bị phòng họp giúp tôi được không?).",
       "options_vi": [
-        "A. Kiểm tra một sản phẩm. Đúng.",
-        "B. Gọi cho quản lý. Sai: bài không nhắc đến quản lý.",
-        "C. Hoàn tiền. Sai: bài chưa nói đến hoàn tiền.",
-        "D. Chụp ảnh. Sai: 'photo' trong bài là ảnh hóa đơn có sẵn của người đàn ông.",
-        "Từ khác: product = sản phẩm, manager = quản lý, about twenty minutes = khoảng hai mươi phút."
+        "A. Nói chuyện với nhân viên lễ tân. Đúng.",
+        "B. Chuẩn bị phòng họp. Sai: đây là việc của lễ tân, không phải của người đàn ông.",
+        "C. Photo tài liệu. Sai: người phụ nữ tự làm, 'I'll use the machine on the second floor'.",
+        "D. Sửa máy. Sai: máy đang được người khác sửa.",
+        "Từ khác: speak to = nói chuyện với; copy = photo, sao chép; repair = sửa chữa."
       ],
       "key_vocab": {
-        "type": "collocation",
-        "term": "check ≈ examine",
-        "meaning": "kiểm tra, xem xét",
-        "example": "I'll check the laptop now.",
-        "trap": "Cách nhớ: exam là bài kiểm tra, examine là động từ kiểm tra. Câu hỏi 'will do' thì nghe sau 'I'll'."
+        "type": "grammar",
+        "term": "ask someone to do something",
+        "meaning": "nhờ hoặc yêu cầu ai làm gì",
+        "example": "Could you ask the receptionist to set up the meeting room?",
+        "trap": "Người đứng sau ask là người thực hiện hành động sau to. Phân biệt người chuyển lời với người làm việc."
       }
     },
     {
       "num": 3,
       "part": "part3",
       "tag": "part3_4_gist_detail",
-      "band": 650,
+      "band": 550,
+      "srs_id": "VOC-070",
+      "srs_skill": "listen",
       "hide_option_text_until_submit": false,
-      "prompt": "What does the woman ask the man to do?",
+      "prompt": "What does the man say he will do before two o'clock?",
       "options": [
-        "A. Check the laptop",
-        "B. Borrow a pen",
-        "C. Come back tomorrow",
-        "D. Provide contact information"
+        "A. Go to the front desk",
+        "B. Attend a training session",
+        "C. Visit a client",
+        "D. Return a phone call"
       ],
       "answer": "D",
-      "explanation_vi": "Hỏi việc người phụ nữ NHỜ, nên nghe giọng nữ sau 'Could you': 'Could you write your name and phone number on this form?'. Tên và số điện thoại chính là 'contact information' (thông tin liên hệ).",
-      "full_sentence_vi": "Người phụ nữ nhờ người đàn ông làm gì? Cung cấp thông tin liên hệ. Câu chốt: 'Could you write your name and phone number on this form?' (Anh viết tên và số điện thoại vào biểu mẫu này giúp tôi được không?).",
+      "explanation_vi": "Chờ đúng mốc 'before two o'clock': 'I need to call back a client before two o'clock'. 'call back' (gọi lại) được nói lại thành 'return a phone call'. Việc đến quầy lễ tân nằm sau 'and then', tức là làm sau đó.",
+      "full_sentence_vi": "Người đàn ông nói sẽ làm gì trước hai giờ? Gọi điện lại. Câu chốt: 'I need to call back a client before two o'clock' (Tôi cần gọi lại cho một khách hàng trước hai giờ).",
       "options_vi": [
-        "A. Kiểm tra máy tính. Sai: người phụ nữ tự làm, 'I'll check the laptop'.",
-        "B. Mượn bút. Sai: người đàn ông hỏi mượn, không phải được nhờ.",
-        "C. Mai quay lại. Sai: việc kiểm tra chỉ mất hai mươi phút.",
-        "D. Cung cấp thông tin liên hệ. Đúng.",
-        "Từ khác: form = biểu mẫu, borrow = mượn, pen = bút."
+        "A. Đến quầy lễ tân. Sai: việc này làm sau khi gọi điện, 'and then I'll go down to the front desk'.",
+        "B. Dự buổi tập huấn. Sai: buổi tập huấn bắt đầu lúc ba giờ.",
+        "C. Đến gặp khách hàng. Sai: có nghe 'client' nhưng là gọi điện, không phải đến gặp.",
+        "D. Gọi điện lại. Đúng.",
+        "Từ khác: client = khách hàng; attend = tham dự; front desk = quầy lễ tân."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "name and phone number ≈ contact information",
-        "meaning": "tên và số điện thoại, tức là thông tin liên hệ",
-        "example": "Please provide your contact information.",
-        "trap": "Đáp án lặp nguyên từ trong bài (check the laptop, borrow a pen) hay là bẫy. Đáp án đúng thường gộp nhiều chi tiết thành một từ chung."
+        "term": "call back ≈ return a call",
+        "meaning": "gọi lại",
+        "example": "I need to call back a client before two o'clock.",
+        "trap": "Trong câu hỏi có mốc giờ (before two o'clock) thì chờ đúng mốc đó trong bài, đáp án nằm cùng câu. Việc sau 'and then' là việc làm sau."
       }
     }
   ]
