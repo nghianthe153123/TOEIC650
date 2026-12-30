@@ -1,163 +1,182 @@
 {
-  "exam_id": "P5-3012-T",
-  "attempt_id": "2cf5f7f3-cc69-4b42-bdad-5c5b4020a81b",
-  "opened_at": "2026-12-30T12:32:46.834Z",
+  "exam_id": "P3-3012-S4",
+  "attempt_id": "401dbe82-eb28-41f0-8ed6-2b2470f73ae3",
+  "opened_at": "2026-12-30T12:36:46.296Z",
   "mode": "drill",
   "source": "ai_generated",
-  "title": "Đọc lời thoại ngắn · Tìm ý tương đương · 450",
+  "title": "Nghe câu ngắn · Tìm ý tương đương · 450",
   "initial_tab": "exam",
-  "instructions": "Bài đọc, không có âm thanh. Từ mới • budget – ngân sách • ink – mực in • furniture – đồ nội thất • contract – hợp đồng. Mỗi câu hãy tự nói lại ý bằng tiếng Việt trước khi xem đáp án. Câu nào đoán thì bấm Phân vân.",
-  "time_limit_sec": 240,
+  "instructions": "Từ khóa trước khi nghe • form – mẫu đơn • package – gói hàng • price list – bảng giá • furniture – đồ nội thất • rearrange – sắp xếp lại • locked – bị khóa. Mỗi câu một đoạn ngắn. Nghe xong, tự nói lại ý bằng tiếng Việt rồi mới chọn đáp án.",
+  "time_limit_sec": 180,
   "audio_script": [],
   "passage": null,
   "questions": [
     {
       "num": 1,
-      "part": "part5",
-      "tag": "vocab_business_collocation",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
       "band": 450,
       "srs_id": "VOC-076",
-      "srs_skill": "read",
-      "prompt": "\"The printer is out of paper.\" What does the printer need?",
-      "options": [
-        "A. A repair",
-        "B. More paper",
-        "C. A new cover",
-        "D. A different room"
+      "srs_skill": "listen",
+      "audio_lines": [
+        {
+          "speaker": "F",
+          "text": "Can you print these forms for me?",
+          "pause_ms": 600
+        },
+        {
+          "speaker": "M",
+          "text": "Sorry, this machine is out of paper.",
+          "pause_ms": 500
+        }
       ],
-      "answer": "B",
-      "explanation_vi": "Out of paper là hết giấy, nên cần thêm giấy. Máy không hỏng.",
-      "full_sentence_vi": "\"Máy in hết giấy.\" Máy in cần gì? — Thêm giấy.",
+      "prompt": "What is the problem?",
+      "options": [
+        "A. A form is missing.",
+        "B. A machine is broken.",
+        "C. There is no paper.",
+        "D. A room is locked."
+      ],
+      "answer": "C",
+      "explanation_vi": "Out of paper = hết giấy, được đổi thành there is no paper. Máy không hỏng.",
+      "full_sentence_vi": "Vấn đề là gì? — Không còn giấy. Câu chốt: \"Xin lỗi, máy này hết giấy rồi.\"",
       "options_vi": [
-        "A. Sửa chữa: chỉ đúng khi máy hỏng (out of order)",
-        "B. Thêm giấy (Đúng)",
-        "C. Nắp mới: không liên quan",
-        "D. Phòng khác: hiểu nhầm out of là ra khỏi"
+        "A. Thiếu một mẫu đơn: bẫy từ forms",
+        "B. Máy bị hỏng: bẫy từ machine, máy chỉ hết giấy",
+        "C. Không còn giấy (Đúng)",
+        "D. Phòng bị khóa: không được nhắc tới"
       ],
       "key_vocab": {
         "type": "collocation",
         "term": "be out of paper",
         "meaning": "hết giấy",
-        "example": "The printer is out of paper.",
+        "example": "This machine is out of paper.",
         "trap": "Out of + vật là hết. Out of order mới là hỏng."
       }
     },
     {
       "num": 2,
-      "part": "part5",
-      "tag": "vocab_business_collocation",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
       "band": 450,
       "srs_id": "VOC-077",
-      "srs_skill": "read",
-      "prompt": "\"Mr. Diaz will finish the budget report today.\" Which sentence has the same meaning?",
-      "options": [
-        "A. He will start the report today.",
-        "B. He will read the report today.",
-        "C. He will lose the report today.",
-        "D. He will complete the report today."
+      "srs_skill": "listen",
+      "audio_lines": [
+        {
+          "speaker": "M",
+          "text": "Are you coming to lunch?",
+          "pause_ms": 600
+        },
+        {
+          "speaker": "F",
+          "text": "Go ahead. I need to finish this letter.",
+          "pause_ms": 500
+        }
       ],
-      "answer": "D",
-      "explanation_vi": "Finish và complete cùng nghĩa là làm xong, hoàn thành.",
-      "full_sentence_vi": "\"Hôm nay ông Diaz sẽ làm xong báo cáo ngân sách.\" Câu cùng nghĩa: Hôm nay ông ấy sẽ hoàn thành báo cáo.",
+      "prompt": "What does the woman need to do?",
+      "options": [
+        "A. Order lunch",
+        "B. Complete a letter",
+        "C. Mail a package",
+        "D. Invite a client"
+      ],
+      "answer": "B",
+      "explanation_vi": "Finish this letter = viết xong lá thư, được đổi thành complete a letter. Go ahead là anh cứ đi trước.",
+      "full_sentence_vi": "Người nữ cần làm gì? — Viết xong một lá thư. Câu chốt: \"Anh cứ đi trước. Tôi cần viết xong lá thư này.\"",
       "options_vi": [
-        "A. Bắt đầu báo cáo: ngược nghĩa",
-        "B. Đọc báo cáo: khác hành động",
-        "C. Làm mất báo cáo: khác hành động",
-        "D. Hoàn thành báo cáo (Đúng)"
+        "A. Đặt bữa trưa: bẫy từ lunch",
+        "B. Viết xong một lá thư (Đúng)",
+        "C. Gửi gói hàng: gần nghĩa với letter nhưng không được nhắc tới",
+        "D. Mời khách hàng: không được nhắc tới"
       ],
       "key_vocab": {
         "type": "vocab",
         "term": "finish ≈ complete",
         "meaning": "hoàn thành, làm xong",
-        "example": "He will complete the report today.",
+        "example": "I need to finish this letter.",
         "trap": "Đáp án hay đổi finish thành complete."
       }
     },
     {
       "num": 3,
-      "part": "part5",
-      "tag": "vocab_business_collocation",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
       "band": 450,
-      "prompt": "Woman: \"The printer in the lobby has no ink.\"  Man: \"I'll get some from the storeroom.\"  What will the man do?",
-      "options": [
-        "A. Bring some ink",
-        "B. Clean the storeroom",
-        "C. Paint the lobby",
-        "D. Buy a printer"
+      "audio_lines": [
+        {
+          "speaker": "M",
+          "text": "Should I e-mail the price list to Mr. Reed?",
+          "pause_ms": 600
+        },
+        {
+          "speaker": "F",
+          "text": "Yes, please. He needs it before noon.",
+          "pause_ms": 500
+        }
       ],
-      "answer": "A",
-      "explanation_vi": "Some thay cho ink ở câu trước. Get some ink được đổi thành bring some ink. Storeroom chỉ là nơi lấy mực.",
-      "full_sentence_vi": "\"Máy in ở sảnh hết mực.\" — \"Tôi sẽ lấy một ít từ phòng kho.\" Người nam sẽ làm gì? — Mang mực in đến.",
+      "prompt": "What will the man do?",
+      "options": [
+        "A. Meet with Mr. Reed",
+        "B. Change a price",
+        "C. Have lunch",
+        "D. Send a document"
+      ],
+      "answer": "D",
+      "explanation_vi": "E-mail the price list được đổi thành send a document. Ông Reed chỉ là người nhận.",
+      "full_sentence_vi": "Người nam sẽ làm gì? — Gửi một tài liệu. Câu chốt: \"Tôi gửi bảng giá cho ông Reed nhé?\" — \"Vâng, ông ấy cần trước buổi trưa.\"",
       "options_vi": [
-        "A. Mang mực in đến (Đúng)",
-        "B. Dọn phòng kho: đúng nơi chốn, sai hành động",
-        "C. Sơn sảnh: đúng nơi chốn, sai hành động",
-        "D. Mua máy in: máy chỉ thiếu mực"
+        "A. Gặp ông Reed: đúng tên người, sai hành động",
+        "B. Đổi giá: bẫy từ price",
+        "C. Ăn trưa: bẫy từ noon",
+        "D. Gửi một tài liệu (Đúng)"
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "get some from the storeroom",
-        "meaning": "lấy một ít từ phòng kho",
-        "example": "I'll get some from the storeroom.",
-        "trap": "Some thay cho vật vừa nhắc ở câu trước. Nơi chốn sau from không phải việc sẽ làm."
+        "term": "e-mail the price list ≈ send a document",
+        "meaning": "gửi bảng giá, tức là gửi một tài liệu",
+        "example": "Should I e-mail the price list to Mr. Reed?",
+        "trap": "Tên người sau to là người nhận, không phải người sẽ gặp."
       }
     },
     {
       "num": 4,
-      "part": "part5",
-      "tag": "vocab_business_collocation",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
       "band": 450,
-      "prompt": "Man: \"Is the meeting room ready?\"  Woman: \"Not yet. Let me move the chairs first.\"  What will the woman do first?",
-      "options": [
-        "A. Order some chairs",
-        "B. Attend a meeting",
-        "C. Arrange some furniture",
-        "D. Call a visitor"
+      "audio_lines": [
+        {
+          "speaker": "F",
+          "text": "The chairs in the lobby are too close together.",
+          "pause_ms": 600
+        },
+        {
+          "speaker": "M",
+          "text": "I'll move them after the tour.",
+          "pause_ms": 500
+        }
       ],
-      "answer": "C",
-      "explanation_vi": "Move the chairs = sắp xếp ghế. Chairs được đổi thành từ chung furniture, move đổi thành arrange.",
-      "full_sentence_vi": "\"Phòng họp sẵn sàng chưa?\" — \"Chưa. Để tôi chuyển ghế đã.\" Người nữ sẽ làm gì trước? — Sắp xếp đồ nội thất.",
+      "prompt": "What will the man do after the tour?",
+      "options": [
+        "A. Rearrange some furniture",
+        "B. Clean the lobby",
+        "C. Buy new chairs",
+        "D. Speak to visitors"
+      ],
+      "answer": "A",
+      "explanation_vi": "Move them = chuyển ghế, được đổi thành rearrange some furniture. Them thay cho the chairs ở câu trước.",
+      "full_sentence_vi": "Người nam sẽ làm gì sau chuyến tham quan? — Sắp xếp lại đồ nội thất. Câu chốt: \"Ghế ở sảnh kê sát nhau quá.\" — \"Tôi sẽ chuyển chúng sau chuyến tham quan.\"",
       "options_vi": [
-        "A. Đặt mua ghế: đúng danh từ chairs, sai hành động",
-        "B. Dự họp: đúng từ meeting, sai hành động",
-        "C. Sắp xếp đồ nội thất (Đúng)",
-        "D. Gọi cho khách: không được nhắc tới"
+        "A. Sắp xếp lại đồ nội thất (Đúng)",
+        "B. Dọn sảnh: bẫy từ lobby",
+        "C. Mua ghế mới: đúng danh từ chairs, sai hành động",
+        "D. Nói chuyện với khách: gợi từ tour, không được nhắc tới"
       ],
       "key_vocab": {
         "type": "vocab",
-        "term": "arrange the furniture",
-        "meaning": "sắp xếp đồ nội thất",
-        "example": "Please arrange the furniture before the meeting.",
-        "trap": "Đáp án hay đổi chairs, desks thành từ chung furniture."
-      }
-    },
-    {
-      "num": 5,
-      "part": "part5",
-      "tag": "vocab_business_collocation",
-      "band": 450,
-      "prompt": "Man: \"Should I mail the contract to Ms. Hall?\"  Woman: \"No, I'll do it myself this afternoon.\"  What will the woman do this afternoon?",
-      "options": [
-        "A. Meet with Ms. Hall",
-        "B. Send a document",
-        "C. Sign a contract",
-        "D. Check her schedule"
-      ],
-      "answer": "B",
-      "explanation_vi": "Do it thay cho mail the contract ở câu trước. Mail đổi thành send, contract đổi thành a document.",
-      "full_sentence_vi": "\"Tôi gửi hợp đồng cho cô Hall nhé?\" — \"Không, chiều nay tôi sẽ tự gửi.\" Người nữ sẽ làm gì chiều nay? — Gửi một tài liệu.",
-      "options_vi": [
-        "A. Gặp cô Hall: đúng tên người, sai hành động",
-        "B. Gửi một tài liệu (Đúng)",
-        "C. Ký hợp đồng: đúng từ contract, sai hành động",
-        "D. Xem lịch: không được nhắc tới"
-      ],
-      "key_vocab": {
-        "type": "collocation",
-        "term": "mail the contract ≈ send a document",
-        "meaning": "gửi hợp đồng, tức là gửi một tài liệu",
-        "example": "I'll mail the contract this afternoon.",
-        "trap": "Đáp án hay đổi contract, report thành từ chung document."
+        "term": "rearrange",
+        "meaning": "sắp xếp lại",
+        "example": "He will rearrange the chairs in the lobby.",
+        "trap": "Move the chairs hay được đổi thành rearrange some furniture."
       }
     }
   ]

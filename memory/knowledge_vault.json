@@ -1570,6 +1570,16 @@
           "skill": "read",
           "helped": false,
           "new_context": true
+        },
+        {
+          "date": "2026-12-30",
+          "result": "pass_confident",
+          "new_stage": 1,
+          "due": false,
+          "confidence": null,
+          "skill": "listen",
+          "helped": false,
+          "new_context": true
         }
       ],
       "updated_at": "2026-12-30"
@@ -1593,6 +1603,16 @@
           "due": false,
           "confidence": null,
           "skill": "read",
+          "helped": false,
+          "new_context": true
+        },
+        {
+          "date": "2026-12-30",
+          "result": "pass_confident",
+          "new_stage": 1,
+          "due": false,
+          "confidence": null,
+          "skill": "listen",
           "helped": false,
           "new_context": true
         }

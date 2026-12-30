@@ -4,12 +4,12 @@
 - **Mục tiêu**: **TOEIC 650+** (Listening ~345 | Reading ~305) — Giao diện Phòng Thi Tương Tác Trực Tiếp (CBT)
 - **Giai đoạn hiện tại**: `ADAPTIVE_TRAINING`
 - **Đánh giá theo mô hình V2** (ba chỉ số riêng, chưa quy đổi sang thang 990):
-  - **Kiểm tra độc lập**: Chưa có dữ liệu kiểm tra độc lập. Không tính: 200 câu lượt cũ, không rõ điều kiện làm bài; 35 câu bài học hoặc củng cố.
-  - **Mức thành thạo**: Nghe: đúng 66,9% (Part 1 còn ít câu). Đọc: đúng 77,7%. Tính cả bài có gợi ý và bài làm lại, không phải điểm thi.
+  - **Kiểm tra độc lập**: Chưa có dữ liệu kiểm tra độc lập. Không tính: 200 câu lượt cũ, không rõ điều kiện làm bài; 39 câu bài học hoặc củng cố.
+  - **Mức thành thạo**: Nghe: đúng 67,5% (Part 1 còn ít câu). Đọc: đúng 77,7%. Tính cả bài có gợi ý và bài làm lại, không phải điểm thi.
   - **Khả năng ghi nhớ**: Sau 1 ngày: nhớ 16/29 lượt. 29 lượt cũ không rõ là đọc, nghe hay vận dụng.
   - **Thi thử đủ 200 câu**: Chưa có đề nào.
   - **Mức bằng chứng**: Thấp, vì chủ yếu là bài luyện có hỗ trợ; 7/7 Part chưa đủ 10 câu kiểm tra độc lập, chưa có đề 200 câu nào. Chưa đối chiếu dự đoán với đề nào. Chưa dự đoán điểm TOEIC: mới có 0/5 đề vừa đối chiếu được vừa có bảng quy đổi riêng.
-  - **Phong độ gần đây**: Nghe: 12 câu gần nhất đúng 41,7%, thấp hơn mức thường ngày 65,4%. Chỉ là cảnh báo, không trừ vào kết quả.
+  - **Phong độ gần đây**: Không có cảnh báo.
   - Mô hình cũ V1 (chốt 2026-12-30): 685/990. Chỉ để xem lại lịch sử, không phải điểm hiện tại.
 
 ## 🧠 Đặc điểm & Yêu cầu Giải thích của Học viên
@@ -23,9 +23,7 @@
 2. **Trọng tâm bàn giao từ phiên trước**: Tiếp tục P3-3012-R1 chưa nộp, mức 550, 1 hội thoại về máy photocopy và tài liệu tập huấn, 6 từ khóa, VOC-069 GRM-010 VOC-070. Sau đó Part 5 gồm VOC-050 VOC-048 VOC-039 VOC-058 VOC-049, luyện thêm provided that và as long as, rồi R550-P7 không gợi ý. 49 mục đến hạn 31/12/2026, chia nhỏ. Part 1 mới 4 câu, cần ảnh mới. 5 mục ngữ pháp đã ôn hẹn 02/01/2027.
 
 ## 🔧 Lỗi cần sửa trước
-- Sai 6 trong 10 câu gần nhất: Part 3-4: Bắt ý chính & Chi tiết Paraphrase, "finish ≈ complete". Cách sửa: chưa rõ nguyên nhân, kiểm tra nghe cụm này bằng một câu ngắn (VOC-077)
-- Sai 6 trong 10 câu gần nhất: Part 3-4: Bắt ý chính & Chi tiết Paraphrase, "be out of paper". Cách sửa: chưa rõ nguyên nhân, kiểm tra nghe cụm này bằng một câu ngắn (VOC-076)
-- Sai: Từ vựng & Cụm từ thương mại cốt lõi, "mail the contract ≈ send a document". Cách sửa: từ vựng (hệ thống gợi ý), học lại nghĩa, rồi gặp từ trong câu đọc mới
+- Sai: Từ vựng & Cụm từ thương mại cốt lõi, "mail the contract ≈ send a document". Cách sửa: dính bẫy (học viên xác nhận), so đáp án nhiễu với câu chốt, làm 1–2 câu cùng kiểu bẫy
 
 ## 💪 Điểm mạnh đã xác nhận
 - Từ loại (N/V/Adj/Adv) (2/2 câu gần nhất)
@@ -41,7 +39,7 @@
 - Part 7: Suy luận & Đồng nghĩa trong ngữ cảnh (5/6 câu gần nhất)
 
 ## ⚠️ Điểm yếu & Lỗ hổng ưu tiên rèn luyện
-- Part 3-4: Bắt ý chính & Chi tiết Paraphrase (Đúng 4/10 câu gần nhất, Phân vân 0)
+- *(Chưa phát hiện lỗ hổng lớn — tiếp tục làm đề tương tác để phân hóa)*
 
 ## 📌 Kho Từ vựng & Ngữ pháp cần ôn (SRS Vault)
 - Tổng số mục đã lưu: `90` | Đến hạn ôn hôm nay: `0` | Đã thành thạo: `0`
