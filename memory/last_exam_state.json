@@ -1,33 +1,38 @@
 {
-  "exam_id": "LIS-P3-CLONE-10",
-  "title": "Nghe Part 3 — Trước giờ họp (rất ngắn)",
+  "exam_id": "LIS-P3-CLONE-11",
+  "title": "Nghe Part 3 — Bữa tiệc ở văn phòng",
   "initial_tab": "exam",
-  "instructions": "Từ cần biết: laptop = máy tính xách tay; prepare = chuẩn bị; drink = đồ uống; begin = bắt đầu. Hội thoại chỉ có 4 câu nói. Đọc trước 3 câu hỏi rồi bấm phát audio.",
-  "time_limit_sec": 180,
+  "instructions": "Từ cần biết: retire = nghỉ hưu; coworker = đồng nghiệp; bakery = tiệm bánh; dessert = món tráng miệng; collect = thu (tiền, đồ); gather = gom lại. Đọc trước 3 câu hỏi rồi bấm phát audio.",
+  "time_limit_sec": 240,
   "audio_script": [
     {
       "speaker": "N",
       "text": "Questions 1 through 3 refer to the following conversation.",
-      "pause_ms": 1000
+      "pause_ms": 900
     },
     {
       "speaker": "F",
-      "text": "Mark, the meeting starts in ten minutes.",
-      "pause_ms": 1100
+      "text": "Ben, Ms. Wilson will retire next week. Let's have a small party for her on Friday.",
+      "pause_ms": 700
     },
     {
       "speaker": "M",
-      "text": "OK. I'll bring my laptop. Could you make some coffee?",
-      "pause_ms": 1100
+      "text": "Good idea. I'll order a cake from the bakery on Main Street.",
+      "pause_ms": 700
     },
     {
       "speaker": "F",
-      "text": "Sure. How many cups do we need?",
-      "pause_ms": 1100
+      "text": "Great. The break room is free at four o'clock, so we can use it.",
+      "pause_ms": 700
     },
     {
       "speaker": "M",
-      "text": "Six, please.",
+      "text": "OK. Could you collect some money from the team for a gift?",
+      "pause_ms": 700
+    },
+    {
+      "speaker": "F",
+      "text": "Sure. I'll ask everyone this afternoon.",
       "pause_ms": 700
     }
   ],
@@ -37,93 +42,93 @@
       "num": 1,
       "part": "part3",
       "tag": "part3_4_gist_detail",
-      "band": 450,
+      "band": 550,
       "hide_option_text_until_submit": false,
-      "prompt": "What will happen in ten minutes?",
+      "prompt": "Why are the speakers planning a party?",
       "options": [
-        "A. A store will open.",
-        "B. A meeting will begin.",
-        "C. A train will leave.",
-        "D. A class will end."
+        "A. A new store is opening.",
+        "B. A project was successful.",
+        "C. It is a holiday.",
+        "D. A coworker is leaving her job."
       ],
-      "answer": "B",
-      "explanation_vi": "Nghe cụm 'in ten minutes' ở câu đầu: 'the meeting starts in ten minutes'. 'starts' và 'begin' cùng nghĩa là bắt đầu.",
-      "full_sentence_vi": "Mười phút nữa sẽ có chuyện gì? Một cuộc họp bắt đầu. Câu chốt: 'the meeting starts in ten minutes' (cuộc họp bắt đầu sau mười phút nữa).",
+      "answer": "D",
+      "explanation_vi": "Lý do nằm ở câu đầu: 'Ms. Wilson will retire next week. Let's have a small party for her'. Nghỉ hưu ('retire') là thôi làm việc, nên đáp án nói lại thành 'leaving her job'.",
+      "full_sentence_vi": "Vì sao hai người lên kế hoạch mở tiệc? Vì một đồng nghiệp sắp nghỉ làm. Câu chốt: 'Ms. Wilson will retire next week. Let's have a small party for her on Friday' (Cô Wilson sẽ nghỉ hưu vào tuần sau. Thứ Sáu mình mở một bữa tiệc nhỏ cho cô ấy nhé).",
       "options_vi": [
-        "A. Cửa hàng mở cửa. Sai: bài không nhắc đến.",
-        "B. Một cuộc họp bắt đầu. Đúng.",
-        "C. Chuyến tàu rời đi. Sai: bài không nhắc đến.",
-        "D. Lớp học kết thúc. Sai: bài không nhắc đến.",
-        "Từ khác: meeting = cuộc họp, leave = rời đi, end = kết thúc."
+        "A. Một cửa hàng mới sắp mở. Sai: bài chỉ nhắc tiệm bánh để đặt bánh.",
+        "B. Một dự án thành công. Sai: bài không nhắc đến.",
+        "C. Hôm đó là ngày lễ. Sai: bài không nhắc đến.",
+        "D. Một đồng nghiệp sắp nghỉ làm. Đúng.",
+        "Từ khác: plan = lên kế hoạch, successful = thành công, holiday = ngày lễ."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "start ≈ begin",
-        "meaning": "bắt đầu",
-        "example": "The meeting starts in ten minutes.",
-        "trap": "'in ten minutes' là sau mười phút nữa, không phải trong vòng mười phút."
+        "term": "retire ≈ leave one's job",
+        "meaning": "nghỉ hưu, tức là thôi làm việc",
+        "example": "Ms. Wilson will retire next week.",
+        "trap": "Cách nhớ: retire có 'tire' (mệt). Làm lâu năm, mệt rồi thì nghỉ hưu."
       }
     },
     {
       "num": 2,
       "part": "part3",
       "tag": "part3_4_gist_detail",
-      "band": 450,
+      "band": 550,
       "hide_option_text_until_submit": false,
       "prompt": "What does the man say he will do?",
       "options": [
-        "A. Make coffee",
-        "B. Clean the room",
-        "C. Bring a computer",
-        "D. Call a client"
+        "A. Buy a dessert",
+        "B. Reserve a room",
+        "C. Invite a client",
+        "D. Choose a gift"
       ],
-      "answer": "C",
-      "explanation_vi": "Hỏi việc người đàn ông TỰ làm, nên nghe sau 'I'll': 'I'll bring my laptop'. 'laptop' (máy tính xách tay) được nói lại thành 'a computer'.",
-      "full_sentence_vi": "Người đàn ông nói mình sẽ làm gì? Mang máy tính. Câu chốt: 'I'll bring my laptop' (Tôi sẽ mang máy tính xách tay).",
+      "answer": "A",
+      "explanation_vi": "Hỏi việc người đàn ông TỰ làm, nên nghe giọng nam sau 'I'll': 'I'll order a cake from the bakery'. Bánh kem ('cake') là một món tráng miệng ('dessert').",
+      "full_sentence_vi": "Người đàn ông nói mình sẽ làm gì? Mua món tráng miệng. Câu chốt: 'I'll order a cake from the bakery on Main Street' (Tôi sẽ đặt một cái bánh ở tiệm bánh trên đường Main).",
       "options_vi": [
-        "A. Pha cà phê. Sai: đây là việc anh ấy nhờ người phụ nữ.",
-        "B. Dọn phòng. Sai: bài không nhắc đến.",
-        "C. Mang máy tính. Đúng.",
-        "D. Gọi cho khách. Sai: bài không nhắc đến.",
-        "Từ khác: bring = mang theo, client = khách hàng."
+        "A. Mua món tráng miệng. Đúng.",
+        "B. Đặt phòng. Sai: phòng nghỉ đang trống, và người phụ nữ nói về phòng.",
+        "C. Mời khách hàng. Sai: bài không nhắc đến.",
+        "D. Chọn quà. Sai: quà liên quan đến việc anh ấy nhờ người phụ nữ.",
+        "Từ khác: cake = bánh kem, invite = mời, gift = quà."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "I'll ... (việc tự làm)",
-        "meaning": "tôi sẽ ...; trả lời cho câu hỏi 'What does the man say he will do?'",
-        "example": "I'll bring my laptop.",
-        "trap": "Câu hỏi có 'will do' thì lấy phần sau 'I'll'. Đừng lấy phần sau 'Could you'."
+        "term": "order a cake ≈ buy a dessert",
+        "meaning": "đặt bánh, tức là mua món tráng miệng",
+        "example": "I'll order a cake from the bakery.",
+        "trap": "Đáp án hay đổi từ cụ thể (cake) thành từ chung (dessert). Câu hỏi 'will do' thì nghe sau 'I'll'."
       }
     },
     {
       "num": 3,
       "part": "part3",
       "tag": "part3_4_gist_detail",
-      "band": 450,
+      "band": 550,
       "hide_option_text_until_submit": false,
       "prompt": "What does the man ask the woman to do?",
       "options": [
-        "A. Prepare some drinks",
-        "B. Bring a laptop",
-        "C. Print a report",
-        "D. Wash some cups"
+        "A. Order a cake",
+        "B. Gather some money",
+        "C. Clean the break room",
+        "D. Call a bakery"
       ],
-      "answer": "A",
-      "explanation_vi": "Hỏi việc NHỜ người kia, nên nghe sau 'Could you': 'Could you make some coffee?'. Pha cà phê được nói lại thành 'prepare some drinks' (chuẩn bị đồ uống).",
-      "full_sentence_vi": "Người đàn ông nhờ người phụ nữ làm gì? Chuẩn bị đồ uống. Câu chốt: 'Could you make some coffee?' (Chị pha cà phê giúp tôi được không?).",
+      "answer": "B",
+      "explanation_vi": "Hỏi việc NHỜ người kia, nên nghe giọng nam sau 'Could you': 'Could you collect some money from the team for a gift?'. 'collect' (thu) được nói lại thành 'gather' (gom). Đặt bánh là việc anh ấy tự làm.",
+      "full_sentence_vi": "Người đàn ông nhờ người phụ nữ làm gì? Gom một ít tiền. Câu chốt: 'Could you collect some money from the team for a gift?' (Chị thu tiền của cả nhóm để mua quà giúp tôi được không?).",
       "options_vi": [
-        "A. Chuẩn bị đồ uống. Đúng.",
-        "B. Mang máy tính xách tay. Sai: người đàn ông tự mang, 'I'll bring my laptop'.",
-        "C. In báo cáo. Sai: bài không nhắc đến.",
-        "D. Rửa cốc. Sai: có nghe từ 'cups', nhưng chỉ để hỏi số lượng.",
-        "Từ khác: cup = cốc, wash = rửa, print = in."
+        "A. Đặt bánh. Sai: người đàn ông tự làm, 'I'll order a cake'.",
+        "B. Gom một ít tiền. Đúng.",
+        "C. Dọn phòng nghỉ. Sai: bài chỉ nói phòng nghỉ đang trống.",
+        "D. Gọi cho tiệm bánh. Sai: việc với tiệm bánh là của người đàn ông.",
+        "Từ khác: team = nhóm, break room = phòng nghỉ, everyone = mọi người."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "make coffee ≈ prepare drinks",
-        "meaning": "pha cà phê, chuẩn bị đồ uống",
-        "example": "Could you make some coffee?",
-        "trap": "Câu hỏi có 'ask ... to do' thì lấy phần sau 'Could you'."
+        "term": "collect money ≈ gather money",
+        "meaning": "thu tiền, gom tiền",
+        "example": "Could you collect some money for a gift?",
+        "trap": "Câu hỏi 'ask ... to do' chỉ lấy phần sau 'Could you'. Việc sau 'I'll' là bẫy."
       }
     }
   ]
