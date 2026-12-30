@@ -24,7 +24,7 @@
     "completed": true,
     "listening_completed": 84,
     "listening_required": 12,
-    "reading_completed": 83,
+    "reading_completed": 87,
     "reading_required": 16,
     "parts_covered": {
       "part1": 4,
@@ -32,7 +32,7 @@
       "part3": 32,
       "part4": 20,
       "part5": 58,
-      "part6": 12,
+      "part6": 16,
       "part7": 13
     }
   },
@@ -80,8 +80,8 @@
     "part6": {
       "name": "Text Completion",
       "weight_in_section": 0.16,
-      "attempts": 12,
-      "correct": 7,
+      "attempts": 16,
+      "correct": 11,
       "uncertain": 0,
       "mastery": "developing"
     },
@@ -134,8 +134,8 @@
     "prepositions_conjunctions": {
       "label": "Giới từ & Liên từ (Although/Despite...)",
       "category": "grammar",
-      "attempts": 10,
-      "correct": 7,
+      "attempts": 11,
+      "correct": 8,
       "uncertain": 0,
       "status": "developing",
       "last_practiced": "2026-12-30"
@@ -152,8 +152,8 @@
     "gerunds_infinitives": {
       "label": "Danh động từ (V-ing) & To-V",
       "category": "grammar",
-      "attempts": 7,
-      "correct": 4,
+      "attempts": 8,
+      "correct": 5,
       "uncertain": 0,
       "status": "developing",
       "last_practiced": "2026-12-30"
@@ -161,8 +161,8 @@
     "vocab_business_collocation": {
       "label": "Từ vựng & Cụm từ thương mại cốt lõi",
       "category": "vocab",
-      "attempts": 32,
-      "correct": 20,
+      "attempts": 33,
+      "correct": 21,
       "uncertain": 2,
       "status": "developing",
       "last_practiced": "2026-12-30"
@@ -206,10 +206,10 @@
     "part6_context_insertion": {
       "label": "Part 6: Điền câu & Liên kết mạch văn",
       "category": "reading",
-      "attempts": 3,
-      "correct": 2,
+      "attempts": 4,
+      "correct": 3,
       "uncertain": 0,
-      "status": "developing",
+      "status": "solid",
       "last_practiced": "2026-12-30"
     },
     "part7_scanning_detail": {
@@ -236,12 +236,13 @@
     "Thì & Chủ động/Bị động (4/5)",
     "Part 1: Tả hành động người & Trạng thái vật (4/4)",
     "Part 2: Câu hỏi Wh- (Who/When/Where/Why/How) (4/4)",
+    "Part 6: Điền câu & Liên kết mạch văn (3/4)",
     "Part 7: Đọc quét tìm thông tin chi tiết/NOT true (6/7)",
     "Part 7: Suy luận & Đồng nghĩa trong ngữ cảnh (5/6)"
   ],
   "weaknesses": [],
   "next_session_plan": {
-    "focus": "Vừa hoàn thành xuất sắc \"Nghe Part 1 và Part 2 — Câu ngắn\" (5/5). Lượt tới nâng độ khó hoặc sang chặng tiếp theo.",
+    "focus": "Vừa hoàn thành xuất sắc \"Đọc Part 6 — Email đổi phòng buổi tập huấn\" (4/4). Lượt tới nâng độ khó hoặc sang chặng tiếp theo.",
     "pending_drill_tags": []
   }
 }
