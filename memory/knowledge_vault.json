@@ -1679,6 +1679,32 @@
           "new_context": true
         }
       ]
+    },
+    {
+      "id": "VOC-081",
+      "type": "vocab",
+      "term": "flicker",
+      "meaning_vi": "nhấp nháy",
+      "example_toeic": "What is wrong with the laptop?",
+      "trap_note": "",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
+    },
+    {
+      "id": "VOC-082",
+      "type": "vocab",
+      "term": "notify",
+      "meaning_vi": "thông báo",
+      "example_toeic": "What will the woman do herself?",
+      "trap_note": "",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
     }
   ]
 }

@@ -26,7 +26,7 @@
         {
           "reason": "practice",
           "label": "bài học hoặc củng cố",
-          "questions": 49
+          "questions": 52
         }
       ],
       "toeic_estimate": null,
@@ -147,7 +147,7 @@
     },
     "mastery": {
       "listening": {
-        "weighted_accuracy": 68.2,
+        "weighted_accuracy": 67.5,
         "missing_parts": [],
         "few_answers": [
           "part1"
@@ -184,13 +184,13 @@
             "label": "Part 3 (hội thoại)",
             "window": 60,
             "weight": 39,
-            "correct": 38,
+            "correct": 37,
             "total": 60,
             "uncertain": 0,
-            "accuracy": 63.3,
-            "adjusted_accuracy": 63.3,
-            "stimuli": 3,
-            "unknown_stimuli": 34
+            "accuracy": 61.7,
+            "adjusted_accuracy": 61.7,
+            "stimuli": 4,
+            "unknown_stimuli": 31
           },
           {
             "part": "part4",
@@ -256,10 +256,10 @@
     },
     "recent_form": {
       "listening": {
-        "correct": 10,
+        "correct": 8,
         "total": 12,
-        "accuracy": 83.3,
-        "expected": 60,
+        "accuracy": 66.7,
+        "expected": 61.7,
         "shortfall": 0,
         "warning": false
       },
@@ -3240,6 +3240,63 @@
       "uncertain": false,
       "confidence": null,
       "time_sec": 17
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "X3-550-1",
+      "attempt_id": "49ea5d2b-b662-4b7e-a347-82ae430c07b8",
+      "num": 1,
+      "question_id": "Q-9350155896f7",
+      "stimulus_id": "S-4c4a31b6ce25",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "choice": "A",
+      "answer": "B",
+      "correct": false,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 29,
+      "term": "flicker",
+      "suggested_cause": null,
+      "confirmed_cause": null
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "X3-550-1",
+      "attempt_id": "49ea5d2b-b662-4b7e-a347-82ae430c07b8",
+      "num": 2,
+      "question_id": "Q-30a272d77911",
+      "stimulus_id": "S-4c4a31b6ce25",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "choice": "A",
+      "answer": "A",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 2
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "X3-550-1",
+      "attempt_id": "49ea5d2b-b662-4b7e-a347-82ae430c07b8",
+      "num": 3,
+      "question_id": "Q-30c435b4382d",
+      "stimulus_id": "S-4c4a31b6ce25",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "choice": "A",
+      "answer": "C",
+      "correct": false,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 7,
+      "term": "notify",
+      "suggested_cause": null,
+      "confirmed_cause": null
     }
   ],
   "history_snapshots": [
@@ -4486,6 +4543,39 @@
       "assistance": {
         "plays": {
           "shared": 3
+        },
+        "hints": 0,
+        "transcript_views": 0
+      },
+      "mock": null,
+      "audio_incidents": [],
+      "void_questions": [],
+      "rules_version": "v2",
+      "blank_questions": []
+    },
+    {
+      "attempt_id": "49ea5d2b-b662-4b7e-a347-82ae430c07b8",
+      "exam_id": "X3-550-1",
+      "date": "2026-12-30",
+      "title": "Part 3 · Sửa máy tính · 550",
+      "mode": "learn",
+      "channel": "mcp",
+      "graded_by": "stored_exam",
+      "question_source": "assets/exams/talks_extra.json",
+      "started_at": "2026-12-30T12:49:38.962Z",
+      "submitted_at": "2026-12-30T12:51:09.512Z",
+      "recorded_at": "2026-12-30T12:51:09.515Z",
+      "conditions": null,
+      "timing": {
+        "total_sec": 90,
+        "active_sec": 90,
+        "stimulus_sec": 52,
+        "limit_sec": 145,
+        "timed_out": false
+      },
+      "assistance": {
+        "plays": {
+          "shared": 2
         },
         "hints": 0,
         "transcript_views": 0

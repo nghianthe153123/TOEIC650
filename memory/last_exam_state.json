@@ -1,32 +1,32 @@
 {
-  "exam_id": "X3-450-2",
-  "attempt_id": "63416533-f722-4da8-8838-181f7ff0afa3",
-  "opened_at": "2026-12-30T12:46:10.192Z",
+  "exam_id": "X3-550-1",
+  "attempt_id": "49ea5d2b-b662-4b7e-a347-82ae430c07b8",
+  "opened_at": "2026-12-30T12:49:38.962Z",
   "mode": "learn",
   "source": "assets/exams/talks_extra.json",
-  "title": "Part 3 · Bữa trưa văn phòng · 450",
+  "title": "Part 3 · Sửa máy tính · 550",
   "initial_tab": "exam",
-  "instructions": "Từ khóa trước khi nghe • order – đặt món • lunch – bữa trưa • fork – nĩa • salad – rau trộn • kitchen – bếp. Đọc trước 3 câu rồi nghe một đoạn chung.",
+  "instructions": "Từ khóa trước khi nghe • screen – màn hình • loaner – máy cho mượn • file – tập tin • repair – sửa chữa • transfer – chuyển. Đọc trước 3 câu rồi nghe một đoạn chung.",
   "time_limit_sec": 145,
   "audio_script": [
     {
       "speaker": "F",
-      "text": "Tom, the sandwiches for lunch are here. Did you order any salads?",
+      "text": "The screen on my laptop keeps flashing. Can you fix it by lunch?",
       "pause_ms": 500
     },
     {
       "speaker": "M",
-      "text": "Yes, but the driver left them at the shop. He's coming back at twelve fifteen. Could you get some forks from the kitchen?",
+      "text": "We need a part that won't arrive until Friday. I can lend you a laptop today, though.",
       "pause_ms": 500
     },
     {
       "speaker": "F",
-      "text": "Sure. Can you put the sandwiches on the long table?",
+      "text": "That would help. Could you transfer my presentation to it? I'll call my manager to tell her about the delay.",
       "pause_ms": 500
     },
     {
       "speaker": "M",
-      "text": "I'll do that now.",
+      "text": "Sure. Just leave both machines with me for ten minutes.",
       "pause_ms": 500
     }
   ],
@@ -36,81 +36,81 @@
       "num": 1,
       "part": "part3",
       "tag": "part3_4_gist_detail",
-      "band": 450,
-      "prompt": "What did the driver forget?",
+      "band": 550,
+      "prompt": "What is wrong with the laptop?",
       "options": [
-        "A. Salads",
-        "B. Sandwiches",
-        "C. Drinks",
-        "D. Cakes"
+        "A. A key is missing",
+        "B. The display flickers",
+        "C. It overheats",
+        "D. It will not charge"
       ],
-      "answer": "A",
-      "explanation_vi": "Đại từ them chỉ rau trộn vừa được hỏi. Bánh mì đã đến.",
-      "full_sentence_vi": "Tài xế quên món nào? — Rau trộn.",
+      "answer": "B",
+      "explanation_vi": "Flashing và flickers cùng diễn tả ánh sáng chớp liên tục. Vấn đề nằm ở màn hình.",
+      "full_sentence_vi": "Máy tính gặp lỗi gì? — Màn hình nhấp nháy.",
       "options_vi": [
-        "A. Rau trộn",
-        "B. Bánh mì kẹp",
-        "C. Đồ uống",
-        "D. Bánh ngọt"
+        "A. Thiếu một phím",
+        "B. Màn hình nhấp nháy",
+        "C. Máy quá nóng",
+        "D. Máy không sạc được"
       ],
       "key_vocab": {
         "type": "vocab",
-        "term": "leave something behind",
-        "meaning": "để quên thứ gì"
+        "term": "flicker",
+        "meaning": "nhấp nháy"
       }
     },
     {
       "num": 2,
       "part": "part3",
       "tag": "part3_4_gist_detail",
-      "band": 450,
-      "prompt": "When will the driver return?",
+      "band": 550,
+      "prompt": "What does the man offer?",
       "options": [
-        "A. At noon",
-        "B. At 12:50",
-        "C. At 12:15",
-        "D. At 1:15"
+        "A. A loaner computer",
+        "B. A refund",
+        "C. A lunch voucher",
+        "D. A new monitor"
       ],
-      "answer": "C",
-      "explanation_vi": "Twelve fifteen là 12 giờ 15. Phân biệt fifteen với fifty.",
-      "full_sentence_vi": "Tài xế quay lại lúc nào? — Lúc 12 giờ 15.",
+      "answer": "A",
+      "explanation_vi": "Linh kiện chưa về nên anh đề nghị cho mượn máy trong lúc chờ sửa.",
+      "full_sentence_vi": "Người nam đề nghị hỗ trợ gì? — Máy tính cho mượn.",
       "options_vi": [
-        "A. Đúng trưa",
-        "B. Lúc 12 giờ 50",
-        "C. Lúc 12 giờ 15",
-        "D. Lúc 1 giờ 15"
+        "A. Máy tính cho mượn",
+        "B. Hoàn tiền",
+        "C. Phiếu ăn",
+        "D. Màn hình mới"
       ],
       "key_vocab": {
         "type": "vocab",
-        "term": "come back",
-        "meaning": "quay lại"
+        "term": "loaner",
+        "meaning": "máy cho mượn"
       }
     },
     {
       "num": 3,
       "part": "part3",
       "tag": "part3_4_gist_detail",
-      "band": 450,
-      "prompt": "What will the woman do?",
+      "band": 550,
+      "prompt": "What will the woman do herself?",
       "options": [
-        "A. Move the table",
-        "B. Arrange the sandwiches",
-        "C. Drive to the shop",
-        "D. Get some forks"
+        "A. Transfer a file",
+        "B. Order a part",
+        "C. Notify her manager",
+        "D. Repair a laptop"
       ],
-      "answer": "D",
-      "explanation_vi": "Cô đồng ý lấy nĩa trong bếp rồi nhờ Tom xếp bánh lên bàn.",
-      "full_sentence_vi": "Người nữ sẽ làm gì? — Lấy nĩa.",
+      "answer": "C",
+      "explanation_vi": "Cô dùng I'll cho việc gọi quản lý. Chuyển bài thuyết trình là việc cô nhờ kỹ thuật viên.",
+      "full_sentence_vi": "Người nữ sẽ tự làm gì? — Báo cho quản lý.",
       "options_vi": [
-        "A. Di chuyển bàn",
-        "B. Xếp bánh mì",
-        "C. Lái xe đến cửa hàng",
-        "D. Lấy nĩa"
+        "A. Chuyển tập tin",
+        "B. Đặt linh kiện",
+        "C. Báo cho quản lý",
+        "D. Sửa máy"
       ],
       "key_vocab": {
         "type": "vocab",
-        "term": "fork",
-        "meaning": "nĩa"
+        "term": "notify",
+        "meaning": "thông báo"
       }
     }
   ]
