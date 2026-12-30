@@ -780,6 +780,97 @@
       "next_review_date": "2026-12-31",
       "created_at": "2026-12-30",
       "review_history": []
+    },
+    {
+      "id": "GRM-004",
+      "type": "grammar",
+      "term": "N + V-ed + by (rút gọn mệnh đề bị động)",
+      "meaning_vi": "danh từ + phân từ quá khứ + by: cái gì được ai làm",
+      "example_toeic": "The estimates submitted by local contractors are similar.",
+      "trap_note": "Tìm động từ chính trước. Nếu câu đã có động từ chính và sau chỗ trống có 'by' thì chọn V-ed.",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
+    },
+    {
+      "id": "VOC-039",
+      "type": "collocation",
+      "term": "extend a deadline",
+      "meaning_vi": "lùi hạn chót, gia hạn thêm thời gian",
+      "example_toeic": "The client agreed to extend the deadline by one week.",
+      "trap_note": "extend đi với thời gian, expand đi với quy mô, enlarge đi với kích thước.",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
+    },
+    {
+      "id": "GRM-005",
+      "type": "grammar",
+      "term": "provided that + mệnh đề",
+      "meaning_vi": "miễn là, với điều kiện là (gần nghĩa với 'if')",
+      "example_toeic": "You may leave early provided that your work is finished.",
+      "trap_note": "Đáp án có đuôi 'of' (in case of, regardless of) chỉ đi với danh từ. Thấy chủ ngữ + động từ phía sau thì loại ngay.",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
+    },
+    {
+      "id": "GRM-006",
+      "type": "grammar",
+      "term": "whose + danh từ",
+      "meaning_vi": "của người đó / của cái đó (chỉ sở hữu)",
+      "example_toeic": "Employees whose contracts end in May should contact HR.",
+      "trap_note": "Nhìn từ ngay sau chỗ trống: động từ thì chọn who, danh từ không có mạo từ thì chọn whose.",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
+    },
+    {
+      "id": "GRM-007",
+      "type": "grammar",
+      "term": "By the time + quá khứ đơn, had + V3",
+      "meaning_vi": "lúc việc A xảy ra thì việc B đã xong từ trước",
+      "example_toeic": "By the time we arrived, the meeting had ended.",
+      "trap_note": "Sau 'By the time' là quá khứ (arrived) thì chọn 'had + V3'. Nếu là hiện tại (arrive) thì chọn 'will have + V3'.",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
+    },
+    {
+      "id": "VOC-040",
+      "type": "vocab",
+      "term": "contractors",
+      "meaning_vi": "Từ/cấu trúc lưu trực tiếp từ Phòng Thi CBT (kiểm tra vào ngày mai)",
+      "example_toeic": "",
+      "trap_note": "",
+      "source": "user_saved",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
+    },
+    {
+      "id": "VOC-041",
+      "type": "vocab",
+      "term": "portfolios",
+      "meaning_vi": "Từ/cấu trúc lưu trực tiếp từ Phòng Thi CBT (kiểm tra vào ngày mai)",
+      "example_toeic": "",
+      "trap_note": "",
+      "source": "user_saved",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
     }
   ]
 }

@@ -1,121 +1,190 @@
 {
-  "exam_id": "L650-P3",
-  "title": "Nghe Part 3 — Tờ giới thiệu của phòng khám",
+  "exam_id": "G650-1",
+  "title": "Đọc Part 5 — Ngữ pháp và từ vựng (Band 650)",
   "initial_tab": "exam",
-  "instructions": "1 hội thoại, 3 câu. Đọc trước cả 3 câu hỏi rồi bấm Phát audio. Với câu hỏi Why, chú ý chỗ người nói nêu vấn đề hoặc lý do.",
-  "time_limit_sec": 210,
-  "audio_script": [
-    {
-      "speaker": "F",
-      "text": "Hi, this is Mira from Oak Dental. The brochures you printed look great, but I just noticed we gave you our old phone number.",
-      "pause_ms": 600
-    },
-    {
-      "speaker": "M",
-      "text": "We could print another batch, but with the rush fee that would take you over budget. How about covering the number with small printed labels?",
-      "pause_ms": 600
-    },
-    {
-      "speaker": "F",
-      "text": "That would work, provided they match the background. We're handing these out at a health fair on Saturday.",
-      "pause_ms": 600
-    },
-    {
-      "speaker": "M",
-      "text": "I'll send you a digital preview in the next ten minutes. If you approve it by noon, I can have the labels ready tomorrow.",
-      "pause_ms": 500
-    }
-  ],
+  "instructions": "6 câu điền từ. Chưa chắc thì bấm Phân vân (?).",
+  "time_limit_sec": 240,
+  "audio_script": [],
   "passage": null,
   "questions": [
     {
       "num": 1,
-      "part": "part3",
-      "tag": "part3_4_gist_detail",
+      "part": "part5",
+      "tag": "relative_clauses_participles",
       "band": 650,
-      "hide_option_text_until_submit": false,
-      "prompt": "Why does Mira call?",
+      "prompt": "The estimates _______ by three local contractors differ by less than two percent.",
       "options": [
-        "A. To request a refund",
-        "B. To correct contact information",
-        "C. To book a dental visit",
-        "D. To change a delivery address"
+        "A. submitting",
+        "B. submit",
+        "C. submission",
+        "D. submitted"
       ],
-      "answer": "B",
-      "explanation_vi": "Mira khen tờ giới thiệu đẹp, rồi nói 'but I just noticed we gave you our old phone number'. Lý do gọi nằm sau chữ 'but': số điện thoại in trên tờ là số cũ, cần sửa. 'phone number' được nói khái quát thành 'contact information'.",
-      "full_sentence_vi": "Hỏi: Vì sao Mira gọi điện? Đáp: Để sửa thông tin liên hệ. Câu chốt: 'Những tờ giới thiệu anh in trông rất đẹp, nhưng tôi vừa nhận ra chúng tôi đã đưa anh số điện thoại cũ.'",
+      "answer": "D",
+      "explanation_vi": "Câu đã có động từ chính là 'differ', nên chỗ trống chỉ bổ nghĩa cho 'estimates'. Báo giá được nhà thầu nộp (bị động, có 'by'), nên rút gọn 'estimates that were submitted by' thành 'estimates submitted by'.",
+      "full_sentence_vi": "Các bản báo giá do ba nhà thầu địa phương nộp chênh nhau chưa tới hai phần trăm.",
       "options_vi": [
-        "A. Yêu cầu hoàn tiền (refund = tiền hoàn lại). Sai: cô ấy không đòi tiền.",
-        "B. Sửa thông tin liên hệ (correct ở đây là động từ: sửa cho đúng). Đúng: số điện thoại in là số cũ.",
-        "C. Đặt lịch khám răng (dental = thuộc về răng). Sai: Oak Dental là nơi cô ấy làm việc.",
-        "D. Đổi địa chỉ giao hàng (delivery address). Sai: thông tin sai là số điện thoại, không phải địa chỉ."
+        "A. submitting: đang nộp (chủ động). Sai: báo giá không tự nộp, nó được nộp.",
+        "B. submit: nộp (động từ chính). Sai: câu đã có động từ chính 'differ'.",
+        "C. submission: sự nộp, bài nộp (danh từ). Sai: không đứng giữa danh từ và 'by' như vậy.",
+        "D. submitted: được nộp (bị động). Đúng.",
+        "Từ khác: estimate = bản báo giá, contractor = nhà thầu, differ = khác nhau."
       ],
       "key_vocab": {
-        "type": "collocation",
-        "term": "correct contact information",
-        "meaning": "sửa lại thông tin liên hệ (số điện thoại, email, địa chỉ)",
-        "example": "She called to correct the contact information on the brochure.",
-        "trap": "Câu hỏi 'Why does ... call?': lý do thật thường nằm sau 'but', không nằm ở lời khen mở đầu."
+        "type": "grammar",
+        "term": "N + V-ed + by (rút gọn mệnh đề bị động)",
+        "meaning": "danh từ + phân từ quá khứ + by: cái gì được ai làm",
+        "example": "The estimates submitted by local contractors are similar.",
+        "trap": "Tìm động từ chính trước. Nếu câu đã có động từ chính và sau chỗ trống có 'by' thì chọn V-ed."
       }
     },
     {
       "num": 2,
-      "part": "part3",
-      "tag": "part3_4_gist_detail",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
       "band": 650,
-      "hide_option_text_until_submit": false,
-      "prompt": "Why does the man suggest using labels?",
+      "prompt": "The supplier agreed to _______ the delivery deadline by ten days to allow for additional testing.",
       "options": [
-        "A. To make the text larger",
-        "B. To advertise a new service",
-        "C. To use leftover supplies",
-        "D. To keep costs within budget"
+        "A. expand",
+        "B. extend",
+        "C. enlarge",
+        "D. stretching"
       ],
-      "answer": "D",
-      "explanation_vi": "Người đàn ông nói in lại thì 'with the rush fee that would take you over budget' (cộng phí làm gấp sẽ vượt ngân sách), rồi đề nghị dán nhãn. Vậy nhãn dán là cách để không vượt ngân sách. 'over budget' được nói ngược lại thành 'within budget'.",
-      "full_sentence_vi": "Hỏi: Vì sao người đàn ông đề nghị dùng nhãn dán? Đáp: Để giữ chi phí trong ngân sách. Câu chốt: 'Chúng tôi có thể in một đợt khác, nhưng cộng phí làm gấp thì chị sẽ vượt ngân sách. Hay là che số đó bằng nhãn in nhỏ?'",
+      "answer": "B",
+      "explanation_vi": "'extend a deadline' là cụm cố định, nghĩa là lùi hạn chót. 'by ten days' cho biết lùi thêm bao nhiêu ngày. Sau 'agreed to' cần động từ nguyên mẫu nên loại 'stretching'.",
+      "full_sentence_vi": "Nhà cung cấp đồng ý lùi hạn giao hàng thêm mười ngày để có thời gian kiểm tra thêm.",
       "options_vi": [
-        "A. Làm chữ to hơn. Sai: không ai nói về cỡ chữ.",
-        "B. Quảng cáo dịch vụ mới (advertise = quảng cáo). Sai: chỉ cần che số cũ.",
-        "C. Tận dụng vật tư còn thừa (leftover supplies = vật tư thừa). Sai: không nhắc tới.",
-        "D. Giữ chi phí trong ngân sách (within budget = trong ngân sách). Đúng: tránh phí in gấp."
+        "A. expand: mở rộng (quy mô, thị trường, cửa hàng). Sai: không đi với hạn chót.",
+        "B. extend: kéo dài thêm (thời hạn, hợp đồng). Đúng.",
+        "C. enlarge: phóng to (ảnh, kích thước). Sai: không dùng cho thời gian.",
+        "D. stretching: kéo giãn. Sai: sau 'agreed to' phải là động từ nguyên mẫu.",
+        "Từ khác: supplier = nhà cung cấp, allow for = chừa chỗ cho, tính đến."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "over budget / within budget",
-        "meaning": "vượt ngân sách / trong ngân sách",
-        "example": "The rush fee would take us over budget.",
-        "trap": "Mẫu 'We could ..., but ...': vế sau 'but' là lý do không chọn cách đó, cũng là đáp án cho câu hỏi Why."
+        "term": "extend a deadline",
+        "meaning": "lùi hạn chót, gia hạn thêm thời gian",
+        "example": "The client agreed to extend the deadline by one week.",
+        "trap": "extend đi với thời gian, expand đi với quy mô, enlarge đi với kích thước."
       }
     },
     {
       "num": 3,
-      "part": "part3",
-      "tag": "part3_4_gist_detail",
+      "part": "part5",
+      "tag": "prepositions_conjunctions",
       "band": 650,
-      "hide_option_text_until_submit": false,
-      "prompt": "What will the man most likely do next?",
+      "prompt": "Employees may work remotely _______ they remain available by phone during business hours.",
       "options": [
-        "A. Attend a health fair",
-        "B. Reprint all the brochures",
-        "C. Send a design for review",
-        "D. Confirm a phone appointment"
+        "A. in case of",
+        "B. regardless of",
+        "C. provided that",
+        "D. even so"
       ],
       "answer": "C",
-      "explanation_vi": "Người đàn ông nói 'I'll send you a digital preview in the next ten minutes'. 'I'll' cộng mốc thời gian gần là việc làm tiếp theo. 'digital preview' (bản xem trước) được diễn đạt lại thành 'a design for review' (mẫu để duyệt).",
-      "full_sentence_vi": "Hỏi: Người đàn ông có thể sẽ làm gì tiếp theo? Đáp: Gửi mẫu thiết kế để duyệt. Câu chốt: 'Tôi sẽ gửi chị bản xem trước trong mười phút nữa.'",
+      "explanation_vi": "Sau chỗ trống là một mệnh đề đủ chủ ngữ và động từ (they remain), nên cần liên từ. 'provided that' nghĩa là 'miễn là', nêu điều kiện để được làm từ xa.",
+      "full_sentence_vi": "Nhân viên có thể làm việc từ xa miễn là họ vẫn liên lạc được qua điện thoại trong giờ làm việc.",
       "options_vi": [
-        "A. Dự hội chợ sức khỏe (health fair). Sai: đó là việc của Mira vào thứ Bảy.",
-        "B. In lại toàn bộ tờ giới thiệu (reprint = in lại). Sai: họ đã chọn dán nhãn.",
-        "C. Gửi mẫu thiết kế để duyệt (review = xem xét). Đúng: 'send you a digital preview'.",
-        "D. Xác nhận cuộc hẹn qua điện thoại (appointment = cuộc hẹn). Sai: không có cuộc hẹn nào."
+        "A. in case of: trong trường hợp có. Sai: đi với danh từ, không đi với mệnh đề.",
+        "B. regardless of: bất kể. Sai: đi với danh từ, không đi với mệnh đề.",
+        "C. provided that: miễn là. Đúng: đi với mệnh đề và hợp nghĩa.",
+        "D. even so: dù vậy. Sai: là trạng từ, không nối được hai mệnh đề.",
+        "Từ khác: remotely = từ xa, remain available = vẫn sẵn sàng, liên lạc được."
       ],
       "key_vocab": {
-        "type": "collocation",
-        "term": "digital preview ≈ a design for review",
-        "meaning": "bản xem trước gửi qua máy tính, tức là mẫu để khách duyệt",
-        "example": "I'll send you a digital preview in the next ten minutes.",
-        "trap": "Câu hỏi 'What will the man do next?': bám vào câu 'I'll ...' của chính người đàn ông, đừng lấy việc của người kia."
+        "type": "grammar",
+        "term": "provided that + mệnh đề",
+        "meaning": "miễn là, với điều kiện là (gần nghĩa với 'if')",
+        "example": "You may leave early provided that your work is finished.",
+        "trap": "Đáp án có đuôi 'of' (in case of, regardless of) chỉ đi với danh từ. Thấy chủ ngữ + động từ phía sau thì loại ngay."
+      }
+    },
+    {
+      "num": 4,
+      "part": "part5",
+      "tag": "pos_word_family",
+      "band": 650,
+      "prompt": "The change in fuel costs had a _______ greater impact on rural routes than on urban ones.",
+      "options": [
+        "A. consider",
+        "B. considerable",
+        "C. considerably",
+        "D. consideration"
+      ],
+      "answer": "C",
+      "explanation_vi": "'greater' là tính từ so sánh hơn. Muốn nói lớn hơn bao nhiêu thì phải dùng trạng từ đứng trước nó: 'considerably greater' là lớn hơn đáng kể.",
+      "full_sentence_vi": "Sự thay đổi giá nhiên liệu tác động đến các tuyến nông thôn lớn hơn đáng kể so với các tuyến thành thị.",
+      "options_vi": [
+        "A. consider: cân nhắc (động từ). Sai từ loại.",
+        "B. considerable: đáng kể (tính từ). Sai: tính từ không bổ nghĩa cho tính từ 'greater'.",
+        "C. considerably: một cách đáng kể (trạng từ). Đúng.",
+        "D. consideration: sự cân nhắc (danh từ). Sai từ loại.",
+        "Từ khác: fuel = nhiên liệu, impact = tác động, rural = nông thôn, urban = thành thị."
+      ],
+      "key_vocab": {
+        "type": "grammar",
+        "term": "trạng từ + so sánh hơn (considerably greater)",
+        "meaning": "lớn hơn đáng kể; trước tính từ so sánh hơn dùng trạng từ chỉ mức độ",
+        "example": "The new office is considerably larger than the old one.",
+        "trap": "Thấy 'a ___' dễ chọn tính từ. Hãy nhìn từ ngay sau chỗ trống: nếu là 'greater, larger, more' thì chọn đuôi -ly."
+      }
+    },
+    {
+      "num": 5,
+      "part": "part5",
+      "tag": "relative_clauses_participles",
+      "band": 650,
+      "prompt": "Applicants _______ portfolios include examples of packaging design will be interviewed first.",
+      "options": [
+        "A. who",
+        "B. whose",
+        "C. whom",
+        "D. which"
+      ],
+      "answer": "B",
+      "explanation_vi": "Ngay sau chỗ trống là danh từ 'portfolios', và đây là hồ sơ của các ứng viên. Quan hệ sở hữu thì dùng 'whose' + danh từ.",
+      "full_sentence_vi": "Những ứng viên có hồ sơ năng lực gồm các mẫu thiết kế bao bì sẽ được phỏng vấn trước.",
+      "options_vi": [
+        "A. who: người mà (làm chủ ngữ). Sai: sau 'who' phải là động từ, ở đây là danh từ.",
+        "B. whose: của người đó. Đúng: whose + danh từ 'portfolios'.",
+        "C. whom: người mà (làm tân ngữ). Sai: động từ 'include' đã có chủ ngữ và tân ngữ riêng.",
+        "D. which: cái mà. Sai: 'applicants' là người.",
+        "Từ khác: applicant = ứng viên, portfolio = hồ sơ năng lực, packaging = bao bì."
+      ],
+      "key_vocab": {
+        "type": "grammar",
+        "term": "whose + danh từ",
+        "meaning": "của người đó / của cái đó (chỉ sở hữu)",
+        "example": "Employees whose contracts end in May should contact HR.",
+        "trap": "Nhìn từ ngay sau chỗ trống: động từ thì chọn who, danh từ không có mạo từ thì chọn whose."
+      }
+    },
+    {
+      "num": 6,
+      "part": "part5",
+      "tag": "verb_tense_voice",
+      "band": 650,
+      "prompt": "By the time the auditors arrived last Tuesday, the finance team _______ all the discrepancies.",
+      "options": [
+        "A. resolves",
+        "B. will resolve",
+        "C. has resolved",
+        "D. had resolved"
+      ],
+      "answer": "D",
+      "explanation_vi": "'By the time' + quá khứ đơn (arrived last Tuesday) là một mốc trong quá khứ. Việc xử lý đã xong trước mốc đó nên dùng quá khứ hoàn thành: had + V3.",
+      "full_sentence_vi": "Khi các kiểm toán viên đến vào thứ Ba tuần trước, đội tài chính đã xử lý xong mọi sai lệch số liệu.",
+      "options_vi": [
+        "A. resolves: hiện tại đơn. Sai: sự việc ở quá khứ.",
+        "B. will resolve: tương lai đơn. Sai: sự việc ở quá khứ.",
+        "C. has resolved: hiện tại hoàn thành. Sai: không dùng với mốc quá khứ 'last Tuesday'.",
+        "D. had resolved: quá khứ hoàn thành. Đúng: xong trước lúc kiểm toán viên đến.",
+        "Từ khác: auditor = kiểm toán viên, resolve = giải quyết, discrepancy = chỗ sai lệch."
+      ],
+      "key_vocab": {
+        "type": "grammar",
+        "term": "By the time + quá khứ đơn, had + V3",
+        "meaning": "lúc việc A xảy ra thì việc B đã xong từ trước",
+        "example": "By the time we arrived, the meeting had ended.",
+        "trap": "Sau 'By the time' là quá khứ (arrived) thì chọn 'had + V3'. Nếu là hiện tại (arrive) thì chọn 'will have + V3'."
       }
     }
   ]
