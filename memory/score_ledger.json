@@ -14,7 +14,7 @@
   "current_evaluation": {
     "status": "OFFICIAL_ESTIMATE",
     "listening_count": 58,
-    "reading_count": 62,
+    "reading_count": 66,
     "listening_required_prelim": 12,
     "reading_required_prelim": 16,
     "listening_required_official": 15,
@@ -22,9 +22,9 @@
     "listening_parts_covered": 4,
     "reading_parts_covered": 3,
     "listening_estimate": 330,
-    "reading_estimate": 350,
-    "total_estimate": 680,
-    "confidence_band": "660 - 700 (±20)",
+    "reading_estimate": 335,
+    "total_estimate": 665,
+    "confidence_band": "645 - 685 (±20)",
     "gap_to_650": 0,
     "recent_form_penalty": {
       "listening": 0,
@@ -1111,6 +1111,42 @@
       "tag": "prepositions_conjunctions",
       "band": 550,
       "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "R650-P6",
+      "part": "part6",
+      "tag": "verb_tense_voice",
+      "band": 650,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "R650-P6",
+      "part": "part6",
+      "tag": "vocab_business_collocation",
+      "band": 650,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "R650-P6",
+      "part": "part6",
+      "tag": "prepositions_conjunctions",
+      "band": 650,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "R650-P6",
+      "part": "part6",
+      "tag": "part6_context_insertion",
+      "band": 650,
+      "correct": false,
       "uncertain": false
     }
   ],

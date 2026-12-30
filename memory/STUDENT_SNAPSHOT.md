@@ -3,8 +3,8 @@
 - **Cập nhật lần cuối**: `2026-12-30`
 - **Mục tiêu**: **TOEIC 650+** (Listening ~345 | Reading ~305) — Giao diện Phòng Thi Tương Tác Trực Tiếp (CBT)
 - **Giai đoạn hiện tại**: `ADAPTIVE_TRAINING`
-- **Đánh giá điểm hiện tại**: **🎯 ĐIỂM ƯỚC TÍNH CÔNG TÂM: 680 / 990** (Khoảng tin cậy: `660 - 700 (±20)`)
-  - Listening: `330 / 495` (58 câu) | Reading: `350 / 495` (62 câu)
+- **Đánh giá điểm hiện tại**: **🎯 ĐIỂM ƯỚC TÍNH CÔNG TÂM: 665 / 990** (Khoảng tin cậy: `645 - 685 (±20)`)
+  - Listening: `330 / 495` (58 câu) | Reading: `335 / 495` (66 câu)
   - Khoảng cách tới mục tiêu 650: `0` điểm
 
 ## 🧠 Đặc điểm & Yêu cầu Giải thích của Học viên
@@ -13,17 +13,17 @@
 
 ## 🎯 Kế hoạch & Bàn giao cho Phiên học Tiếp theo
 1. **Ôn tập SRS đến hạn hôm nay**: `0` mục cần đưa vào đề thi kiểm tra độ thuần thục.
-2. **Trọng tâm bàn giao từ phiên trước**: Vừa hoàn thành xuất sắc "Đọc Part 5 — Liên từ và rút gọn V-ing/V-ed" (6/6). Lượt tới nâng độ khó hoặc sang chặng tiếp theo.
+2. **Trọng tâm bàn giao từ phiên trước**: Vừa hoàn thành "Đọc Part 6 — Email về thùng tái sử dụng" (1/4). Lượt tới cần giao bài tương tự củng cố: part6_context_insertion, prepositions_conjunctions, vocab_business_collocation.
 
 ## 💪 Điểm mạnh đã xác nhận
 - Từ loại (N/V/Adj/Adv) (2/2)
-- Thì & Chủ động/Bị động (3/4)
+- Thì & Chủ động/Bị động (4/5)
 - Part 1: Tả hành động người & Trạng thái vật (3/3)
 - Part 2: Câu hỏi Wh- (Who/When/Where/Why/How) (2/2)
 - Part 7: Suy luận & Đồng nghĩa trong ngữ cảnh (2/2)
 
 ## ⚠️ Điểm yếu & Lỗ hổng ưu tiên rèn luyện
-- *(Chưa phát hiện lỗ hổng lớn — tiếp tục làm đề tương tác để phân hóa)*
+- Part 6: Điền câu & Liên kết mạch văn (Đúng 1/2, Phân vân 0)
 
 ## 📌 Kho Từ vựng & Ngữ pháp cần ôn (SRS Vault)
-- Tổng số mục đã lưu: `51` | Đến hạn ôn hôm nay: `0` | Đã thành thạo: `0`
+- Tổng số mục đã lưu: `55` | Đến hạn ôn hôm nay: `0` | Đã thành thạo: `0`
