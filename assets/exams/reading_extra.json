@@ -1,0 +1,1454 @@
+[
+  {
+    "exam_id": "XR-450-1",
+    "title": "Part 6 • 450 — Thẻ nhân viên",
+    "initial_tab": "exam",
+    "instructions": "Chọn từ, cụm từ hoặc câu phù hợp nhất cho từng chỗ trống.",
+    "time_limit_sec": 150,
+    "passage": {
+      "label": "Part 6 • Questions 1–4",
+      "content": "To: New employees\nSubject: Staff photos\n\nWelcome to Gray Street Hotel! Our photographer (1) _____ here every Monday to take pictures for staff cards. Please come to the lobby (2) _____ 10 a.m. on your first Monday. Wear your hotel uniform for the photo.\n\nWe will print your card the next day. (3) _____ You can pick it up there after lunch on Tuesday. Please show your card to the guard each time you (4) _____ the building. The guard will open the door for you."
+    },
+    "questions": [
+      {
+        "num": 1,
+        "part": "part6",
+        "tag": "verb_tense_voice",
+        "band": 450,
+        "prompt": "Which word or phrase best fits blank (1)?",
+        "options": [
+          "A. comes",
+          "B. coming",
+          "C. come",
+          "D. to come"
+        ],
+        "answer": "A",
+        "explanation_vi": "Our photographer chỉ một người. Every Monday báo hiệu thói quen nên thêm s vào động từ.",
+        "full_sentence_vi": "Nhiếp ảnh gia của chúng tôi đến đây mỗi thứ Hai để chụp ảnh thẻ nhân viên.",
+        "options_vi": [
+          "A. đến, hợp chủ ngữ số ít",
+          "B. đang đến, thiếu is",
+          "C. đến, thiếu s",
+          "D. để đến, thiếu vị ngữ"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "photographer",
+          "meaning": "nhiếp ảnh gia"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part6",
+        "tag": "prepositions_conjunctions",
+        "band": 450,
+        "prompt": "Which word or phrase best fits blank (2)?",
+        "options": [
+          "A. in",
+          "B. on",
+          "C. at",
+          "D. during"
+        ],
+        "answer": "C",
+        "explanation_vi": "Trước giờ cụ thể dùng at. On đứng trước ngày trong cùng câu.",
+        "full_sentence_vi": "Vui lòng đến sảnh lúc 10 giờ sáng thứ Hai đầu tiên bạn đi làm.",
+        "options_vi": [
+          "A. trong, dùng với tháng",
+          "B. vào, dùng với ngày",
+          "C. lúc, đúng giờ cụ thể",
+          "D. trong suốt, cần khoảng thời gian"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "lobby",
+          "meaning": "sảnh"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part6",
+        "tag": "part6_context_insertion",
+        "band": 450,
+        "prompt": "Which word or phrase best fits blank (3)?",
+        "options": [
+          "A. The hotel has no lobby.",
+          "B. We will leave it at reception.",
+          "C. The camera is new.",
+          "D. The guard works at night."
+        ],
+        "answer": "B",
+        "explanation_vi": "There phải chỉ nơi nhận thẻ, còn it thay cho card. Reception là nơi gửi thẻ hợp lý.",
+        "full_sentence_vi": "Chúng tôi sẽ để thẻ ở quầy lễ tân.",
+        "options_vi": [
+          "A. Khách sạn không có sảnh, mâu thuẫn",
+          "B. Để thẻ ở lễ tân, xác định nơi nhận",
+          "C. Máy ảnh còn mới, thiếu địa điểm",
+          "D. Bảo vệ làm ca đêm, thiếu địa điểm"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "reception",
+          "meaning": "quầy lễ tân"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part6",
+        "tag": "vocab_business_collocation",
+        "band": 450,
+        "prompt": "Which sentence best fits blank (4)?",
+        "options": [
+          "A. sell",
+          "B. clean",
+          "C. paint",
+          "D. enter"
+        ],
+        "answer": "D",
+        "explanation_vi": "Guard mở cửa sau khi kiểm tra thẻ. Đó là lúc nhân viên đi vào tòa nhà.",
+        "full_sentence_vi": "Hãy xuất trình thẻ cho bảo vệ mỗi khi bạn vào tòa nhà.",
+        "options_vi": [
+          "A. bán, không liên quan",
+          "B. lau dọn, không giải thích mở cửa",
+          "C. sơn, không phải thủ tục ra vào",
+          "D. đi vào, phù hợp việc mở cửa"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "enter",
+          "meaning": "đi vào"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "XR-450-2",
+    "title": "Part 7 • 450 — Quầy hoa",
+    "initial_tab": "exam",
+    "instructions": "Đọc tài liệu và chọn đáp án đúng nhất cho từng câu.",
+    "time_limit_sec": 180,
+    "passage": {
+      "label": "Part 7 • Questions 1–4",
+      "content": "Rose Lane Flowers\n\nOur new stand is inside East Market, opposite the fruit shop. Visit us from 8 a.m. to 4 p.m., Tuesday through Sunday. A small bunch of roses costs $9. A large bunch costs $15. On Fridays we wrap flowers for free. To order flowers for a wedding, please speak to our manager, Eric Lowe, at the stand. We do not take wedding orders by phone."
+    },
+    "questions": [
+      {
+        "num": 1,
+        "part": "part7",
+        "tag": "part7_scanning_detail",
+        "band": 450,
+        "prompt": "Where is the flower stand?",
+        "options": [
+          "A. Inside a hotel",
+          "B. In East Market",
+          "C. Next to a bank",
+          "D. At a station"
+        ],
+        "answer": "B",
+        "explanation_vi": "Inside xác định vị trí, còn opposite chỉ cửa hàng đối diện.",
+        "full_sentence_vi": "Quầy hoa nằm ở đâu? Quầy ở trong chợ East, đối diện cửa hàng trái cây.",
+        "options_vi": [
+          "A. trong khách sạn, không nêu",
+          "B. trong chợ East, đúng vị trí",
+          "C. cạnh ngân hàng, không nêu",
+          "D. ở nhà ga, sai địa điểm"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "opposite",
+          "meaning": "đối diện"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part7",
+        "tag": "part7_scanning_detail",
+        "band": 450,
+        "prompt": "When is the stand closed all day?",
+        "options": [
+          "A. Monday",
+          "B. Tuesday",
+          "C. Friday",
+          "D. Sunday"
+        ],
+        "answer": "A",
+        "explanation_vi": "Tuesday through Sunday gồm cả hai ngày đầu và cuối. Chỉ thứ Hai nằm ngoài lịch.",
+        "full_sentence_vi": "Quầy đóng cả ngày nào? Quầy chỉ mở từ thứ Ba đến Chủ nhật, nên nghỉ thứ Hai.",
+        "options_vi": [
+          "A. thứ Hai, ngoài lịch",
+          "B. thứ Ba, bắt đầu tuần bán hàng",
+          "C. thứ Sáu, có ưu đãi",
+          "D. Chủ nhật, vẫn mở"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "through",
+          "meaning": "đến hết"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part7",
+        "tag": "part7_scanning_detail",
+        "band": 450,
+        "prompt": "How much is a large bunch of roses?",
+        "options": [
+          "A. $4",
+          "B. $8",
+          "C. $9",
+          "D. $15"
+        ],
+        "answer": "D",
+        "explanation_vi": "Tìm large bunch thay vì small bunch. Giá được ghi ngay sau costs.",
+        "full_sentence_vi": "Một bó hồng lớn giá bao nhiêu? Một bó lớn giá 15 đô la.",
+        "options_vi": [
+          "A. 4 là giờ đóng cửa",
+          "B. 8 là giờ mở cửa",
+          "C. 9 đô la cho bó nhỏ",
+          "D. 15 đô la cho bó lớn"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "bunch",
+          "meaning": "bó"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part7",
+        "tag": "part7_scanning_detail",
+        "band": 450,
+        "prompt": "Who handles wedding orders?",
+        "options": [
+          "A. A fruit seller",
+          "B. A hotel clerk",
+          "C. Eric Lowe",
+          "D. A delivery driver"
+        ],
+        "answer": "C",
+        "explanation_vi": "Sau speak to là người trực tiếp nhận yêu cầu đặt hoa cưới.",
+        "full_sentence_vi": "Ai xử lý đơn hoa cưới? Khách cần gặp quản lý Eric Lowe tại quầy.",
+        "options_vi": [
+          "A. người bán trái cây, ở đối diện",
+          "B. nhân viên khách sạn, không nêu",
+          "C. Eric Lowe, quản lý nhận đơn",
+          "D. tài xế giao hàng, không nêu"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "wedding",
+          "meaning": "đám cưới"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "XR-450-3",
+    "title": "Part 7 • 450 — Buổi dọn bãi biển",
+    "initial_tab": "exam",
+    "instructions": "Đọc tài liệu và chọn đáp án đúng nhất cho từng câu.",
+    "time_limit_sec": 180,
+    "passage": {
+      "label": "Part 7 • Questions 1–4",
+      "content": "Beach Cleanup • June 8\n\nMeet at the blue tent by the south gate at 7:30 a.m. Kim Lee will give each volunteer a pair of gloves and a trash bag. Please bring your own water. We will collect litter along the beach until 10 a.m. After that, join us for free sandwiches in the park. If it rains, the cleanup will take place on June 15 instead."
+    },
+    "questions": [
+      {
+        "num": 1,
+        "part": "part7",
+        "tag": "part7_scanning_detail",
+        "band": 450,
+        "prompt": "Where should volunteers meet?",
+        "options": [
+          "A. In the park",
+          "B. At the north gate",
+          "C. At the blue tent",
+          "D. On a boat"
+        ],
+        "answer": "C",
+        "explanation_vi": "Tìm động từ Meet và địa điểm theo ngay sau đó.",
+        "full_sentence_vi": "Tình nguyện viên tập trung ở đâu? Họ gặp nhau tại lều xanh cạnh cổng nam.",
+        "options_vi": [
+          "A. công viên, nơi ăn",
+          "B. cổng bắc, sai hướng",
+          "C. lều xanh, đúng điểm hẹn",
+          "D. trên thuyền, không nêu"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "tent",
+          "meaning": "lều"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part7",
+        "tag": "part7_scanning_detail",
+        "band": 450,
+        "prompt": "What should volunteers supply themselves?",
+        "options": [
+          "A. Gloves",
+          "B. Trash bags",
+          "C. Sandwiches",
+          "D. Water"
+        ],
+        "answer": "D",
+        "explanation_vi": "Your own cho biết người tham gia tự mang theo.",
+        "full_sentence_vi": "Tình nguyện viên phải tự chuẩn bị gì? Hãy mang nước của riêng mình.",
+        "options_vi": [
+          "A. găng tay, Kim phát",
+          "B. túi rác, Kim phát",
+          "C. bánh mì kẹp, được mời miễn phí",
+          "D. nước, phải tự mang"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "supply",
+          "meaning": "cung cấp"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part7",
+        "tag": "part7_scanning_detail",
+        "band": 450,
+        "prompt": "When does litter collection end?",
+        "options": [
+          "A. At 7:00 a.m.",
+          "B. At 7:30 a.m.",
+          "C. At 10:00 a.m.",
+          "D. At noon"
+        ],
+        "answer": "C",
+        "explanation_vi": "Until đánh dấu thời điểm kết thúc nhặt rác.",
+        "full_sentence_vi": "Khi nào kết thúc nhặt rác? Mọi người nhặt rác dọc bãi biển đến 10 giờ sáng.",
+        "options_vi": [
+          "A. 7 giờ, không nêu",
+          "B. 7 giờ 30, giờ hẹn",
+          "C. 10 giờ, kết thúc",
+          "D. giữa trưa, không nêu"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "litter",
+          "meaning": "rác vứt bừa bãi"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part7",
+        "tag": "part7_paraphrase_inference",
+        "band": 450,
+        "prompt": "What happens if it rains?",
+        "options": [
+          "A. The event moves indoors.",
+          "B. The cleanup is postponed.",
+          "C. Volunteers leave at noon.",
+          "D. The park closes."
+        ],
+        "answer": "B",
+        "explanation_vi": "June 15 muộn hơn June 8 một tuần, nên postponed là hoãn sang ngày khác.",
+        "full_sentence_vi": "Nếu trời mưa thì sao? Buổi dọn dẹp sẽ chuyển sang ngày 15 tháng Sáu.",
+        "options_vi": [
+          "A. vào trong nhà, không đổi địa điểm",
+          "B. hoãn buổi dọn dẹp, đổi ngày",
+          "C. ra về giữa trưa, không nêu",
+          "D. đóng công viên, không nêu"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "postpone",
+          "meaning": "hoãn lại"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "XR-550-1",
+    "title": "Part 6 • 550 — Tủ nhận hàng",
+    "initial_tab": "exam",
+    "instructions": "Chọn từ, cụm từ hoặc câu phù hợp nhất cho từng chỗ trống.",
+    "time_limit_sec": 170,
+    "passage": {
+      "label": "Part 6 • Questions 1–4",
+      "content": "Dear tenants,\n\nWe have installed parcel lockers near the west entrance. Starting next week, delivery drivers will leave small packages in these lockers. You will receive a text message (1) _____ a driver puts a parcel in a locker. The message will contain a six-digit code. (2) _____ The correct door will then open automatically.\n\nPlease avoid (3) _____ parcels in the lockers overnight, as space is limited. For packages that are too large to fit, drivers will continue to (4) _____ deliveries to your apartment door.\n\nBuilding Management"
+    },
+    "questions": [
+      {
+        "num": 1,
+        "part": "part6",
+        "tag": "prepositions_conjunctions",
+        "band": 550,
+        "prompt": "Which word or phrase best fits blank (1)?",
+        "options": [
+          "A. despite",
+          "B. as soon as",
+          "C. during",
+          "D. unless"
+        ],
+        "answer": "B",
+        "explanation_vi": "Sau chỗ trống là mệnh đề có chủ ngữ a driver và động từ puts. Tin nhắn đến ngay khi hàng được đặt vào tủ.",
+        "full_sentence_vi": "Bạn sẽ nhận tin nhắn ngay khi tài xế đặt kiện hàng vào ngăn tủ.",
+        "options_vi": [
+          "A. mặc dù, cần cụm danh từ",
+          "B. ngay khi, đúng trình tự",
+          "C. trong suốt, cần danh từ",
+          "D. trừ khi, đảo ngược điều kiện"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "parcel",
+          "meaning": "kiện hàng"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part6",
+        "tag": "part6_context_insertion",
+        "band": 550,
+        "prompt": "Which word or phrase best fits blank (2)?",
+        "options": [
+          "A. The west entrance is closed.",
+          "B. Send your phone to the office.",
+          "C. No codes are required.",
+          "D. Enter it on the keypad by the lockers."
+        ],
+        "answer": "D",
+        "explanation_vi": "It thay cho code. Nhập mã là thao tác giữa nhận tin và cửa tự mở.",
+        "full_sentence_vi": "Hãy nhập mã đó trên bàn phím cạnh dãy tủ.",
+        "options_vi": [
+          "A. cửa tây đóng, không liên quan mã",
+          "B. gửi điện thoại cho văn phòng, không mở tủ",
+          "C. không cần mã, trái ngữ cảnh",
+          "D. nhập mã trên bàn phím, đúng trình tự"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "keypad",
+          "meaning": "bàn phím số"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part6",
+        "tag": "gerunds_infinitives",
+        "band": 550,
+        "prompt": "Which word or phrase best fits blank (3)?",
+        "options": [
+          "A. leaving",
+          "B. leave",
+          "C. to leave",
+          "D. left"
+        ],
+        "answer": "A",
+        "explanation_vi": "Sau avoid dùng động từ thêm ing. Overnight giải thích vì sao thiếu chỗ.",
+        "full_sentence_vi": "Vui lòng tránh để kiện hàng qua đêm trong tủ vì chỗ có hạn.",
+        "options_vi": [
+          "A. để lại, dạng ing đúng",
+          "B. để lại, nguyên mẫu sai",
+          "C. để lại, avoid không đi với to V",
+          "D. đã để, sai dạng"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "avoid doing something",
+          "meaning": "tránh làm gì"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part6",
+        "tag": "vocab_business_collocation",
+        "band": 550,
+        "prompt": "Which sentence best fits blank (4)?",
+        "options": [
+          "A. spend",
+          "B. build",
+          "C. make",
+          "D. earn"
+        ],
+        "answer": "C",
+        "explanation_vi": "Make deliveries là cụm chỉ việc giao hàng. To your apartment door chỉ đích đến.",
+        "full_sentence_vi": "Với kiện hàng quá lớn không vừa tủ, tài xế vẫn sẽ giao tận cửa căn hộ của bạn.",
+        "options_vi": [
+          "A. tiêu, dùng với tiền hoặc thời gian",
+          "B. xây, không đi với deliveries",
+          "C. thực hiện, đúng cụm giao hàng",
+          "D. kiếm được, dùng với thu nhập"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "make deliveries",
+          "meaning": "giao hàng"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "XR-550-2",
+    "title": "Part 7 • 550 — Phòng tập",
+    "initial_tab": "exam",
+    "instructions": "Đọc tài liệu và chọn đáp án đúng nhất cho từng câu.",
+    "time_limit_sec": 200,
+    "passage": {
+      "label": "Part 7 • Questions 1–4",
+      "content": "West End Fitness • Member update\n\nFrom July 1, our weekday evening yoga class will begin at 6:30 rather than 6:00. Several members told us that they could not reach the gym in time after work. Saturday classes will keep their usual starting time of 9 a.m.\n\nThe new instructor, Fran Ko, will offer a free introductory session on June 28. This session is open to nonmembers as well. Reserve a spot through our mobile app. The first ten people to arrive at the session will receive a towel."
+    },
+    "questions": [
+      {
+        "num": 1,
+        "part": "part7",
+        "tag": "part7_paraphrase_inference",
+        "band": 550,
+        "prompt": "Why is the weekday class time changing?",
+        "options": [
+          "A. To let members travel from work",
+          "B. To fit in a longer class",
+          "C. To save electricity",
+          "D. To allow for cleaning"
+        ],
+        "answer": "A",
+        "explanation_vi": "Could not reach the gym in time cho biết hội viên cần thêm thời gian đi lại.",
+        "full_sentence_vi": "Vì sao đổi giờ lớp ngày thường? Một số hội viên tan làm xong không kịp đến phòng tập.",
+        "options_vi": [
+          "A. để hội viên kịp đi từ chỗ làm, đúng lý do",
+          "B. để học lâu hơn, không nêu",
+          "C. tiết kiệm điện, không nêu",
+          "D. để vệ sinh, không nêu"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "reach",
+          "meaning": "đến được"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part7",
+        "tag": "part7_scanning_detail",
+        "band": 550,
+        "prompt": "Which class will remain unchanged?",
+        "options": [
+          "A. The Monday evening class",
+          "B. The Friday evening class",
+          "C. The Saturday class",
+          "D. The Wednesday evening class"
+        ],
+        "answer": "C",
+        "explanation_vi": "Keep their usual starting time nghĩa là giữ nguyên giờ bắt đầu.",
+        "full_sentence_vi": "Lớp nào giữ nguyên lịch? Lớp thứ Bảy vẫn bắt đầu lúc 9 giờ sáng.",
+        "options_vi": [
+          "A. tối thứ Hai, ngày thường",
+          "B. tối thứ Sáu, ngày thường",
+          "C. thứ Bảy, giữ giờ cũ",
+          "D. tối thứ Tư, ngày thường"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "usual",
+          "meaning": "thường lệ"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part7",
+        "tag": "part7_paraphrase_inference",
+        "band": 550,
+        "prompt": "What is special about the June 28 session?",
+        "options": [
+          "A. It lasts all day.",
+          "B. It requires a new membership.",
+          "C. It has no instructor.",
+          "D. Visitors can attend at no cost."
+        ],
+        "answer": "D",
+        "explanation_vi": "Ghép free với open to nonmembers để xác định cả đối tượng và chi phí.",
+        "full_sentence_vi": "Buổi 28 tháng Sáu có gì đặc biệt? Khách chưa là hội viên cũng được dự buổi giới thiệu miễn phí.",
+        "options_vi": [
+          "A. kéo dài cả ngày, không nêu",
+          "B. phải đăng ký hội viên, sai",
+          "C. không người hướng dẫn, có Fran",
+          "D. khách dự miễn phí, đủ hai ý"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "introductory session",
+          "meaning": "buổi giới thiệu"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part7",
+        "tag": "part7_scanning_detail",
+        "band": 550,
+        "prompt": "How can someone get a towel?",
+        "options": [
+          "A. By joining the gym in July",
+          "B. By being among the first ten arrivals",
+          "C. By teaching a class",
+          "D. By downloading the app"
+        ],
+        "answer": "B",
+        "explanation_vi": "First ten bổ nghĩa cho people to arrive. Thứ tự đến quyết định quà tặng.",
+        "full_sentence_vi": "Làm sao nhận khăn? Mười người đến buổi giới thiệu đầu tiên sẽ được tặng khăn.",
+        "options_vi": [
+          "A. gia nhập tháng Bảy, sai điều kiện",
+          "B. đến trong nhóm mười người đầu, đúng",
+          "C. dạy một lớp, không yêu cầu",
+          "D. tải ứng dụng, chỉ hỗ trợ đặt chỗ"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "arrival",
+          "meaning": "người đến"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "XR-550-3",
+    "title": "Part 7 • 550 — Tiệm sửa đồng hồ",
+    "initial_tab": "exam",
+    "instructions": "Đọc tài liệu và chọn đáp án đúng nhất cho từng câu.",
+    "time_limit_sec": 200,
+    "passage": {
+      "label": "Part 7 • Questions 1–4",
+      "content": "From: Swan Watch Repair\nTo: Leo Santos\n\nMr. Santos,\n\nWe have finished replacing the glass on your watch. The strap you selected is out of stock, so we have kept your original strap in place. We expect more brown leather straps next Wednesday. If you bring your watch back then, we will fit one while you wait.\n\nYou have already paid for the glass. Please pay for the new strap only when we install it. To collect your watch today, show this e-mail at the service counter before 5 p.m.\n\nMira"
+    },
+    "questions": [
+      {
+        "num": 1,
+        "part": "part7",
+        "tag": "part7_scanning_detail",
+        "band": 550,
+        "prompt": "What work has been completed?",
+        "options": [
+          "A. A battery change",
+          "B. A glass replacement",
+          "C. A strap adjustment",
+          "D. A cleaning"
+        ],
+        "answer": "B",
+        "explanation_vi": "Finished replacing chỉ công việc đã hoàn thành. Dây mới còn hết hàng.",
+        "full_sentence_vi": "Việc gì đã làm xong? Tiệm đã thay xong mặt kính đồng hồ.",
+        "options_vi": [
+          "A. thay pin, không đề cập",
+          "B. thay kính, đã hoàn tất",
+          "C. chỉnh dây, vẫn giữ dây cũ",
+          "D. vệ sinh, không nêu"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "replace",
+          "meaning": "thay thế"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part7",
+        "tag": "part7_paraphrase_inference",
+        "band": 550,
+        "prompt": "Why is the old strap still on the watch?",
+        "options": [
+          "A. The requested one is unavailable.",
+          "B. Mr. Santos changed his mind.",
+          "C. The repair shop closed early.",
+          "D. The new one was too short."
+        ],
+        "answer": "A",
+        "explanation_vi": "Out of stock nghĩa là hết hàng. So nối kết nguyên nhân này với việc giữ dây cũ.",
+        "full_sentence_vi": "Vì sao đồng hồ vẫn gắn dây cũ? Loại dây khách chọn đã hết hàng.",
+        "options_vi": [
+          "A. dây muốn mua chưa có, đúng",
+          "B. khách đổi ý, không nêu",
+          "C. tiệm đóng sớm, không nêu",
+          "D. dây quá ngắn, không nêu"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "out of stock",
+          "meaning": "hết hàng"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part7",
+        "tag": "part7_scanning_detail",
+        "band": 550,
+        "prompt": "When should Mr. Santos pay for the strap?",
+        "options": [
+          "A. Before picking up the watch today",
+          "B. When placing an order",
+          "C. When it is attached",
+          "D. At the end of the month"
+        ],
+        "answer": "C",
+        "explanation_vi": "Only when we install it xác định lúc trả tiền. Attach đồng nghĩa với fit ở đây.",
+        "full_sentence_vi": "Ông Santos nên trả tiền dây khi nào? Chỉ trả khi tiệm lắp dây mới.",
+        "options_vi": [
+          "A. trước khi nhận hôm nay, chưa lắp",
+          "B. lúc đặt, quá sớm",
+          "C. khi gắn dây, đúng",
+          "D. cuối tháng, không nêu"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "fit",
+          "meaning": "lắp vào"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part7",
+        "tag": "part7_scanning_detail",
+        "band": 550,
+        "prompt": "What must Mr. Santos present today?",
+        "options": [
+          "A. A bank card",
+          "B. A warranty",
+          "C. A printed invoice",
+          "D. A message from the shop"
+        ],
+        "answer": "D",
+        "explanation_vi": "Show this e-mail là đưa thư của tiệm cho nhân viên quầy xem.",
+        "full_sentence_vi": "Hôm nay ông Santos cần đưa ra thứ gì? Để nhận đồng hồ, ông phải cho quầy dịch vụ xem email này trước 5 giờ chiều.",
+        "options_vi": [
+          "A. thẻ ngân hàng, chưa cần trả",
+          "B. phiếu bảo hành, không yêu cầu",
+          "C. hóa đơn in, không yêu cầu",
+          "D. thư của tiệm, chính email này"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "service counter",
+          "meaning": "quầy dịch vụ"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "XR-650-1",
+    "title": "Part 6 • 650 — Quản lý chi phí",
+    "initial_tab": "exam",
+    "instructions": "Chọn từ, cụm từ hoặc câu phù hợp nhất cho từng chỗ trống.",
+    "time_limit_sec": 190,
+    "passage": {
+      "label": "Part 6 • Questions 1–4",
+      "content": "To: Field technicians\nSubject: Travel expenses\n\nDuring last month’s review, several requests for reimbursement (1) _____ because the dates on the receipts were unreadable. To prevent further delays, we recommend (2) _____ a photograph of each receipt immediately after a purchase. Be sure to include the entire document in the image.\n\nOur accounting system accepts both photographs and scanned copies of receipts. (3) _____, a bank statement alone cannot be used as proof of purchase because it rarely identifies individual items. If a receipt goes missing, contact the supplier. (4) _____ Attach that copy to your expense report and submit it as usual."
+    },
+    "questions": [
+      {
+        "num": 1,
+        "part": "part6",
+        "tag": "verb_tense_voice",
+        "band": 650,
+        "prompt": "Which word or phrase best fits blank (1)?",
+        "options": [
+          "A. rejected",
+          "B. rejecting",
+          "C. were rejected",
+          "D. was rejected"
+        ],
+        "answer": "C",
+        "explanation_vi": "Requests là số nhiều và là đối tượng bị từ chối trong kỳ rà soát tháng trước. Chọn bị động quá khứ số nhiều.",
+        "full_sentence_vi": "Trong lần rà soát tháng trước, một số yêu cầu hoàn tiền bị từ chối vì không đọc được ngày trên biên lai.",
+        "options_vi": [
+          "A. đã từ chối, chủ động thiếu tân ngữ",
+          "B. đang từ chối, thiếu trợ động từ",
+          "C. đã bị từ chối, phù hợp",
+          "D. đã bị từ chối, was sai số"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "reimbursement",
+          "meaning": "hoàn trả chi phí"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part6",
+        "tag": "gerunds_infinitives",
+        "band": 650,
+        "prompt": "Which word or phrase best fits blank (2)?",
+        "options": [
+          "A. taking",
+          "B. take",
+          "C. to take",
+          "D. taken"
+        ],
+        "answer": "A",
+        "explanation_vi": "Recommend không có tân ngữ chỉ người và theo sau trực tiếp là một hành động nên dùng V-ing.",
+        "full_sentence_vi": "Để tránh chậm trễ thêm, chúng tôi khuyên bạn chụp ảnh từng biên lai ngay sau khi mua hàng.",
+        "options_vi": [
+          "A. chụp, đúng dạng ing",
+          "B. chụp, thiếu cấu trúc mệnh đề",
+          "C. để chụp, sai sau recommend",
+          "D. được chụp, không hợp chủ động"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "take a photograph",
+          "meaning": "chụp ảnh"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part6",
+        "tag": "prepositions_conjunctions",
+        "band": 650,
+        "prompt": "Which word or phrase best fits blank (3)?",
+        "options": [
+          "A. Likewise",
+          "B. For instance",
+          "C. As a result",
+          "D. However"
+        ],
+        "answer": "D",
+        "explanation_vi": "Chuyển từ hai chứng từ được chấp nhận sang một chứng từ không đủ điều kiện. Cần từ nối tương phản.",
+        "full_sentence_vi": "Tuy nhiên, riêng sao kê ngân hàng không thể làm bằng chứng mua hàng vì hiếm khi ghi rõ từng mặt hàng.",
+        "options_vi": [
+          "A. tương tự, trái ý",
+          "B. ví dụ, sao kê không thuộc hai loại",
+          "C. do đó, không có quan hệ nguyên nhân",
+          "D. tuy nhiên, đúng tương phản"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "bank statement",
+          "meaning": "sao kê ngân hàng"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part6",
+        "tag": "part6_context_insertion",
+        "band": 650,
+        "prompt": "Which sentence best fits blank (4)?",
+        "options": [
+          "A. Cancel the purchase immediately.",
+          "B. Ask for a duplicate of the original receipt.",
+          "C. Bank fees vary by branch.",
+          "D. Our office closes at noon."
+        ],
+        "answer": "B",
+        "explanation_vi": "That copy phải chỉ bản sao vừa được yêu cầu từ nhà cung cấp sau khi mất biên lai.",
+        "full_sentence_vi": "Hãy yêu cầu một bản sao của biên lai gốc.",
+        "options_vi": [
+          "A. hủy giao dịch, không tạo bản sao",
+          "B. xin bản sao, nối được cả hai câu",
+          "C. phí ngân hàng thay đổi, lạc ý",
+          "D. văn phòng đóng buổi trưa, lạc ý"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "duplicate",
+          "meaning": "bản sao"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "XR-650-2",
+    "title": "Part 7 • 650 — Lịch xe đưa đón",
+    "initial_tab": "exam",
+    "instructions": "Đọc tài liệu và chọn đáp án đúng nhất cho từng câu.",
+    "time_limit_sec": 220,
+    "passage": {
+      "label": "Part 7 • Questions 1–4",
+      "content": "Oak Hotel • Airport shuttle\n\nVans depart from the hotel every 30 minutes from 5:00 a.m. to 8:00 a.m., then hourly from 9:00 a.m. through noon. Allow 35 minutes to reach Terminal 1 and an additional 10 minutes for Terminal 2. Seats are free for overnight guests. For groups of five or more, reservations are required by 8 p.m. the previous evening.\n\nFront desk chat • Tuesday, 6:10 p.m.\nLena: Six of us are staying here tonight. We need to reach Terminal 2 by 8:20 tomorrow morning. Can we take the latest possible van together?\nBo: Yes, there are enough seats. I’ve put all six names on the list. Please meet your driver outside the east entrance ten minutes before departure."
+    },
+    "questions": [
+      {
+        "num": 1,
+        "part": "part7",
+        "tag": "part7_paraphrase_inference",
+        "band": 650,
+        "prompt": "How long is the trip from the hotel to Terminal 2?",
+        "options": [
+          "A. 10 minutes",
+          "B. 25 minutes",
+          "C. 35 minutes",
+          "D. 45 minutes"
+        ],
+        "answer": "D",
+        "explanation_vi": "Additional là cộng thêm. Từ khách sạn tới nhà ga 2 mất 35 cộng 10 phút.",
+        "full_sentence_vi": "Đi từ khách sạn đến nhà ga 2 mất bao lâu? Cần 35 phút tới ga 1 và thêm 10 phút tới ga 2, tổng 45 phút.",
+        "options_vi": [
+          "A. 10 phút chỉ là chặng sau",
+          "B. 25 phút do trừ nhầm",
+          "C. 35 phút mới tới ga 1",
+          "D. 45 phút đủ hai chặng"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "additional",
+          "meaning": "thêm"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part7",
+        "tag": "part7_paraphrase_inference",
+        "band": 650,
+        "prompt": "When will Lena’s van most likely depart?",
+        "options": [
+          "A. 7:00 a.m.",
+          "B. 7:30 a.m.",
+          "C. 7:35 a.m.",
+          "D. 8:00 a.m."
+        ],
+        "answer": "B",
+        "explanation_vi": "Trừ 45 phút từ 8 giờ 20 được 7 giờ 35. Xe chạy mỗi nửa giờ nên chọn chuyến gần nhất trước mốc này.",
+        "full_sentence_vi": "Xe của Lena nhiều khả năng khởi hành khi nào? Để đến ga 2 chậm nhất 8 giờ 20, nhóm đi chuyến 7 giờ 30.",
+        "options_vi": [
+          "A. 7 giờ, sớm hơn cần thiết",
+          "B. 7 giờ 30, tới lúc 8 giờ 15",
+          "C. 7 giờ 35, không có chuyến",
+          "D. 8 giờ, đến trễ"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "by",
+          "meaning": "chậm nhất vào"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part7",
+        "tag": "part7_paraphrase_inference",
+        "band": 650,
+        "prompt": "Why does Lena’s group need a reservation?",
+        "options": [
+          "A. It is traveling on Wednesday.",
+          "B. It needs a private vehicle.",
+          "C. It exceeds the walk-in group limit.",
+          "D. It is going to Terminal 2."
+        ],
+        "answer": "C",
+        "explanation_vi": "Nhóm từ năm người phải đặt trước. Sáu người vượt số khách có thể đi cùng mà không đặt chỗ.",
+        "full_sentence_vi": "Vì sao nhóm Lena cần đặt trước? Khách đi nhóm từ năm người phải đặt chỗ, còn nhóm có sáu người.",
+        "options_vi": [
+          "A. đi thứ Tư, không có quy định theo ngày",
+          "B. cần xe riêng, không đề cập",
+          "C. vượt giới hạn đi không đặt trước, đúng",
+          "D. đến ga 2, điểm đến không quyết định"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "walk-in",
+          "meaning": "không đặt trước"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part7",
+        "tag": "part7_paraphrase_inference",
+        "band": 650,
+        "prompt": "What has Bo already done?",
+        "options": [
+          "A. Reserved seats for the group",
+          "B. Collected six fares",
+          "C. Driven to the airport",
+          "D. Changed the meeting point"
+        ],
+        "answer": "A",
+        "explanation_vi": "Put all six names on the list diễn đạt việc ghi danh giữ chỗ cho cả đoàn.",
+        "full_sentence_vi": "Bo đã làm gì? Bo đã ghi tên cả sáu người vào danh sách đặt chỗ.",
+        "options_vi": [
+          "A. giữ chỗ, đúng lời Bo",
+          "B. thu sáu vé, khách ở đêm được miễn",
+          "C. lái xe đến sân bay, không nêu",
+          "D. đổi điểm hẹn, chưa có điểm cũ"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "fare",
+          "meaning": "cước đi xe"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "XR-650-3",
+    "title": "Part 7 • 650 — Quà tặng hội viên",
+    "initial_tab": "exam",
+    "instructions": "Đọc tài liệu và chọn đáp án đúng nhất cho từng câu.",
+    "time_limit_sec": 220,
+    "passage": {
+      "label": "Part 7 • Questions 1–4",
+      "content": "North Museum • Membership benefits\n\nIndividual members receive free admission and a 10% discount at the museum shop. Family membership adds free admission for up to three children under 16 and two guest passes per year. Guest passes are valid only for the permanent collection. Neither membership covers special exhibitions. New members receive a digital card immediately and a plastic card within ten working days.\n\nFrom: Alex Tan\nTo: Member Services\n\nI joined online yesterday and received my two guest passes. My sister plans to use one this Saturday for the permanent collection. Can I show the card on my phone to get the shop discount? I’d like to buy the catalog for the visiting pottery exhibition, which I have already bought a separate ticket to see."
+    },
+    "questions": [
+      {
+        "num": 1,
+        "part": "part7",
+        "tag": "part7_paraphrase_inference",
+        "band": 650,
+        "prompt": "Which membership did Alex purchase?",
+        "options": [
+          "A. Individual",
+          "B. Family",
+          "C. Student",
+          "D. Corporate"
+        ],
+        "answer": "B",
+        "explanation_vi": "Two guest passes là quyền lợi riêng của gói gia đình. Alex xác nhận đã nhận hai vé ấy.",
+        "full_sentence_vi": "Alex đã mua gói nào? Alex nhận được hai vé khách mời nên đã mua gói gia đình.",
+        "options_vi": [
+          "A. cá nhân, thiếu vé mời",
+          "B. gia đình, có hai vé mời",
+          "C. sinh viên, không nêu",
+          "D. doanh nghiệp, không nêu"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "guest pass",
+          "meaning": "vé khách mời"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part7",
+        "tag": "part7_scanning_detail",
+        "band": 650,
+        "prompt": "What can Alex’s sister do with a pass?",
+        "options": [
+          "A. Attend the pottery show",
+          "B. Get a shop discount",
+          "C. Bring three children free",
+          "D. View the permanent collection"
+        ],
+        "answer": "D",
+        "explanation_vi": "Only giới hạn vé mời vào bộ sưu tập thường trực. Đừng gán toàn bộ quyền lợi hội viên cho khách.",
+        "full_sentence_vi": "Chị hoặc em gái Alex có thể dùng vé mời làm gì? Vé chỉ có giá trị để xem bộ sưu tập thường trực.",
+        "options_vi": [
+          "A. xem triển lãm gốm, cần vé riêng",
+          "B. giảm giá mua sắm, quyền hội viên",
+          "C. đưa ba trẻ vào miễn phí, quyền gói gia đình",
+          "D. xem bộ sưu tập thường trực, đúng"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "permanent collection",
+          "meaning": "bộ sưu tập thường trực"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part7",
+        "tag": "part7_paraphrase_inference",
+        "band": 650,
+        "prompt": "What does Alex want to confirm?",
+        "options": [
+          "A. Whether a digital card is accepted at the shop",
+          "B. When a special exhibition ends",
+          "C. How to replace a lost pass",
+          "D. Where to collect a plastic card"
+        ],
+        "answer": "A",
+        "explanation_vi": "Card on my phone chính là digital card. Từ khóa shop discount xác định nơi sử dụng.",
+        "full_sentence_vi": "Alex muốn xác nhận điều gì? Alex hỏi có thể trình thẻ trên điện thoại để được giảm giá tại cửa hàng hay không.",
+        "options_vi": [
+          "A. cửa hàng chấp nhận thẻ số không, đúng",
+          "B. ngày kết thúc, không hỏi",
+          "C. cấp lại vé mất, chưa mất vé",
+          "D. nơi nhận thẻ nhựa, không hỏi"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "digital card",
+          "meaning": "thẻ điện tử"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part7",
+        "tag": "part7_paraphrase_inference",
+        "band": 650,
+        "prompt": "Why did Alex buy a separate ticket?",
+        "options": [
+          "A. The membership expired.",
+          "B. The guest passes were lost.",
+          "C. The pottery show is outside the membership benefits.",
+          "D. The shop requires a ticket."
+        ],
+        "answer": "C",
+        "explanation_vi": "Visiting pottery exhibition là triển lãm đặc biệt. Neither loại cả hai gói khỏi quyền vào xem miễn phí.",
+        "full_sentence_vi": "Vì sao Alex mua vé riêng? Cả hai gói đều không bao gồm triển lãm đặc biệt như triển lãm gốm lưu động.",
+        "options_vi": [
+          "A. hết hạn, mới gia nhập",
+          "B. mất vé mời, vẫn có vé",
+          "C. triển lãm ngoài quyền lợi, đúng",
+          "D. cửa hàng yêu cầu vé, không nêu"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "cover",
+          "meaning": "bao gồm chi phí"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "XR-750-1",
+    "title": "Part 6 • 750 — Gia hạn hợp đồng",
+    "initial_tab": "exam",
+    "instructions": "Chọn từ, cụm từ hoặc câu phù hợp nhất cho từng chỗ trống.",
+    "time_limit_sec": 210,
+    "passage": {
+      "label": "Part 6 • Questions 1–4",
+      "content": "To: Department heads\nSubject: Equipment leases\n\nUnder our former policy, equipment leases renewed automatically unless a department submitted written notice. Had we retained that policy, three leases for idle machines (1) _____ for another year last Friday. The new procedure requires a written justification for every renewal.\n\nPlease list any equipment (2) _____ lease expires next quarter and estimate how often it will be used. We will assess each request on the basis of projected usage (3) _____ the original purchase price of the machine. Departments sometimes share equipment. (4) _____ Combining these figures will help us avoid underestimating demand."
+    },
+    "questions": [
+      {
+        "num": 1,
+        "part": "part6",
+        "tag": "verb_tense_voice",
+        "band": 750,
+        "prompt": "Which word or phrase best fits blank (1)?",
+        "options": [
+          "A. would have continued",
+          "B. will continue",
+          "C. have continued",
+          "D. would continue"
+        ],
+        "answer": "A",
+        "explanation_vi": "Had we retained đảo ngữ của If we had retained. Last Friday xác định hệ quả giả định đã qua, dùng would have + phân từ.",
+        "full_sentence_vi": "Nếu giữ chính sách ấy thì thứ Sáu tuần trước ba hợp đồng thuê máy bỏ không đã gia hạn thêm một năm.",
+        "options_vi": [
+          "A. đã có thể tiếp tục, đúng quá khứ giả định",
+          "B. sẽ tiếp tục, sai mốc",
+          "C. đã tiếp tục, không diễn tả giả định",
+          "D. sẽ tiếp tục, thiếu have cho hệ quả quá khứ"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "idle",
+          "meaning": "không được sử dụng"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part6",
+        "tag": "relative_clauses_participles",
+        "band": 750,
+        "prompt": "Which word or phrase best fits blank (2)?",
+        "options": [
+          "A. which",
+          "B. whom",
+          "C. whose",
+          "D. that"
+        ],
+        "answer": "C",
+        "explanation_vi": "Lease là danh từ cần chỉ quan hệ sở hữu với equipment. Whose dùng được cho cả vật.",
+        "full_sentence_vi": "Hãy liệt kê thiết bị có hợp đồng thuê hết hạn vào quý tới và ước tính tần suất sử dụng.",
+        "options_vi": [
+          "A. cái mà, không chỉ sở hữu",
+          "B. người mà, sai đối tượng",
+          "C. có, chỉ quan hệ sở hữu",
+          "D. mà, thiếu quan hệ sở hữu"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "lease",
+          "meaning": "hợp đồng thuê"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part6",
+        "tag": "prepositions_conjunctions",
+        "band": 750,
+        "prompt": "Which word or phrase best fits blank (3)?",
+        "options": [
+          "A. as if",
+          "B. rather than",
+          "C. so that",
+          "D. even though"
+        ],
+        "answer": "B",
+        "explanation_vi": "Hai cụm danh từ là hai tiêu chí đối chiếu. Các liên từ còn lại cần mệnh đề có động từ.",
+        "full_sentence_vi": "Chúng tôi sẽ đánh giá từng yêu cầu dựa trên mức sử dụng dự kiến thay vì giá mua ban đầu của máy.",
+        "options_vi": [
+          "A. như thể, cần mệnh đề",
+          "B. thay vì, nối hai tiêu chí",
+          "C. để, cần mệnh đề",
+          "D. mặc dù, cần mệnh đề"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "projected usage",
+          "meaning": "mức sử dụng dự kiến"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part6",
+        "tag": "part6_context_insertion",
+        "band": 750,
+        "prompt": "Which sentence best fits blank (4)?",
+        "options": [
+          "A. A new machine is usually more efficient.",
+          "B. Do not include estimates in your report.",
+          "C. Invoices are due on Friday.",
+          "D. In such cases, submit a usage estimate from each department involved."
+        ],
+        "answer": "D",
+        "explanation_vi": "In such cases trỏ về việc dùng chung. These figures phải có nhiều dự báo để cộng lại.",
+        "full_sentence_vi": "Trong trường hợp đó, hãy nộp ước tính mức sử dụng của từng phòng ban liên quan.",
+        "options_vi": [
+          "A. máy mới hiệu quả hơn, không nêu số liệu",
+          "B. bỏ dự báo, trái câu sau",
+          "C. hóa đơn đến hạn thứ Sáu, lạc ý",
+          "D. nộp dự báo từng phòng, có số liệu để cộng"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "underestimate",
+          "meaning": "đánh giá thấp"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "XR-750-2",
+    "title": "Part 7 • 750 — Hỗ trợ gian hàng",
+    "initial_tab": "exam",
+    "instructions": "Đọc tài liệu và chọn đáp án đúng nhất cho từng câu.",
+    "time_limit_sec": 240,
+    "passage": {
+      "label": "Part 7 • Questions 1–4",
+      "content": "City Craft Fair • Exhibitor grants\n\nFirst-time exhibitors may claim half of the standard booth fee, up to $180. The grant excludes optional furnishings and electricity. Applicants must submit a paid invoice and a photograph of the occupied booth within five days after the fair closes. The organizing committee issues payments at the end of the following month.\n\nInvoice 427 • Paid in full\nCedar Weaving • October 10–12\nStandard booth $400\nDisplay shelves $60\nPower outlet $20\n\nOctober 14 • Message from Cedar Weaving\nThis was our first year exhibiting, and we have attached the receipt and a picture taken before we unpacked. The space was still empty then. Would a photograph showing our products on display during Saturday’s demonstration be preferable? Our photographer can send one tomorrow."
+    },
+    "questions": [
+      {
+        "num": 1,
+        "part": "part7",
+        "tag": "part7_paraphrase_inference",
+        "band": 750,
+        "prompt": "What is the maximum amount Cedar Weaving can receive?",
+        "options": [
+          "A. $240",
+          "B. $200",
+          "C. $180",
+          "D. $160"
+        ],
+        "answer": "C",
+        "explanation_vi": "Loại 60 đô kệ và 20 đô điện. Một nửa 400 là 200, vượt trần 180 nên nhận tối đa 180.",
+        "full_sentence_vi": "Cedar Weaving có thể nhận tối đa bao nhiêu? Đơn vị lần đầu được hỗ trợ nửa phí gian tiêu chuẩn, tối đa 180 đô la.",
+        "options_vi": [
+          "A. 240 là nửa toàn bộ hóa đơn",
+          "B. 200 chưa áp trần",
+          "C. 180 là trần áp dụng",
+          "D. 160 không theo công thức"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "up to",
+          "meaning": "tối đa"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part7",
+        "tag": "part7_paraphrase_inference",
+        "band": 750,
+        "prompt": "What is wrong with the attached photograph?",
+        "options": [
+          "A. It fails to show the booth in use.",
+          "B. It was submitted after the deadline.",
+          "C. It shows a different company.",
+          "D. It omits the price of the shelves."
+        ],
+        "answer": "A",
+        "explanation_vi": "Occupied booth yêu cầu gian đang được sử dụng. Empty cho thấy ảnh chưa đạt điều kiện này.",
+        "full_sentence_vi": "Ảnh đính kèm có vấn đề gì? Họ chụp khi gian còn trống, trong khi ban tổ chức cần ảnh gian đã hoạt động.",
+        "options_vi": [
+          "A. không cho thấy gian đang dùng, đúng",
+          "B. quá hạn, mới ngày 14",
+          "C. sai công ty, không nêu",
+          "D. thiếu giá kệ, ảnh không cần ghi giá"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "occupied",
+          "meaning": "đang được sử dụng"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part7",
+        "tag": "part7_paraphrase_inference",
+        "band": 750,
+        "prompt": "By what date must the supporting documents be submitted?",
+        "options": [
+          "A. October 15",
+          "B. October 16",
+          "C. October 19",
+          "D. October 17"
+        ],
+        "answer": "D",
+        "explanation_vi": "Tính năm ngày sau ngày bế mạc 12 tháng Mười, bắt đầu từ ngày 13. Ngày gửi thư không phải mốc tính.",
+        "full_sentence_vi": "Chậm nhất ngày nào phải nộp hồ sơ? Hồ sơ phải nộp trong năm ngày sau khi hội chợ kết thúc, tức ngày 17 tháng Mười.",
+        "options_vi": [
+          "A. 15 là ngày có ảnh mới",
+          "B. 16 là đếm cả ngày bế mạc",
+          "C. 19 là tính từ ngày gửi thư",
+          "D. 17 là năm ngày sau bế mạc"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "supporting documents",
+          "meaning": "chứng từ kèm theo"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part7",
+        "tag": "part7_paraphrase_inference",
+        "band": 750,
+        "prompt": "If approved, when should the grant be paid?",
+        "options": [
+          "A. In mid-October",
+          "B. At the end of November",
+          "C. At the end of October",
+          "D. In early December"
+        ],
+        "answer": "B",
+        "explanation_vi": "Following month là tháng kế sau tháng Mười, còn at the end xác định cuối tháng.",
+        "full_sentence_vi": "Nếu được duyệt, khoản hỗ trợ sẽ được trả khi nào? Ban tổ chức trả vào cuối tháng kế tiếp, tức cuối tháng Mười Một.",
+        "options_vi": [
+          "A. giữa tháng Mười, đang nộp hồ sơ",
+          "B. cuối tháng Mười Một, đúng",
+          "C. cuối tháng Mười, cùng tháng",
+          "D. đầu tháng Mười Hai, muộn hơn"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "grant",
+          "meaning": "khoản hỗ trợ"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "XR-750-3",
+    "title": "Part 7 • 750 — Dịch vụ phiên âm",
+    "initial_tab": "exam",
+    "instructions": "Đọc tài liệu và chọn đáp án đúng nhất cho từng câu.",
+    "time_limit_sec": 240,
+    "passage": {
+      "label": "Part 7 • Questions 1–4",
+      "content": "ClearText • Transcription terms\n\nStandard service takes three business days after acceptance. Express service takes one business day and carries a 40% surcharge on the base transcription fee. Speaker labels cost $12 per recording, regardless of turnaround time. Requests received after 4 p.m. are accepted the next business day. We operate Monday through Friday.\n\nOrder confirmation • Monday, March 8, 4:20 p.m.\nRecording: Panel discussion\nBase fee: $90\nSpeaker labels: Yes\nService: Standard\n\nTuesday, March 9, 10 a.m. • Client message\nOur editor needs the transcript by Thursday morning. Could you switch us to express?\n\nTuesday, March 9, 11 a.m. • ClearText reply\nWe have made the change. Today remains the acceptance date. Your itemized bill will reflect the new rate. The charge for identifying each speaker will stand."
+    },
+    "questions": [
+      {
+        "num": 1,
+        "part": "part7",
+        "tag": "part7_paraphrase_inference",
+        "band": 750,
+        "prompt": "Why was the order accepted on Tuesday?",
+        "options": [
+          "A. It arrived after Monday’s cutoff.",
+          "B. The company was closed on Monday.",
+          "C. The file was unreadable.",
+          "D. The editor requested a delay."
+        ],
+        "answer": "A",
+        "explanation_vi": "Đơn lúc 16 giờ 20 thứ Hai vượt mốc 16 giờ. Quy định chuyển ngày tiếp nhận sang ngày làm việc tiếp theo.",
+        "full_sentence_vi": "Vì sao đơn được tiếp nhận thứ Ba? Yêu cầu đến sau 4 giờ chiều thứ Hai nên được nhận vào ngày làm việc kế tiếp.",
+        "options_vi": [
+          "A. quá giờ chốt, đúng",
+          "B. thứ Hai nghỉ, trái lịch",
+          "C. tệp lỗi, không nêu",
+          "D. biên tập xin hoãn, thực tế cần sớm"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "cutoff",
+          "meaning": "giờ chốt"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part7",
+        "tag": "part7_paraphrase_inference",
+        "band": 750,
+        "prompt": "When should the revised order be ready?",
+        "options": [
+          "A. Tuesday",
+          "B. Thursday",
+          "C. Friday",
+          "D. Wednesday"
+        ],
+        "answer": "D",
+        "explanation_vi": "We have made the change xác nhận dịch vụ nhanh. Một ngày làm việc sau thứ Ba là thứ Tư.",
+        "full_sentence_vi": "Đơn sau điều chỉnh sẽ hoàn tất khi nào? Dịch vụ nhanh mất một ngày làm việc sau khi tiếp nhận, tức thứ Tư.",
+        "options_vi": [
+          "A. thứ Ba, ngày nhận",
+          "B. thứ Năm, hạn của khách",
+          "C. thứ Sáu, lịch tiêu chuẩn",
+          "D. thứ Tư, lịch nhanh"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "turnaround time",
+          "meaning": "thời gian xử lý"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part7",
+        "tag": "part7_paraphrase_inference",
+        "band": 750,
+        "prompt": "How much will the client be billed in total?",
+        "options": [
+          "A. $126",
+          "B. $138",
+          "C. $142.80",
+          "D. $102"
+        ],
+        "answer": "B",
+        "explanation_vi": "Phụ phí chỉ tính trên 90 đô, tức 36 đô. Cộng 12 đô ghi tên người nói cho một bản ghi được 138.",
+        "full_sentence_vi": "Khách sẽ được tính tổng cộng bao nhiêu? Phí cơ bản 90 đô cộng 40% phí nhanh và 12 đô ghi tên người nói là 138 đô.",
+        "options_vi": [
+          "A. 126 chưa gồm ghi tên",
+          "B. 138 đã cộng đúng",
+          "C. 142,80 tính phụ phí cả ghi tên",
+          "D. 102 là giá cũ"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "surcharge",
+          "meaning": "phụ phí"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part7",
+        "tag": "part7_paraphrase_inference",
+        "band": 750,
+        "prompt": "What does “will stand” mean in the reply?",
+        "options": [
+          "A. Will be refunded",
+          "B. Will double",
+          "C. Will remain unchanged",
+          "D. Will be negotiated"
+        ],
+        "answer": "C",
+        "explanation_vi": "Đối chiếu regardless of turnaround time với câu cuối. Phí ghi tên độc lập với tốc độ xử lý.",
+        "full_sentence_vi": "Trong thư trả lời, “will stand” nghĩa là gì? Phí xác định người nói sẽ được giữ nguyên.",
+        "options_vi": [
+          "A. được hoàn, không có thỏa thuận",
+          "B. tăng gấp đôi, sai bảng phí",
+          "C. giữ nguyên, đúng điều khoản",
+          "D. được thương lượng, giá đã cố định"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "stand",
+          "meaning": "vẫn có hiệu lực"
+        }
+      }
+    ]
+  }
+]

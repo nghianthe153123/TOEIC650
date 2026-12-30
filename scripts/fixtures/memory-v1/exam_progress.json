@@ -1,0 +1,41 @@
+[
+  {
+    "key": "LIS-P4-UP-04",
+    "progress": {
+      "answers": {},
+      "currentIndex": 0,
+      "viewAllQuestions": false,
+      "showTranscript": false,
+      "submitted": false,
+      "submitSummary": null,
+      "elapsedSec": 1,
+      "audioPlays": 0
+    }
+  },
+  {
+    "key": "LIS-P4-CLONE-05",
+    "progress": {
+      "answers": {},
+      "currentIndex": 0,
+      "viewAllQuestions": false,
+      "showTranscript": false,
+      "submitted": false,
+      "submitSummary": null,
+      "elapsedSec": 0,
+      "audioPlays": 0
+    }
+  },
+  {
+    "key": "LIS-P3-CLONE-12",
+    "progress": {
+      "answers": {},
+      "currentIndex": 0,
+      "viewAllQuestions": false,
+      "showTranscript": false,
+      "submitted": false,
+      "submitSummary": null,
+      "elapsedSec": 30,
+      "audioPlays": 0
+    }
+  }
+]

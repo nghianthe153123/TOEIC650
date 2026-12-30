@@ -53,7 +53,9 @@ Luôn điền đầy đủ `explanation_vi` (giải thích rõ vì sao đúng + 
 - Ảnh Part 1 lấy từ `assets/part1/bank.json`; ảnh đã nằm trong `used_in` của đề đã nộp thì không dùng lại.
 
 ## 5. Sử dụng Ngân hàng Đề đã Kiểm chứng (`assets/exams/`)
-Kho đề tự luyện đã được kiểm thử (`node scripts/bank.test.mjs` — 93 câu tự luyện CBT + 60 câu tham chiếu ETS ST-05):
+Xem số lượng và nguồn trong `assets/exams/README.md`. Kiểm tra bằng `rtk node --test scripts/bank.test.mjs`.
+- Các bộ mới dùng nguyên từng đề theo `exam_id`, đã có `key_vocab`. `part2_extra.json` (X2) và `part5_extra.json` (X5) gồm 5 câu/đề. `reading_extra.json` (XR) gồm một Part 6 hoặc 7, mỗi đề 4 câu. `talks_extra.json` (X3, X4) dùng một `audio_script` chung cho đúng 3 câu. Giới thiệu từ khóa trong `instructions` trước khi phát bài nghe.
+- `target2_keys.json` chỉ chứa khóa chấm theo sách Target TOEIC Second Edition định dạng cũ, không nạp làm câu hỏi CBT.
 - **`assets/exams/listening.json`** (`L450`, `L550`, `L650`, `L750` — 32 câu: mỗi band gồm 2 câu Part 2, 3 câu Part 3, 3 câu Part 4).
   - **BẮT BUỘC tách riêng từng bài nghe khi mở CBT**: Không giao gộp cả 8 câu chung 1 đề! Tách thành các đề nhỏ độc lập:
     - `<ID>-P2` (2 câu Part 2, giữ `audio_lines` riêng từng câu + `hide_option_text_until_submit: true`)
@@ -61,7 +63,7 @@ Kho đề tự luyện đã được kiểm thử (`node scripts/bank.test.mjs` 
     - `<ID>-P4` (3 câu Part 4: chuyển `audio_lines` ở câu 6 thành `audio_script` chung của đề)
 - **`assets/exams/grammar.json`** (`G450`, `G550`, `G650`, `G750` — 32 câu Part 5, mỗi đề 8 câu có thể chia 4–6 câu/lượt). *Lưu ý*: Các câu trong `grammar.json` chưa có trường `key_vocab` -> BẮT BUỘC bổ sung `key_vocab` khi đưa vào đề CBT để tự động lưu SRS khi sai/phân vân.
 - **`assets/exams/reading.json`** (`R450`, `R550`, `R650`, `R750` — 28 câu: mỗi band gồm Part 6 câu 1–4 & Part 7 câu 5–7). Nên tách theo dấu `──────────────` thành `<ID>-P6` (4 câu) và `<ID>-P7` (3 câu) để chia đôi màn hình gọn gàng.
-- **`assets/exams/photos.json`** (`P450` — 1 câu Part 1 dùng ảnh `assets/part1/p1_bicycles_railing.jpg`, kiểm tra `used_in` trong `assets/part1/bank.json` và bổ sung `key_vocab` trước khi giao).
+- **Part 1** dùng `assets/exams/photos_extra.json` (X1, 2 đề mỗi mức, mỗi đề 5 ảnh có `key_vocab` và lời đọc riêng) hoặc `photos.json` (P450, 1 ảnh, bổ sung `key_vocab` trước khi giao). Kiểm tra `used_in` trong `assets/part1/bank.json` và lịch sử nộp trước khi giao. Giữ ẩn phương án đến lúc nộp, giới thiệu từ khóa trước khi nghe, dẫn nguồn ảnh trong `assets/part1/CREDITS.md`.
 - **`assets/exams/st05.json`** (60 câu đáp án + giải thích đối chiếu PDF mẫu ETS ST-05): Chỉ dùng để tham khảo/giải thích khi học viên mở PDF ETS gốc — **KHÔNG** nạp làm đề CBT.
 - **Ưu tiên chọn band theo năng lực hiện tại**: Kiểm tra `memory/score_ledger.json` để tránh giao lại mã đề đã làm (ví dụ `L650-P4`, `G650-1`...). Với học viên hiện ở mốc ~675 (Listening 325 / Reading 350), ưu tiên các gói **`L650` -> `L750`** cho Listening và **`G650` / `R650` -> `G750` / `R750`** cho Reading, kèm `L550`/`G550` cho chủ điểm cần củng cố nền.
 

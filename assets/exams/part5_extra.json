@@ -1,0 +1,1730 @@
+[
+  {
+    "exam_id": "X5-450-1",
+    "title": "Part 5 · Hoàn thành câu · Band 450 · Bộ 1",
+    "initial_tab": "exam",
+    "instructions": "Chọn phương án phù hợp nhất với ngữ pháp và ý nghĩa của câu. Đánh dấu Phân vân nếu chưa chắc chắn.",
+    "time_limit_sec": 175,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part5",
+        "tag": "pos_word_family",
+        "band": 450,
+        "prompt": "The kitchen staff keep all work surfaces _______.",
+        "options": [
+          "A. cleanly",
+          "B. cleanliness",
+          "C. clean",
+          "D. cleans"
+        ],
+        "answer": "C",
+        "explanation_vi": "Dùng keep + vật + tính từ để diễn tả trạng thái cần duy trì cho vật đó.",
+        "full_sentence_vi": "Nhân viên bếp giữ mọi bề mặt làm việc sạch sẽ.",
+        "options_vi": [
+          "A. cleanly — sạch sẽ, trạng từ",
+          "B. cleanliness — sự sạch sẽ, danh từ",
+          "C. clean — sạch, tính từ",
+          "D. cleans — lau, động từ chia ngôi"
+        ],
+        "key_vocab": {
+          "term": "keep something clean",
+          "meaning": "giữ cho thứ gì sạch sẽ",
+          "type": "grammar"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part5",
+        "tag": "pronouns_possessives",
+        "band": 450,
+        "prompt": "Mr. Park left _______ umbrella in the lobby.",
+        "options": [
+          "A. his",
+          "B. he",
+          "C. him",
+          "D. himself"
+        ],
+        "answer": "A",
+        "explanation_vi": "Trước umbrella cần tính từ sở hữu tương ứng với Mr. Park.",
+        "full_sentence_vi": "Ông Park đã để quên ô của mình ở sảnh.",
+        "options_vi": [
+          "A. his — của ông ấy, bổ nghĩa cho umbrella",
+          "B. he — ông ấy, chủ ngữ",
+          "C. him — ông ấy, tân ngữ",
+          "D. himself — chính ông ấy, đại từ phản thân"
+        ],
+        "key_vocab": {
+          "term": "lobby",
+          "meaning": "sảnh",
+          "type": "vocab"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part5",
+        "tag": "prepositions_conjunctions",
+        "band": 450,
+        "prompt": "The workshop starts _______ 9:15 tomorrow morning.",
+        "options": [
+          "A. on",
+          "B. in",
+          "C. of",
+          "D. at"
+        ],
+        "answer": "D",
+        "explanation_vi": "Dùng at trước giờ cụ thể. Tomorrow morning chỉ bổ sung ngày và buổi.",
+        "full_sentence_vi": "Buổi tập huấn bắt đầu lúc 9 giờ 15 sáng mai.",
+        "options_vi": [
+          "A. on — vào, đi với ngày",
+          "B. in — trong, không chỉ giờ chính xác",
+          "C. of — của, không chỉ giờ",
+          "D. at — lúc, chỉ giờ"
+        ],
+        "key_vocab": {
+          "term": "workshop",
+          "meaning": "buổi tập huấn",
+          "type": "vocab"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part5",
+        "tag": "vocab_business_collocation",
+        "band": 450,
+        "prompt": "Please put the used towels in the laundry _______.",
+        "options": [
+          "A. basket",
+          "B. ticket",
+          "C. meeting",
+          "D. weather"
+        ],
+        "answer": "A",
+        "explanation_vi": "Sau put … in cần nơi để khăn đã dùng. Laundry basket là giỏ đựng đồ giặt.",
+        "full_sentence_vi": "Vui lòng bỏ khăn đã dùng vào giỏ đồ giặt.",
+        "options_vi": [
+          "A. basket — giỏ, vật chứa khăn",
+          "B. ticket — vé, không chứa được khăn",
+          "C. meeting — cuộc họp, không phải vật chứa",
+          "D. weather — thời tiết, không phải vật chứa"
+        ],
+        "key_vocab": {
+          "term": "laundry basket",
+          "meaning": "giỏ đựng đồ giặt",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part5",
+        "tag": "verb_tense_voice",
+        "band": 450,
+        "prompt": "These keys _______ to the night manager.",
+        "options": [
+          "A. belongs",
+          "B. belong",
+          "C. belonging",
+          "D. to belong"
+        ],
+        "answer": "B",
+        "explanation_vi": "Keys là chủ ngữ số nhiều. Dùng hiện tại đơn không thêm s khi nói về quyền sở hữu.",
+        "full_sentence_vi": "Những chìa khóa này là của quản lý ca đêm.",
+        "options_vi": [
+          "A. belongs — thuộc về, ngôi thứ ba số ít",
+          "B. belong — thuộc về, hợp chủ ngữ số nhiều",
+          "C. belonging — thuộc về, thiếu động từ chính",
+          "D. to belong — thuộc về, nguyên mẫu có to"
+        ],
+        "key_vocab": {
+          "term": "belong to",
+          "meaning": "thuộc về",
+          "type": "collocation"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X5-450-2",
+    "title": "Part 5 · Hoàn thành câu · Band 450 · Bộ 2",
+    "initial_tab": "exam",
+    "instructions": "Chọn phương án phù hợp nhất với ngữ pháp và ý nghĩa của câu. Đánh dấu Phân vân nếu chưa chắc chắn.",
+    "time_limit_sec": 175,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part5",
+        "tag": "vocab_business_collocation",
+        "band": 450,
+        "prompt": "To reach the tenth floor without climbing the stairs, take the _______.",
+        "options": [
+          "A. receipt",
+          "B. apron",
+          "C. envelope",
+          "D. elevator"
+        ],
+        "answer": "D",
+        "explanation_vi": "Từ khóa tenth floor và without climbing the stairs cho biết cần phương tiện di chuyển giữa các tầng.",
+        "full_sentence_vi": "Để lên tầng mười mà không cần leo cầu thang, hãy đi thang máy.",
+        "options_vi": [
+          "A. receipt — biên lai, không di chuyển",
+          "B. apron — tạp dề, dùng khi làm bếp",
+          "C. envelope — phong bì, đựng thư",
+          "D. elevator — thang máy, đi lên tầng"
+        ],
+        "key_vocab": {
+          "term": "take the elevator",
+          "meaning": "đi thang máy",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part5",
+        "tag": "pos_word_family",
+        "band": 450,
+        "prompt": "The instructions on the box are very _______.",
+        "options": [
+          "A. simply",
+          "B. simple",
+          "C. simplicity",
+          "D. simplify"
+        ],
+        "answer": "B",
+        "explanation_vi": "Sau are very cần tính từ mô tả đặc điểm của instructions.",
+        "full_sentence_vi": "Hướng dẫn trên hộp rất đơn giản.",
+        "options_vi": [
+          "A. simply — đơn giản, trạng từ",
+          "B. simple — đơn giản, tính từ",
+          "C. simplicity — sự đơn giản, danh từ",
+          "D. simplify — đơn giản hóa, động từ"
+        ],
+        "key_vocab": {
+          "term": "instructions",
+          "meaning": "hướng dẫn",
+          "type": "vocab"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part5",
+        "tag": "verb_tense_voice",
+        "band": 450,
+        "prompt": "Our store will _______ early this Friday.",
+        "options": [
+          "A. close",
+          "B. closes",
+          "C. closed",
+          "D. closing"
+        ],
+        "answer": "A",
+        "explanation_vi": "Sau trợ động từ will dùng động từ nguyên mẫu không to dù store là số ít.",
+        "full_sentence_vi": "Cửa hàng chúng tôi sẽ đóng cửa sớm vào thứ Sáu này.",
+        "options_vi": [
+          "A. close — đóng cửa, nguyên mẫu",
+          "B. closes — đóng cửa, đã chia ngôi",
+          "C. closed — đã đóng, quá khứ",
+          "D. closing — đang đóng, dạng đuôi ing"
+        ],
+        "key_vocab": {
+          "term": "close early",
+          "meaning": "đóng cửa sớm",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part5",
+        "tag": "pronouns_possessives",
+        "band": 450,
+        "prompt": "The supervisor asked _______ to wear safety glasses.",
+        "options": [
+          "A. we",
+          "B. our",
+          "C. us",
+          "D. ours"
+        ],
+        "answer": "C",
+        "explanation_vi": "Trong cấu trúc ask someone to do something, người được yêu cầu là tân ngữ của ask.",
+        "full_sentence_vi": "Giám sát viên yêu cầu chúng tôi đeo kính bảo hộ.",
+        "options_vi": [
+          "A. we — chúng tôi, chủ ngữ",
+          "B. our — của chúng tôi, cần danh từ",
+          "C. us — chúng tôi, tân ngữ",
+          "D. ours — cái của chúng tôi, chỉ sở hữu"
+        ],
+        "key_vocab": {
+          "term": "safety glasses",
+          "meaning": "kính bảo hộ",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part5",
+        "tag": "prepositions_conjunctions",
+        "band": 450,
+        "prompt": "The front desk is open from eight _______ five.",
+        "options": [
+          "A. at",
+          "B. to",
+          "C. by",
+          "D. for"
+        ],
+        "answer": "B",
+        "explanation_vi": "Dùng cặp from … to … để nêu giờ bắt đầu và giờ kết thúc.",
+        "full_sentence_vi": "Quầy lễ tân mở cửa từ tám giờ đến năm giờ.",
+        "options_vi": [
+          "A. at — lúc, không nối hai mốc",
+          "B. to — đến, ghép cặp với from",
+          "C. by — chậm nhất lúc, chỉ hạn",
+          "D. for — trong, chỉ độ dài thời gian"
+        ],
+        "key_vocab": {
+          "term": "front desk",
+          "meaning": "quầy lễ tân",
+          "type": "collocation"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X5-450-3",
+    "title": "Part 5 · Hoàn thành câu · Band 450 · Bộ 3",
+    "initial_tab": "exam",
+    "instructions": "Chọn phương án phù hợp nhất với ngữ pháp và ý nghĩa của câu. Đánh dấu Phân vân nếu chưa chắc chắn.",
+    "time_limit_sec": 175,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part5",
+        "tag": "verb_tense_voice",
+        "band": 450,
+        "prompt": "There _______ six chairs in the waiting room right now.",
+        "options": [
+          "A. is",
+          "B. was",
+          "C. are",
+          "D. be"
+        ],
+        "answer": "C",
+        "explanation_vi": "Trong cấu trúc there be, nhìn danh từ six chairs để chọn số nhiều và right now để chọn hiện tại.",
+        "full_sentence_vi": "Hiện có sáu chiếc ghế trong phòng chờ.",
+        "options_vi": [
+          "A. is — có, hiện tại số ít",
+          "B. was — đã có, quá khứ số ít",
+          "C. are — có, hiện tại số nhiều",
+          "D. be — có, chưa chia"
+        ],
+        "key_vocab": {
+          "term": "waiting room",
+          "meaning": "phòng chờ",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part5",
+        "tag": "vocab_business_collocation",
+        "band": 450,
+        "prompt": "A _______ takes payments at the checkout counter.",
+        "options": [
+          "A. pilot",
+          "B. dentist",
+          "C. plumber",
+          "D. cashier"
+        ],
+        "answer": "D",
+        "explanation_vi": "Tìm nghề có nhiệm vụ nhận tiền tại quầy thanh toán qua cụm takes payments.",
+        "full_sentence_vi": "Nhân viên thu ngân nhận tiền tại quầy thanh toán.",
+        "options_vi": [
+          "A. pilot — phi công, lái máy bay",
+          "B. dentist — nha sĩ, chăm sóc răng",
+          "C. plumber — thợ ống nước, sửa hệ thống nước",
+          "D. cashier — thu ngân, nhận thanh toán"
+        ],
+        "key_vocab": {
+          "term": "checkout counter",
+          "meaning": "quầy thanh toán",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part5",
+        "tag": "prepositions_conjunctions",
+        "band": 450,
+        "prompt": "The staff cafeteria is next _______ the mailroom.",
+        "options": [
+          "A. to",
+          "B. by",
+          "C. at",
+          "D. of"
+        ],
+        "answer": "A",
+        "explanation_vi": "Next to là cụm giới từ chỉ hai địa điểm sát nhau.",
+        "full_sentence_vi": "Nhà ăn nhân viên nằm cạnh phòng thư tín.",
+        "options_vi": [
+          "A. to — với, tạo cụm next to",
+          "B. by — cạnh, không ghép với next",
+          "C. at — tại, không ghép với next",
+          "D. of — của, không ghép với next"
+        ],
+        "key_vocab": {
+          "term": "next to",
+          "meaning": "ngay cạnh",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part5",
+        "tag": "pos_word_family",
+        "band": 450,
+        "prompt": "We need your _______ at the bottom of this form.",
+        "options": [
+          "A. significant",
+          "B. signed",
+          "C. signature",
+          "D. signs"
+        ],
+        "answer": "C",
+        "explanation_vi": "Sau your cần danh từ. Ở cuối biểu mẫu, thứ người điền cần để lại là chữ ký.",
+        "full_sentence_vi": "Chúng tôi cần chữ ký của bạn ở cuối biểu mẫu này.",
+        "options_vi": [
+          "A. significant — đáng kể, tính từ",
+          "B. signed — đã ký, thiếu danh từ theo sau",
+          "C. signature — chữ ký, danh từ",
+          "D. signs — các biển báo, sai nghĩa"
+        ],
+        "key_vocab": {
+          "term": "signature",
+          "meaning": "chữ ký",
+          "type": "vocab"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part5",
+        "tag": "gerunds_infinitives",
+        "band": 450,
+        "prompt": "I would like _______ a table for four.",
+        "options": [
+          "A. reserve",
+          "B. to reserve",
+          "C. reserved",
+          "D. reserves"
+        ],
+        "answer": "B",
+        "explanation_vi": "Dùng would like to + động từ để bày tỏ mong muốn một cách lịch sự.",
+        "full_sentence_vi": "Tôi muốn đặt một bàn cho bốn người.",
+        "options_vi": [
+          "A. reserve — đặt trước, thiếu to",
+          "B. to reserve — đặt trước, nguyên mẫu có to",
+          "C. reserved — đã đặt, quá khứ",
+          "D. reserves — đặt trước, đã chia ngôi"
+        ],
+        "key_vocab": {
+          "term": "reserve a table",
+          "meaning": "đặt bàn",
+          "type": "collocation"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X5-550-1",
+    "title": "Part 5 · Hoàn thành câu · Band 550 · Bộ 1",
+    "initial_tab": "exam",
+    "instructions": "Chọn phương án phù hợp nhất với ngữ pháp và ý nghĩa của câu. Đánh dấu Phân vân nếu chưa chắc chắn.",
+    "time_limit_sec": 150,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part5",
+        "tag": "prepositions_conjunctions",
+        "band": 550,
+        "prompt": "_______ the flight was delayed, everyone reached the venue on time.",
+        "options": [
+          "A. Despite",
+          "B. Although",
+          "C. Because of",
+          "D. During"
+        ],
+        "answer": "B",
+        "explanation_vi": "The flight was delayed có chủ ngữ và động từ. Chuyến bay trễ nhưng mọi người vẫn đến đúng giờ, nên dùng liên từ nhượng bộ.",
+        "full_sentence_vi": "Mặc dù chuyến bay bị hoãn, mọi người vẫn đến địa điểm tổ chức đúng giờ.",
+        "options_vi": [
+          "A. Despite — mặc dù, cần cụm danh từ",
+          "B. Although — mặc dù, nối hai ý trái dự đoán",
+          "C. Because of — do, cần cụm danh từ",
+          "D. During — trong suốt, cần danh từ chỉ giai đoạn"
+        ],
+        "key_vocab": {
+          "term": "venue",
+          "meaning": "địa điểm tổ chức",
+          "type": "vocab"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part5",
+        "tag": "gerunds_infinitives",
+        "band": 550,
+        "prompt": "Visitors should avoid _______ the paintings.",
+        "options": [
+          "A. touch",
+          "B. to touch",
+          "C. touched",
+          "D. touching"
+        ],
+        "answer": "D",
+        "explanation_vi": "Should chi phối avoid, còn động từ chỉ hành động cần tránh phải có đuôi ing sau avoid.",
+        "full_sentence_vi": "Khách tham quan nên tránh chạm vào các bức tranh.",
+        "options_vi": [
+          "A. touch — chạm, nguyên mẫu",
+          "B. to touch — chạm, nguyên mẫu có to",
+          "C. touched — đã chạm, quá khứ",
+          "D. touching — chạm vào, danh động từ"
+        ],
+        "key_vocab": {
+          "term": "avoid doing something",
+          "meaning": "tránh làm việc gì",
+          "type": "grammar"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part5",
+        "tag": "verb_tense_voice",
+        "band": 550,
+        "prompt": "The security cameras _______ by a local firm last month.",
+        "options": [
+          "A. was installed",
+          "B. installed",
+          "C. were installed",
+          "D. are installed"
+        ],
+        "answer": "C",
+        "explanation_vi": "Cameras là số nhiều và nhận hành động từ a local firm. Last month yêu cầu quá khứ đơn bị động.",
+        "full_sentence_vi": "Các camera an ninh đã được một công ty địa phương lắp đặt tháng trước.",
+        "options_vi": [
+          "A. was installed — đã được lắp, số ít",
+          "B. installed — đã lắp, chủ động",
+          "C. were installed — đã được lắp, quá khứ bị động số nhiều",
+          "D. are installed — được lắp, hiện tại"
+        ],
+        "key_vocab": {
+          "term": "install",
+          "meaning": "lắp đặt",
+          "type": "vocab"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part5",
+        "tag": "vocab_business_collocation",
+        "band": 550,
+        "prompt": "Passengers must _______ their seat belts before takeoff.",
+        "options": [
+          "A. print",
+          "B. fasten",
+          "C. pour",
+          "D. fold"
+        ],
+        "answer": "B",
+        "explanation_vi": "Trước khi máy bay cất cánh, hành khách cần cài dây an toàn. Cụm cố định là fasten a seat belt.",
+        "full_sentence_vi": "Hành khách phải thắt dây an toàn trước khi cất cánh.",
+        "options_vi": [
+          "A. print — in, dùng cho tài liệu",
+          "B. fasten — thắt, đúng thao tác an toàn",
+          "C. pour — rót, dùng cho chất lỏng",
+          "D. fold — gấp, không cố định người ngồi"
+        ],
+        "key_vocab": {
+          "term": "fasten a seat belt",
+          "meaning": "thắt dây an toàn",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part5",
+        "tag": "pos_word_family",
+        "band": 550,
+        "prompt": "The new scanner works _______ even in cold rooms.",
+        "options": [
+          "A. reliably",
+          "B. reliable",
+          "C. reliability",
+          "D. rely"
+        ],
+        "answer": "A",
+        "explanation_vi": "Works diễn tả hoạt động của máy. Dùng trạng từ để nói máy hoạt động như thế nào.",
+        "full_sentence_vi": "Máy quét mới hoạt động ổn định ngay cả trong phòng lạnh.",
+        "options_vi": [
+          "A. reliably — ổn định, trạng từ",
+          "B. reliable — đáng tin cậy, tính từ",
+          "C. reliability — độ tin cậy, danh từ",
+          "D. rely — dựa vào, động từ"
+        ],
+        "key_vocab": {
+          "term": "reliably",
+          "meaning": "một cách ổn định",
+          "type": "vocab"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X5-550-2",
+    "title": "Part 5 · Hoàn thành câu · Band 550 · Bộ 2",
+    "initial_tab": "exam",
+    "instructions": "Chọn phương án phù hợp nhất với ngữ pháp và ý nghĩa của câu. Đánh dấu Phân vân nếu chưa chắc chắn.",
+    "time_limit_sec": 150,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part5",
+        "tag": "pronouns_possessives",
+        "band": 550,
+        "prompt": "The red suitcase belongs to Ms. Ito, but the black one is _______.",
+        "options": [
+          "A. mine",
+          "B. my",
+          "C. me",
+          "D. myself"
+        ],
+        "answer": "A",
+        "explanation_vi": "Vế đầu xác định chủ sở hữu chiếc vali đỏ. Vế sau cần đại từ sở hữu đứng độc lập sau is cho chiếc màu đen.",
+        "full_sentence_vi": "Vali đỏ thuộc về bà Ito, còn chiếc màu đen là của tôi.",
+        "options_vi": [
+          "A. mine — của tôi, thay cho my suitcase",
+          "B. my — của tôi, thiếu danh từ",
+          "C. me — tôi, không diễn tả sở hữu",
+          "D. myself — chính tôi, dùng để nhấn mạnh hoặc phản thân"
+        ],
+        "key_vocab": {
+          "term": "mine",
+          "meaning": "của tôi",
+          "type": "vocab"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part5",
+        "tag": "prepositions_conjunctions",
+        "band": 550,
+        "prompt": "Orders are processed _______ two business days of receipt.",
+        "options": [
+          "A. during",
+          "B. until",
+          "C. within",
+          "D. while"
+        ],
+        "answer": "C",
+        "explanation_vi": "Within + khoảng thời gian + of + sự kiện cho biết hạn tính từ lúc sự kiện xảy ra.",
+        "full_sentence_vi": "Đơn hàng được xử lý trong vòng hai ngày làm việc kể từ khi nhận được.",
+        "options_vi": [
+          "A. during — trong suốt, không đi với độ dài kèm of receipt ở đây",
+          "B. until — cho đến, cần mốc kết thúc",
+          "C. within — trong vòng, nêu thời hạn tối đa",
+          "D. while — trong khi, thường nối mệnh đề"
+        ],
+        "key_vocab": {
+          "term": "business day",
+          "meaning": "ngày làm việc",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part5",
+        "tag": "vocab_business_collocation",
+        "band": 550,
+        "prompt": "Please _______ a copy of your résumé to your application email.",
+        "options": [
+          "A. attend",
+          "B. attract",
+          "C. attempt",
+          "D. attach"
+        ],
+        "answer": "D",
+        "explanation_vi": "Cần gửi bản sao hồ sơ cùng email. Dùng attach a file to an email để chỉ thao tác này.",
+        "full_sentence_vi": "Vui lòng đính kèm một bản lý lịch vào email ứng tuyển của bạn.",
+        "options_vi": [
+          "A. attend — tham dự, cần sự kiện",
+          "B. attract — thu hút, sai hành động",
+          "C. attempt — cố gắng, không diễn tả gửi tệp",
+          "D. attach — đính kèm, ghép với to"
+        ],
+        "key_vocab": {
+          "term": "attach a file",
+          "meaning": "đính kèm tệp",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part5",
+        "tag": "relative_clauses_participles",
+        "band": 550,
+        "prompt": "The employee _______ handles payroll is on vacation.",
+        "options": [
+          "A. who",
+          "B. whom",
+          "C. whose",
+          "D. which"
+        ],
+        "answer": "A",
+        "explanation_vi": "Employee chỉ người. Handles thiếu chủ ngữ nên chọn đại từ quan hệ who.",
+        "full_sentence_vi": "Nhân viên phụ trách bảng lương đang nghỉ phép.",
+        "options_vi": [
+          "A. who — người mà, làm chủ ngữ",
+          "B. whom — người mà, làm tân ngữ",
+          "C. whose — của người mà, cần danh từ",
+          "D. which — cái mà, không chỉ nhân viên"
+        ],
+        "key_vocab": {
+          "term": "handle payroll",
+          "meaning": "phụ trách việc tính lương",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part5",
+        "tag": "verb_tense_voice",
+        "band": 550,
+        "prompt": "Each of the meeting rooms _______ a projector.",
+        "options": [
+          "A. have",
+          "B. having",
+          "C. to have",
+          "D. has"
+        ],
+        "answer": "D",
+        "explanation_vi": "Chủ ngữ chính là each, mang nghĩa từng phòng riêng lẻ. Danh từ rooms sau of không quyết định số của động từ.",
+        "full_sentence_vi": "Mỗi phòng họp đều có một máy chiếu.",
+        "options_vi": [
+          "A. have — có, số nhiều",
+          "B. having — có, thiếu động từ chia thì",
+          "C. to have — có, nguyên mẫu có to",
+          "D. has — có, số ít"
+        ],
+        "key_vocab": {
+          "term": "each of",
+          "meaning": "từng người hoặc vật trong một nhóm",
+          "type": "collocation"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X5-550-3",
+    "title": "Part 5 · Hoàn thành câu · Band 550 · Bộ 3",
+    "initial_tab": "exam",
+    "instructions": "Chọn phương án phù hợp nhất với ngữ pháp và ý nghĩa của câu. Đánh dấu Phân vân nếu chưa chắc chắn.",
+    "time_limit_sec": 150,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part5",
+        "tag": "pos_word_family",
+        "band": 550,
+        "prompt": "The company offers free _______ on orders over $50.",
+        "options": [
+          "A. deliver",
+          "B. delivered",
+          "C. delivery",
+          "D. delivers"
+        ],
+        "answer": "C",
+        "explanation_vi": "Free là tính từ mang nghĩa miễn phí. Theo sau cần danh từ chỉ dịch vụ được cung cấp.",
+        "full_sentence_vi": "Công ty miễn phí giao hàng cho đơn trên 50 đô la.",
+        "options_vi": [
+          "A. deliver — giao, động từ",
+          "B. delivered — đã giao, phân từ",
+          "C. delivery — giao hàng, danh từ",
+          "D. delivers — giao, động từ chia ngôi"
+        ],
+        "key_vocab": {
+          "term": "free delivery",
+          "meaning": "giao hàng miễn phí",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part5",
+        "tag": "gerunds_infinitives",
+        "band": 550,
+        "prompt": "The director has decided _______ the annual banquet.",
+        "options": [
+          "A. postpone",
+          "B. to postpone",
+          "C. postponing",
+          "D. postponed"
+        ],
+        "answer": "B",
+        "explanation_vi": "Cấu trúc decide to do something nêu hành động đã được quyết định. Has chỉ chi phối decided.",
+        "full_sentence_vi": "Giám đốc đã quyết định hoãn tiệc thường niên.",
+        "options_vi": [
+          "A. postpone — hoãn, thiếu to",
+          "B. to postpone — hoãn, nguyên mẫu có to",
+          "C. postponing — việc hoãn, sai cấu trúc sau decide",
+          "D. postponed — đã hoãn, quá khứ"
+        ],
+        "key_vocab": {
+          "term": "postpone",
+          "meaning": "hoãn lại",
+          "type": "vocab"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part5",
+        "tag": "prepositions_conjunctions",
+        "band": 550,
+        "prompt": "The loading dock is closed _______ a power outage.",
+        "options": [
+          "A. because of",
+          "B. because",
+          "C. since",
+          "D. so that"
+        ],
+        "answer": "A",
+        "explanation_vi": "A power outage là cụm danh từ chỉ nguyên nhân đóng cửa. Dùng because of trước cụm này.",
+        "full_sentence_vi": "Khu bốc dỡ hàng đóng cửa do mất điện.",
+        "options_vi": [
+          "A. because of — do, đi với cụm danh từ",
+          "B. because — bởi vì, cần mệnh đề",
+          "C. since — vì, cần mệnh đề khi chỉ nguyên nhân",
+          "D. so that — để, cần mệnh đề mục đích"
+        ],
+        "key_vocab": {
+          "term": "power outage",
+          "meaning": "sự cố mất điện",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part5",
+        "tag": "verb_tense_voice",
+        "band": 550,
+        "prompt": "While I _______ the inventory, the fire alarm suddenly rang.",
+        "options": [
+          "A. am checking",
+          "B. will check",
+          "C. have checked",
+          "D. was checking"
+        ],
+        "answer": "D",
+        "explanation_vi": "Rang là sự việc ngắn trong quá khứ xen vào việc kiểm hàng đang diễn ra. Dùng was + V-ing sau I.",
+        "full_sentence_vi": "Khi tôi đang kiểm kê hàng tồn kho, chuông báo cháy bất ngờ reo.",
+        "options_vi": [
+          "A. am checking — đang kiểm, hiện tại",
+          "B. will check — sẽ kiểm, tương lai",
+          "C. have checked — đã kiểm tính đến nay",
+          "D. was checking — đang kiểm, quá khứ tiếp diễn"
+        ],
+        "key_vocab": {
+          "term": "check the inventory",
+          "meaning": "kiểm kê hàng tồn kho",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part5",
+        "tag": "vocab_business_collocation",
+        "band": 550,
+        "prompt": "To prevent unauthorized access, never _______ your password with anyone.",
+        "options": [
+          "A. repair",
+          "B. weigh",
+          "C. share",
+          "D. depart"
+        ],
+        "answer": "C",
+        "explanation_vi": "Mục tiêu là ngăn người khác truy cập trái phép. Share something with someone nghĩa là chia sẻ thứ gì với ai.",
+        "full_sentence_vi": "Để ngăn truy cập trái phép, đừng bao giờ chia sẻ mật khẩu với bất kỳ ai.",
+        "options_vi": [
+          "A. repair — sửa chữa, không dùng cho mật khẩu",
+          "B. weigh — cân, mật khẩu không có khối lượng",
+          "C. share — chia sẻ, đúng cấu trúc với with",
+          "D. depart — khởi hành, không nhận tân ngữ này"
+        ],
+        "key_vocab": {
+          "term": "unauthorized access",
+          "meaning": "truy cập trái phép",
+          "type": "collocation"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X5-650-1",
+    "title": "Part 5 · Hoàn thành câu · Band 650 · Bộ 1",
+    "initial_tab": "exam",
+    "instructions": "Chọn phương án phù hợp nhất với ngữ pháp và ý nghĩa của câu. Đánh dấu Phân vân nếu chưa chắc chắn.",
+    "time_limit_sec": 125,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part5",
+        "tag": "prepositions_conjunctions",
+        "band": 650,
+        "prompt": "Members may borrow equipment free of charge _______ they return it before closing time.",
+        "options": [
+          "A. provided that",
+          "B. in spite of",
+          "C. owing to",
+          "D. as well as"
+        ],
+        "answer": "A",
+        "explanation_vi": "They return it là mệnh đề nêu điều kiện để được mượn miễn phí. Provided that có thể thay bằng if trong câu này.",
+        "full_sentence_vi": "Hội viên được mượn thiết bị miễn phí với điều kiện trả trước giờ đóng cửa.",
+        "options_vi": [
+          "A. provided that — với điều kiện là, nối mệnh đề",
+          "B. in spite of — bất chấp, cần danh từ",
+          "C. owing to — do, cần cụm danh từ",
+          "D. as well as — cũng như, không nêu điều kiện"
+        ],
+        "key_vocab": {
+          "term": "provided that",
+          "meaning": "với điều kiện là",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part5",
+        "tag": "relative_clauses_participles",
+        "band": 650,
+        "prompt": "Guests _______ at the conference hotel are entitled to a free shuttle ride.",
+        "options": [
+          "A. stayed",
+          "B. stay",
+          "C. staying",
+          "D. to be stayed"
+        ],
+        "answer": "C",
+        "explanation_vi": "Are entitled là động từ chính. Khách tự lưu trú nên rút gọn guests who are staying thành guests staying.",
+        "full_sentence_vi": "Khách lưu trú tại khách sạn tổ chức hội nghị được đi xe đưa đón miễn phí.",
+        "options_vi": [
+          "A. stayed — đã lưu trú, thêm động từ chia thì",
+          "B. stay — lưu trú, thừa động từ chính",
+          "C. staying — đang lưu trú, phân từ chủ động",
+          "D. to be stayed — được lưu trú, sai dạng bị động"
+        ],
+        "key_vocab": {
+          "term": "be entitled to",
+          "meaning": "được hưởng quyền lợi",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part5",
+        "tag": "vocab_business_collocation",
+        "band": 650,
+        "prompt": "The manufacturer will _______ a recall of all heaters with faulty switches.",
+        "options": [
+          "A. earn",
+          "B. subscribe",
+          "C. performing",
+          "D. issue"
+        ],
+        "answer": "D",
+        "explanation_vi": "Thiết bị lỗi cần được thu hồi. Issue a recall diễn tả việc nhà sản xuất chính thức thông báo thu hồi sản phẩm.",
+        "full_sentence_vi": "Nhà sản xuất sẽ ra thông báo thu hồi tất cả máy sưởi có công tắc lỗi.",
+        "options_vi": [
+          "A. earn — kiếm được, thường đi với lợi nhuận",
+          "B. subscribe — đăng ký, cần to",
+          "C. performing — thực hiện, sai dạng sau will",
+          "D. issue — ban hành, đi với a recall"
+        ],
+        "key_vocab": {
+          "term": "issue a recall",
+          "meaning": "ra thông báo thu hồi",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part5",
+        "tag": "verb_tense_voice",
+        "band": 650,
+        "prompt": "By this time next year, our engineers _______ all three phases of the upgrade.",
+        "options": [
+          "A. have completed",
+          "B. will have completed",
+          "C. had completed",
+          "D. were completing"
+        ],
+        "answer": "B",
+        "explanation_vi": "By this time next year đặt mốc ở tương lai. Dùng will have + phân từ quá khứ để nhìn lại kết quả hoàn tất trước mốc đó.",
+        "full_sentence_vi": "Đến thời điểm này năm sau, các kỹ sư của chúng tôi sẽ hoàn tất cả ba giai đoạn nâng cấp.",
+        "options_vi": [
+          "A. have completed — đã hoàn tất tính đến hiện tại",
+          "B. will have completed — sẽ hoàn tất trước mốc tương lai",
+          "C. had completed — đã hoàn tất trước mốc quá khứ",
+          "D. were completing — đang hoàn tất trong quá khứ"
+        ],
+        "key_vocab": {
+          "term": "by this time next year",
+          "meaning": "tính đến thời điểm này năm sau",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part5",
+        "tag": "pos_word_family",
+        "band": 650,
+        "prompt": "The two suppliers submitted _______ identical bids for the project.",
+        "options": [
+          "A. nearness",
+          "B. nearest",
+          "C. nearly",
+          "D. nearing"
+        ],
+        "answer": "C",
+        "explanation_vi": "Identical là tính từ bổ nghĩa cho bids. Trạng từ nearly cho biết hai hồ sơ giống nhau đến mức nào.",
+        "full_sentence_vi": "Hai nhà cung cấp đã nộp các hồ sơ dự thầu gần như giống hệt nhau cho dự án.",
+        "options_vi": [
+          "A. nearness — sự gần gũi, danh từ",
+          "B. nearest — gần nhất, tính từ so sánh nhất",
+          "C. nearly — gần như, trạng từ chỉ mức độ",
+          "D. nearing — đang đến gần, phân từ"
+        ],
+        "key_vocab": {
+          "term": "nearly identical",
+          "meaning": "gần như giống hệt",
+          "type": "collocation"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X5-650-2",
+    "title": "Part 5 · Hoàn thành câu · Band 650 · Bộ 2",
+    "initial_tab": "exam",
+    "instructions": "Chọn phương án phù hợp nhất với ngữ pháp và ý nghĩa của câu. Đánh dấu Phân vân nếu chưa chắc chắn.",
+    "time_limit_sec": 125,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part5",
+        "tag": "gerunds_infinitives",
+        "band": 650,
+        "prompt": "The new policy prohibits employees from _______ gifts from vendors.",
+        "options": [
+          "A. accept",
+          "B. to accept",
+          "C. accepted",
+          "D. accepting"
+        ],
+        "answer": "D",
+        "explanation_vi": "Cấu trúc prohibit someone from doing something dùng danh động từ sau giới từ from đầu tiên. From thứ hai chỉ nguồn quà.",
+        "full_sentence_vi": "Chính sách mới cấm nhân viên nhận quà từ nhà cung cấp.",
+        "options_vi": [
+          "A. accept — nhận, nguyên mẫu",
+          "B. to accept — nhận, nguyên mẫu có to",
+          "C. accepted — đã nhận, phân từ",
+          "D. accepting — nhận, danh động từ"
+        ],
+        "key_vocab": {
+          "term": "prohibit someone from doing something",
+          "meaning": "cấm ai làm việc gì",
+          "type": "grammar"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part5",
+        "tag": "vocab_business_collocation",
+        "band": 650,
+        "prompt": "The city council voted to _______ additional funds to the public library.",
+        "options": [
+          "A. allocate",
+          "B. locate",
+          "C. relate",
+          "D. alternate"
+        ],
+        "answer": "A",
+        "explanation_vi": "Additional funds là khoản kinh phí bổ sung và thư viện là bên nhận. Allocate funds to chỉ việc phân bổ ngân sách cho nơi đó.",
+        "full_sentence_vi": "Hội đồng thành phố đã biểu quyết cấp thêm kinh phí cho thư viện công cộng.",
+        "options_vi": [
+          "A. allocate — phân bổ, đúng với funds to",
+          "B. locate — định vị, không cấp kinh phí",
+          "C. relate — liên hệ, không phân phối tiền",
+          "D. alternate — luân phiên, không chỉ việc cấp tiền"
+        ],
+        "key_vocab": {
+          "term": "allocate funds",
+          "meaning": "phân bổ kinh phí",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part5",
+        "tag": "prepositions_conjunctions",
+        "band": 650,
+        "prompt": "_______ your membership remains active, you can access the archives at no extra cost.",
+        "options": [
+          "A. In addition to",
+          "B. As long as",
+          "C. In the event of",
+          "D. As a result of"
+        ],
+        "answer": "B",
+        "explanation_vi": "Your membership remains active là một mệnh đề đầy đủ nêu điều kiện duy trì quyền truy cập. As long as ở đây gần nghĩa với provided that.",
+        "full_sentence_vi": "Miễn là tư cách hội viên của bạn còn hiệu lực, bạn có thể truy cập kho lưu trữ mà không mất thêm phí.",
+        "options_vi": [
+          "A. In addition to — ngoài ra, cần cụm danh từ",
+          "B. As long as — miễn là, đặt điều kiện",
+          "C. In the event of — trong trường hợp, cần danh từ",
+          "D. As a result of — do, cần cụm danh từ"
+        ],
+        "key_vocab": {
+          "term": "as long as",
+          "meaning": "miễn là",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part5",
+        "tag": "relative_clauses_participles",
+        "band": 650,
+        "prompt": "All expenses _______ during the trip must be documented with receipts.",
+        "options": [
+          "A. incur",
+          "B. incurring",
+          "C. incurred",
+          "D. have incurred"
+        ],
+        "answer": "C",
+        "explanation_vi": "Người đi công tác chịu chi phí. Rút gọn expenses that were incurred thành expenses incurred trước động từ chính must be documented.",
+        "full_sentence_vi": "Mọi chi phí phát sinh trong chuyến đi phải có biên lai chứng minh.",
+        "options_vi": [
+          "A. incur — phát sinh chi phí, động từ nguyên mẫu",
+          "B. incurring — đang gánh chi phí, sai chủ thể",
+          "C. incurred — phát sinh, phân từ bị động",
+          "D. have incurred — đã gánh chi phí, thừa động từ chia thì"
+        ],
+        "key_vocab": {
+          "term": "incur expenses",
+          "meaning": "phát sinh chi phí",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part5",
+        "tag": "pronouns_possessives",
+        "band": 650,
+        "prompt": "The cost of shipping by rail is lower than _______ of shipping by air.",
+        "options": [
+          "A. those",
+          "B. these",
+          "C. them",
+          "D. that"
+        ],
+        "answer": "D",
+        "explanation_vi": "Cần so sánh chi phí với chi phí. Dùng that thay the cost số ít để tránh lặp lại cụm này sau than.",
+        "full_sentence_vi": "Chi phí vận chuyển bằng đường sắt thấp hơn chi phí vận chuyển bằng đường hàng không.",
+        "options_vi": [
+          "A. those — những khoản đó, thay danh từ số nhiều",
+          "B. these — những cái này, số nhiều",
+          "C. them — chúng, tân ngữ số nhiều",
+          "D. that — chi phí đó, thay danh từ số ít"
+        ],
+        "key_vocab": {
+          "term": "that of",
+          "meaning": "thay cho danh từ số ít đã nêu kèm of",
+          "type": "collocation"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X5-650-3",
+    "title": "Part 5 · Hoàn thành câu · Band 650 · Bộ 3",
+    "initial_tab": "exam",
+    "instructions": "Chọn phương án phù hợp nhất với ngữ pháp và ý nghĩa của câu. Đánh dấu Phân vân nếu chưa chắc chắn.",
+    "time_limit_sec": 125,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part5",
+        "tag": "verb_tense_voice",
+        "band": 650,
+        "prompt": "Neither the assistants nor the director _______ available for comment at present.",
+        "options": [
+          "A. are",
+          "B. is",
+          "C. were",
+          "D. be"
+        ],
+        "answer": "B",
+        "explanation_vi": "Trong cấu trúc neither … nor, động từ hòa hợp với thành phần gần nhất là the director. At present chỉ hiện tại.",
+        "full_sentence_vi": "Hiện cả các trợ lý lẫn giám đốc đều không thể trả lời phỏng vấn.",
+        "options_vi": [
+          "A. are — hiện có mặt, số nhiều",
+          "B. is — hiện có mặt, hợp danh từ số ít",
+          "C. were — đã có mặt, quá khứ số nhiều",
+          "D. be — có mặt, chưa chia"
+        ],
+        "key_vocab": {
+          "term": "available for comment",
+          "meaning": "sẵn sàng trả lời hoặc đưa ra ý kiến",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part5",
+        "tag": "vocab_business_collocation",
+        "band": 650,
+        "prompt": "The retailer agreed to _______ all gift cards issued before the merger.",
+        "options": [
+          "A. honor",
+          "B. admire",
+          "C. praise",
+          "D. congratulate"
+        ],
+        "answer": "A",
+        "explanation_vi": "Honor có nghĩa thương mại là chấp nhận giá trị đã cam kết của thẻ. Merger cho thấy khách lo về hiệu lực thẻ cũ.",
+        "full_sentence_vi": "Nhà bán lẻ đồng ý chấp nhận tất cả thẻ quà tặng được phát hành trước vụ sáp nhập.",
+        "options_vi": [
+          "A. honor — chấp nhận thanh toán, giữ cam kết",
+          "B. admire — ngưỡng mộ, không nói về thanh toán",
+          "C. praise — khen ngợi, không thực hiện nghĩa vụ",
+          "D. congratulate — chúc mừng, cần người nhận"
+        ],
+        "key_vocab": {
+          "term": "honor a gift card",
+          "meaning": "chấp nhận thanh toán bằng thẻ quà tặng",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part5",
+        "tag": "pos_word_family",
+        "band": 650,
+        "prompt": "The technician found the installation manual surprisingly _______.",
+        "options": [
+          "A. helpful",
+          "B. helpfully",
+          "C. helpfulness",
+          "D. helps"
+        ],
+        "answer": "A",
+        "explanation_vi": "Find + tân ngữ + tính từ diễn tả đánh giá về một vật. Surprisingly bổ nghĩa cho tính từ mô tả cuốn hướng dẫn.",
+        "full_sentence_vi": "Kỹ thuật viên thấy cuốn hướng dẫn lắp đặt hữu ích đến bất ngờ.",
+        "options_vi": [
+          "A. helpful — hữu ích, tính từ",
+          "B. helpfully — một cách hữu ích, trạng từ",
+          "C. helpfulness — sự hữu ích, danh từ",
+          "D. helps — giúp, động từ chia ngôi"
+        ],
+        "key_vocab": {
+          "term": "find something helpful",
+          "meaning": "thấy điều gì hữu ích",
+          "type": "grammar"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part5",
+        "tag": "prepositions_conjunctions",
+        "band": 650,
+        "prompt": "The seminar will be held outdoors _______ the weather service issues a storm warning.",
+        "options": [
+          "A. despite",
+          "B. in case of",
+          "C. otherwise",
+          "D. unless"
+        ],
+        "answer": "D",
+        "explanation_vi": "The weather service issues a storm warning là tình huống khiến kế hoạch ngoài trời thay đổi. Unless diễn đạt ngoại lệ đó.",
+        "full_sentence_vi": "Hội thảo sẽ được tổ chức ngoài trời trừ khi cơ quan khí tượng phát cảnh báo bão.",
+        "options_vi": [
+          "A. despite — mặc dù, không nối trực tiếp mệnh đề",
+          "B. in case of — phòng trường hợp, cần danh từ",
+          "C. otherwise — nếu không, không nối hai mệnh đề theo cách này",
+          "D. unless — trừ khi, nêu ngoại lệ"
+        ],
+        "key_vocab": {
+          "term": "unless",
+          "meaning": "trừ khi",
+          "type": "vocab"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part5",
+        "tag": "relative_clauses_participles",
+        "band": 650,
+        "prompt": "The accountant to _______ the payment inquiry was addressed has retired.",
+        "options": [
+          "A. whose",
+          "B. whom",
+          "C. which",
+          "D. that"
+        ],
+        "answer": "B",
+        "explanation_vi": "Khôi phục address the inquiry to the accountant. Đưa to ra trước đại từ quan hệ chỉ người thì chọn whom.",
+        "full_sentence_vi": "Kế toán viên nhận được yêu cầu giải đáp về thanh toán đã nghỉ hưu.",
+        "options_vi": [
+          "A. whose — của người mà, thiếu danh từ trực tiếp",
+          "B. whom — người mà, tân ngữ sau giới từ",
+          "C. which — cái mà, không chỉ người",
+          "D. that — mà, không theo ngay sau giới từ"
+        ],
+        "key_vocab": {
+          "term": "address an inquiry to",
+          "meaning": "gửi yêu cầu giải đáp đến",
+          "type": "collocation"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X5-750-1",
+    "title": "Part 5 · Hoàn thành câu · Band 750 · Bộ 1",
+    "initial_tab": "exam",
+    "instructions": "Chọn phương án phù hợp nhất với ngữ pháp và ý nghĩa của câu. Đánh dấu Phân vân nếu chưa chắc chắn.",
+    "time_limit_sec": 115,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part5",
+        "tag": "verb_tense_voice",
+        "band": 750,
+        "prompt": "Rarely _______ the agency received so many applications in a single week.",
+        "options": [
+          "A. have",
+          "B. did",
+          "C. does",
+          "D. has"
+        ],
+        "answer": "D",
+        "explanation_vi": "Đưa rarely lên đầu câu buộc đảo trợ động từ lên trước chủ ngữ. Agency số ít và received là phân từ nên chọn has.",
+        "full_sentence_vi": "Hiếm khi cơ quan này nhận được nhiều đơn đến thế chỉ trong một tuần.",
+        "options_vi": [
+          "A. have — đã, trợ động từ số nhiều",
+          "B. did — đã, cần receive nguyên mẫu",
+          "C. does — trợ động từ hiện tại, cần receive",
+          "D. has — đã, trợ động từ hoàn thành số ít"
+        ],
+        "key_vocab": {
+          "term": "rarely",
+          "meaning": "hiếm khi",
+          "type": "vocab"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part5",
+        "tag": "vocab_business_collocation",
+        "band": 750,
+        "prompt": "The settlement is _______ on both parties signing a confidentiality agreement.",
+        "options": [
+          "A. contingent",
+          "B. eligible",
+          "C. compliant",
+          "D. subject"
+        ],
+        "answer": "A",
+        "explanation_vi": "On sau chỗ trống quyết định cách kết hợp. Be contingent on nghĩa là thỏa thuận chỉ có hiệu lực khi điều kiện được đáp ứng.",
+        "full_sentence_vi": "Thỏa thuận dàn xếp phụ thuộc vào việc cả hai bên ký cam kết bảo mật.",
+        "options_vi": [
+          "A. contingent — phụ thuộc, đi với on",
+          "B. eligible — đủ điều kiện, thường đi với for",
+          "C. compliant — tuân thủ, đi với with",
+          "D. subject — chịu sự chi phối, đi với to"
+        ],
+        "key_vocab": {
+          "term": "be contingent on",
+          "meaning": "phụ thuộc vào điều kiện",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part5",
+        "tag": "prepositions_conjunctions",
+        "band": 750,
+        "prompt": "_______ repeated objections from residents, the zoning board approved the proposal.",
+        "options": [
+          "A. Whereas",
+          "B. Even though",
+          "C. Notwithstanding",
+          "D. Nevertheless"
+        ],
+        "answer": "C",
+        "explanation_vi": "Repeated objections from residents là cụm danh từ. Trong văn phong trang trọng, notwithstanding đứng trước cụm này để chỉ sự tương phản.",
+        "full_sentence_vi": "Bất chấp những phản đối liên tiếp từ cư dân, hội đồng quy hoạch đã thông qua đề xuất.",
+        "options_vi": [
+          "A. Whereas — trong khi, cần mệnh đề",
+          "B. Even though — mặc dù, cần mệnh đề",
+          "C. Notwithstanding — bất chấp, đứng trước cụm danh từ",
+          "D. Nevertheless — tuy vậy, trạng từ nối câu"
+        ],
+        "key_vocab": {
+          "term": "notwithstanding",
+          "meaning": "bất chấp",
+          "type": "vocab"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part5",
+        "tag": "relative_clauses_participles",
+        "band": 750,
+        "prompt": "The consultant identified three clauses, each of _______ requires separate approval.",
+        "options": [
+          "A. them",
+          "B. which",
+          "C. whom",
+          "D. that"
+        ],
+        "answer": "B",
+        "explanation_vi": "Each of which bổ sung thông tin cho ba điều khoản. Requires chia số ít theo each dù clauses là số nhiều.",
+        "full_sentence_vi": "Chuyên gia tư vấn đã xác định ba điều khoản, mỗi điều khoản đều cần được phê duyệt riêng.",
+        "options_vi": [
+          "A. them — chúng, không nối được hai mệnh đề bằng dấu phẩy",
+          "B. which — điều khoản mà, mở mệnh đề quan hệ",
+          "C. whom — người mà, không chỉ điều khoản",
+          "D. that — mà, không đứng ngay sau of"
+        ],
+        "key_vocab": {
+          "term": "clause",
+          "meaning": "điều khoản",
+          "type": "vocab"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part5",
+        "tag": "gerunds_infinitives",
+        "band": 750,
+        "prompt": "The contractor denied _______ any advance payment before work began.",
+        "options": [
+          "A. to have received",
+          "B. have received",
+          "C. to receive",
+          "D. having received"
+        ],
+        "answer": "D",
+        "explanation_vi": "Deny nhận danh động từ. Having + phân từ quá khứ nhấn mạnh việc bị phủ nhận được cho là xảy ra trước đó.",
+        "full_sentence_vi": "Nhà thầu phủ nhận việc đã nhận bất kỳ khoản tạm ứng nào trước khi bắt đầu công việc.",
+        "options_vi": [
+          "A. to have received — đã nhận, nguyên mẫu hoàn thành",
+          "B. have received — đã nhận, dạng chia thì",
+          "C. to receive — nhận, nguyên mẫu có to",
+          "D. having received — đã nhận, danh động từ hoàn thành"
+        ],
+        "key_vocab": {
+          "term": "advance payment",
+          "meaning": "khoản tạm ứng",
+          "type": "collocation"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X5-750-2",
+    "title": "Part 5 · Hoàn thành câu · Band 750 · Bộ 2",
+    "initial_tab": "exam",
+    "instructions": "Chọn phương án phù hợp nhất với ngữ pháp và ý nghĩa của câu. Đánh dấu Phân vân nếu chưa chắc chắn.",
+    "time_limit_sec": 115,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part5",
+        "tag": "vocab_business_collocation",
+        "band": 750,
+        "prompt": "The new controls are intended to _______ excessive spending without disrupting essential services.",
+        "options": [
+          "A. prompt",
+          "B. inflate",
+          "C. curb",
+          "D. incur"
+        ],
+        "answer": "C",
+        "explanation_vi": "Excessive cho thấy mức chi đã quá cao. Biện pháp kiểm soát nhằm hạn chế khoản chi này trong khi duy trì dịch vụ thiết yếu.",
+        "full_sentence_vi": "Các biện pháp kiểm soát mới nhằm kiềm chế chi tiêu quá mức mà không làm gián đoạn các dịch vụ thiết yếu.",
+        "options_vi": [
+          "A. prompt — thúc đẩy, trái mục tiêu kiểm soát",
+          "B. inflate — làm tăng, trái mục tiêu",
+          "C. curb — kiềm chế, giảm chi quá mức",
+          "D. incur — gánh chịu chi phí, không hạn chế chi tiêu"
+        ],
+        "key_vocab": {
+          "term": "curb spending",
+          "meaning": "kiềm chế chi tiêu",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part5",
+        "tag": "verb_tense_voice",
+        "band": 750,
+        "prompt": "The committee recommended that the original bid _______ before a new tender was issued.",
+        "options": [
+          "A. be reconsidered",
+          "B. reconsider",
+          "C. be reconsidering",
+          "D. to reconsider"
+        ],
+        "answer": "A",
+        "explanation_vi": "Sau recommend that với ý đề xuất, dùng nguyên mẫu không to. Hồ sơ nhận hành động nên cần be + phân từ quá khứ.",
+        "full_sentence_vi": "Ủy ban đề nghị xem xét lại hồ sơ dự thầu ban đầu trước khi phát hành thông báo mời thầu mới.",
+        "options_vi": [
+          "A. be reconsidered — được xem xét lại, bị động giả định",
+          "B. reconsider — xem xét lại, sai chủ thể",
+          "C. be reconsidering — đang xem xét, chủ động",
+          "D. to reconsider — để xem xét, nguyên mẫu có to"
+        ],
+        "key_vocab": {
+          "term": "reconsider",
+          "meaning": "xem xét lại",
+          "type": "vocab"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part5",
+        "tag": "pronouns_possessives",
+        "band": 750,
+        "prompt": "The results of the second inspection were consistent with _______ of the first.",
+        "options": [
+          "A. that",
+          "B. those",
+          "C. it",
+          "D. its"
+        ],
+        "answer": "B",
+        "explanation_vi": "Danh từ cần thay là results, không phải inspection. Dùng those of the first để đối chiếu hai nhóm kết quả.",
+        "full_sentence_vi": "Kết quả lần kiểm tra thứ hai nhất quán với kết quả lần đầu.",
+        "options_vi": [
+          "A. that — kết quả đó, số ít",
+          "B. those — những kết quả đó, thay danh từ số nhiều",
+          "C. it — nó, số ít",
+          "D. its — của nó, tính từ sở hữu"
+        ],
+        "key_vocab": {
+          "term": "consistent with",
+          "meaning": "nhất quán với",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part5",
+        "tag": "prepositions_conjunctions",
+        "band": 750,
+        "prompt": "The board has yet to decide _______ to renew the lease or relocate the office.",
+        "options": [
+          "A. if",
+          "B. unless",
+          "C. whereas",
+          "D. whether"
+        ],
+        "answer": "D",
+        "explanation_vi": "Sau decide, câu hỏi gián tiếp rút gọn gồm whether + to V + or + V. Không dùng if ngay trước to V.",
+        "full_sentence_vi": "Hội đồng vẫn chưa quyết định nên gia hạn hợp đồng thuê hay chuyển văn phòng.",
+        "options_vi": [
+          "A. if — liệu, không đứng trước to trong cấu trúc này",
+          "B. unless — trừ khi, không nêu lựa chọn",
+          "C. whereas — trong khi, không nêu lựa chọn",
+          "D. whether — liệu, mở hai phương án"
+        ],
+        "key_vocab": {
+          "term": "have yet to",
+          "meaning": "vẫn chưa làm việc gì",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part5",
+        "tag": "pos_word_family",
+        "band": 750,
+        "prompt": "The revised estimate is _______ below the amount originally budgeted.",
+        "options": [
+          "A. substantial",
+          "B. substantially",
+          "C. substance",
+          "D. substantiate"
+        ],
+        "answer": "B",
+        "explanation_vi": "Cần bổ nghĩa mức chênh lệch cho cụm below the amount. Dùng trạng từ chỉ mức độ trước below.",
+        "full_sentence_vi": "Dự toán sửa đổi thấp hơn đáng kể so với khoản ngân sách được duyệt ban đầu.",
+        "options_vi": [
+          "A. substantial — đáng kể, tính từ",
+          "B. substantially — đáng kể, trạng từ chỉ mức độ",
+          "C. substance — chất, danh từ",
+          "D. substantiate — chứng minh, động từ"
+        ],
+        "key_vocab": {
+          "term": "substantially below",
+          "meaning": "thấp hơn đáng kể",
+          "type": "collocation"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X5-750-3",
+    "title": "Part 5 · Hoàn thành câu · Band 750 · Bộ 3",
+    "initial_tab": "exam",
+    "instructions": "Chọn phương án phù hợp nhất với ngữ pháp và ý nghĩa của câu. Đánh dấu Phân vân nếu chưa chắc chắn.",
+    "time_limit_sec": 115,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part5",
+        "tag": "prepositions_conjunctions",
+        "band": 750,
+        "prompt": "No sooner had the store reopened _______ a second outage forced it to close again.",
+        "options": [
+          "A. when",
+          "B. that",
+          "C. as",
+          "D. than"
+        ],
+        "answer": "D",
+        "explanation_vi": "No sooner ở đầu câu đi với than để diễn tả việc thứ hai xảy ra ngay sau việc thứ nhất. Had được đảo lên trước the store.",
+        "full_sentence_vi": "Cửa hàng vừa mở cửa trở lại thì sự cố mất điện lần thứ hai buộc cửa hàng phải đóng cửa tiếp.",
+        "options_vi": [
+          "A. when — khi, thường ghép với hardly",
+          "B. that — rằng, không ghép với no sooner",
+          "C. as — khi, không tạo cặp với no sooner",
+          "D. than — thì, đúng cặp no sooner … than"
+        ],
+        "key_vocab": {
+          "term": "no sooner ... than",
+          "meaning": "vừa mới … thì",
+          "type": "grammar"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part5",
+        "tag": "relative_clauses_participles",
+        "band": 750,
+        "prompt": "_______ with a sharp decline in demand, the mill reduced its operating hours.",
+        "options": [
+          "A. Facing",
+          "B. To face",
+          "C. Faced",
+          "D. Having faced"
+        ],
+        "answer": "C",
+        "explanation_vi": "Phân biệt face a decline và be faced with a decline. Có sẵn with nên rút gọn cấu trúc thứ hai thành faced with.",
+        "full_sentence_vi": "Đối mặt với nhu cầu sụt giảm mạnh, nhà máy đã cắt giảm giờ hoạt động.",
+        "options_vi": [
+          "A. Facing — đối mặt, đi thẳng với tân ngữ khi dùng chủ động",
+          "B. To face — để đối mặt, thừa with",
+          "C. Faced — đối mặt, rút gọn từ was faced with",
+          "D. Having faced — đã đối mặt, thừa with"
+        ],
+        "key_vocab": {
+          "term": "be faced with",
+          "meaning": "phải đối mặt với",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part5",
+        "tag": "vocab_business_collocation",
+        "band": 750,
+        "prompt": "The insurer will reimburse policyholders for medical expenses _______ a maximum of $5,000 per claim.",
+        "options": [
+          "A. up to",
+          "B. in excess of",
+          "C. apart from",
+          "D. in charge of"
+        ],
+        "answer": "A",
+        "explanation_vi": "A maximum và per claim xác định mức trần cho mỗi yêu cầu bồi thường. Dùng up to để bao gồm cả mức giới hạn.",
+        "full_sentence_vi": "Công ty bảo hiểm sẽ hoàn trả chi phí y tế cho người mua bảo hiểm tối đa 5.000 đô la cho mỗi yêu cầu bồi thường.",
+        "options_vi": [
+          "A. up to — tối đa, nêu trần chi trả",
+          "B. in excess of — vượt quá, trái ý giới hạn",
+          "C. apart from — ngoại trừ, không nêu mức trần",
+          "D. in charge of — phụ trách, cần chủ thể có trách nhiệm"
+        ],
+        "key_vocab": {
+          "term": "per claim",
+          "meaning": "cho mỗi yêu cầu bồi thường",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part5",
+        "tag": "prepositions_conjunctions",
+        "band": 750,
+        "prompt": "The audit will proceed as scheduled _______ whether the missing invoices are recovered.",
+        "options": [
+          "A. as a result",
+          "B. regardless of",
+          "C. although",
+          "D. provided that"
+        ],
+        "answer": "B",
+        "explanation_vi": "Whether đưa ra hai khả năng tìm được và không tìm được. Regardless of cho biết lịch kiểm toán vẫn giữ nguyên trong cả hai trường hợp.",
+        "full_sentence_vi": "Cuộc kiểm toán sẽ diễn ra đúng lịch bất kể có tìm lại được các hóa đơn bị thất lạc hay không.",
+        "options_vi": [
+          "A. as a result — kết quả là, không dẫn mệnh đề whether",
+          "B. regardless of — bất kể, không phụ thuộc kết quả",
+          "C. although — mặc dù, không nối trực tiếp với whether ở đây",
+          "D. provided that — với điều kiện là, cần điều kiện xác định"
+        ],
+        "key_vocab": {
+          "term": "regardless of whether",
+          "meaning": "bất kể có … hay không",
+          "type": "collocation"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part5",
+        "tag": "gerunds_infinitives",
+        "band": 750,
+        "prompt": "The firm is committed to _______ its dependence on imported raw materials.",
+        "options": [
+          "A. reduce",
+          "B. reduced",
+          "C. reducing",
+          "D. reduces"
+        ],
+        "answer": "C",
+        "explanation_vi": "To trong be committed to là giới từ chỉ điều doanh nghiệp cam kết. Theo sau là danh động từ có tân ngữ its dependence.",
+        "full_sentence_vi": "Công ty cam kết giảm sự phụ thuộc vào nguyên liệu thô nhập khẩu.",
+        "options_vi": [
+          "A. reduce — giảm, nguyên mẫu",
+          "B. reduced — đã giảm, phân từ",
+          "C. reducing — giảm, danh động từ",
+          "D. reduces — giảm, động từ chia ngôi"
+        ],
+        "key_vocab": {
+          "term": "be committed to doing something",
+          "meaning": "cam kết thực hiện việc gì",
+          "type": "grammar"
+        }
+      }
+    ]
+  }
+]

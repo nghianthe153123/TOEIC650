@@ -22,18 +22,29 @@ small,.muted{color:#50667b}summary,label{cursor:pointer}img{width:100%;max-width
 @media(max-width:780px){.reading{display:block}aside{position:static;max-height:none}main{margin-top:14px}header{padding:20px}}
 #study4 a{border:1px solid #c7d6df;padding:7px 12px;text-decoration:none;border-radius:8px}
 #study4 a:hover,#study4 a:focus{background:#e4f6ee}
+#work img{filter:grayscale(100%)}
+.credit{display:block;overflow-wrap:anywhere;margin:6px 0;font-size:12px}
 </style>
 <main>
 <section id="home">
 <header><small>TOEIC 650　 /　 LISTENING + READING</small><h1>Ngân hàng đề luyện tập</h1><div id="stats"></div></header>
-<p><a href="#study4">Đến 57 đề STUDY4 ↓</a></p>
+<div class="row"><button class="primary" id="photos">Part 1 · Mô tả tranh</button><a href="#target">Chấm 6 đề Target TOEIC ↓</a> · <a href="#ets">Lời giải ETS ↓</a> · <a href="#study4">57 đề STUDY4 ↓</a></div>
 <div class="row"><select id="band" aria-label="Mức luyện tập"><option value="">Tất cả mức</option><option>450</option><option>550</option><option>650</option><option>750</option></select>
 <select id="part" aria-label="Phần thi"><option value="">Tất cả Part</option></select>
 <button id="reset">Xóa bộ lọc</button></div>
 <p class="muted" id="guide"></p>
 <h2>Đề tự biên soạn</h2><p>Lọc theo Part để tìm đề có phần đó. Nộp bài để xem bản dịch và cách loại đáp án. Kết quả chỉ hiện trong lần làm này, không ghi vào hồ sơ học tập.</p>
 <div class="grid" id="list"></div>
-<h2>Đề mẫu ETS · ST-05</h2>
+<section id="target">
+<h2>Chấm bài theo sách Target TOEIC · Second Edition</h2>
+<p>Dùng cùng sách và bài nghe của bạn. Sáu đề theo cấu trúc cũ, mỗi đề 200 câu. Chọn đề rồi chọn Part để so đáp án với <a id="publisher" target="_blank" rel="noopener">khóa của nhà xuất bản ↗</a>. Không cộng vào số câu tự luyện.</p>
+<div class="row"><select id="book" aria-label="Đề Target TOEIC"></select><select id="section" aria-label="Phần cần chấm"></select></div>
+<label for="marks" id="range"></label>
+<textarea id="marks" rows="4" style="display:block;width:100%;padding:12px;font-size:16px;margin:12px 0" spellcheck="false" placeholder="Ví dụ A B - C D …"></textarea>
+<button class="primary" id="grade">Chấm bài</button>
+<div id="report" role="status"></div>
+</section>
+<h2 id="ets">Đề mẫu ETS · ST-05</h2>
 <p><a id="pdf" target="_blank" rel="noopener">Mở đề gốc và kịch bản nghe ↗</a> · <a href="https://www.iibc-global.org/english/toeic/test/lr/about/format.html" target="_blank" rel="noopener">Nghe mẫu theo Part tại IIBC ↗</a></p>
 <p>Tra theo số câu trong PDF. Đáp án lấy từ bảng cuối đề, lời giải tiếng Việt do nhóm biên soạn. Bộ mẫu chỉ gồm một số câu trong mỗi Part.</p>
 <div id="solutions"></div>
@@ -115,12 +126,50 @@ small,.muted{color:#50667b}summary,label{cursor:pointer}img{width:100%;max-width
 <section id="work" hidden></section>
 </main>
 <script>
-const {exams,sample}=/*BANK*/
+const {exams,sample,target}=/*BANK*/
 const $=id=>document.getElementById(id)
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const levels={450:'Nhận biết thông tin trực tiếp và từ loại cơ bản',550:'Phân biệt ngữ cảnh và cách diễn đạt tương đương',650:'Suy luận, kết hợp dữ kiện và nhận diện bẫy',750:'Đối chiếu nhiều nguồn, hiểu hàm ý và cấu trúc phức tạp'}
 $('stats').textContent=exams.length+' đề ngắn · '+exams.flatMap(e=>e.questions).length+' câu tự luyện · '+sample.questions.length+' lời giải ETS'
 $('pdf').href=sample.url
+$('publisher').href=target.source
+target.tests.forEach((_,i)=>$('book').add(new Option('Practice Test '+(i+1),i)))
+$('section').add(new Option('Cả đề',0))
+target.partEnds.forEach((_,i)=>$('section').add(new Option('Part '+(i+1),i+1)))
+function selectRange(){
+ const part=Number($('section').value)
+ const start=target.partEnds[part-2]??0, end=target.partEnds[part-1]??200
+ $('range').textContent='Câu '+(start+1)+'–'+end+' · Nhập '+(end-start)+' đáp án theo thứ tự. Dùng dấu - cho câu bỏ trống.'
+ $('marks').value=''
+ $('report').textContent=''
+ $('grade').onclick=()=>{
+   const input=$('marks').value.toUpperCase().replace(/\s/g,'')
+   const report=$('report')
+   if(input.length!==end-start || /[^ABCD-]/.test(input)){
+     report.textContent='Cần đúng '+(end-start)+' ký tự A, B, C, D hoặc dấu -. Hiện có '+input.length+' ký tự.'
+     return
+   }
+   const key=target.tests[$('book').value]
+   let correct=0,blank=0
+   const review=[]
+   for(let i=start;i<end;i++){
+     const a=input[i-start]
+     if(i>=10 && i<40 && a==='D'){
+       report.textContent='Câu '+(i+1)+' thuộc Part 2, chỉ có A, B, C. Hãy kiểm tra lại.'
+       return
+     }
+     if(a===key[i]) correct++
+     else {
+       if(a==='-') blank++
+       review.push('Câu '+(i+1)+' · '+a+' → '+key[i])
+     }
+   }
+   report.innerHTML='<h3>Đúng '+correct+'/'+input.length+' · Sai '+(review.length-blank)+' · Bỏ trống '+blank+'</h3>'+review.join('<br>')
+ }
+}
+$('marks').oninput=()=>{$('report').textContent=''}
+$('book').onchange=$('section').onchange=selectRange
+selectRange()
 for(let i=1;i<=7;i++) $('part').add(new Option('Part '+i,'part'+i))
 function catalog(){
  const b=$('band').value,p=$('part').value
@@ -136,7 +185,15 @@ function catalog(){
 }
 $('band').onchange=$('part').onchange=catalog
 $('reset').onclick=()=>{$('band').value=$('part').value='';catalog()}
-catalog()
+$('photos').onclick=()=>{$('band').value='';$('part').value='part1';catalog()}
+if(location.hash==='#part1') $('photos').click()
+else catalog()
+function creditLine(c,done){
+ if(!c)return ''
+ const link=(url,label)=>'<a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(label)+'</a>'
+ return '<small class="credit">'+link(c.url,done?c.title:'Wikimedia Commons')+' · '+esc(c.author)+' · '+
+   (c.license_url?link(c.license_url,c.license):esc(c.license))+' · Hiển thị thang xám</small>'
+}
 let generation=0
 function stop(){generation++;window.speechSynthesis?.cancel()}
 function play(lines){
@@ -159,6 +216,7 @@ function play(lines){
  next(0)
 }
 function start(e){
+ if(e.audio_script?.length) e={...e,questions:e.questions.map((q,i)=>i?q:{...q,audio_lines:e.audio_script})}
  const work=$('work')
  $('home').hidden=true;work.hidden=false
  const qs=e.questions
@@ -171,8 +229,8 @@ function start(e){
   (qs.some(q=>q.audio_lines)?'<div class="row"><button id="stop">Dừng nghe</button><span id="status" role="status">Giọng đọc tiếng Anh của trình duyệt</span></div>':'')+
   '<div class="'+(e.passage?'reading':'')+'">'+(e.passage?'<aside class="pre">'+esc(e.passage.content)+'</aside>':'')+'<div>'+
   qs.map((q,i)=>'<article><small>PART '+q.part.at(-1)+'　/　Câu '+q.num+'</small><h3>'+esc(q.prompt)+'</h3>'+
-  (q.image_path?'<img alt="Ảnh câu hỏi" src="'+esc(q.image_path)+'">':'')+
-  (q.audio_lines?'<button data-play="'+i+'">▶ Nghe câu '+q.num+'</button>':'')+
+  (q.image_path?'<img alt="Ảnh câu hỏi '+q.num+'" src="'+esc(q.image_path)+'">'+creditLine(q.credit,done):'')+
+  (q.audio_lines?'<button data-play="'+i+'">▶ Nghe '+(e.audio_script?.length?'câu 1–3':'câu '+q.num)+'</button>':'')+
   q.options.map((s,j)=>{
     const a='ABCD'[j],checked=answers[q.num]===a
     return '<label class="choice '+(done?(a===q.answer?'good':checked?'bad':''):'')+'"><input type="radio" name="'+q.num+'" value="'+a+'" '+(checked?'checked ':'')+(done?'disabled':'')+'> '+(q.hide_option_text_until_submit&&!done?a:esc(s))+'</label>'

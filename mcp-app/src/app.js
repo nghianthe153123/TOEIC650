@@ -4,6 +4,7 @@ import {
   applyHostStyleVariables
 } from '@modelcontextprotocol/ext-apps';
 import { progressKey, takeProgress, applyProgress } from './progress.js';
+import { gradeExam, formatPacket } from './submission.js';
 
 const app = new App({ name: 'TOEIC 650 Interactive CBT', version: '1.0.0' }, {});
 
@@ -349,42 +350,8 @@ async function handleSubmitExam() {
   state.submitting = true;
   render();
 
-  const records = [];
-  const autoVocab = [];
-  const srsOutcomes = [];
-
-  for (const q of qs) {
-    const ans = state.answers[q.num] || { choice: '', uncertain: false };
-    // Fair scoring: skipped questions carry no evidence of ability -> not logged, not auto-saved to SRS
-    if (!ans.choice) continue;
-    const isCorrect = ans.choice === q.answer;
-    const isUncertain = Boolean(ans.uncertain);
-
-    records.push({
-      num: q.num,
-      part: q.part,
-      tag: q.tag,
-      band: q.band || 550,
-      correct: isCorrect,
-      uncertain: isUncertain
-    });
-
-    if ((!isCorrect || isUncertain) && q.key_vocab && q.key_vocab.term) {
-      autoVocab.push({
-        type: q.key_vocab.type || 'vocab',
-        term: q.key_vocab.term,
-        meaning: q.key_vocab.meaning,
-        example: q.key_vocab.example || q.prompt,
-        trap: q.key_vocab.trap || '',
-        source: !isCorrect ? 'mistake_auto' : 'uncertain_auto'
-      });
-    }
-
-    if (q.srs_id) {
-      const outcome = !isCorrect ? 'fail' : isUncertain ? 'pass_hesitant' : 'pass_confident';
-      srsOutcomes.push({ srs_id: q.srs_id, result: outcome });
-    }
-  }
+  // Fair scoring: skipped questions carry no evidence of ability -> not logged, not auto-saved to SRS
+  const { records, autoVocabItems, srsOutcomes } = gradeExam(state.exam, state.answers);
 
   try {
     if (state.canServerTools) {
@@ -393,7 +360,7 @@ async function handleSubmitExam() {
         attempt_id: state.exam.attempt_id,
         exam_title: state.exam.title,
         records,
-        auto_vocab_items: autoVocab,
+        auto_vocab_items: autoVocabItems,
         srs_outcomes: srsOutcomes
       });
       if (summary) state.submitSummary = summary;
@@ -403,7 +370,8 @@ async function handleSubmitExam() {
     state.showTranscript = true;
     state.submitting = false;
     stopAudio();
-    showToast(state.submitSummary?.duplicate ? 'Đề này đã nộp trước đó, lần này không tính vào điểm.' : 'Đã chấm điểm và lưu kết quả.', 'success');
+    if (state.submitSummary?.conflict) showToast('Đề này đã nộp trước đó với đáp án khác. Giữ kết quả lần đầu.', 'warn');
+    else showToast(state.submitSummary?.duplicate ? 'Đề này đã nộp trước đó, lần này không tính vào điểm.' : 'Đã chấm điểm và lưu kết quả.', 'success');
   } catch (err) {
     state.submitting = false;
     showToast(`Lỗi khi lưu kết quả: ${err.message || err}`, 'error');
@@ -1077,11 +1045,7 @@ function bindDynamicEvents() {
       } else if (act === 'next-adaptive-exam') {
         handleRequestNextExam();
       } else if (act === 'copy-backup-summary') {
-        const qs = state.exam.questions || [];
-        const pkt = `[CBT ${state.exam.exam_id}] ` + qs.map(q => {
-          const a = state.answers[q.num] || {};
-          return `${q.num}${a.choice || '_'}${a.uncertain ? '?' : ''}`;
-        }).join(' ');
+        const pkt = formatPacket(state.exam, state.answers);
         const ok = legacyCopyText(pkt);
         showToast(ok ? `Đã copy: ${pkt}` : `Mã kết quả: ${pkt}`, 'info');
       } else if (act === 'request-first-exam') {

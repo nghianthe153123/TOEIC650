@@ -12,7 +12,7 @@ const ROOT = fileURLToPath(new URL('../',import.meta.url))
 function makeWorkspace(t){
   const dir = fs.realpathSync.native(fs.mkdtempSync(path.join(os.tmpdir(),'toeic-memory-')))
   t.after(()=>fs.rmSync(dir,{recursive:true,force:true}))
-  for(const file of ['scripts/toeic_memory.mjs','mcp-app/memory_core.mjs']){
+  for(const file of ['scripts/toeic_memory.mjs','mcp-app/memory_core.mjs','mcp-app/attempt_log.mjs','mcp-app/migrate.mjs','mcp-app/src/submission.js']){
     fs.mkdirSync(path.join(dir,path.dirname(file)),{recursive:true})
     fs.copyFileSync(path.join(ROOT,file),path.join(dir,file))
   }

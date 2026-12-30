@@ -1,0 +1,135 @@
+{
+  "exam_id": "LIS-P3-CLONE-12",
+  "title": "Nghe Part 3 — Ở cửa hàng máy tính",
+  "initial_tab": "exam",
+  "instructions": "Từ cần biết: screen = màn hình; device = thiết bị; examine = kiểm tra, xem xét; refund = hoàn tiền; provide = cung cấp; contact information = thông tin liên hệ. Đọc trước 3 câu hỏi rồi bấm phát audio.",
+  "time_limit_sec": 240,
+  "audio_script": [
+    {
+      "speaker": "N",
+      "text": "Questions 1 through 3 refer to the following conversation.",
+      "pause_ms": 900
+    },
+    {
+      "speaker": "M",
+      "text": "Hello. I bought this laptop here last month, and now the screen doesn't turn on.",
+      "pause_ms": 600
+    },
+    {
+      "speaker": "F",
+      "text": "I'm sorry to hear that. Do you have the receipt with you?",
+      "pause_ms": 600
+    },
+    {
+      "speaker": "M",
+      "text": "I left it at home, but I have a photo of it on my phone.",
+      "pause_ms": 600
+    },
+    {
+      "speaker": "F",
+      "text": "That's fine. I'll check the laptop now. It will take about twenty minutes. Could you write your name and phone number on this form?",
+      "pause_ms": 600
+    },
+    {
+      "speaker": "M",
+      "text": "Sure. Can I borrow a pen?",
+      "pause_ms": 600
+    }
+  ],
+  "passage": null,
+  "questions": [
+    {
+      "num": 1,
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "hide_option_text_until_submit": false,
+      "prompt": "What is the man's problem?",
+      "options": [
+        "A. A store is closed.",
+        "B. A device is not working.",
+        "C. A price is too high.",
+        "D. A delivery is late."
+      ],
+      "answer": "B",
+      "explanation_vi": "Vấn đề nằm ở câu đầu: 'I bought this laptop here last month, and now the screen doesn't turn on'. 'laptop' (từ cụ thể) được đổi thành 'a device' (từ chung), 'doesn't turn on' thành 'is not working'.",
+      "full_sentence_vi": "Người đàn ông gặp vấn đề gì? Một thiết bị không hoạt động. Câu chốt: 'I bought this laptop here last month, and now the screen doesn't turn on' (Tôi mua chiếc máy tính này ở đây tháng trước, giờ màn hình không lên).",
+      "options_vi": [
+        "A. Cửa hàng đóng cửa. Sai: họ đang nói chuyện trong cửa hàng.",
+        "B. Một thiết bị không hoạt động. Đúng.",
+        "C. Giá quá cao. Sai: bài không nhắc đến giá.",
+        "D. Hàng giao trễ. Sai: bài không nhắc đến giao hàng.",
+        "Từ khác: turn on = bật lên, delivery = việc giao hàng."
+      ],
+      "key_vocab": {
+        "type": "collocation",
+        "term": "doesn't turn on ≈ is not working",
+        "meaning": "không bật lên được, không hoạt động",
+        "example": "The screen doesn't turn on.",
+        "trap": "Đáp án đổi từ cụ thể (laptop) thành từ chung (device)."
+      }
+    },
+    {
+      "num": 2,
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 650,
+      "hide_option_text_until_submit": false,
+      "prompt": "What does the woman say she will do?",
+      "options": [
+        "A. Examine a product",
+        "B. Call a manager",
+        "C. Give a refund",
+        "D. Take a photo"
+      ],
+      "answer": "A",
+      "explanation_vi": "Hỏi việc người phụ nữ TỰ làm, nên nghe giọng nữ sau 'I'll': 'I'll check the laptop now'. 'check' (kiểm tra) được nói lại thành 'examine', 'laptop' thành 'a product' (sản phẩm).",
+      "full_sentence_vi": "Người phụ nữ nói mình sẽ làm gì? Kiểm tra một sản phẩm. Câu chốt: 'I'll check the laptop now' (Tôi sẽ kiểm tra máy tính ngay).",
+      "options_vi": [
+        "A. Kiểm tra một sản phẩm. Đúng.",
+        "B. Gọi cho quản lý. Sai: bài không nhắc đến quản lý.",
+        "C. Hoàn tiền. Sai: bài chưa nói đến hoàn tiền.",
+        "D. Chụp ảnh. Sai: 'photo' trong bài là ảnh hóa đơn có sẵn của người đàn ông.",
+        "Từ khác: product = sản phẩm, manager = quản lý, about twenty minutes = khoảng hai mươi phút."
+      ],
+      "key_vocab": {
+        "type": "collocation",
+        "term": "check ≈ examine",
+        "meaning": "kiểm tra, xem xét",
+        "example": "I'll check the laptop now.",
+        "trap": "Cách nhớ: exam là bài kiểm tra, examine là động từ kiểm tra. Câu hỏi 'will do' thì nghe sau 'I'll'."
+      }
+    },
+    {
+      "num": 3,
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 650,
+      "hide_option_text_until_submit": false,
+      "prompt": "What does the woman ask the man to do?",
+      "options": [
+        "A. Check the laptop",
+        "B. Borrow a pen",
+        "C. Come back tomorrow",
+        "D. Provide contact information"
+      ],
+      "answer": "D",
+      "explanation_vi": "Hỏi việc người phụ nữ NHỜ, nên nghe giọng nữ sau 'Could you': 'Could you write your name and phone number on this form?'. Tên và số điện thoại chính là 'contact information' (thông tin liên hệ).",
+      "full_sentence_vi": "Người phụ nữ nhờ người đàn ông làm gì? Cung cấp thông tin liên hệ. Câu chốt: 'Could you write your name and phone number on this form?' (Anh viết tên và số điện thoại vào biểu mẫu này giúp tôi được không?).",
+      "options_vi": [
+        "A. Kiểm tra máy tính. Sai: người phụ nữ tự làm, 'I'll check the laptop'.",
+        "B. Mượn bút. Sai: người đàn ông hỏi mượn, không phải được nhờ.",
+        "C. Mai quay lại. Sai: việc kiểm tra chỉ mất hai mươi phút.",
+        "D. Cung cấp thông tin liên hệ. Đúng.",
+        "Từ khác: form = biểu mẫu, borrow = mượn, pen = bút."
+      ],
+      "key_vocab": {
+        "type": "collocation",
+        "term": "name and phone number ≈ contact information",
+        "meaning": "tên và số điện thoại, tức là thông tin liên hệ",
+        "example": "Please provide your contact information.",
+        "trap": "Đáp án lặp nguyên từ trong bài (check the laptop, borrow a pen) hay là bẫy. Đáp án đúng thường gộp nhiều chi tiết thành một từ chung."
+      }
+    }
+  ]
+}

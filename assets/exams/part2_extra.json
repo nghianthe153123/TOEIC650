@@ -1,0 +1,2990 @@
+[
+  {
+    "exam_id": "X2-450-1",
+    "title": "Part 2 · 450 · Định hướng trong văn phòng",
+    "initial_tab": "exam",
+    "instructions": "Từ khóa trước khi nghe — assistant = trợ lý · next to = bên cạnh · reception desk = quầy tiếp tân · envelope = phong bì · staff meeting = cuộc họp nhân viên. Phát từng câu và chọn lời đáp phù hợp nhất.",
+    "time_limit_sec": 140,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part2",
+        "band": 450,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Where is the reception desk?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. At nine thirty.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. By the entrance.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. A new desk.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. At nine thirty.",
+          "B. By the entrance.",
+          "C. A new desk."
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Quầy tiếp tân ở đâu? — Ngay cạnh cửa ra vào.",
+        "explanation_vi": "Where cần vị trí. By chỉ chỗ ngay cạnh cửa ra vào.",
+        "options_vi": [
+          "A. Lúc chín rưỡi — chỉ giờ.",
+          "B. Ngay cạnh cửa ra vào. (Đúng)",
+          "C. Bàn mới — chỉ đồ vật."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "reception desk",
+          "meaning": "quầy tiếp tân"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part2",
+        "band": 450,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "When is our staff meeting?",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. In the main office.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. The entire team.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. Right after lunch.",
+            "speaker": "F",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. In the main office.",
+          "B. The entire team.",
+          "C. Right after lunch."
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Cuộc họp nhân viên diễn ra khi nào? — Ngay sau bữa trưa.",
+        "explanation_vi": "When cần mốc thời gian. Sau bữa trưa là một mốc trong ngày.",
+        "options_vi": [
+          "A. Ở văn phòng chính — chỉ nơi.",
+          "B. Cả nhóm — chỉ người.",
+          "C. Ngay sau bữa trưa. (Đúng)"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "staff meeting",
+          "meaning": "cuộc họp nhân viên"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part2",
+        "band": 450,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Who has the office keys?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. My assistant does.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. Two sets.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. The front door.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. My assistant does.",
+          "B. Two sets.",
+          "C. The front door."
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Ai giữ chìa khóa văn phòng? — Trợ lý của tôi giữ.",
+        "explanation_vi": "Who hỏi người đang giữ chìa khóa. Does thay cho has the keys.",
+        "options_vi": [
+          "A. Trợ lý của tôi giữ. (Đúng)",
+          "B. Hai bộ — số lượng.",
+          "C. Cửa trước — chỉ vật."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "assistant",
+          "meaning": "trợ lý"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part2",
+        "band": 450,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "How many envelopes do we need?",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. About twenty.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. On my desk.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. By Friday.",
+            "speaker": "F",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. About twenty.",
+          "B. On my desk.",
+          "C. By Friday."
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Ta cần bao nhiêu phong bì? — Khoảng hai mươi cái.",
+        "explanation_vi": "How many hỏi số lượng vật đếm được. Twenty cho biết số phong bì.",
+        "options_vi": [
+          "A. Khoảng hai mươi cái. (Đúng)",
+          "B. Trên bàn tôi — vị trí.",
+          "C. Chậm nhất vào thứ Sáu — hạn chót."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "envelope",
+          "meaning": "phong bì"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part2",
+        "band": 450,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Where do you keep the stamps?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. Every morning.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. Five dollars.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. Next to the phone.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. Every morning.",
+          "B. Five dollars.",
+          "C. Next to the phone."
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Bạn để tem ở đâu? — Bên cạnh điện thoại.",
+        "explanation_vi": "Next to diễn tả vị trí tương đối giữa tem và điện thoại.",
+        "options_vi": [
+          "A. Mỗi sáng — tần suất.",
+          "B. Năm đô la — giá tiền.",
+          "C. Bên cạnh điện thoại. (Đúng)"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "next to",
+          "meaning": "bên cạnh"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X2-450-2",
+    "title": "Part 2 · 450 · Đi lại trong thành phố",
+    "initial_tab": "exam",
+    "instructions": "Từ khóa trước khi nghe — fare = giá vé · passenger = hành khách · platform = sân ga · on foot = đi bộ · departure = giờ khởi hành. Phát từng câu và chọn lời đáp phù hợp nhất.",
+    "time_limit_sec": 140,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part2",
+        "band": 450,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Which platform does the airport train leave from?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. Platform four.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. At four fifteen.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. A return ticket.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. Platform four.",
+          "B. At four fifteen.",
+          "C. A return ticket."
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Tàu đi sân bay khởi hành từ sân ga nào? — Sân ga số bốn.",
+        "explanation_vi": "Which platform cần số hiệu sân ga. Không chọn giờ tàu chạy.",
+        "options_vi": [
+          "A. Sân ga số bốn. (Đúng)",
+          "B. Lúc bốn giờ mười lăm — chỉ giờ.",
+          "C. Vé khứ hồi — loại vé."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "platform",
+          "meaning": "sân ga"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part2",
+        "band": 450,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "When is the next departure for Boston?",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. Gate six.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. Two suitcases.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. In ten minutes.",
+            "speaker": "F",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. Gate six.",
+          "B. Two suitcases.",
+          "C. In ten minutes."
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Chuyến tiếp theo đi Boston khởi hành khi nào? — Mười phút nữa.",
+        "explanation_vi": "In ten minutes nghĩa là mười phút nữa tính từ hiện tại.",
+        "options_vi": [
+          "A. Cổng số sáu — chỉ nơi.",
+          "B. Hai va li — chỉ hành lý.",
+          "C. Mười phút nữa. (Đúng)"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "departure",
+          "meaning": "giờ khởi hành"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part2",
+        "band": 450,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "How much is the bus fare?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. Three stops.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. Three dollars.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. A blue bus.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. Three stops.",
+          "B. Three dollars.",
+          "C. A blue bus."
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Vé xe buýt bao nhiêu tiền? — Ba đô la.",
+        "explanation_vi": "How much đi với fare hỏi giá. Dollars là đơn vị tiền.",
+        "options_vi": [
+          "A. Ba trạm — đếm điểm dừng.",
+          "B. Ba đô la. (Đúng)",
+          "C. Xe buýt màu xanh — màu sắc."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "fare",
+          "meaning": "giá vé"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part2",
+        "band": 450,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "How do you usually get to the station?",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. Twice a week.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. On foot.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. A small station.",
+            "speaker": "F",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. Twice a week.",
+          "B. On foot.",
+          "C. A small station."
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Bạn thường đến nhà ga bằng cách nào? — Tôi đi bộ.",
+        "explanation_vi": "How do you get to hỏi cách di chuyển. On foot là đi bộ.",
+        "options_vi": [
+          "A. Hai lần một tuần — tần suất.",
+          "B. Tôi đi bộ. (Đúng)",
+          "C. Một nhà ga nhỏ — mô tả địa điểm."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "on foot",
+          "meaning": "đi bộ"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part2",
+        "band": 450,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "How many passengers are on board?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. Twelve miles.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. At the bus stop.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. Only twelve.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. Twelve miles.",
+          "B. At the bus stop.",
+          "C. Only twelve."
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Có bao nhiêu hành khách trên xe? — Chỉ mười hai người.",
+        "explanation_vi": "Passengers là danh từ đếm được. Tìm số người sau câu hỏi How many.",
+        "options_vi": [
+          "A. Mười hai dặm — khoảng cách.",
+          "B. Ở trạm xe buýt — vị trí.",
+          "C. Chỉ mười hai người. (Đúng)"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "passenger",
+          "meaning": "hành khách"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X2-450-3",
+    "title": "Part 2 · 450 · Ăn trưa và mua sắm",
+    "initial_tab": "exam",
+    "instructions": "Từ khóa trước khi nghe — receipt = biên lai · fresh = tươi · menu = thực đơn · daily = hằng ngày · cashier = thu ngân. Phát từng câu và chọn lời đáp phù hợp nhất.",
+    "time_limit_sec": 140,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part2",
+        "band": 450,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Where can I find a menu?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. Chicken soup.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. At lunchtime.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. There's one on every table.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. Chicken soup.",
+          "B. At lunchtime.",
+          "C. There's one on every table."
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Tôi có thể tìm thực đơn ở đâu? — Trên mỗi bàn đều có một bản.",
+        "explanation_vi": "Where hỏi vị trí. On every table chỉ nơi có sẵn thực đơn.",
+        "options_vi": [
+          "A. Súp gà — món ăn.",
+          "B. Vào giờ ăn trưa — chỉ thời điểm.",
+          "C. Trên mỗi bàn đều có một bản. (Đúng)"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "menu",
+          "meaning": "thực đơn"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part2",
+        "band": 450,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Who can give me change for a dollar?",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. The cashier can.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. A dollar each.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. A larger size.",
+            "speaker": "F",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. The cashier can.",
+          "B. A dollar each.",
+          "C. A larger size."
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Ai có thể đổi giúp tôi một đô la thành tiền lẻ? — Thu ngân có thể đổi.",
+        "explanation_vi": "Who cần người thực hiện việc đổi tiền. Can thay cho can give you change.",
+        "options_vi": [
+          "A. Thu ngân có thể đổi. (Đúng)",
+          "B. Một đô la mỗi cái — đơn giá.",
+          "C. Cỡ lớn hơn — kích thước."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "cashier",
+          "meaning": "thu ngân"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part2",
+        "band": 450,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Where did you put the receipt?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. I paid in cash.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. In my wallet.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. Last Saturday.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. I paid in cash.",
+          "B. In my wallet.",
+          "C. Last Saturday."
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Bạn đã để biên lai ở đâu? — Trong ví của tôi.",
+        "explanation_vi": "Sau Where cần nơi cất biên lai. In my wallet mô tả nơi cất.",
+        "options_vi": [
+          "A. Tôi trả tiền mặt — cách trả tiền.",
+          "B. Trong ví của tôi. (Đúng)",
+          "C. Thứ Bảy tuần trước — chỉ ngày."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "receipt",
+          "meaning": "biên lai"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part2",
+        "band": 450,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "How often do you clean the kitchen?",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. We clean it daily.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. With hot water.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. In the kitchen.",
+            "speaker": "F",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. We clean it daily.",
+          "B. With hot water.",
+          "C. In the kitchen."
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Bạn dọn bếp bao lâu một lần? — Chúng tôi dọn mỗi ngày.",
+        "explanation_vi": "How often cần tần suất. Daily tương đương every day.",
+        "options_vi": [
+          "A. Chúng tôi dọn mỗi ngày. (Đúng)",
+          "B. Bằng nước nóng — cách làm.",
+          "C. Trong bếp — lặp lại địa điểm."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "daily",
+          "meaning": "hằng ngày"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part2",
+        "band": 450,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "When does the fresh bread arrive?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. Near the checkout.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. Around eight each morning.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. Six loaves.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. Near the checkout.",
+          "B. Around eight each morning.",
+          "C. Six loaves."
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Khi nào bánh mì mới ra lò được giao đến? — Khoảng tám giờ mỗi sáng.",
+        "explanation_vi": "When hỏi thời điểm giao bánh. Around cho biết giờ gần đúng.",
+        "options_vi": [
+          "A. Gần quầy thanh toán — chỉ vị trí.",
+          "B. Khoảng tám giờ mỗi sáng. (Đúng)",
+          "C. Sáu ổ — chỉ số lượng."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "fresh",
+          "meaning": "tươi"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X2-550-1",
+    "title": "Part 2 · 550 · Đóng gói và giao nhận",
+    "initial_tab": "exam",
+    "instructions": "Từ khóa trước khi nghe — fragile = dễ vỡ · loading dock = khu bốc dỡ hàng · shipment = lô hàng · weigh = cân nặng · courier = nhân viên chuyển phát. Phát từng câu và chọn lời đáp phù hợp nhất.",
+    "time_limit_sec": 140,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part2",
+        "band": 550,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Why was the shipment delayed?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. The shipping department.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. By overnight delivery.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. The truck broke down.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. The shipping department.",
+          "B. By overnight delivery.",
+          "C. The truck broke down."
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Vì sao lô hàng bị chậm? — Xe tải bị hỏng.",
+        "explanation_vi": "Why yêu cầu nguyên nhân. Hỏng xe giải thích việc giao hàng trễ.",
+        "options_vi": [
+          "A. Bộ phận vận chuyển — tên phòng ban.",
+          "B. Bằng dịch vụ giao qua đêm — phương thức.",
+          "C. Xe tải bị hỏng. (Đúng)"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "shipment",
+          "meaning": "lô hàng"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part2",
+        "band": 550,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Who signed for the package from the courier?",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. A sign by the road.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. The guard at the gate.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. It was wrapped in paper.",
+            "speaker": "F",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. A sign by the road.",
+          "B. The guard at the gate.",
+          "C. It was wrapped in paper."
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Ai đã ký nhận gói hàng từ nhân viên chuyển phát? — Bảo vệ ở cổng.",
+        "explanation_vi": "Signed for nghĩa là ký xác nhận đã nhận hàng. Cần người nhận thay vì biển hiệu.",
+        "options_vi": [
+          "A. Biển bên đường — nhầm sign với signed.",
+          "B. Bảo vệ ở cổng. (Đúng)",
+          "C. Gói đó được bọc giấy — chỉ cách đóng gói."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "courier",
+          "meaning": "nhân viên chuyển phát"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part2",
+        "band": 550,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "How should I mark the boxes of glassware?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. Put a fragile label on each one.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. Mark is on vacation.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. Just a glass of water.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. Put a fragile label on each one.",
+          "B. Mark is on vacation.",
+          "C. Just a glass of water."
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Tôi nên đánh dấu các thùng đồ thủy tinh thế nào? — Dán nhãn dễ vỡ lên từng thùng.",
+        "explanation_vi": "Mark the boxes là ghi dấu lên thùng. Nhãn dễ vỡ cho biết cách đánh dấu phù hợp.",
+        "options_vi": [
+          "A. Dán nhãn dễ vỡ lên từng thùng. (Đúng)",
+          "B. Mark đang nghỉ phép — nhầm động từ với tên người.",
+          "C. Chỉ một ly nước — nhầm glass với glassware."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "fragile",
+          "meaning": "dễ vỡ"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part2",
+        "band": 550,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "How much does each parcel weigh?",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. This way, please.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. Two parcels per customer.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. A little under two kilograms.",
+            "speaker": "F",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. This way, please.",
+          "B. Two parcels per customer.",
+          "C. A little under two kilograms."
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Mỗi bưu kiện nặng bao nhiêu? — Hơi dưới hai ki-lô-gam.",
+        "explanation_vi": "Weigh hỏi trọng lượng nên chọn đơn vị khối lượng, tránh từ way đồng âm.",
+        "options_vi": [
+          "A. Xin đi lối này — way đồng âm weigh.",
+          "B. Mỗi khách hai kiện — chỉ số kiện.",
+          "C. Hơi dưới hai ki-lô-gam. (Đúng)"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "weigh",
+          "meaning": "cân nặng"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part2",
+        "band": 550,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Where should the driver unload the crates?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. At the rear loading dock.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. With a forklift.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. As soon as possible.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. At the rear loading dock.",
+          "B. With a forklift.",
+          "C. As soon as possible."
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Tài xế nên dỡ các thùng hàng ở đâu? — Ở khu bốc dỡ hàng phía sau.",
+        "explanation_vi": "Nghe unload để xác định thao tác. Loading dock là nơi xe giao nhận hàng.",
+        "options_vi": [
+          "A. Ở khu bốc dỡ hàng phía sau. (Đúng)",
+          "B. Bằng xe nâng — phương tiện.",
+          "C. Càng sớm càng tốt — thời gian."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "loading dock",
+          "meaning": "khu bốc dỡ hàng"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X2-550-2",
+    "title": "Part 2 · 550 · Tổ chức sự kiện",
+    "initial_tab": "exam",
+    "instructions": "Từ khóa trước khi nghe — caterer = đơn vị cung cấp đồ ăn · annual = hằng năm · attendee = người tham dự · in charge of = phụ trách · register = đăng ký. Phát từng câu và chọn lời đáp phù hợp nhất.",
+    "time_limit_sec": 140,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part2",
+        "band": 550,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "How many attendees have confirmed so far?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. About forty minutes.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. Forty out of sixty.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. In the hotel lobby.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. About forty minutes.",
+          "B. Forty out of sixty.",
+          "C. In the hotel lobby."
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Đến giờ đã có bao nhiêu người xác nhận tham dự? — Bốn mươi trong số sáu mươi người.",
+        "explanation_vi": "So far giới hạn số đã xác nhận đến lúc này. Forty out of sixty cho biết cả số đã xác nhận và tổng số.",
+        "options_vi": [
+          "A. Khoảng bốn mươi phút — thời lượng.",
+          "B. Bốn mươi trong số sáu mươi người. (Đúng)",
+          "C. Ở sảnh khách sạn — địa điểm."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "attendee",
+          "meaning": "người tham dự"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part2",
+        "band": 550,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "How do I register for the conference?",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. Fill out the online form.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. The cash register is broken.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. An international conference.",
+            "speaker": "F",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. Fill out the online form.",
+          "B. The cash register is broken.",
+          "C. An international conference."
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Tôi đăng ký hội nghị bằng cách nào? — Điền biểu mẫu trực tuyến.",
+        "explanation_vi": "How hỏi cách thực hiện. Điền mẫu trực tuyến là một bước đăng ký.",
+        "options_vi": [
+          "A. Điền biểu mẫu trực tuyến. (Đúng)",
+          "B. Máy tính tiền bị hỏng — register là danh từ khác nghĩa.",
+          "C. Một hội nghị quốc tế — mô tả loại sự kiện."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "register",
+          "meaning": "đăng ký"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part2",
+        "band": 550,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "When will the caterer bring the refreshments?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. Fresh fruit and tea.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. To the reception hall.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. Half an hour before the opening ceremony.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. Fresh fruit and tea.",
+          "B. To the reception hall.",
+          "C. Half an hour before the opening ceremony."
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Đơn vị cung cấp đồ ăn sẽ mang đồ ăn nhẹ và nước uống đến lúc nào? — Nửa giờ trước lễ khai mạc.",
+        "explanation_vi": "Half an hour before lấy giờ khai mạc làm mốc rồi lùi ba mươi phút.",
+        "options_vi": [
+          "A. Trái cây tươi và trà — thực đơn.",
+          "B. Đến sảnh đón khách — chỉ nơi.",
+          "C. Nửa giờ trước lễ khai mạc. (Đúng)"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "caterer",
+          "meaning": "đơn vị cung cấp đồ ăn"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part2",
+        "band": 550,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Who's in charge of seating the guests?",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. There's no extra charge.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. Seats in the front row.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. Our event coordinator.",
+            "speaker": "F",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. There's no extra charge.",
+          "B. Seats in the front row.",
+          "C. Our event coordinator."
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Ai phụ trách sắp xếp chỗ ngồi cho khách? — Điều phối viên sự kiện của chúng ta.",
+        "explanation_vi": "In charge of hỏi người chịu trách nhiệm. Đừng nhầm charge trong cụm này với phí.",
+        "options_vi": [
+          "A. Không tính thêm phí — hiểu sai charge.",
+          "B. Ghế ở hàng đầu — vị trí ngồi.",
+          "C. Điều phối viên sự kiện của chúng ta. (Đúng)"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "in charge of",
+          "meaning": "phụ trách"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part2",
+        "band": 550,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Why did they move the annual dinner indoors?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. Once a year.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. Heavy rain is expected.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. Through the side door.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. Once a year.",
+          "B. Heavy rain is expected.",
+          "C. Through the side door."
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Vì sao họ chuyển bữa tối thường niên vào trong nhà? — Dự báo sẽ có mưa lớn.",
+        "explanation_vi": "Dự báo mưa lớn giải thích vì sao không thể tổ chức ngoài trời như dự định.",
+        "options_vi": [
+          "A. Mỗi năm một lần — lặp ý annual.",
+          "B. Dự báo sẽ có mưa lớn. (Đúng)",
+          "C. Qua cửa bên — cách đi vào."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "annual",
+          "meaning": "hằng năm"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X2-550-3",
+    "title": "Part 2 · 550 · Thiết bị và lịch bảo trì",
+    "initial_tab": "exam",
+    "instructions": "Từ khóa trước khi nghe — extension = số máy lẻ · supplier = nhà cung cấp · service = bảo dưỡng · replace = thay thế · access card = thẻ ra vào. Phát từng câu và chọn lời đáp phù hợp nhất.",
+    "time_limit_sec": 140,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part2",
+        "band": 550,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "How often is the copier serviced?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. Every three months.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. For three hours.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. Three copies, please.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. Every three months.",
+          "B. For three hours.",
+          "C. Three copies, please."
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Máy photocopy được bảo dưỡng bao lâu một lần? — Ba tháng một lần.",
+        "explanation_vi": "How often hỏi chu kỳ lặp lại. Every three months là mỗi quý một lần.",
+        "options_vi": [
+          "A. Ba tháng một lần. (Đúng)",
+          "B. Trong ba tiếng — thời lượng một lần.",
+          "C. Cho tôi ba bản — số bản sao."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "service",
+          "meaning": "bảo dưỡng"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part2",
+        "band": 550,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Where do I return my temporary access card?",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. A temporary position.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. At the security booth.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. Before you leave.",
+            "speaker": "F",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. A temporary position.",
+          "B. At the security booth.",
+          "C. Before you leave."
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Tôi trả thẻ ra vào tạm thời ở đâu? — Tại chốt bảo vệ.",
+        "explanation_vi": "Where cần địa điểm. Security booth là chốt tiếp nhận thẻ.",
+        "options_vi": [
+          "A. Một vị trí tạm thời — chỉ lặp temporary.",
+          "B. Tại chốt bảo vệ. (Đúng)",
+          "C. Trước khi bạn rời đi — thời hạn."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "access card",
+          "meaning": "thẻ ra vào"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part2",
+        "band": 550,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "What's the extension for technical support?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. Dial five oh two.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. An extended warranty.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. They're very supportive.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. Dial five oh two.",
+          "B. An extended warranty.",
+          "C. They're very supportive."
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Số máy lẻ của bộ phận hỗ trợ kỹ thuật là gì? — Bấm số năm không hai.",
+        "explanation_vi": "Extension trong ngữ cảnh điện thoại chỉ dãy số cần bấm để nối máy.",
+        "options_vi": [
+          "A. Bấm số năm không hai. (Đúng)",
+          "B. Bảo hành mở rộng — extended gần âm extension.",
+          "C. Họ rất nhiệt tình giúp đỡ — lặp gốc support."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "extension",
+          "meaning": "số máy lẻ"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part2",
+        "band": 550,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Which monitor needs to be replaced?",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. The technician will replace it.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. By the end of May.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. The one with the cracked screen.",
+            "speaker": "F",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. The technician will replace it.",
+          "B. By the end of May.",
+          "C. The one with the cracked screen."
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Màn hình nào cần được thay? — Chiếc có màn hình bị nứt.",
+        "explanation_vi": "Which yêu cầu xác định một vật cụ thể. One thay cho monitor, vết nứt giúp nhận diện nó.",
+        "options_vi": [
+          "A. Kỹ thuật viên sẽ thay — chỉ người thực hiện.",
+          "B. Trước khi hết tháng Năm — thời hạn.",
+          "C. Chiếc có màn hình bị nứt. (Đúng)"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "replace",
+          "meaning": "thay thế"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part2",
+        "band": 550,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Who recommended this supplier to us?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. Office supplies.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. Our purchasing manager did.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. A letter of recommendation.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. Office supplies.",
+          "B. Our purchasing manager did.",
+          "C. A letter of recommendation."
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Ai đã giới thiệu nhà cung cấp này cho chúng ta? — Trưởng phòng thu mua của chúng ta.",
+        "explanation_vi": "Who hỏi nguồn giới thiệu. Did thay cho recommended this supplier.",
+        "options_vi": [
+          "A. Văn phòng phẩm — supplies gần âm supplier.",
+          "B. Trưởng phòng thu mua của chúng ta. (Đúng)",
+          "C. Một thư giới thiệu — loại giấy tờ, thiếu người."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "supplier",
+          "meaning": "nhà cung cấp"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X2-650-1",
+    "title": "Part 2 · 650 · Đề nghị và phân công",
+    "initial_tab": "exam",
+    "instructions": "Từ khóa trước khi nghe — available = rảnh · projector = máy chiếu · minutes = biên bản họp · reserve = đặt trước · handout = tài liệu phát tay. Phát từng câu và chọn lời đáp phù hợp nhất.",
+    "time_limit_sec": 140,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part2",
+        "band": 650,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Could you take the minutes while I lead the discussion?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. About fifteen minutes ago.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. The lead singer is touring.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. I've got my notebook open.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. About fifteen minutes ago.",
+          "B. The lead singer is touring.",
+          "C. I've got my notebook open."
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Bạn ghi biên bản giúp khi tôi chủ trì thảo luận nhé? — Tôi mở sổ sẵn rồi.",
+        "explanation_vi": "Người hỏi nhận phần chủ trì và nhờ người kia ghi chép. Việc mở sổ cho thấy người đáp đã sẵn sàng.",
+        "options_vi": [
+          "A. Khoảng mười lăm phút trước — nhầm minutes với đơn vị thời gian.",
+          "B. Ca sĩ chính đang lưu diễn — sai nghĩa lead.",
+          "C. Tôi mở sổ sẵn rồi. (Đúng)"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "minutes",
+          "meaning": "biên bản họp"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part2",
+        "band": 650,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Shall I print a handout for each participant?",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. They've all received digital copies.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. My right hand hurts.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. The participant won a prize.",
+            "speaker": "F",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. They've all received digital copies.",
+          "B. My right hand hurts.",
+          "C. The participant won a prize."
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Tôi in cho mỗi người tham dự một bản tài liệu nhé? — Mọi người đã nhận bản điện tử rồi.",
+        "explanation_vi": "Shall I là lời đề nghị tự làm. Bản điện tử đã được gửi nên người đáp ngầm nói không cần in.",
+        "options_vi": [
+          "A. Mọi người đã nhận bản điện tử rồi. (Đúng)",
+          "B. Tay phải tôi đau — nhầm hand với handout.",
+          "C. Người tham dự đã đoạt giải — không liên quan việc in."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "handout",
+          "meaning": "tài liệu phát tay"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part2",
+        "band": 650,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Would you be available to cover my shift tonight?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. The cover is made of leather.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. A slight shift in demand.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. I'm working at our other branch this evening.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. The cover is made of leather.",
+          "B. A slight shift in demand.",
+          "C. I'm working at our other branch this evening."
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Tối nay bạn rảnh làm thay ca tôi không? — Tối nay tôi làm ở chi nhánh khác.",
+        "explanation_vi": "Cover my shift là làm thay ca. Việc phải làm ở chi nhánh khác cho thấy người đáp không rảnh.",
+        "options_vi": [
+          "A. Bìa làm bằng da — cover là danh từ.",
+          "B. Một thay đổi nhỏ trong nhu cầu — sai nghĩa shift.",
+          "C. Tối nay tôi làm ở chi nhánh khác. (Đúng)"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "available",
+          "meaning": "rảnh"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part2",
+        "band": 650,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Should I reserve the larger room or the smaller one?",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. A large coffee, please.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. The smaller one won't fit everyone.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. The reservation desk closes at six.",
+            "speaker": "F",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. A large coffee, please.",
+          "B. The smaller one won't fit everyone.",
+          "C. The reservation desk closes at six."
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Tôi nên đặt phòng lớn hay phòng nhỏ? — Phòng nhỏ không đủ chỗ cho tất cả mọi người.",
+        "explanation_vi": "Người đáp nêu giới hạn sức chứa. Nếu phòng nhỏ không đủ chỗ thì cần chọn phòng lớn.",
+        "options_vi": [
+          "A. Cho tôi cà phê cỡ lớn — sai đối tượng.",
+          "B. Phòng nhỏ không đủ chỗ cho tất cả mọi người. (Đúng)",
+          "C. Quầy đặt chỗ đóng lúc sáu giờ — không giúp chọn phòng."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "reserve",
+          "meaning": "đặt trước"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part2",
+        "band": 650,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Can I give you a hand setting up the projector?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. The project was approved.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. Could you plug this cable in?",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. We shook hands yesterday.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. The project was approved.",
+          "B. Could you plug this cable in?",
+          "C. We shook hands yesterday."
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Tôi giúp bạn lắp máy chiếu nhé? — Bạn cắm giúp dây này được không?",
+        "explanation_vi": "Give you a hand là đề nghị giúp. Người đáp nhận lời bằng cách giao một việc cụ thể.",
+        "options_vi": [
+          "A. Dự án đã được duyệt — nhầm project với projector.",
+          "B. Bạn cắm giúp dây này được không? (Đúng)",
+          "C. Chúng tôi bắt tay hôm qua — hiểu cụm hand theo nghĩa đen."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "projector",
+          "meaning": "máy chiếu"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X2-650-2",
+    "title": "Part 2 · 650 · Đổi lịch và đặt chỗ",
+    "initial_tab": "exam",
+    "instructions": "Từ khóa trước khi nghe — vacancy = phòng trống · cancel = hủy · reschedule = đổi lịch · commute = đi làm hằng ngày · aisle seat = ghế cạnh lối đi. Phát từng câu và chọn lời đáp phù hợp nhất.",
+    "time_limit_sec": 140,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part2",
+        "band": 650,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Has the interview been rescheduled yet?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. We're still waiting for the candidate's available dates.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. A wonderful view of the city.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. The schedule is printed in blue.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. We're still waiting for the candidate's available dates.",
+          "B. A wonderful view of the city.",
+          "C. The schedule is printed in blue."
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Buổi phỏng vấn đã được đổi lịch chưa? — Chúng tôi vẫn đang đợi ứng viên báo những ngày rảnh.",
+        "explanation_vi": "Vẫn chờ ứng viên báo ngày rảnh nghĩa là chưa thể chốt lịch mới.",
+        "options_vi": [
+          "A. Chúng tôi vẫn đang đợi ứng viên báo những ngày rảnh. (Đúng)",
+          "B. Cảnh thành phố tuyệt đẹp — view gần âm interview.",
+          "C. Lịch được in màu xanh — không cho biết đã đổi lịch chưa."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "reschedule",
+          "meaning": "đổi lịch"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part2",
+        "band": 650,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Would you prefer an aisle seat or a window seat?",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. I'll see you at baggage claim.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. I'd love to photograph the coast during takeoff.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. Please have a seat in the lobby.",
+            "speaker": "F",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. I'll see you at baggage claim.",
+          "B. I'd love to photograph the coast during takeoff.",
+          "C. Please have a seat in the lobby."
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Bạn muốn ghế cạnh lối đi hay cạnh cửa sổ? — Tôi muốn chụp bờ biển khi máy bay cất cánh.",
+        "explanation_vi": "Muốn chụp cảnh bên dưới khi cất cánh là lý do chọn ghế cửa sổ.",
+        "options_vi": [
+          "A. Hẹn gặp ở chỗ nhận hành lý — I'll gần âm aisle.",
+          "B. Tôi muốn chụp bờ biển khi máy bay cất cánh. (Đúng)",
+          "C. Mời ngồi ở sảnh — không chọn chỗ trên máy bay."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "aisle seat",
+          "meaning": "ghế cạnh lối đi"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part2",
+        "band": 650,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Does the inn have any vacancies this weekend?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. Two vacancies in accounting.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. The festival has them fully booked.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. The weekend rate includes breakfast.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. Two vacancies in accounting.",
+          "B. The festival has them fully booked.",
+          "C. The weekend rate includes breakfast."
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Cuối tuần này nhà trọ còn phòng trống không? — Vì lễ hội nên họ đã kín phòng.",
+        "explanation_vi": "Fully booked nghĩa là mọi phòng đều đã có khách đặt. Nguyên nhân là lễ hội.",
+        "options_vi": [
+          "A. Hai vị trí trống bên kế toán — nhầm vacancy tuyển dụng.",
+          "B. Vì lễ hội nên họ đã kín phòng. (Đúng)",
+          "C. Giá cuối tuần gồm bữa sáng — không xác nhận còn phòng."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "vacancy",
+          "meaning": "phòng trống"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part2",
+        "band": 650,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Isn't your new commute much shorter?",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. The new computer is faster.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. A short message from payroll.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. I save half an hour each way.",
+            "speaker": "F",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. The new computer is faster.",
+          "B. A short message from payroll.",
+          "C. I save half an hour each way."
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Đường đi làm mới của bạn ngắn hơn nhiều phải không? — Mỗi lượt tôi tiết kiệm được nửa giờ.",
+        "explanation_vi": "Tiết kiệm thời gian mỗi lượt là cách xác nhận thời gian đi làm đã giảm.",
+        "options_vi": [
+          "A. Máy tính mới nhanh hơn — computer gần âm commute.",
+          "B. Một tin nhắn ngắn từ bộ phận lương — sai nghĩa short.",
+          "C. Mỗi lượt tôi tiết kiệm được nửa giờ. (Đúng)"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "commute",
+          "meaning": "đi làm hằng ngày"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part2",
+        "band": 650,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Why don't we cancel our car rental?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. There's no bus service to the site.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. The rent on my apartment went up.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. I washed my car last week.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. There's no bus service to the site.",
+          "B. The rent on my apartment went up.",
+          "C. I washed my car last week."
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Hay là ta hủy xe thuê đi? — Không có xe buýt đến địa điểm đó.",
+        "explanation_vi": "Why don't we là đề xuất. Điểm đến nằm ngoài vùng xe buýt phục vụ là lý do giữ xe.",
+        "options_vi": [
+          "A. Không có xe buýt đến địa điểm đó. (Đúng)",
+          "B. Tiền thuê căn hộ tăng — sai đối tượng thuê.",
+          "C. Tôi rửa xe tuần trước — không liên quan xe thuê."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "cancel",
+          "meaning": "hủy"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X2-650-3",
+    "title": "Part 2 · 650 · Đơn hàng và dịch vụ",
+    "initial_tab": "exam",
+    "instructions": "Từ khóa trước khi nghe — split = chia ra · deliver = giao hàng · refund = hoàn tiền · estimate = báo giá dự kiến · out of stock = hết hàng. Phát từng câu và chọn lời đáp phù hợp nhất.",
+    "time_limit_sec": 140,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part2",
+        "band": 650,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Can I get a refund without the original receipt?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. The original painting is upstairs.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. A bank statement will do.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. We're raising funds for charity.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. The original painting is upstairs.",
+          "B. A bank statement will do.",
+          "C. We're raising funds for charity."
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Tôi có thể được hoàn tiền khi không có biên lai gốc không? — Sao kê ngân hàng cũng được.",
+        "explanation_vi": "Điều kiện phải có bằng chứng mua hàng được đáp ứng bằng sao kê ngân hàng thay biên lai.",
+        "options_vi": [
+          "A. Bức tranh gốc ở tầng trên — sai đối tượng.",
+          "B. Sao kê ngân hàng cũng được. (Đúng)",
+          "C. Chúng tôi đang gây quỹ từ thiện — funds gần âm refund."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "refund",
+          "meaning": "hoàn tiền"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part2",
+        "band": 650,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Are the green jackets still out of stock?",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. I just put a dozen green ones on the rack.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. I keep my jacket at home.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. Stock prices fell today.",
+            "speaker": "F",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. I just put a dozen green ones on the rack.",
+          "B. I keep my jacket at home.",
+          "C. Stock prices fell today."
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Áo khoác xanh lá vẫn hết hàng à? — Tôi vừa treo một tá áo xanh lá lên giá.",
+        "explanation_vi": "Việc vừa bổ sung áo xanh lá lên giá hàng ngầm xác nhận đã có hàng lại.",
+        "options_vi": [
+          "A. Tôi vừa treo một tá áo xanh lá lên giá. (Đúng)",
+          "B. Tôi để áo khoác ở nhà — không liên quan kho hàng.",
+          "C. Giá cổ phiếu giảm hôm nay — stock khác nghĩa."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "out of stock",
+          "meaning": "hết hàng"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part2",
+        "band": 650,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Would you mind splitting the bill three ways?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. I'll bring three separate checks.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. Bill works on the third floor.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. The road splits at the bridge.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. I'll bring three separate checks.",
+          "B. Bill works on the third floor.",
+          "C. The road splits at the bridge."
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Bạn chia hóa đơn làm ba phần giúp được không? — Tôi sẽ mang ra ba phiếu tính tiền riêng.",
+        "explanation_vi": "Đưa ra ba phiếu tính tiền riêng thể hiện đồng ý thực hiện yêu cầu chia hóa đơn.",
+        "options_vi": [
+          "A. Tôi sẽ mang ra ba phiếu tính tiền riêng. (Đúng)",
+          "B. Bill làm ở tầng ba — nhầm bill với tên người.",
+          "C. Đường rẽ đôi ở cây cầu — sai ngữ cảnh split."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "split",
+          "meaning": "chia ra"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part2",
+        "band": 650,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Have you sent the repair estimate to the customer?",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. The customer entrance is on the right.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. An estimated fifty visitors.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. I'm still waiting for the price of the parts.",
+            "speaker": "F",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. The customer entrance is on the right.",
+          "B. An estimated fifty visitors.",
+          "C. I'm still waiting for the price of the parts."
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Bạn đã gửi báo giá sửa chữa cho khách chưa? — Tôi vẫn đang chờ giá linh kiện.",
+        "explanation_vi": "Chưa có giá linh kiện nên chưa thể lập xong báo giá để gửi.",
+        "options_vi": [
+          "A. Lối vào dành cho khách ở bên phải — chỉ vị trí.",
+          "B. Ước tính năm mươi khách tham quan — sai đối tượng ước tính.",
+          "C. Tôi vẫn đang chờ giá linh kiện. (Đúng)"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "estimate",
+          "meaning": "báo giá dự kiến"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part2",
+        "band": 650,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Could you deliver this sofa on Sunday?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. Monday is the earliest our van is free.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. That model comes in gray.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. She delivered a speech.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. Monday is the earliest our van is free.",
+          "B. That model comes in gray.",
+          "C. She delivered a speech."
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Bạn có thể giao bộ ghế này vào Chủ nhật không? — Sớm nhất là thứ Hai xe tải nhỏ của chúng tôi mới rảnh.",
+        "explanation_vi": "Monday is the earliest nghĩa là sớm nhất phải đến thứ Hai nên không giao được Chủ nhật.",
+        "options_vi": [
+          "A. Sớm nhất là thứ Hai xe tải nhỏ của chúng tôi mới rảnh. (Đúng)",
+          "B. Mẫu đó có màu xám — chỉ màu.",
+          "C. Cô ấy phát biểu — deliver khác nghĩa."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "deliver",
+          "meaning": "giao hàng"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X2-750-1",
+    "title": "Part 2 · 750 · Thương lượng và phê duyệt",
+    "initial_tab": "exam",
+    "instructions": "Từ khóa trước khi nghe — clause = điều khoản · under budget = dưới mức ngân sách · bid = hồ sơ dự thầu · renew = gia hạn · waive = miễn. Phát từng câu và chọn lời đáp phù hợp nhất.",
+    "time_limit_sec": 140,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part2",
+        "band": 750,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Didn't we agree to go with the lowest bid?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. Only if the bidder met our safety standards.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. The auctioneer spoke too quickly.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. I signed in at the front desk.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. Only if the bidder met our safety standards.",
+          "B. The auctioneer spoke too quickly.",
+          "C. I signed in at the front desk."
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Chẳng phải ta đã thống nhất chọn hồ sơ dự thầu có giá thấp nhất sao? — Chỉ khi nhà thầu đáp ứng tiêu chuẩn an toàn của ta.",
+        "explanation_vi": "Lời đáp nhắc điều kiện kèm theo thỏa thuận. Giá thấp chỉ là tiêu chí khi bên dự thầu đạt chuẩn an toàn.",
+        "options_vi": [
+          "A. Chỉ khi nhà thầu đáp ứng tiêu chuẩn an toàn của ta. (Đúng)",
+          "B. Người điều hành đấu giá nói quá nhanh — nhầm bối cảnh đấu thầu.",
+          "C. Tôi đăng ký ở lễ tân — không liên quan nguyên tắc lựa chọn."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "bid",
+          "meaning": "hồ sơ dự thầu"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part2",
+        "band": 750,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Could we get the bank to waive the processing fee?",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. The branch overlooks the river.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. I processed the payroll yesterday.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. That's automatic with our account type.",
+            "speaker": "F",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. The branch overlooks the river.",
+          "B. I processed the payroll yesterday.",
+          "C. That's automatic with our account type."
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Liệu ta có thể đề nghị ngân hàng miễn phí xử lý không? — Với loại tài khoản của ta thì khoản đó được miễn tự động.",
+        "explanation_vi": "Quyền lợi đi kèm loại tài khoản cho thấy không cần yêu cầu riêng để được miễn phí.",
+        "options_vi": [
+          "A. Chi nhánh nhìn ra sông — chỉ vị trí.",
+          "B. Tôi xử lý bảng lương hôm qua — khác nghiệp vụ.",
+          "C. Với loại tài khoản của ta thì khoản đó được miễn tự động. (Đúng)"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "waive",
+          "meaning": "miễn"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part2",
+        "band": 750,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Are we free to disclose the terms of the deal now?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. The consultation was free of charge.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. The confidentiality clause is still in effect.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. I got a good deal on my flight.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. The consultation was free of charge.",
+          "B. The confidentiality clause is still in effect.",
+          "C. I got a good deal on my flight."
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Bây giờ ta được phép công bố các điều kiện của thỏa thuận chưa? — Điều khoản bảo mật vẫn còn hiệu lực.",
+        "explanation_vi": "Điều khoản bảo mật vẫn còn hiệu lực nên chưa thể công bố. Free to ở đây hỏi về quyền hạn.",
+        "options_vi": [
+          "A. Buổi tư vấn miễn phí — nhầm nghĩa free.",
+          "B. Điều khoản bảo mật vẫn còn hiệu lực. (Đúng)",
+          "C. Tôi mua được vé máy bay giá tốt — deal khác nghĩa."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "clause",
+          "meaning": "điều khoản"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part2",
+        "band": 750,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Do you think they'll renew our distribution agreement?",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. The printer distributes ink evenly.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. My license expires in April.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. They've just asked for our rates for next year.",
+            "speaker": "F",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. The printer distributes ink evenly.",
+          "B. My license expires in April.",
+          "C. They've just asked for our rates for next year."
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Bạn có nghĩ họ sẽ gia hạn hợp đồng phân phối với ta không? — Họ vừa hỏi mức giá của ta cho năm tới.",
+        "explanation_vi": "Yêu cầu báo giá cho năm sau là dấu hiệu muốn tiếp tục hợp tác, dù chưa phải cam kết.",
+        "options_vi": [
+          "A. Máy in phân bố mực đều — nghĩa khác của distribute.",
+          "B. Giấy phép của tôi hết hạn tháng Tư — sai hợp đồng.",
+          "C. Họ vừa hỏi mức giá của ta cho năm tới. (Đúng)"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "renew",
+          "meaning": "gia hạn"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part2",
+        "band": 750,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "How did the renovation come in under budget?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. The budget was approved in March.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. We salvaged most of the original flooring.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. The lobby reopened on schedule.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. The budget was approved in March.",
+          "B. We salvaged most of the original flooring.",
+          "C. The lobby reopened on schedule."
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Vì sao chi phí cải tạo lại thấp hơn ngân sách dự tính? — Chúng tôi tận dụng lại phần lớn sàn cũ.",
+        "explanation_vi": "Tận dụng vật liệu cũ giúp tránh chi phí mua mới. Câu hỏi cần cơ chế tiết kiệm.",
+        "options_vi": [
+          "A. Ngân sách được duyệt tháng Ba — thời điểm.",
+          "B. Chúng tôi tận dụng lại phần lớn sàn cũ. (Đúng)",
+          "C. Sảnh mở lại đúng lịch — nói về tiến độ."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "under budget",
+          "meaning": "dưới mức ngân sách"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X2-750-2",
+    "title": "Part 2 · 750 · Rủi ro và điều kiện thực hiện",
+    "initial_tab": "exam",
+    "instructions": "Từ khóa trước khi nghe — outage = gián đoạn dịch vụ · at capacity = đã hết chỗ · back up = sao lưu · roll out = triển khai · clearance = sự cho phép. Phát từng câu và chọn lời đáp phù hợp nhất.",
+    "time_limit_sec": 140,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part2",
+        "band": 750,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Shouldn't we back up the files before installing the update?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. The files are listed alphabetically.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. The installer parked out back.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. The system just made a copy overnight.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. The files are listed alphabetically.",
+          "B. The installer parked out back.",
+          "C. The system just made a copy overnight."
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Chẳng phải ta nên sao lưu các tệp trước khi cài bản cập nhật sao? — Hệ thống vừa tự tạo bản sao đêm qua.",
+        "explanation_vi": "Một bản sao vừa được tạo tự động nên yêu cầu phòng ngừa đã được đáp ứng.",
+        "options_vi": [
+          "A. Tệp được xếp theo bảng chữ cái — cách sắp xếp.",
+          "B. Thợ lắp đặt đỗ xe phía sau — nhầm back chỉ vị trí.",
+          "C. Hệ thống vừa tự tạo bản sao đêm qua. (Đúng)"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "back up",
+          "meaning": "sao lưu"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part2",
+        "band": 750,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Can we start filming inside the terminal this afternoon?",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. The film won two awards.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. We're still awaiting security clearance.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. The terminal has three levels.",
+            "speaker": "F",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. The film won two awards.",
+          "B. We're still awaiting security clearance.",
+          "C. The terminal has three levels."
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Chiều nay ta có thể bắt đầu quay trong nhà ga không? — Chúng ta vẫn đang chờ bộ phận an ninh cho phép.",
+        "explanation_vi": "Còn chờ phê duyệt là điều kiện chưa đáp ứng. Chưa thể khẳng định lịch quay chiều nay.",
+        "options_vi": [
+          "A. Bộ phim giành hai giải — nói về tác phẩm đã hoàn thành.",
+          "B. Chúng ta vẫn đang chờ bộ phận an ninh cho phép. (Đúng)",
+          "C. Nhà ga có ba tầng — chỉ đặc điểm địa điểm."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "clearance",
+          "meaning": "sự cho phép"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part2",
+        "band": 750,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Was the outage limited to our floor?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. The floor tiles are imported.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. There's a limit on overtime.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. The office downstairs was on backup power too.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. The floor tiles are imported.",
+          "B. There's a limit on overtime.",
+          "C. The office downstairs was on backup power too."
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Có phải chỉ tầng của ta bị mất điện không? — Văn phòng tầng dưới cũng phải dùng điện dự phòng.",
+        "explanation_vi": "Tầng dưới cũng dùng điện dự phòng, suy ra sự cố lan sang ít nhất một tầng khác.",
+        "options_vi": [
+          "A. Gạch lát sàn là hàng nhập — sai nghĩa floor.",
+          "B. Có giới hạn giờ tăng ca — sai đối tượng bị giới hạn.",
+          "C. Văn phòng tầng dưới cũng phải dùng điện dự phòng. (Đúng)"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "outage",
+          "meaning": "gián đoạn dịch vụ"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part2",
+        "band": 750,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Why don't we roll out the new booking system nationwide?",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. The pilot turned up several unresolved issues.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. The flight is fully booked.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. The national office moved last year.",
+            "speaker": "F",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. The pilot turned up several unresolved issues.",
+          "B. The flight is fully booked.",
+          "C. The national office moved last year."
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Hay ta triển khai hệ thống đặt chỗ mới trên toàn quốc đi? — Đợt thí điểm phát hiện vài vấn đề chưa giải quyết.",
+        "explanation_vi": "Pilot chỉ chương trình thí điểm. Các lỗi chưa được xử lý là lý do cần hoãn mở rộng.",
+        "options_vi": [
+          "A. Đợt thí điểm phát hiện vài vấn đề chưa giải quyết. (Đúng)",
+          "B. Chuyến bay đã kín chỗ — chỉ nói về một chuyến.",
+          "C. Văn phòng toàn quốc chuyển đi năm ngoái — không liên quan việc triển khai."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "roll out",
+          "meaning": "triển khai"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part2",
+        "band": 750,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Is there any point in applying for a booth this late?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. The booth was painted by hand.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. We're at capacity unless someone pulls out.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. The keynote ran late.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. The booth was painted by hand.",
+          "B. We're at capacity unless someone pulls out.",
+          "C. The keynote ran late."
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Giờ muộn thế này nộp đơn xin gian hàng còn có ích gì không? — Đã hết chỗ, trừ khi có người rút lui.",
+        "explanation_vi": "Đã kín chỗ nhưng có khả năng ai đó hủy. Cần nghe cả phần sau unless để hiểu ngoại lệ.",
+        "options_vi": [
+          "A. Gian hàng được sơn bằng tay — mô tả trang trí.",
+          "B. Đã hết chỗ, trừ khi có người rút lui. (Đúng)",
+          "C. Bài phát biểu chính kéo dài quá giờ — sai việc bị trễ."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "at capacity",
+          "meaning": "đã hết chỗ"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X2-750-3",
+    "title": "Part 2 · 750 · Hàm ý trong công việc",
+    "initial_tab": "exam",
+    "instructions": "Từ khóa trước khi nghe — reimburse = hoàn lại chi phí · tentative = tạm thời, chưa chốt · turn down = từ chối · delegate = giao việc · shortlist = danh sách rút gọn. Phát từng câu và chọn lời đáp phù hợp nhất.",
+    "time_limit_sec": 140,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part2",
+        "band": 750,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "You didn't turn down the transfer, did you?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. The volume control is on the left.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. I'm already looking for an apartment near the new office.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. Funds usually transfer overnight.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. The volume control is on the left.",
+          "B. I'm already looking for an apartment near the new office.",
+          "C. Funds usually transfer overnight."
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Bạn không từ chối chuyển công tác đấy chứ? — Tôi đã tìm căn hộ gần văn phòng mới rồi.",
+        "explanation_vi": "Đang tìm chỗ ở tại nơi làm mới cho thấy người đáp dự định chuyển đến đó. Dựa vào hành động để hiểu câu hỏi đuôi phủ định.",
+        "options_vi": [
+          "A. Nút âm lượng ở bên trái — hiểu turn down là vặn nhỏ.",
+          "B. Tôi đã tìm căn hộ gần văn phòng mới rồi. (Đúng)",
+          "C. Tiền thường được chuyển qua đêm — nhầm việc chuyển công tác với chuyển tiền."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "turn down",
+          "meaning": "từ chối"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part2",
+        "band": 750,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Has the committee settled on a shortlist yet?",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. They're still narrowing it down from eight to three.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. We settled the bill by card.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. The committee room seats twelve.",
+            "speaker": "F",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. They're still narrowing it down from eight to three.",
+          "B. We settled the bill by card.",
+          "C. The committee room seats twelve."
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Hội đồng đã chốt danh sách rút gọn chưa? — Họ vẫn đang lọc từ tám người xuống ba.",
+        "explanation_vi": "Still narrowing down cho biết quá trình sàng lọc đang tiếp diễn. Tám là số còn lại, ba mới là mục tiêu.",
+        "options_vi": [
+          "A. Họ vẫn đang lọc từ tám người xuống ba. (Đúng)",
+          "B. Chúng tôi thanh toán bằng thẻ — nhầm nghĩa settle.",
+          "C. Phòng họp hội đồng có mười hai chỗ — sức chứa."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "shortlist",
+          "meaning": "danh sách rút gọn"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part2",
+        "band": 750,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Won't the company reimburse us for the taxi ride?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. Only for trips after public transit stops running.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. The driver took the scenic route.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. The company car is being washed.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. Only for trips after public transit stops running.",
+          "B. The driver took the scenic route.",
+          "C. The company car is being washed."
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Công ty sẽ hoàn tiền taxi cho chúng ta chứ? — Chỉ với chuyến đi sau giờ ngừng hoạt động của giao thông công cộng.",
+        "explanation_vi": "Lời đáp nêu giới hạn trong chính sách. Chuyến đi phải diễn ra sau khi phương tiện công cộng ngừng chạy mới đủ điều kiện.",
+        "options_vi": [
+          "A. Chỉ với chuyến đi sau giờ ngừng hoạt động của giao thông công cộng. (Đúng)",
+          "B. Tài xế đi đường có phong cảnh đẹp — chỉ lộ trình.",
+          "C. Xe công ty đang được rửa — không liên quan hoàn phí."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "reimburse",
+          "meaning": "hoàn lại chi phí"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part2",
+        "band": 750,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Why not delegate the final inspection to an assistant?",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. The delegation arrived this morning.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. The assistant ordered new uniforms.",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. A supervisor has to perform it personally.",
+            "speaker": "F",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. The delegation arrived this morning.",
+          "B. The assistant ordered new uniforms.",
+          "C. A supervisor has to perform it personally."
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Sao không giao việc kiểm tra cuối cùng cho trợ lý? — Người giám sát phải tự mình thực hiện.",
+        "explanation_vi": "Yêu cầu người giám sát đích thân kiểm tra loại trừ việc giao khâu này cho trợ lý. Personally là từ quyết định.",
+        "options_vi": [
+          "A. Phái đoàn đến sáng nay — delegation khác nghĩa.",
+          "B. Trợ lý đặt đồng phục mới — không liên quan quyền kiểm tra.",
+          "C. Người giám sát phải tự mình thực hiện. (Đúng)"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "delegate",
+          "meaning": "giao việc"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part2",
+        "band": 750,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Is the opening date firm enough to put on the invitations?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. A local firm printed our last batch.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. We invited the entire board.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. It's still tentative pending a permit.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. A local firm printed our last batch.",
+          "B. We invited the entire board.",
+          "C. It's still tentative pending a permit."
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Ngày khai trương đã chắc chắn đủ để in lên thiệp mời chưa? — Ngày đó vẫn chưa chốt vì còn chờ giấy phép.",
+        "explanation_vi": "Tentative đối lập với firm. Ngày phụ thuộc vào giấy phép nên in lúc này có nguy cơ phải sửa lại.",
+        "options_vi": [
+          "A. Một công ty địa phương đã in đợt trước — firm là danh từ.",
+          "B. Ta đã mời cả hội đồng — chỉ người nhận thiệp.",
+          "C. Ngày đó vẫn chưa chốt vì còn chờ giấy phép. (Đúng)"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "tentative",
+          "meaning": "tạm thời, chưa chốt"
+        }
+      }
+    ]
+  }
+]

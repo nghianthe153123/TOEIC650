@@ -18,7 +18,7 @@ Hướng dẫn gọi **MCP App Phòng Thi Tương Tác (`toeic650-cbt_exam`)** v
 2. **Cơ chế B — Inline Generative UI CBT Exam (`<agent-embed>`)**:
    - Dùng ngay lập tức bất cứ khi nào `toeic650-cbt_exam` chưa được bật trong phiên chat.
    - Đọc mẫu chuẩn **Full CBT Exam Simulator** tại [html_widget_templates.md](./references/html_widget_templates.md), thay mảng JSON `EXAM_DATA`, lưu file `.html` vào thư mục Artifact bằng `write_file` (`UserFacing: true`, `RequestFeedback: false`) và nhúng `<agent-embed src="file:///<artifact_path>/<file>.html"></agent-embed>`.
-   - Khi học viên dán chuỗi `[CBT ...]` gửi về chat, chạy ngay `node scripts/toeic_memory.mjs log-attempt --batch ...` và `add-vocab` cho toàn bộ câu sai, câu phân vân (`?`) và danh sách `+SRS:` học viên đã bôi đen lưu trên đề!
+   - Khi học viên dán chuỗi `[CBT ...]` gửi về chat, chạy ngay `node scripts/toeic_memory.mjs submit-packet --packet "<chuỗi>" --exam <tệp đề .json>` (lưu `EXAM_DATA` thành tệp JSON có `exam_id` và `questions`; đề mở qua MCP App thì bỏ `--exam`). Lệnh tự chấm, lưu `key_vocab` của câu sai/phân vân và chặn ghi trùng. Chỉ `add-vocab` cho các từ trong `srs_terms_to_add`. Không dùng thêm `log-attempt` cho cùng bài.
 
 ### Cấu trúc chuẩn `Arguments` cho `start_interactive_exam`:
 ```json

@@ -19,11 +19,15 @@ import {
   saveVocabToVault,
   gradeSrsReview,
   recordExamSubmission,
+  submitAnswers,
+  saveOpenedExam,
+  findOpenedExam,
   saveExamProgress,
   loadExamProgress,
   setUiTheme,
   getFullDashboardState
 } from './memory_core.mjs';
+import { MODES } from './attempt_log.mjs';
 
 import sharp from 'sharp';
 
@@ -146,6 +150,12 @@ server.registerTool(
       title: z.string().describe('Tiêu đề phòng thi hiển thị cho học viên'),
       initial_tab: z.enum(['exam', 'dashboard', 'vault']).optional().default('exam'),
       instructions: z.string().optional().describe('Hướng dẫn ngắn gọn đầu đề thi'),
+      mode: z
+        .enum(MODES)
+        .optional()
+        .default('unknown')
+        .describe('Chế độ, chọn trước khi làm: learn = học có gợi ý, drill = Clone hoặc ôn SRS, check = câu mới, không gợi ý, mock = thi thử đủ đề. Bỏ trống thì ghi là unknown.'),
+      source: z.string().optional().describe('Nguồn câu hỏi, ví dụ assets/exams/part5_extra.json hoặc ai_generated'),
       time_limit_sec: z.number().optional().describe('Thời gian khuyến nghị làm bài (giây), ví dụ 180'),
       audio_script: z
         .array(
@@ -177,6 +187,9 @@ server.registerTool(
     const examPayload = {
       exam_id: args.exam_id || `EXAM-${Date.now()}`,
       attempt_id: randomUUID(),
+      opened_at: new Date().toISOString(),
+      mode: args.mode || 'unknown',
+      source: args.source || null,
       title: args.title,
       initial_tab: args.initial_tab || 'exam',
       instructions: args.instructions || '',
@@ -188,6 +201,7 @@ server.registerTool(
 
     if (examPayload.questions.length > 0) {
       saveJson(ACTIVE_EXAM_PATH, examPayload);
+      saveOpenedExam(examPayload);
     }
     const hydratedExam = { ...examPayload, questions: await hydrateImages(examPayload.questions) };
 
@@ -259,6 +273,26 @@ server.registerTool(
   }
 );
 
+/** The saved exam decides what is right; the view's own labels only count when there is nothing to check against. */
+function submitFromView(args) {
+  const submittedAt = new Date().toISOString();
+  const exam = args.attempt_id ? findOpenedExam({ attemptId: args.attempt_id }) : null;
+  if (exam && args.records.every(r => r.choice && r.num !== undefined)) {
+    const chosen = new Map(args.records.map(r => [r.num, { choice: r.choice, uncertain: r.uncertain }]));
+    const answers = Object.fromEntries(exam.questions.map(q => [q.num, chosen.get(q.num) ?? { choice: '', uncertain: false }]));
+    return submitAnswers({ exam, attemptId: args.attempt_id, answers, channel: 'mcp', gradedBy: 'stored_exam', submittedAt });
+  }
+  return recordExamSubmission({
+    examId: args.exam_id,
+    attemptId: args.attempt_id,
+    examTitle: args.exam_title,
+    records: args.records,
+    autoVocabItems: args.auto_vocab_items || [],
+    srsOutcomes: args.srs_outcomes || [],
+    about: { mode: exam?.mode ?? 'unknown', channel: 'mcp', graded_by: 'client', submitted_at: submittedAt }
+  });
+}
+
 // 4. App-only tool: Submit Exam directly from UI -> saves to memory/*.json immediately!
 server.registerTool(
   'app_submit_exam',
@@ -275,6 +309,7 @@ server.registerTool(
           part: z.string(),
           tag: z.string(),
           band: z.number(),
+          choice: z.enum(['A', 'B', 'C', 'D']).optional(),
           correct: z.boolean(),
           uncertain: z.boolean()
         })
@@ -307,14 +342,7 @@ server.registerTool(
     }
   },
   async args => {
-    const summary = recordExamSubmission({
-      examId: args.exam_id,
-      attemptId: args.attempt_id,
-      examTitle: args.exam_title,
-      records: args.records,
-      autoVocabItems: args.auto_vocab_items || [],
-      srsOutcomes: args.srs_outcomes || []
-    });
+    const summary = submitFromView(args);
     const dash = getFullDashboardState();
     return {
       content: [{ type: 'text', text: JSON.stringify(summary) }],

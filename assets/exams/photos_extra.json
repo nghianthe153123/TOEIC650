@@ -1,0 +1,2114 @@
+[
+  {
+    "exam_id": "X1-450-1",
+    "title": "Part 1 · Mô tả tranh · 450 · Bộ 1",
+    "initial_tab": "exam",
+    "instructions": "Từ khóa trước khi nghe • shelf – kệ • basket – giỏ • seated – đang ngồi • hold – ôm, giữ • machine – máy móc. Nghe bốn mô tả cho mỗi ảnh và chọn câu khớp nhất.",
+    "time_limit_sec": 180,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 450,
+        "image_path": "assets/part1/p1-007.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "M",
+            "text": "A. She's carrying a tray of food.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "B. The woman is operating a machine.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "C. She's folding a towel.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "D. She's sweeping the floor.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. She's carrying a tray of food.",
+          "B. The woman is operating a machine.",
+          "C. She's folding a towel.",
+          "D. She's sweeping the floor."
+        ],
+        "answer": "B",
+        "explanation_vi": "Nhìn hai tay cô ở máy pha đồ uống. Không có khay thức ăn, khăn đang gấp hay chổi trong tay.",
+        "full_sentence_vi": "Người phụ nữ đang vận hành một chiếc máy.",
+        "options_vi": [
+          "A. Cô đang bê khay thức ăn.",
+          "B. Người phụ nữ đang vận hành một chiếc máy.",
+          "C. Cô đang gấp khăn.",
+          "D. Cô đang quét sàn."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "machine",
+          "meaning": "máy móc"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 450,
+        "image_path": "assets/part1/p1-008.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "F",
+            "text": "A. A man is feeding a dog.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "B. A man is closing a window.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "C. A man is carrying a suitcase.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "D. A man is holding a cat.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. A man is feeding a dog.",
+          "B. A man is closing a window.",
+          "C. A man is carrying a suitcase.",
+          "D. A man is holding a cat."
+        ],
+        "answer": "D",
+        "explanation_vi": "Con mèo nằm trong tay người đàn ông. Không thấy ông cầm thức ăn, chạm vào cửa hay xách hành lý.",
+        "full_sentence_vi": "Một người đàn ông đang ôm một con mèo.",
+        "options_vi": [
+          "A. Một người đàn ông đang cho chó ăn.",
+          "B. Một người đàn ông đang đóng cửa sổ.",
+          "C. Một người đàn ông đang xách va li.",
+          "D. Một người đàn ông đang ôm một con mèo."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "hold",
+          "meaning": "ôm, giữ"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 450,
+        "image_path": "assets/part1/p1-009.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "M",
+            "text": "A. Two men are seated in armchairs.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "B. Two men are moving a couch.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "C. Some men are shaking hands.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "D. One man is standing on a chair.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. Two men are seated in armchairs.",
+          "B. Two men are moving a couch.",
+          "C. Some men are shaking hands.",
+          "D. One man is standing on a chair."
+        ],
+        "answer": "A",
+        "explanation_vi": "Cả hai ngồi ở hai ghế riêng và nhìn xuống thiết bị của mình. Không ai đứng, chuyển ghế hay bắt tay.",
+        "full_sentence_vi": "Hai người đàn ông đang ngồi trên ghế bành.",
+        "options_vi": [
+          "A. Hai người đàn ông đang ngồi trên ghế bành.",
+          "B. Hai người đàn ông đang di chuyển ghế dài.",
+          "C. Vài người đàn ông đang bắt tay.",
+          "D. Một người đàn ông đang đứng trên ghế."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "seated",
+          "meaning": "đang ngồi"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 450,
+        "image_path": "assets/part1/p1-010.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "F",
+            "text": "A. A man is picking fruit from a tree.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "B. A woman is slicing vegetables.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "C. Some vegetables are in a basket.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "D. Both containers are empty.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. A man is picking fruit from a tree.",
+          "B. A woman is slicing vegetables.",
+          "C. Some vegetables are in a basket.",
+          "D. Both containers are empty."
+        ],
+        "answer": "C",
+        "explanation_vi": "Giỏ bên phải chứa nông sản và chậu bên trái cũng đầy. Không có người thu hoạch hay chế biến trong ảnh.",
+        "full_sentence_vi": "Một ít rau củ nằm trong giỏ.",
+        "options_vi": [
+          "A. Một người đàn ông đang hái quả trên cây.",
+          "B. Một người phụ nữ đang thái rau.",
+          "C. Một ít rau củ nằm trong giỏ.",
+          "D. Cả hai vật đựng đều trống."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "basket",
+          "meaning": "giỏ"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 450,
+        "image_path": "assets/part1/p1-011.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "M",
+            "text": "A. There are books on the shelves.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "B. Someone is writing on a board.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "C. The chairs are on the table.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "D. A man is opening a book.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. There are books on the shelves.",
+          "B. Someone is writing on a board.",
+          "C. The chairs are on the table.",
+          "D. A man is opening a book."
+        ],
+        "answer": "A",
+        "explanation_vi": "Các hàng sách hiện rõ trên kệ sát tường. Ghế nằm cạnh bàn và phòng không có người.",
+        "full_sentence_vi": "Có sách trên các kệ.",
+        "options_vi": [
+          "A. Có sách trên các kệ.",
+          "B. Có người đang viết lên bảng.",
+          "C. Ghế ở trên bàn.",
+          "D. Một người đàn ông đang mở sách."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "shelf",
+          "meaning": "kệ"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X1-550-1",
+    "title": "Part 1 · Mô tả tranh · 550 · Bộ 1",
+    "initial_tab": "exam",
+    "instructions": "Từ khóa trước khi nghe • steam – hơi nước • panel – nhóm diễn giả • beside – bên cạnh • aisle – lối đi giữa các hàng ghế • lean over – cúi người qua. Nghe bốn mô tả cho mỗi ảnh và chọn câu khớp nhất.",
+    "time_limit_sec": 180,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 550,
+        "image_path": "assets/part1/p1-012.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "F",
+            "text": "A. A woman is standing behind a man.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "B. Two people are facing each other.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "C. A man is leaning over a desk.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "D. A man is lifting a printer.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. A woman is standing behind a man.",
+          "B. Two people are facing each other.",
+          "C. A man is leaning over a desk.",
+          "D. A man is lifting a printer."
+        ],
+        "answer": "C",
+        "explanation_vi": "Người nam đứng, nghiêng thân về bàn và nhìn cùng hướng với người nữ đang ngồi. Tay anh tì xuống chứ không nâng máy.",
+        "full_sentence_vi": "Một người đàn ông đang cúi người qua bàn làm việc.",
+        "options_vi": [
+          "A. Một người phụ nữ đang đứng sau một người đàn ông.",
+          "B. Hai người đang quay mặt vào nhau.",
+          "C. Một người đàn ông đang cúi người qua bàn làm việc.",
+          "D. Một người đàn ông đang nhấc máy in."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "lean over",
+          "meaning": "cúi người qua"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 550,
+        "image_path": "assets/part1/p1-013.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "M",
+            "text": "A. A man is standing in the aisle of a bus.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "B. A passenger is stepping off a train.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "C. All the seats are occupied.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "D. A driver is turning a steering wheel.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. A man is standing in the aisle of a bus.",
+          "B. A passenger is stepping off a train.",
+          "C. All the seats are occupied.",
+          "D. A driver is turning a steering wheel."
+        ],
+        "answer": "A",
+        "explanation_vi": "Người đàn ông đứng giữa các dãy ghế trống. Các tay vịn treo phía trên giúp nhận ra khoang xe. Không thấy thao tác lái hay xuống xe.",
+        "full_sentence_vi": "Một người đàn ông đang đứng ở lối đi trên xe buýt.",
+        "options_vi": [
+          "A. Một người đàn ông đang đứng ở lối đi trên xe buýt.",
+          "B. Một hành khách đang bước xuống tàu.",
+          "C. Tất cả các ghế đều có người ngồi.",
+          "D. Một tài xế đang xoay vô lăng."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "aisle",
+          "meaning": "lối đi giữa các hàng ghế"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 550,
+        "image_path": "assets/part1/p1-014.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "F",
+            "text": "A. People are racing bicycles along the road.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "B. A truck is blocking the road.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "C. The stalls are inside a building.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "D. Bicycles are parked beside some stalls.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. People are racing bicycles along the road.",
+          "B. A truck is blocking the road.",
+          "C. The stalls are inside a building.",
+          "D. Bicycles are parked beside some stalls."
+        ],
+        "answer": "D",
+        "explanation_vi": "Nhìn các xe đạp đứng yên phía trước sạp ngoài trời. Không có người đua xe hay xe tải chắn ngang lối.",
+        "full_sentence_vi": "Xe đạp được dựng cạnh các sạp hàng.",
+        "options_vi": [
+          "A. Mọi người đang đua xe đạp trên đường.",
+          "B. Một xe tải đang chắn đường.",
+          "C. Các sạp nằm trong một tòa nhà.",
+          "D. Xe đạp được dựng cạnh các sạp hàng."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "beside",
+          "meaning": "bên cạnh"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 550,
+        "image_path": "assets/part1/p1-015.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "M",
+            "text": "A. The audience is standing in a circle.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "B. Several people are seated behind a long table.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "C. A technician is removing a screen.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "D. Every chair in the room is taken.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. The audience is standing in a circle.",
+          "B. Several people are seated behind a long table.",
+          "C. A technician is removing a screen.",
+          "D. Every chair in the room is taken."
+        ],
+        "answer": "B",
+        "explanation_vi": "Nhóm diễn giả ngồi sau bàn ở đầu phòng. Nhiều ghế còn trống, màn chiếu vẫn ở vị trí trình chiếu.",
+        "full_sentence_vi": "Vài người đang ngồi sau một chiếc bàn dài.",
+        "options_vi": [
+          "A. Khán giả đang đứng thành vòng tròn.",
+          "B. Vài người đang ngồi sau một chiếc bàn dài.",
+          "C. Một kỹ thuật viên đang tháo màn chiếu.",
+          "D. Mọi ghế trong phòng đều có người ngồi."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "panel",
+          "meaning": "nhóm diễn giả"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 550,
+        "image_path": "assets/part1/p1-016.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "F",
+            "text": "A. The man is putting on a jacket.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "B. A man is carrying a stack of plates.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "C. Steam is rising near a machine.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "D. The shelves are being dismantled.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. The man is putting on a jacket.",
+          "B. A man is carrying a stack of plates.",
+          "C. Steam is rising near a machine.",
+          "D. The shelves are being dismantled."
+        ],
+        "answer": "C",
+        "explanation_vi": "Vệt hơi trắng bốc lên phía trước người pha chế. Anh đã mặc áo và không bê đĩa hay tháo kệ.",
+        "full_sentence_vi": "Hơi nước đang bốc lên gần một chiếc máy.",
+        "options_vi": [
+          "A. Người đàn ông đang mặc áo khoác vào.",
+          "B. Một người đàn ông đang bê một chồng đĩa.",
+          "C. Hơi nước đang bốc lên gần một chiếc máy.",
+          "D. Các kệ đang được tháo dỡ."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "steam",
+          "meaning": "hơi nước"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X1-650-1",
+    "title": "Part 1 · Mô tả tranh · 650 · Bộ 1",
+    "initial_tab": "exam",
+    "instructions": "Từ khóa trước khi nghe • suspend – treo lơ lửng • unfinished – chưa hoàn thiện • on display – được trưng bày • in close proximity – ở sát nhau • press down – ấn xuống. Nghe bốn mô tả cho mỗi ảnh và chọn câu khớp nhất.",
+    "time_limit_sec": 180,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 650,
+        "image_path": "assets/part1/p1-017.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "M",
+            "text": "A. Someone is pressing down on a small tool.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "B. Some liquid is being poured into a glass.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "C. A lid is being screwed onto a jar.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "D. A machine is being carried away.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. Someone is pressing down on a small tool.",
+          "B. Some liquid is being poured into a glass.",
+          "C. A lid is being screwed onto a jar.",
+          "D. A machine is being carried away."
+        ],
+        "answer": "A",
+        "explanation_vi": "Một tay giữ tay cầm ngang, tay kia ấn dụng cụ từ trên xuống. Không thấy dòng nước, lọ có nắp vặn hay động tác bê máy.",
+        "full_sentence_vi": "Có người đang ấn một dụng cụ nhỏ xuống.",
+        "options_vi": [
+          "A. Có người đang ấn một dụng cụ nhỏ xuống.",
+          "B. Chất lỏng đang được rót vào ly.",
+          "C. Một chiếc nắp đang được vặn vào lọ.",
+          "D. Một chiếc máy đang được mang đi."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "press down",
+          "meaning": "ấn xuống"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 650,
+        "image_path": "assets/part1/p1-018.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "F",
+            "text": "A. The computers have been packed in cases.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "B. A monitor is being mounted on the wall.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "C. Several open laptops are positioned close together.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "D. One person is unplugging a power cord.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. The computers have been packed in cases.",
+          "B. A monitor is being mounted on the wall.",
+          "C. Several open laptops are positioned close together.",
+          "D. One person is unplugging a power cord."
+        ],
+        "answer": "C",
+        "explanation_vi": "Các màn hình dựng lên cạnh nhau trên cùng mặt bàn. Không thấy hộp đựng, thao tác lắp màn hình hoặc rút điện.",
+        "full_sentence_vi": "Vài máy tính xách tay đang mở được đặt sát nhau.",
+        "options_vi": [
+          "A. Máy tính đã được cất vào hộp.",
+          "B. Một màn hình đang được gắn lên tường.",
+          "C. Vài máy tính xách tay đang mở được đặt sát nhau.",
+          "D. Một người đang rút dây nguồn."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "in close proximity",
+          "meaning": "ở sát nhau"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 650,
+        "image_path": "assets/part1/p1-019.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "M",
+            "text": "A. A canopy is being taken down.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "B. Customers are seated around a dining table.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "C. A woman is washing dishes in a sink.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "D. Decorative plates are on display under a canopy.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. A canopy is being taken down.",
+          "B. Customers are seated around a dining table.",
+          "C. A woman is washing dishes in a sink.",
+          "D. Decorative plates are on display under a canopy."
+        ],
+        "answer": "D",
+        "explanation_vi": "Đĩa có hoa văn được dựng hướng ra ngoài tại sạp. Mái che vẫn căng, không có cảnh ăn uống hay rửa chén.",
+        "full_sentence_vi": "Các đĩa trang trí được trưng bày dưới mái che.",
+        "options_vi": [
+          "A. Mái che đang được tháo xuống.",
+          "B. Khách đang ngồi quanh bàn ăn.",
+          "C. Một phụ nữ đang rửa đĩa trong bồn.",
+          "D. Các đĩa trang trí được trưng bày dưới mái che."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "on display",
+          "meaning": "được trưng bày"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 650,
+        "image_path": "assets/part1/p1-020.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "F",
+            "text": "A. All the shelves are filled with books.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "B. Unfinished wooden frames are in front of some shelves.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "C. A worker is loading furniture onto a truck.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "D. A customer is sitting on a finished chair.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. All the shelves are filled with books.",
+          "B. Unfinished wooden frames are in front of some shelves.",
+          "C. A worker is loading furniture onto a truck.",
+          "D. A customer is sitting on a finished chair."
+        ],
+        "answer": "B",
+        "explanation_vi": "Nhìn khung gỗ sáng màu phía trước những kệ gần như trống. Không thấy xe tải hay khách thử ghế.",
+        "full_sentence_vi": "Các khung gỗ chưa hoàn thiện nằm trước các kệ.",
+        "options_vi": [
+          "A. Tất cả kệ đều chất đầy sách.",
+          "B. Các khung gỗ chưa hoàn thiện nằm trước các kệ.",
+          "C. Một người thợ đang chất đồ lên xe tải.",
+          "D. Một khách hàng đang ngồi trên chiếc ghế đã hoàn thiện."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "unfinished",
+          "meaning": "chưa hoàn thiện"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 650,
+        "image_path": "assets/part1/p1-021.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "M",
+            "text": "A. Chairs have been stacked against the windows.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "B. A table is being covered with a cloth.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "C. Workers are replacing some light bulbs.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "D. A circular light fixture is suspended above a table.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. Chairs have been stacked against the windows.",
+          "B. A table is being covered with a cloth.",
+          "C. Workers are replacing some light bulbs.",
+          "D. A circular light fixture is suspended above a table."
+        ],
+        "answer": "D",
+        "explanation_vi": "Đèn dạng vòng nằm ngay trên bàn họp. Ghế đặt riêng quanh bàn, không có người phủ khăn hay thay bóng.",
+        "full_sentence_vi": "Một bộ đèn hình tròn được treo phía trên bàn.",
+        "options_vi": [
+          "A. Ghế được xếp chồng sát cửa sổ.",
+          "B. Một chiếc bàn đang được phủ khăn.",
+          "C. Các công nhân đang thay bóng đèn.",
+          "D. Một bộ đèn hình tròn được treo phía trên bàn."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "suspend",
+          "meaning": "treo lơ lửng"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X1-750-1",
+    "title": "Part 1 · Mô tả tranh · 750 · Bộ 1",
+    "initial_tab": "exam",
+    "instructions": "Từ khóa trước khi nghe • opposite sides – hai phía đối diện • partially covered – được che một phần • suspended from – treo từ • framework – khung kết cấu • counter – quầy. Nghe bốn mô tả cho mỗi ảnh và chọn câu khớp nhất.",
+    "time_limit_sec": 180,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 750,
+        "image_path": "assets/part1/p1-022.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "F",
+            "text": "A. A man is fastening a notice to a bookshelf.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "B. All the computer monitors have been laid flat.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "C. The shelving units have been cleared of their contents.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "D. Computer screens are positioned on a counter in front of some shelves.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. A man is fastening a notice to a bookshelf.",
+          "B. All the computer monitors have been laid flat.",
+          "C. The shelving units have been cleared of their contents.",
+          "D. Computer screens are positioned on a counter in front of some shelves."
+        ],
+        "answer": "D",
+        "explanation_vi": "Các màn hình dựng trên quầy phía trước kệ sách. Kệ vẫn còn đồ và không ai dán thông báo.",
+        "full_sentence_vi": "Màn hình máy tính được đặt trên quầy trước các kệ.",
+        "options_vi": [
+          "A. Một người đàn ông đang gắn thông báo lên giá sách.",
+          "B. Tất cả màn hình máy tính đều được đặt nằm phẳng.",
+          "C. Các kệ đã được dọn trống.",
+          "D. Màn hình máy tính được đặt trên quầy trước các kệ."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "counter",
+          "meaning": "quầy"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 750,
+        "image_path": "assets/part1/p1-023.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "M",
+            "text": "A. The entire structure has been enclosed with glass.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "B. A framework extends along the top of a low wall.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "C. A trench is being filled by an excavator.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "D. A finished roof spans the entire building.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. The entire structure has been enclosed with glass.",
+          "B. A framework extends along the top of a low wall.",
+          "C. A trench is being filled by an excavator.",
+          "D. A finished roof spans the entire building."
+        ],
+        "answer": "B",
+        "explanation_vi": "Các thanh đứng và ngang kéo dài trên chân tường. Khoảng giữa vẫn hở, chưa có mái hoàn chỉnh và không thấy máy xúc.",
+        "full_sentence_vi": "Một hệ khung chạy dọc phía trên một bức tường thấp.",
+        "options_vi": [
+          "A. Toàn bộ công trình đã được bao kín bằng kính.",
+          "B. Một hệ khung chạy dọc phía trên một bức tường thấp.",
+          "C. Một rãnh đang được máy xúc lấp lại.",
+          "D. Một mái hoàn chỉnh phủ toàn bộ tòa nhà."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "framework",
+          "meaning": "khung kết cấu"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 750,
+        "image_path": "assets/part1/p1-024.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "F",
+            "text": "A. Some of the merchandise is suspended above the table.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "B. All the merchandise has been sealed in identical cartons.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "C. The vendor is rolling up the tablecloth.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "D. A customer is trying on a hat in front of a mirror.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. Some of the merchandise is suspended above the table.",
+          "B. All the merchandise has been sealed in identical cartons.",
+          "C. The vendor is rolling up the tablecloth.",
+          "D. A customer is trying on a hat in front of a mirror."
+        ],
+        "answer": "A",
+        "explanation_vi": "Đồ lưu niệm được treo phía trên và bày trên mặt bàn. Dù có mũ, không thấy ai thử mũ, đóng hàng hay cuộn khăn.",
+        "full_sentence_vi": "Một phần hàng hóa được treo phía trên bàn.",
+        "options_vi": [
+          "A. Một phần hàng hóa được treo phía trên bàn.",
+          "B. Toàn bộ hàng đã được đóng kín trong các thùng giống nhau.",
+          "C. Người bán đang cuộn khăn trải bàn.",
+          "D. Một khách hàng đang thử mũ trước gương."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "suspended from",
+          "meaning": "treo từ"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 750,
+        "image_path": "assets/part1/p1-025.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "M",
+            "text": "A. Customers are lining up to pay for produce.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "B. The entire roof has been removed.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "C. Some of the market stands are covered with tarps.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "D. A delivery vehicle is backing into the aisle.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. Customers are lining up to pay for produce.",
+          "B. The entire roof has been removed.",
+          "C. Some of the market stands are covered with tarps.",
+          "D. A delivery vehicle is backing into the aisle."
+        ],
+        "answer": "C",
+        "explanation_vi": "Bạt trùm lên nhiều sạp dưới phần mái còn nguyên. Lối đi vắng, không có hàng khách hoặc xe đang lùi.",
+        "full_sentence_vi": "Một số sạp chợ được phủ bằng bạt.",
+        "options_vi": [
+          "A. Khách đang xếp hàng trả tiền mua nông sản.",
+          "B. Toàn bộ mái đã bị tháo đi.",
+          "C. Một số sạp chợ được phủ bằng bạt.",
+          "D. Một xe giao hàng đang lùi vào lối đi."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "partially covered",
+          "meaning": "được che một phần"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 750,
+        "image_path": "assets/part1/p1-026.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "F",
+            "text": "A. Some floral arrangements are being carried out of the room.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "B. Two groups are seated on opposite sides of a central aisle.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "C. The participants have gathered around a single round table.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "D. The participants are standing to applaud a speaker.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. Some floral arrangements are being carried out of the room.",
+          "B. Two groups are seated on opposite sides of a central aisle.",
+          "C. The participants have gathered around a single round table.",
+          "D. The participants are standing to applaud a speaker."
+        ],
+        "answer": "B",
+        "explanation_vi": "Hai dãy người ngồi đối diện nhau, ở giữa có hoa đặt cố định. Không phải một bàn tròn và không ai đứng vỗ tay.",
+        "full_sentence_vi": "Hai nhóm ngồi ở hai phía đối diện của một lối đi giữa phòng.",
+        "options_vi": [
+          "A. Các lẵng hoa đang được mang ra khỏi phòng.",
+          "B. Hai nhóm ngồi ở hai phía đối diện của một lối đi giữa phòng.",
+          "C. Những người tham dự tụ tập quanh một bàn tròn duy nhất.",
+          "D. Những người tham dự đang đứng vỗ tay cho một diễn giả."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "opposite sides",
+          "meaning": "hai phía đối diện"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X1-450-2",
+    "title": "Part 1 · Mô tả tranh · 450 · Bộ 2",
+    "initial_tab": "exam",
+    "instructions": "Từ khóa trước khi nghe • rug – thảm trải sàn • protective mask – mặt nạ bảo hộ • wall – bức tường • handlebars – tay lái xe đạp • shopping cart – xe đẩy hàng. Nghe bốn mô tả cho mỗi ảnh và chọn câu khớp nhất.",
+    "time_limit_sec": 180,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 450,
+        "image_path": "assets/part1/p1-027.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "M",
+            "text": "A. A child is sitting in a cart.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "B. A worker is pushing a cart.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "C. A shopping cart is empty.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "D. Some boxes are stacked in a cart.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. A child is sitting in a cart.",
+          "B. A worker is pushing a cart.",
+          "C. A shopping cart is empty.",
+          "D. Some boxes are stacked in a cart."
+        ],
+        "answer": "C",
+        "explanation_vi": "Nhìn vào lòng xe trống và tay đẩy không có người cầm. Không có trẻ em hay thùng hàng trong xe.",
+        "full_sentence_vi": "Một chiếc xe đẩy hàng đang trống.",
+        "options_vi": [
+          "A. Một đứa trẻ đang ngồi trong xe đẩy.",
+          "B. Một nhân viên đang đẩy xe.",
+          "C. Một chiếc xe đẩy hàng đang trống.",
+          "D. Một số thùng được xếp trong xe đẩy."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "shopping cart",
+          "meaning": "xe đẩy hàng"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 450,
+        "image_path": "assets/part1/p1-028.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "F",
+            "text": "A. A man is pumping up a tire.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "B. A bicycle is lying on its side.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "C. A cyclist is crossing a bridge.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "D. A bicycle has a basket at the front.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. A man is pumping up a tire.",
+          "B. A bicycle is lying on its side.",
+          "C. A cyclist is crossing a bridge.",
+          "D. A bicycle has a basket at the front."
+        ],
+        "answer": "D",
+        "explanation_vi": "Giỏ nằm ngay dưới tay lái, phía trên bánh trước. Xe dựng thẳng và không có người sử dụng.",
+        "full_sentence_vi": "Một chiếc xe đạp có giỏ phía trước.",
+        "options_vi": [
+          "A. Một người đàn ông đang bơm lốp.",
+          "B. Một chiếc xe đạp đang nằm nghiêng trên mặt đất.",
+          "C. Một người đi xe đạp đang qua cầu.",
+          "D. Một chiếc xe đạp có giỏ phía trước."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "handlebars",
+          "meaning": "tay lái xe đạp"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 450,
+        "image_path": "assets/part1/p1-029.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "M",
+            "text": "A. Some seats are next to a wall.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "B. A passenger is sleeping on a bench.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "C. A man is mopping the floor.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "D. Bags are hanging from the ceiling.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. Some seats are next to a wall.",
+          "B. A passenger is sleeping on a bench.",
+          "C. A man is mopping the floor.",
+          "D. Bags are hanging from the ceiling."
+        ],
+        "answer": "A",
+        "explanation_vi": "Các ghế trống kê dọc bức tường có hình xe. Không thấy hành khách nằm ngủ, người lau sàn hay túi treo.",
+        "full_sentence_vi": "Một số ghế nằm cạnh tường.",
+        "options_vi": [
+          "A. Một số ghế nằm cạnh tường.",
+          "B. Một hành khách đang ngủ trên ghế dài.",
+          "C. Một người đàn ông đang lau sàn.",
+          "D. Túi đang treo trên trần nhà."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "wall",
+          "meaning": "bức tường"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 450,
+        "image_path": "assets/part1/p1-030.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "F",
+            "text": "A. A worker is taking off his shoes.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "B. A worker is wearing a protective mask.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "C. A man is painting a door with a brush.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "D. A man is reading a newspaper.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. A worker is taking off his shoes.",
+          "B. A worker is wearing a protective mask.",
+          "C. A man is painting a door with a brush.",
+          "D. A man is reading a newspaper."
+        ],
+        "answer": "B",
+        "explanation_vi": "Mặt nạ che mặt người thợ khi hàn kim loại. Tay đang giữ dụng cụ, không cầm cọ, báo hay chạm vào giày.",
+        "full_sentence_vi": "Một người thợ đang đeo mặt nạ bảo hộ.",
+        "options_vi": [
+          "A. Một người thợ đang tháo giày.",
+          "B. Một người thợ đang đeo mặt nạ bảo hộ.",
+          "C. Một người đàn ông đang dùng cọ sơn cửa.",
+          "D. Một người đàn ông đang đọc báo."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "protective mask",
+          "meaning": "mặt nạ bảo hộ"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 450,
+        "image_path": "assets/part1/p1-031.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "M",
+            "text": "A. People are sitting on the sofas.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "B. A woman is arranging flowers.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "C. A man is opening a suitcase.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "D. A rug is on the floor.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. People are sitting on the sofas.",
+          "B. A woman is arranging flowers.",
+          "C. A man is opening a suitcase.",
+          "D. A rug is on the floor."
+        ],
+        "answer": "D",
+        "explanation_vi": "Tấm thảm sáng màu nằm dưới khu vực bàn ghế. Ghế trống và không thấy ai cắm hoa hay mở hành lý.",
+        "full_sentence_vi": "Có một tấm thảm trên sàn.",
+        "options_vi": [
+          "A. Mọi người đang ngồi trên ghế dài.",
+          "B. Một người phụ nữ đang cắm hoa.",
+          "C. Một người đàn ông đang mở va li.",
+          "D. Có một tấm thảm trên sàn."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "rug",
+          "meaning": "thảm trải sàn"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X1-550-2",
+    "title": "Part 1 · Mô tả tranh · 550 · Bộ 2",
+    "initial_tab": "exam",
+    "instructions": "Từ khóa trước khi nghe • line up – xếp thành hàng • crouch – ngồi xổm, khom thấp • staircase – cầu thang bộ • shelter – nhà chờ • curb – lề đường. Nghe bốn mô tả cho mỗi ảnh và chọn câu khớp nhất.",
+    "time_limit_sec": 180,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 550,
+        "image_path": "assets/part1/p1-032.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "F",
+            "text": "A. Some groceries are being put into a cart.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "B. A cart has been left near a fence.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "C. A fence is being painted.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "D. A shopper is pulling a cart into a building.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. Some groceries are being put into a cart.",
+          "B. A cart has been left near a fence.",
+          "C. A fence is being painted.",
+          "D. A shopper is pulling a cart into a building."
+        ],
+        "answer": "B",
+        "explanation_vi": "Xe đứng một mình trên lối đi sát hàng rào. Has been left tả trạng thái hiện tại, các câu khác cần có người đang thao tác.",
+        "full_sentence_vi": "Một xe đẩy được để gần hàng rào.",
+        "options_vi": [
+          "A. Hàng tạp hóa đang được cho vào xe.",
+          "B. Một xe đẩy được để gần hàng rào.",
+          "C. Một hàng rào đang được sơn.",
+          "D. Một người mua hàng đang kéo xe vào tòa nhà."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "curb",
+          "meaning": "lề đường"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 550,
+        "image_path": "assets/part1/p1-033.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "M",
+            "text": "A. Some people are sitting under a shelter.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "B. Everyone is boarding a bus.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "C. A machine is being loaded onto a truck.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "D. The sidewalk is completely deserted.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. Some people are sitting under a shelter.",
+          "B. Everyone is boarding a bus.",
+          "C. A machine is being loaded onto a truck.",
+          "D. The sidewalk is completely deserted."
+        ],
+        "answer": "A",
+        "explanation_vi": "Có người ngồi nghỉ dưới mái che và người đi bộ trên vỉa hè. Máy bên cạnh đứng yên, không có cảnh lên xe.",
+        "full_sentence_vi": "Một số người đang ngồi dưới mái nhà chờ.",
+        "options_vi": [
+          "A. Một số người đang ngồi dưới mái nhà chờ.",
+          "B. Mọi người đang lên xe buýt.",
+          "C. Một chiếc máy đang được đưa lên xe tải.",
+          "D. Vỉa hè hoàn toàn vắng người."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "shelter",
+          "meaning": "nhà chờ"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 550,
+        "image_path": "assets/part1/p1-034.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "F",
+            "text": "A. A worker is repainting the steps.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "B. The entire staircase is blocked by boxes.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "C. An escalator runs alongside a staircase.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "D. A bicycle is leaning against the handrail.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. A worker is repainting the steps.",
+          "B. The entire staircase is blocked by boxes.",
+          "C. An escalator runs alongside a staircase.",
+          "D. A bicycle is leaning against the handrail."
+        ],
+        "answer": "C",
+        "explanation_vi": "Hai lối lên nằm song song. Runs alongside diễn tả vị trí, không cần xác định thang đang chạy. Không có xe đạp hay thùng chắn lối.",
+        "full_sentence_vi": "Một thang cuốn nằm dọc bên cầu thang bộ.",
+        "options_vi": [
+          "A. Một công nhân đang sơn lại bậc thang.",
+          "B. Toàn bộ cầu thang bị thùng hàng chắn.",
+          "C. Một thang cuốn nằm dọc bên cầu thang bộ.",
+          "D. Một chiếc xe đạp tựa vào tay vịn."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "staircase",
+          "meaning": "cầu thang bộ"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 550,
+        "image_path": "assets/part1/p1-035.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "M",
+            "text": "A. A worker is climbing a ladder.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "B. Someone is hanging a picture.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "C. Someone is carrying lumber on one shoulder.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "D. A worker is crouching near some metal pieces.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. A worker is climbing a ladder.",
+          "B. Someone is hanging a picture.",
+          "C. Someone is carrying lumber on one shoulder.",
+          "D. A worker is crouching near some metal pieces."
+        ],
+        "answer": "D",
+        "explanation_vi": "Người thợ gập đầu gối, cúi sát vật liệu dưới đất để làm việc. Không có động tác leo, treo tranh hay vác gỗ.",
+        "full_sentence_vi": "Một người thợ đang khom thấp gần các thanh kim loại.",
+        "options_vi": [
+          "A. Một người thợ đang leo thang.",
+          "B. Có người đang treo tranh.",
+          "C. Có người đang vác gỗ trên vai.",
+          "D. Một người thợ đang khom thấp gần các thanh kim loại."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "crouch",
+          "meaning": "ngồi xổm, khom thấp"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 550,
+        "image_path": "assets/part1/p1-036.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "F",
+            "text": "A. Chairs are lined up along a long table.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "B. All the windows are covered with curtains.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "C. Some people are exchanging documents.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "D. Several chairs have been turned upside down.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. Chairs are lined up along a long table.",
+          "B. All the windows are covered with curtains.",
+          "C. Some people are exchanging documents.",
+          "D. Several chairs have been turned upside down."
+        ],
+        "answer": "A",
+        "explanation_vi": "Hai hàng ghế đặt ngay ngắn cạnh bàn. Cửa sổ vẫn đón ánh sáng, phòng không có người và chân ghế ở dưới.",
+        "full_sentence_vi": "Ghế được xếp thành hàng dọc theo bàn dài.",
+        "options_vi": [
+          "A. Ghế được xếp thành hàng dọc theo bàn dài.",
+          "B. Tất cả cửa sổ đều bị rèm che kín.",
+          "C. Vài người đang trao đổi tài liệu.",
+          "D. Vài ghế đã được lật ngược."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "line up",
+          "meaning": "xếp thành hàng"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X1-650-2",
+    "title": "Part 1 · Mô tả tranh · 650 · Bộ 2",
+    "initial_tab": "exam",
+    "instructions": "Từ khóa trước khi nghe • workbench – bàn thao tác • enclose – bao quanh • upper level – tầng trên • transparent – trong suốt • foreground – tiền cảnh. Nghe bốn mô tả cho mỗi ảnh và chọn câu khớp nhất.",
+    "time_limit_sec": 180,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 650,
+        "image_path": "assets/part1/p1-037.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "M",
+            "text": "A. A shopper is pushing a cart through a doorway.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "B. The storefront is completely dark.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "C. A vehicle is being unloaded beside the carts.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "D. A row of carts occupies part of the foreground.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. A shopper is pushing a cart through a doorway.",
+          "B. The storefront is completely dark.",
+          "C. A vehicle is being unloaded beside the carts.",
+          "D. A row of carts occupies part of the foreground."
+        ],
+        "answer": "D",
+        "explanation_vi": "Nhìn phần gần người chụp bên phải để thấy dãy xe đứng yên. Mặt tiền phía xa sáng đèn, không thấy ai đẩy xe hay dỡ hàng.",
+        "full_sentence_vi": "Một hàng xe đẩy chiếm một phần tiền cảnh.",
+        "options_vi": [
+          "A. Một người mua hàng đang đẩy xe qua cửa.",
+          "B. Mặt tiền cửa hàng tối om.",
+          "C. Một xe đang được dỡ hàng cạnh dãy xe đẩy.",
+          "D. Một hàng xe đẩy chiếm một phần tiền cảnh."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "foreground",
+          "meaning": "tiền cảnh"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 650,
+        "image_path": "assets/part1/p1-038.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "F",
+            "text": "A. A bus is pulling away from a crowded stop.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "B. Passengers are storing luggage beneath a seat.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "C. A roadside shelter has transparent panels.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "D. Workers are removing the roof of a shelter.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. A bus is pulling away from a crowded stop.",
+          "B. Passengers are storing luggage beneath a seat.",
+          "C. A roadside shelter has transparent panels.",
+          "D. Workers are removing the roof of a shelter."
+        ],
+        "answer": "C",
+        "explanation_vi": "Có thể nhìn xuyên vách bên vào ghế trong nhà chờ. Mái vẫn ở phía trên và không có người hay xe buýt tại trạm.",
+        "full_sentence_vi": "Một nhà chờ ven đường có các tấm vách trong suốt.",
+        "options_vi": [
+          "A. Một xe buýt đang rời trạm đông đúc.",
+          "B. Hành khách đang cất hành lý dưới ghế.",
+          "C. Một nhà chờ ven đường có các tấm vách trong suốt.",
+          "D. Công nhân đang tháo mái nhà chờ."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "transparent",
+          "meaning": "trong suốt"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 650,
+        "image_path": "assets/part1/p1-039.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "M",
+            "text": "A. The ceiling is being painted from a ladder.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "B. Two escalators lead to an upper level.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "C. Passengers are lined up on both escalators.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "D. A balcony has been filled with cartons.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. The ceiling is being painted from a ladder.",
+          "B. Two escalators lead to an upper level.",
+          "C. Passengers are lined up on both escalators.",
+          "D. A balcony has been filled with cartons."
+        ],
+        "answer": "B",
+        "explanation_vi": "Hai dải bậc thang nối với tầng cao có lan can cong. Không có hàng người, thang sơn hay các thùng giấy trên đó.",
+        "full_sentence_vi": "Hai thang cuốn dẫn lên tầng trên.",
+        "options_vi": [
+          "A. Trần đang được sơn từ trên thang.",
+          "B. Hai thang cuốn dẫn lên tầng trên.",
+          "C. Hành khách xếp hàng trên cả hai thang cuốn.",
+          "D. Ban công đã chất đầy thùng giấy."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "upper level",
+          "meaning": "tầng trên"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 650,
+        "image_path": "assets/part1/p1-040.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "F",
+            "text": "A. Tables have been arranged around an open central area.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "B. All the chairs are facing a single window.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "C. A speaker is pointing to a graph on the screen.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "D. The artwork is being taken off the wall.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. Tables have been arranged around an open central area.",
+          "B. All the chairs are facing a single window.",
+          "C. A speaker is pointing to a graph on the screen.",
+          "D. The artwork is being taken off the wall."
+        ],
+        "answer": "A",
+        "explanation_vi": "Bàn chạy quanh các bên của phòng và chừa khoảng trống ở giữa. Ghế quay về nhiều phía, tranh còn treo và phòng trống người.",
+        "full_sentence_vi": "Bàn được bố trí quanh một khoảng trống ở giữa.",
+        "options_vi": [
+          "A. Bàn được bố trí quanh một khoảng trống ở giữa.",
+          "B. Toàn bộ ghế quay về cùng một cửa sổ.",
+          "C. Một diễn giả đang chỉ vào biểu đồ trên màn chiếu.",
+          "D. Tranh đang được gỡ khỏi tường."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "enclose",
+          "meaning": "bao quanh"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 650,
+        "image_path": "assets/part1/p1-041.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "M",
+            "text": "A. A man is hanging a sign above a doorway.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "B. A carpenter is carrying a board on his shoulder.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "C. A man is bending over a workbench.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "D. A man is locking up a workshop.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. A man is hanging a sign above a doorway.",
+          "B. A carpenter is carrying a board on his shoulder.",
+          "C. A man is bending over a workbench.",
+          "D. A man is locking up a workshop."
+        ],
+        "answer": "C",
+        "explanation_vi": "Người đàn ông tập trung vào vật trên bàn, hai tay đặt thấp. Biển cạnh cửa đã ở đó, không có cử động treo biển hoặc khóa cửa.",
+        "full_sentence_vi": "Một người đàn ông đang cúi xuống bàn thao tác.",
+        "options_vi": [
+          "A. Một người đàn ông đang treo biển trên cửa.",
+          "B. Một thợ mộc đang vác ván trên vai.",
+          "C. Một người đàn ông đang cúi xuống bàn thao tác.",
+          "D. Một người đàn ông đang khóa xưởng."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "workbench",
+          "meaning": "bàn thao tác"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X1-750-2",
+    "title": "Part 1 · Mô tả tranh · 750 · Bộ 2",
+    "initial_tab": "exam",
+    "instructions": "Từ khóa trước khi nghe • in bulk – hàng rời số lượng lớn • flank – nằm ở hai bên • accumulate – tích tụ • diagonally – theo đường chéo • nest – lồng vào nhau. Nghe bốn mô tả cho mỗi ảnh và chọn câu khớp nhất.",
+    "time_limit_sec": 180,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 750,
+        "image_path": "assets/part1/p1-042.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "F",
+            "text": "A. Numerous shopping carts have been nested together.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "B. Several carts have been overturned for repairs.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "C. Shoppers are maneuvering carts around an obstacle.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "D. The carts are spaced several meters apart.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. Numerous shopping carts have been nested together.",
+          "B. Several carts have been overturned for repairs.",
+          "C. Shoppers are maneuvering carts around an obstacle.",
+          "D. The carts are spaced several meters apart."
+        ],
+        "answer": "A",
+        "explanation_vi": "Các tay đẩy và khung kim loại lặp lại sát nhau, từng xe lồng vào xe kế tiếp. Không có khoảng cách lớn, người điều khiển hay xe lật.",
+        "full_sentence_vi": "Nhiều xe đẩy hàng được lồng vào nhau.",
+        "options_vi": [
+          "A. Nhiều xe đẩy hàng được lồng vào nhau.",
+          "B. Một số xe đã bị lật ngược để sửa.",
+          "C. Khách đang điều khiển xe tránh chướng ngại vật.",
+          "D. Các xe cách nhau vài mét."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "nest",
+          "meaning": "lồng vào nhau"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 750,
+        "image_path": "assets/part1/p1-043.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "M",
+            "text": "A. Seats have been installed along the glass barrier.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "B. A glass barrier extends diagonally across the foreground.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "C. Workers are dismantling the handrail.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "D. A stack of suitcases obstructs the passageway.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. Seats have been installed along the glass barrier.",
+          "B. A glass barrier extends diagonally across the foreground.",
+          "C. Workers are dismantling the handrail.",
+          "D. A stack of suitcases obstructs the passageway."
+        ],
+        "answer": "B",
+        "explanation_vi": "Vách kính cùng tay vịn tạo thành đường chéo ở phần gần người chụp. Không có dãy ghế, người tháo dỡ hay hành lý chắn lối.",
+        "full_sentence_vi": "Một vách kính chạy chéo qua tiền cảnh.",
+        "options_vi": [
+          "A. Ghế đã được lắp dọc vách kính.",
+          "B. Một vách kính chạy chéo qua tiền cảnh.",
+          "C. Công nhân đang tháo dỡ tay vịn.",
+          "D. Một chồng va li chắn lối đi."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "diagonally",
+          "meaning": "theo đường chéo"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 750,
+        "image_path": "assets/part1/p1-044.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "F",
+            "text": "A. Snow is being swept off the steps.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "B. One of the escalators has been fully enclosed by a wall.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "C. Several commuters are descending side by side.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "D. Snow has accumulated on the steps of two escalators.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. Snow is being swept off the steps.",
+          "B. One of the escalators has been fully enclosed by a wall.",
+          "C. Several commuters are descending side by side.",
+          "D. Snow has accumulated on the steps of two escalators."
+        ],
+        "answer": "D",
+        "explanation_vi": "Các dải tuyết trắng còn nằm trên cả hai dãy bậc. Không thấy người quét hay người đi xuống. Phân biệt trạng thái đã tích tụ với hành động đang dọn.",
+        "full_sentence_vi": "Tuyết đã đọng trên các bậc của hai thang cuốn.",
+        "options_vi": [
+          "A. Tuyết đang được quét khỏi các bậc.",
+          "B. Một thang cuốn đã bị tường bao kín hoàn toàn.",
+          "C. Vài hành khách đang đi xuống cạnh nhau.",
+          "D. Tuyết đã đọng trên các bậc của hai thang cuốn."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "accumulate",
+          "meaning": "tích tụ"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 750,
+        "image_path": "assets/part1/p1-045.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "M",
+            "text": "A. Blinds have been lowered over both windows.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "B. The conference tables are being folded away.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "C. A wall-mounted display is flanked by two large windows.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "M",
+            "text": "D. Attendees are distributing papers along the tables.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. Blinds have been lowered over both windows.",
+          "B. The conference tables are being folded away.",
+          "C. A wall-mounted display is flanked by two large windows.",
+          "D. Attendees are distributing papers along the tables."
+        ],
+        "answer": "C",
+        "explanation_vi": "Hai ô cửa lớn nằm hai bên màn hình tối trên tường. Có thể nhìn ra cây bên ngoài. Dù bàn có giấy, không có người phát giấy hoặc gấp bàn.",
+        "full_sentence_vi": "Một màn hình gắn trên tường nằm giữa hai cửa sổ lớn.",
+        "options_vi": [
+          "A. Rèm đã được hạ xuống che cả hai cửa sổ.",
+          "B. Các bàn hội nghị đang được gấp cất đi.",
+          "C. Một màn hình gắn trên tường nằm giữa hai cửa sổ lớn.",
+          "D. Người tham dự đang phát giấy dọc bàn."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "flank",
+          "meaning": "nằm ở hai bên"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 750,
+        "image_path": "assets/part1/p1-046.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "F",
+            "text": "A. All the goods have been individually wrapped.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "B. Assorted foods are displayed in open containers.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "C. The vendors are lowering the shutters of their stalls.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "D. A customer is wheeling a cart down an empty aisle.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. All the goods have been individually wrapped.",
+          "B. Assorted foods are displayed in open containers.",
+          "C. The vendors are lowering the shutters of their stalls.",
+          "D. A customer is wheeling a cart down an empty aisle."
+        ],
+        "answer": "B",
+        "explanation_vi": "Các khay và thùng mở miệng phía trước chứa thực phẩm bán rời. Có người đứng quanh quầy, không thấy đóng cửa hay xe đẩy đi trên lối vắng.",
+        "full_sentence_vi": "Nhiều loại thực phẩm được bày trong các vật đựng để mở.",
+        "options_vi": [
+          "A. Mọi món hàng đều đã được gói riêng.",
+          "B. Nhiều loại thực phẩm được bày trong các vật đựng để mở.",
+          "C. Người bán đang hạ cửa cuốn của sạp.",
+          "D. Một khách hàng đang đẩy xe dọc lối đi vắng."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "in bulk",
+          "meaning": "hàng rời số lượng lớn"
+        }
+      }
+    ]
+  }
+]

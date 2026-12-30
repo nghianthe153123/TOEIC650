@@ -15,3 +15,7 @@ npm-debug.log*
 
 # Exam in progress on this machine (restored when the exam view is rebuilt)
 memory/exam_progress.json
+memory/opened_exams.json
+
+# Copies made before a data migration
+/backups/

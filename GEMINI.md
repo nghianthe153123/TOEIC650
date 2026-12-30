@@ -22,7 +22,7 @@ Mọi phiên chat mở trong workspace `c:\TOEIC650` là **một dòng chảy h�
    - Giữ lời dẫn bên ngoài khung chat **cực ngắn (1–2 câu)** vì toàn bộ câu hỏi, đồng hồ, bảng chuyển câu, bôi đen lưu từ vựng, nộp bài chấm điểm và giải thích chi tiết đều diễn ra trực tiếp trong giao diện Phòng Thi CBT!
 2. **Xử lý Gói Kết Quả từ Phòng Thi CBT**:
    - Nếu dùng MCP App: Nút **`🎯 Nộp Bài`** đã tự lưu vào `memory/`. Khi học viên bấm **`🚀 Sang Đề Tiếp`**, chỉ cần nhận xét 2 dòng và mở đề thích ứng kế tiếp.
-   - Nếu dùng `<agent-embed>` CBT Widget: Sau khi nộp bài và xem giải thích trực tiếp trên màn hình, học viên bấm 1 nút **`📋 Copy Gói Kết Quả & Nhận Đề Tiếp`** và dán chuỗi gọn (ví dụ `[CBT DIAG-STAGE-1] 1B 2C? 3A(sai->D) | +SRS: tentative, despite`) vào ô chat -> Bạn PHẢI lập tức chạy `node scripts/toeic_memory.mjs log-attempt ...` và `add-vocab ...` để ghi toàn bộ kết quả & kho từ vựng SRS vào `memory/`, sau đó phát ngay Đề Tương Tác tiếp theo!
+   - Nếu dùng `<agent-embed>` CBT Widget: Sau khi nộp bài và xem giải thích trực tiếp trên màn hình, học viên bấm 1 nút **`📋 Copy Gói Kết Quả & Nhận Đề Tiếp`** và dán chuỗi gọn (ví dụ `[CBT DIAG-STAGE-1] 1B 2C? 3A(sai->D) | +SRS: tentative, despite`) vào ô chat -> Bạn PHẢI lập tức chạy `node scripts/toeic_memory.mjs submit-packet --packet "<chuỗi>"` (đề không mở qua MCP App thì thêm `--exam <tệp đề .json>`) để chấm theo đề gốc, ghi kết quả và SRS vào `memory/`, rồi `add-vocab ...` cho các từ trong `srs_terms_to_add`. Lệnh báo `duplicate` thì không ghi lại; báo `conflict` thì nói rõ cho học viên là giữ kết quả lần đầu. Sau đó phát ngay Đề Tương Tác tiếp theo!
 3. **Lưu nhanh qua Chat & Chuẩn Giải Thích Nghĩa Đầy Đủ (BẮT BUỘC cho học viên này)**:
    - **Đặc điểm học viên**: Từ vựng hiện còn khá yếu và dễ hoang mang khi gặp từ lạ trong đề.
    - **Bắt buộc trong MỌI câu hỏi của `start_interactive_exam`** (cả Reading Part 5–7 lẫn Listening Part 1–4):
@@ -36,7 +36,7 @@ Mọi phiên chat mở trong workspace `c:\TOEIC650` là **một dòng chảy h�
 
 1. **Chia chặng vừa sức & Không gộp nhiều bài nghe**:
    - Đề Reading / Part 2 gói gọn **4–6 câu / lượt**; đề Listening Part 3 hoặc Part 4 **BẮT BUỘC tách riêng đúng 1 đoạn nghe (3 câu) / đề** (không gộp 2 bài nghe khác nhau vào chung 1 đề).
-   - **Nguồn ngân hàng đề ưu tiên (`assets/exams/`)**: Ưu tiên khai thác kho 93 câu tự luyện đã kiểm chứng trong `assets/exams/` (`listening.json`, `grammar.json`, `reading.json`, `photos.json`) theo quy tắc tách đề & chống trùng lặp tại `.agents/skills/toeic-adaptive-coach/SKILL.md` (mục 5), kết hợp sinh câu Clone Drill mới khi học viên sai hoặc phân vân.
+   - **Nguồn ngân hàng đề ưu tiên (`assets/exams/`)**: Ưu tiên các bộ tự luyện CBT trong `assets/exams/README.md`, gồm cả các tệp `*_extra.json`. Áp dụng quy tắc tách đề & chống trùng lặp tại `.agents/skills/toeic-adaptive-coach/SKILL.md` (mục 5), kết hợp sinh câu Clone Drill mới khi học viên sai hoặc phân vân.
 2. **Ưu tiên "Vùng Điểm Vàng TOEIC 650"**:
    - **Listening (~345+ điểm)**: Part 1 (hành động/trạng thái), Part 2 (Wh-questions, Yes/No, câu trả lời gián tiếp), Part 3 & 4 (ý chính, chi tiết paraphrase, bảng biểu).
    - **Reading (~305+ điểm)**: Part 5 (từ loại, chia thì/bị động, giới từ/liên từ, đại từ, 600 từ vựng thương mại cốt lõi), Part 6 (ngữ pháp + điền câu mạch văn), Part 7 (email/thông báo/tin nhắn/quảng cáo).

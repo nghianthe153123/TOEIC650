@@ -16,8 +16,8 @@ async function startServer(t){
   const {StdioClientTransport} = await load('@modelcontextprotocol/sdk/client/stdio.js')
   const dir = fs.realpathSync.native(fs.mkdtempSync(path.join(os.tmpdir(),'toeic-server-')))
   const modules = path.join(dir,'mcp-app/node_modules')
-  fs.mkdirSync(path.join(dir,'mcp-app'))
-  for(const file of ['server.mjs','memory_core.mjs','package.json'])
+  fs.mkdirSync(path.join(dir,'mcp-app/src'),{recursive:true})
+  for(const file of ['server.mjs','memory_core.mjs','attempt_log.mjs','src/submission.js','package.json'])
     fs.copyFileSync(path.join(ROOT,'mcp-app',file),path.join(dir,'mcp-app',file))
   fs.cpSync(path.join(ROOT,'memory'),path.join(dir,'memory'),{recursive:true})
   fs.symlinkSync(path.join(ROOT,'mcp-app/node_modules'),modules,'junction')
@@ -54,6 +54,24 @@ test('mỗi lần mở đề chỉ ghi điểm một lần, kể cả khi mở l
 
   const second = (await server.call('start_interactive_exam',EXAM)).exam
   assert.notEqual(second.attempt_id,exam.attempt_id)
+})
+
+test('phòng thi được chấm theo đề đã lưu, không theo nhãn đúng/sai giao diện gửi lên',{timeout:30000},async t=>{
+  const server = await startServer(t)
+  const {exam} = await server.call('start_interactive_exam',{...EXAM,mode:'drill'})
+  const sent = submit(exam)
+  sent.records[0] = {...sent.records[0],choice:'B',correct:true} // đáp án đúng là A
+  assert.equal((await server.call('app_submit_exam',sent)).summary.correctCount,0)
+  const [row] = server.attempts(EXAM.exam_id)
+  assert.deepEqual([row.choice,row.answer,row.correct],['B','A',false])
+  const entry = server.ledger().exam_attempts.at(-1)
+  assert.deepEqual([entry.mode,entry.channel,entry.graded_by,entry.started_at],['drill','mcp','stored_exam',exam.opened_at])
+  assert.ok(entry.submitted_at>=entry.started_at)
+
+  sent.records[0].choice = 'A'
+  const {summary} = await server.call('app_submit_exam',sent)
+  assert.deepEqual([summary.duplicate,summary.conflict],[true,true])
+  assert.equal(server.attempts(EXAM.exam_id).length,1)
 })
 
 const PROGRESS = {answers:{1:{choice:'B',uncertain:true,struck:{C:true}}},currentIndex:0,viewAllQuestions:false,

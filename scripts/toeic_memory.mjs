@@ -21,11 +21,16 @@ import {
   saveVocabToVault,
   gradeSrsReview,
   recordExamSubmission,
+  submitAnswers,
+  findOpenedExam,
   getFullDashboardState,
   buildSessionReview,
   buildRoadmap,
   renderRoadmap
 } from '../mcp-app/memory_core.mjs';
+import { MODES } from '../mcp-app/attempt_log.mjs';
+import { migrateMemory } from '../mcp-app/migrate.mjs';
+import { parsePacket } from '../mcp-app/src/submission.js';
 
 const PEDAGOGY = {
   pass_confident: 'Đã nắm chắc — nâng bậc SRS.',
@@ -60,6 +65,14 @@ function print(data) {
 
 function isTruthyFlag(value) {
   return ['true', '1', 'yes'].includes(String(value).toLowerCase());
+}
+
+/** An exam file holds one exam, or a bank of them to pick from by id. */
+function readExamFile(file, examId) {
+  const data = loadJson(file);
+  const exam = [data].flat().find(e => e.exam_id === examId);
+  if (!exam) throw new Error(`Không thấy đề ${examId} trong ${file}.`);
+  return exam;
 }
 
 function refreshScore(curDate) {
@@ -150,13 +163,44 @@ const commands = {
             uncertain: isTruthyFlag(opts.uncertain ?? 'false')
           }
         ];
-    const summary = recordExamSubmission({ records, curDate });
+    const mode = opts.mode || 'unknown';
+    if (!MODES.includes(mode)) throw new Error(`--mode phải là một trong: ${MODES.join(', ')}`);
+    const summary = recordExamSubmission({
+      examId: opts['exam-id'],
+      attemptId: opts['attempt-id'],
+      records,
+      about: { mode, channel: 'cli', graded_by: 'client' },
+      curDate
+    });
     print({
+      duplicate: summary.duplicate,
+      conflict: summary.conflict,
       logged_count: summary.totalCount,
       phase: summary.phase,
       need_immediate_clone_drill_for_tags: summary.needCloneTags,
       evaluation: summary.evaluation
     });
+  },
+
+  /** Records the `[CBT ...]` string a learner pastes into the chat. */
+  'submit-packet'(opts, curDate) {
+    const { examId, attemptId, answers, srsTerms } = parsePacket(opts.packet);
+    const opened = opts.exam ? null : findOpenedExam({ attemptId, examId });
+    if (!opts.exam && !opened) throw new Error(`Không có đề ${examId} trên máy này. Thêm --exam <tệp đề .json> để chấm.`);
+    const summary = submitAnswers({
+      exam: opened ?? readExamFile(opts.exam, examId),
+      attemptId: attemptId ?? opts['attempt-id'] ?? opened?.attempt_id,
+      answers,
+      channel: 'chat',
+      gradedBy: opened ? 'stored_exam' : 'provided_exam',
+      curDate
+    });
+    const saved = new Set(loadJson(VAULT_PATH).items.map(it => it.term.trim().toLowerCase()));
+    print({ ...summary, srs_terms_to_add: srsTerms.filter(term => !saved.has(term.toLowerCase())) });
+  },
+
+  migrate(opts) {
+    print(migrateMemory({ apply: Boolean(opts.apply) }));
   },
 
   'save-session'(opts, curDate) {
@@ -185,4 +229,9 @@ if (!Object.hasOwn(commands, cmd ?? '')) {
   console.error(`Unknown command. Available: ${Object.keys(commands).join(' | ')}`);
   process.exit(1);
 }
-commands[cmd](opts, localTodayStr(opts.date));
+try {
+  commands[cmd](opts, localTodayStr(opts.date));
+} catch (err) {
+  console.error(err.message);
+  process.exit(1);
+}

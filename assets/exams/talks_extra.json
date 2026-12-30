@@ -1,0 +1,1674 @@
+[
+  {
+    "exam_id": "X3-450-1",
+    "title": "Part 3 · Đón khách · 450",
+    "initial_tab": "exam",
+    "time_limit_sec": 145,
+    "instructions": "Từ khóa trước khi nghe • guest – khách • platform – sân ga • sign – biển hiệu • train – tàu hỏa • entrance – lối vào. Đọc trước 3 câu rồi nghe một đoạn chung.",
+    "audio_script": [
+      {
+        "text": "Is our guest coming by bus, Leo?",
+        "speaker": "F",
+        "pause_ms": 500
+      },
+      {
+        "text": "No, her train arrives at ten. I'll wait on platform six. Could you make a sign with her name on it?",
+        "speaker": "M",
+        "pause_ms": 500
+      },
+      {
+        "text": "Of course. I'll bring it to you at the station entrance at nine forty.",
+        "speaker": "F",
+        "pause_ms": 500
+      }
+    ],
+    "questions": [
+      {
+        "num": 1,
+        "part": "part3",
+        "tag": "part3_4_gist_detail",
+        "band": 450,
+        "prompt": "How will the guest travel?",
+        "options": [
+          "A. By bus",
+          "B. By taxi",
+          "C. By train",
+          "D. By boat"
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Khách đi bằng gì? — Tàu hỏa.",
+        "explanation_vi": "Người nam bác bỏ xe buýt và nói tàu của khách đến lúc 10 giờ.",
+        "options_vi": [
+          "A. Xe buýt",
+          "B. Taxi",
+          "C. Tàu hỏa",
+          "D. Thuyền"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "by train",
+          "meaning": "đi bằng tàu hỏa"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part3",
+        "tag": "part3_4_gist_detail",
+        "band": 450,
+        "prompt": "Where will Leo wait for the guest?",
+        "options": [
+          "A. At a hotel",
+          "B. On a platform",
+          "C. At a bus stop",
+          "D. In a shop"
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Leo sẽ đợi khách ở đâu? — Trên sân ga.",
+        "explanation_vi": "Leo sẽ chờ trên sân ga số 6. Cổng ga là chỗ nhận biển từ đồng nghiệp.",
+        "options_vi": [
+          "A. Tại khách sạn",
+          "B. Trên sân ga",
+          "C. Ở trạm xe buýt",
+          "D. Trong cửa hàng"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "platform",
+          "meaning": "sân ga"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part3",
+        "tag": "part3_4_gist_detail",
+        "band": 450,
+        "prompt": "What does Leo ask the woman to do?",
+        "options": [
+          "A. Make a sign",
+          "B. Buy a ticket",
+          "C. Call the guest",
+          "D. Check the timetable"
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Leo nhờ người nữ làm gì? — Làm biển tên.",
+        "explanation_vi": "Sau Could you là việc làm biển ghi tên khách. Đón khách là phần Leo nhận làm.",
+        "options_vi": [
+          "A. Làm biển tên",
+          "B. Mua vé",
+          "C. Gọi khách",
+          "D. Xem lịch tàu"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "make a sign",
+          "meaning": "làm biển hiệu"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X4-450-1",
+    "title": "Part 4 · Giờ mở cửa · 450",
+    "initial_tab": "exam",
+    "time_limit_sec": 145,
+    "instructions": "Từ khóa trước khi nghe • pool – hồ bơi • locker – tủ đồ • desk – quầy • repair – sửa chữa • towel – khăn. Đọc trước 3 câu rồi nghe một đoạn chung.",
+    "audio_script": [
+      {
+        "text": "Welcome to Hilltop Sports Center. The pool opens at nine today because we're repairing a door. The gym is already open. Please leave your bags in the lockers next to the stairs. If you need a towel, ask for one at the front desk. Towels are free for members.",
+        "speaker": "N",
+        "pause_ms": 500
+      }
+    ],
+    "questions": [
+      {
+        "num": 1,
+        "part": "part4",
+        "tag": "part3_4_gist_detail",
+        "band": 450,
+        "prompt": "What opens at nine?",
+        "options": [
+          "A. The gym",
+          "B. The pool",
+          "C. The café",
+          "D. The shop"
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Khu vực nào mở lúc chín giờ? — Hồ bơi.",
+        "explanation_vi": "Hồ bơi mở lúc chín giờ do sửa cửa. Phòng tập đã mở rồi.",
+        "options_vi": [
+          "A. Phòng tập",
+          "B. Hồ bơi",
+          "C. Quán cà phê",
+          "D. Cửa hàng"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "pool",
+          "meaning": "hồ bơi"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part4",
+        "tag": "part3_4_gist_detail",
+        "band": 450,
+        "prompt": "Where should visitors put their bags?",
+        "options": [
+          "A. On the stairs",
+          "B. Near the pool",
+          "C. Behind the desk",
+          "D. In lockers"
+        ],
+        "answer": "D",
+        "full_sentence_vi": "Khách nên để túi ở đâu? — Trong tủ đồ.",
+        "explanation_vi": "Túi phải để trong tủ. Cầu thang chỉ là mốc để tìm tủ.",
+        "options_vi": [
+          "A. Trên cầu thang",
+          "B. Cạnh hồ",
+          "C. Sau quầy",
+          "D. Trong tủ đồ"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "locker",
+          "meaning": "tủ đồ"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part4",
+        "tag": "part3_4_gist_detail",
+        "band": 450,
+        "prompt": "What can members get for free?",
+        "options": [
+          "A. A snack",
+          "B. A lesson",
+          "C. A towel",
+          "D. A bag"
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Hội viên được nhận miễn phí thứ gì? — Khăn.",
+        "explanation_vi": "Câu cuối nói rõ khăn được cấp miễn phí cho hội viên, không phải mọi dịch vụ.",
+        "options_vi": [
+          "A. Đồ ăn nhẹ",
+          "B. Buổi học",
+          "C. Khăn",
+          "D. Túi"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "towel",
+          "meaning": "khăn"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X3-450-2",
+    "title": "Part 3 · Bữa trưa văn phòng · 450",
+    "initial_tab": "exam",
+    "time_limit_sec": 145,
+    "instructions": "Từ khóa trước khi nghe • order – đặt món • lunch – bữa trưa • fork – nĩa • salad – rau trộn • kitchen – bếp. Đọc trước 3 câu rồi nghe một đoạn chung.",
+    "audio_script": [
+      {
+        "text": "Tom, the sandwiches for lunch are here. Did you order any salads?",
+        "speaker": "F",
+        "pause_ms": 500
+      },
+      {
+        "text": "Yes, but the driver left them at the shop. He's coming back at twelve fifteen. Could you get some forks from the kitchen?",
+        "speaker": "M",
+        "pause_ms": 500
+      },
+      {
+        "text": "Sure. Can you put the sandwiches on the long table?",
+        "speaker": "F",
+        "pause_ms": 500
+      },
+      {
+        "text": "I'll do that now.",
+        "speaker": "M",
+        "pause_ms": 500
+      }
+    ],
+    "questions": [
+      {
+        "num": 1,
+        "part": "part3",
+        "tag": "part3_4_gist_detail",
+        "band": 450,
+        "prompt": "What did the driver forget?",
+        "options": [
+          "A. Salads",
+          "B. Sandwiches",
+          "C. Drinks",
+          "D. Cakes"
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Tài xế quên món nào? — Rau trộn.",
+        "explanation_vi": "Đại từ them chỉ rau trộn vừa được hỏi. Bánh mì đã đến.",
+        "options_vi": [
+          "A. Rau trộn",
+          "B. Bánh mì kẹp",
+          "C. Đồ uống",
+          "D. Bánh ngọt"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "leave something behind",
+          "meaning": "để quên thứ gì"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part3",
+        "tag": "part3_4_gist_detail",
+        "band": 450,
+        "prompt": "When will the driver return?",
+        "options": [
+          "A. At noon",
+          "B. At 12:50",
+          "C. At 12:15",
+          "D. At 1:15"
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Tài xế quay lại lúc nào? — Lúc 12 giờ 15.",
+        "explanation_vi": "Twelve fifteen là 12 giờ 15. Phân biệt fifteen với fifty.",
+        "options_vi": [
+          "A. Đúng trưa",
+          "B. Lúc 12 giờ 50",
+          "C. Lúc 12 giờ 15",
+          "D. Lúc 1 giờ 15"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "come back",
+          "meaning": "quay lại"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part3",
+        "tag": "part3_4_gist_detail",
+        "band": 450,
+        "prompt": "What will the woman do?",
+        "options": [
+          "A. Move the table",
+          "B. Arrange the sandwiches",
+          "C. Drive to the shop",
+          "D. Get some forks"
+        ],
+        "answer": "D",
+        "full_sentence_vi": "Người nữ sẽ làm gì? — Lấy nĩa.",
+        "explanation_vi": "Cô đồng ý lấy nĩa trong bếp rồi nhờ Tom xếp bánh lên bàn.",
+        "options_vi": [
+          "A. Di chuyển bàn",
+          "B. Xếp bánh mì",
+          "C. Lái xe đến cửa hàng",
+          "D. Lấy nĩa"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "fork",
+          "meaning": "nĩa"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X4-450-2",
+    "title": "Part 4 · Chuyến đi nông trại · 450",
+    "initial_tab": "exam",
+    "time_limit_sec": 145,
+    "instructions": "Từ khóa trước khi nghe • farm – nông trại • guide – hướng dẫn viên • field – cánh đồng • boots – ủng • barn – nhà kho nông trại. Đọc trước 3 câu rồi nghe một đoạn chung.",
+    "audio_script": [
+      {
+        "text": "Hello, I'm Ben, your guide at Clover Farm. First, we'll visit the apple trees. Then we'll walk across a wet field to the red barn to see the horses. Please put on the boots by the gate before we start. At eleven we'll return here for some apple juice.",
+        "speaker": "N",
+        "pause_ms": 500
+      }
+    ],
+    "questions": [
+      {
+        "num": 1,
+        "part": "part4",
+        "tag": "part3_4_gist_detail",
+        "band": 450,
+        "prompt": "Who is Ben?",
+        "options": [
+          "A. A driver",
+          "B. A cook",
+          "C. A photographer",
+          "D. A guide"
+        ],
+        "answer": "D",
+        "full_sentence_vi": "Ben là ai? — Hướng dẫn viên.",
+        "explanation_vi": "Ben tự giới thiệu là người hướng dẫn khách tại nông trại.",
+        "options_vi": [
+          "A. Tài xế",
+          "B. Đầu bếp",
+          "C. Nhiếp ảnh gia",
+          "D. Hướng dẫn viên"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "guide",
+          "meaning": "hướng dẫn viên"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part4",
+        "tag": "part3_4_gist_detail",
+        "band": 450,
+        "prompt": "What will visitors see first?",
+        "options": [
+          "A. Apple trees",
+          "B. Horses",
+          "C. A lake",
+          "D. A factory"
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Khách sẽ xem gì trước tiên? — Cây táo.",
+        "explanation_vi": "First đánh dấu điểm dừng ở vườn táo. Khách xem ngựa sau đó.",
+        "options_vi": [
+          "A. Cây táo",
+          "B. Ngựa",
+          "C. Hồ nước",
+          "D. Nhà máy"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "apple tree",
+          "meaning": "cây táo"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part4",
+        "tag": "part3_4_gist_detail",
+        "band": 450,
+        "prompt": "Why should the visitors wear boots?",
+        "options": [
+          "A. It is snowing",
+          "B. The ground is wet",
+          "C. They will ride horses",
+          "D. They will paint a gate"
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Vì sao khách nên mang ủng? — Đất ướt.",
+        "explanation_vi": "Đoàn phải băng qua đồng ướt. Họ chỉ xem ngựa, không có kế hoạch cưỡi.",
+        "options_vi": [
+          "A. Trời có tuyết",
+          "B. Đất ướt",
+          "C. Họ sẽ cưỡi ngựa",
+          "D. Họ sẽ sơn cổng"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "wet field",
+          "meaning": "cánh đồng ướt"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X3-550-1",
+    "title": "Part 3 · Sửa máy tính · 550",
+    "initial_tab": "exam",
+    "time_limit_sec": 145,
+    "instructions": "Từ khóa trước khi nghe • screen – màn hình • loaner – máy cho mượn • file – tập tin • repair – sửa chữa • transfer – chuyển. Đọc trước 3 câu rồi nghe một đoạn chung.",
+    "audio_script": [
+      {
+        "text": "The screen on my laptop keeps flashing. Can you fix it by lunch?",
+        "speaker": "F",
+        "pause_ms": 500
+      },
+      {
+        "text": "We need a part that won't arrive until Friday. I can lend you a laptop today, though.",
+        "speaker": "M",
+        "pause_ms": 500
+      },
+      {
+        "text": "That would help. Could you transfer my presentation to it? I'll call my manager to tell her about the delay.",
+        "speaker": "F",
+        "pause_ms": 500
+      },
+      {
+        "text": "Sure. Just leave both machines with me for ten minutes.",
+        "speaker": "M",
+        "pause_ms": 500
+      }
+    ],
+    "questions": [
+      {
+        "num": 1,
+        "part": "part3",
+        "tag": "part3_4_gist_detail",
+        "band": 550,
+        "prompt": "What is wrong with the laptop?",
+        "options": [
+          "A. A key is missing",
+          "B. The display flickers",
+          "C. It overheats",
+          "D. It will not charge"
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Máy tính gặp lỗi gì? — Màn hình nhấp nháy.",
+        "explanation_vi": "Flashing và flickers cùng diễn tả ánh sáng chớp liên tục. Vấn đề nằm ở màn hình.",
+        "options_vi": [
+          "A. Thiếu một phím",
+          "B. Màn hình nhấp nháy",
+          "C. Máy quá nóng",
+          "D. Máy không sạc được"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "flicker",
+          "meaning": "nhấp nháy"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part3",
+        "tag": "part3_4_gist_detail",
+        "band": 550,
+        "prompt": "What does the man offer?",
+        "options": [
+          "A. A loaner computer",
+          "B. A refund",
+          "C. A lunch voucher",
+          "D. A new monitor"
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Người nam đề nghị hỗ trợ gì? — Máy tính cho mượn.",
+        "explanation_vi": "Linh kiện chưa về nên anh đề nghị cho mượn máy trong lúc chờ sửa.",
+        "options_vi": [
+          "A. Máy tính cho mượn",
+          "B. Hoàn tiền",
+          "C. Phiếu ăn",
+          "D. Màn hình mới"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "loaner",
+          "meaning": "máy cho mượn"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part3",
+        "tag": "part3_4_gist_detail",
+        "band": 550,
+        "prompt": "What will the woman do herself?",
+        "options": [
+          "A. Transfer a file",
+          "B. Order a part",
+          "C. Notify her manager",
+          "D. Repair a laptop"
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Người nữ sẽ tự làm gì? — Báo cho quản lý.",
+        "explanation_vi": "Cô dùng I'll cho việc gọi quản lý. Chuyển bài thuyết trình là việc cô nhờ kỹ thuật viên.",
+        "options_vi": [
+          "A. Chuyển tập tin",
+          "B. Đặt linh kiện",
+          "C. Báo cho quản lý",
+          "D. Sửa máy"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "notify",
+          "meaning": "thông báo"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X4-550-1",
+    "title": "Part 4 · Gửi hàng · 550",
+    "initial_tab": "exam",
+    "time_limit_sec": 145,
+    "instructions": "Từ khóa trước khi nghe • parcel – bưu kiện • label – nhãn • pickup – lấy hàng • weigh – cân • counter – quầy. Đọc trước 3 câu rồi nghe một đoạn chung.",
+    "audio_script": [
+      {
+        "text": "This is Ruth at City Parcel calling about your pickup request. Our van is in the shop, so we won't reach your office until three instead of one. Please print the shipping labels before we arrive. Our driver will weigh the boxes. If you need earlier service, the counter on Pine Street is open now.",
+        "speaker": "N",
+        "pause_ms": 500
+      }
+    ],
+    "questions": [
+      {
+        "num": 1,
+        "part": "part4",
+        "tag": "part3_4_gist_detail",
+        "band": 550,
+        "prompt": "Why has the schedule changed?",
+        "options": [
+          "A. A road is closed",
+          "B. An office has moved",
+          "C. A vehicle needs repairs",
+          "D. A driver is sick"
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Vì sao lịch thay đổi? — Xe cần sửa.",
+        "explanation_vi": "In the shop khi nói về xe nghĩa là xe đang ở xưởng sửa. Vì vậy giờ lấy hàng bị lùi.",
+        "options_vi": [
+          "A. Đường bị chặn",
+          "B. Văn phòng chuyển chỗ",
+          "C. Xe cần sửa",
+          "D. Tài xế bị bệnh"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "in the shop",
+          "meaning": "đang ở xưởng sửa chữa"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part4",
+        "tag": "part3_4_gist_detail",
+        "band": 550,
+        "prompt": "When is the pickup now expected?",
+        "options": [
+          "A. At 1:00",
+          "B. At noon",
+          "C. At 4:00",
+          "D. At 3:00"
+        ],
+        "answer": "D",
+        "full_sentence_vi": "Dự kiến lấy hàng lúc mấy giờ sau điều chỉnh? — Lúc 3 giờ.",
+        "explanation_vi": "Three là lịch mới. Sau instead of là lịch cũ một giờ.",
+        "options_vi": [
+          "A. Lúc 1 giờ",
+          "B. Buổi trưa",
+          "C. Lúc 4 giờ",
+          "D. Lúc 3 giờ"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "instead of",
+          "meaning": "thay vì"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part4",
+        "tag": "part3_4_gist_detail",
+        "band": 550,
+        "prompt": "What should the customer do before the pickup?",
+        "options": [
+          "A. Print labels",
+          "B. Weigh boxes",
+          "C. Call a mechanic",
+          "D. Visit a counter"
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Khách cần làm gì trước khi xe đến? — In nhãn.",
+        "explanation_vi": "Khách được nhờ in nhãn. Tài xế cân thùng, còn ra quầy chỉ là lựa chọn nếu cần gửi sớm.",
+        "options_vi": [
+          "A. In nhãn",
+          "B. Cân thùng",
+          "C. Gọi thợ",
+          "D. Đến quầy"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "shipping label",
+          "meaning": "nhãn vận chuyển"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X3-550-2",
+    "title": "Part 3 · Thẻ ra vào · 550",
+    "initial_tab": "exam",
+    "time_limit_sec": 145,
+    "instructions": "Từ khóa trước khi nghe • badge – thẻ • temporary – tạm thời • valid – còn hiệu lực • shift – ca làm • security – bảo vệ. Đọc trước 3 câu rồi nghe một đoạn chung.",
+    "audio_script": [
+      {
+        "text": "My badge won't open the storage room. My shift starts in ten minutes.",
+        "speaker": "F",
+        "pause_ms": 500
+      },
+      {
+        "text": "Your badge was valid through yesterday. I'll issue a temporary one. Can you send security a recent photo for the permanent card?",
+        "speaker": "M",
+        "pause_ms": 500
+      },
+      {
+        "text": "I have one on my phone. Will the temporary card work upstairs too?",
+        "speaker": "F",
+        "pause_ms": 500
+      },
+      {
+        "text": "Yes, except in the laboratory.",
+        "speaker": "M",
+        "pause_ms": 500
+      }
+    ],
+    "questions": [
+      {
+        "num": 1,
+        "part": "part3",
+        "tag": "part3_4_gist_detail",
+        "band": 550,
+        "prompt": "Why is the woman unable to enter a room?",
+        "options": [
+          "A. Her badge has expired",
+          "B. The door is broken",
+          "C. Her shift was canceled",
+          "D. The room is occupied"
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Vì sao người nữ không thể vào phòng? — Thẻ hết hạn.",
+        "explanation_vi": "Thẻ chỉ có hiệu lực đến hết hôm qua. Ca làm sắp bắt đầu, không bị hủy.",
+        "options_vi": [
+          "A. Thẻ hết hạn",
+          "B. Cửa hỏng",
+          "C. Ca bị hủy",
+          "D. Phòng có người"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "expire",
+          "meaning": "hết hiệu lực"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part3",
+        "tag": "part3_4_gist_detail",
+        "band": 550,
+        "prompt": "What is the woman asked to provide?",
+        "options": [
+          "A. A phone number",
+          "B. A work schedule",
+          "C. A key",
+          "D. A photograph"
+        ],
+        "answer": "D",
+        "full_sentence_vi": "Người nữ được yêu cầu cung cấp gì? — Ảnh.",
+        "explanation_vi": "Anh yêu cầu gửi ảnh gần đây cho bảo vệ để làm thẻ lâu dài. Điện thoại là nơi lưu ảnh.",
+        "options_vi": [
+          "A. Số điện thoại",
+          "B. Lịch làm việc",
+          "C. Chìa khóa",
+          "D. Ảnh"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "recent photo",
+          "meaning": "ảnh gần đây"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part3",
+        "tag": "part3_4_gist_detail",
+        "band": 550,
+        "prompt": "Where will the temporary badge fail to work?",
+        "options": [
+          "A. In the storage room",
+          "B. In the laboratory",
+          "C. At the main entrance",
+          "D. In every upstairs office"
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Thẻ tạm không dùng được ở đâu? — Phòng thí nghiệm.",
+        "explanation_vi": "Sau except là nơi bị loại trừ duy nhất được nêu, tức phòng thí nghiệm.",
+        "options_vi": [
+          "A. Kho",
+          "B. Phòng thí nghiệm",
+          "C. Cổng chính",
+          "D. Mọi văn phòng tầng trên"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "except",
+          "meaning": "ngoại trừ"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X4-550-2",
+    "title": "Part 4 · Giới thiệu lớp học · 550",
+    "initial_tab": "exam",
+    "time_limit_sec": 145,
+    "instructions": "Từ khóa trước khi nghe • workshop – buổi thực hành • clay – đất sét • apron – tạp dề • fee – phí • collect – đến lấy. Đọc trước 3 câu rồi nghe một đoạn chung.",
+    "audio_script": [
+      {
+        "text": "Thank you for signing up for our pottery workshop. Your fee covers the clay and the use of our tools. Bring an apron, as the studio no longer rents them out. We'll show you how to make a bowl on Saturday. Your bowls have to be fired in our oven, so you can collect them the following Wednesday.",
+        "speaker": "N",
+        "pause_ms": 500
+      }
+    ],
+    "questions": [
+      {
+        "num": 1,
+        "part": "part4",
+        "tag": "part3_4_gist_detail",
+        "band": 550,
+        "prompt": "What will participants learn to make?",
+        "options": [
+          "A. An apron",
+          "B. An oven",
+          "C. A tool",
+          "D. A bowl"
+        ],
+        "answer": "D",
+        "full_sentence_vi": "Người tham gia sẽ học làm gì? — Cái bát.",
+        "explanation_vi": "Động từ make gắn với chiếc bát. Lò và dụng cụ được dùng để sản xuất.",
+        "options_vi": [
+          "A. Tạp dề",
+          "B. Lò nung",
+          "C. Dụng cụ",
+          "D. Cái bát"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "pottery",
+          "meaning": "đồ gốm"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part4",
+        "tag": "part3_4_gist_detail",
+        "band": 550,
+        "prompt": "What must participants bring?",
+        "options": [
+          "A. Clay",
+          "B. Tools",
+          "C. An apron",
+          "D. A sample bowl"
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Người tham gia phải mang gì? — Tạp dề.",
+        "explanation_vi": "Xưởng đã ngừng cho thuê tạp dề. Đất sét và dụng cụ có trong học phí.",
+        "options_vi": [
+          "A. Đất sét",
+          "B. Dụng cụ",
+          "C. Tạp dề",
+          "D. Bát mẫu"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "apron",
+          "meaning": "tạp dề"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part4",
+        "tag": "part3_4_gist_detail",
+        "band": 550,
+        "prompt": "Why will participants return on Wednesday?",
+        "options": [
+          "A. To pay a fee",
+          "B. To pick up finished work",
+          "C. To attend a demonstration",
+          "D. To rent equipment"
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Vì sao người học quay lại vào thứ Tư? — Nhận thành phẩm.",
+        "explanation_vi": "Bát cần được nung sau buổi học thứ Bảy. Thứ Tư là ngày đến lấy bát.",
+        "options_vi": [
+          "A. Đóng phí",
+          "B. Nhận thành phẩm",
+          "C. Xem hướng dẫn",
+          "D. Thuê thiết bị"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "collect",
+          "meaning": "đến lấy"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X3-650-1",
+    "title": "Part 3 · Điều chỉnh lịch giao · 650",
+    "initial_tab": "exam",
+    "time_limit_sec": 145,
+    "instructions": "Từ khóa trước khi nghe • supplier – nhà cung cấp • crate – thùng hàng • dock – bến nhận hàng • reserve – đặt trước • unload – dỡ hàng. Đọc trước 3 câu rồi nghe một đoạn chung.",
+    "audio_script": [
+      {
+        "text": "The supplier can deliver the glass panels a day early if we can unload them on Tuesday.",
+        "speaker": "F",
+        "pause_ms": 500
+      },
+      {
+        "text": "We'd save a day's rental on the crane. I'll check whether the operator can come in. Could you reserve a dock that can handle a truck over eight tons?",
+        "speaker": "M",
+        "pause_ms": 500
+      },
+      {
+        "text": "Sure. The only one large enough is usually busy in the morning. I'll book it for two.",
+        "speaker": "F",
+        "pause_ms": 500
+      },
+      {
+        "text": "Good. Hold off on confirming with the supplier until I hear from the operator.",
+        "speaker": "M",
+        "pause_ms": 500
+      }
+    ],
+    "questions": [
+      {
+        "num": 1,
+        "part": "part3",
+        "tag": "part3_4_gist_detail",
+        "band": 650,
+        "prompt": "Why does the man favor an early delivery?",
+        "options": [
+          "A. To inspect a truck",
+          "B. To meet a new supplier",
+          "C. To reduce rental costs",
+          "D. To avoid overtime"
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Vì sao người nam muốn nhận hàng sớm? — Giảm tiền thuê.",
+        "explanation_vi": "Nếu nhận sớm, họ bớt được một ngày thuê cần cẩu. Không có thông tin về tiền làm thêm.",
+        "options_vi": [
+          "A. Kiểm tra xe",
+          "B. Gặp nhà cung cấp mới",
+          "C. Giảm tiền thuê",
+          "D. Tránh tăng ca"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "rental cost",
+          "meaning": "chi phí thuê"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part3",
+        "tag": "part3_4_gist_detail",
+        "band": 650,
+        "prompt": "Dock limits — North 6 tons · East 8 tons · West 12 tons · South 5 tons. Which dock will the woman reserve?",
+        "options": [
+          "A. West",
+          "B. North",
+          "C. East",
+          "D. South"
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Người nữ sẽ đặt bến nào? — Phía Tây.",
+        "explanation_vi": "Xe nặng hơn tám tấn nên bến Đông đúng tám tấn chưa đủ. Chỉ bến Tây chịu được tải lớn hơn.",
+        "options_vi": [
+          "A. Phía Tây",
+          "B. Phía Bắc",
+          "C. Phía Đông",
+          "D. Phía Nam"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "handle a load",
+          "meaning": "chịu tải"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part3",
+        "tag": "part3_4_gist_detail",
+        "band": 650,
+        "prompt": "What must happen before the supplier is notified?",
+        "options": [
+          "A. Return a truck",
+          "B. Unpack the panels",
+          "C. Rent a second crane",
+          "D. Check the crane operator’s availability"
+        ],
+        "answer": "D",
+        "full_sentence_vi": "Cần làm gì trước khi báo lại nhà cung cấp? — Xác nhận người vận hành rảnh.",
+        "explanation_vi": "Hold off nghĩa là tạm hoãn. Người nam muốn đợi phản hồi của người vận hành rồi mới chốt.",
+        "options_vi": [
+          "A. Trả xe",
+          "B. Mở kiện kính",
+          "C. Thuê cần cẩu thứ hai",
+          "D. Xác nhận người vận hành rảnh"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "hold off on",
+          "meaning": "tạm hoãn"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X4-650-1",
+    "title": "Part 4 · Lịch chiếu · 650",
+    "initial_tab": "exam",
+    "time_limit_sec": 145,
+    "instructions": "Từ khóa trước khi nghe • screening – suất chiếu • venue – địa điểm • caption – phụ đề • stub – cuống vé • admission – vé vào cửa. Đọc trước 3 câu rồi nghe một đoạn chung.",
+    "audio_script": [
+      {
+        "text": "A quick update for festival visitors. The documentary scheduled for Hall A will now be shown in the hall originally assigned to Short Films. Only the rooms are changing, not the times. The captioning system in Hall A is down, and the documentary requires it. Keep your ticket stub. It gets you into this evening's discussion for half price. Please direct questions to our volunteers in green shirts.",
+        "speaker": "N",
+        "pause_ms": 500
+      }
+    ],
+    "questions": [
+      {
+        "num": 1,
+        "part": "part4",
+        "tag": "part3_4_gist_detail",
+        "band": 650,
+        "prompt": "Why was a change necessary?",
+        "options": [
+          "A. Equipment failed",
+          "B. A speaker withdrew",
+          "C. A film arrived late",
+          "D. Tickets sold out"
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Vì sao cần thay đổi? — Thiết bị hỏng.",
+        "explanation_vi": "Hệ thống phụ đề ở phòng A bị hỏng. Phim tài liệu cần hệ thống này nên phải chuyển phòng.",
+        "options_vi": [
+          "A. Thiết bị hỏng",
+          "B. Diễn giả rút lui",
+          "C. Phim đến trễ",
+          "D. Vé bán hết"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "be down",
+          "meaning": "ngừng hoạt động"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part4",
+        "tag": "part3_4_gist_detail",
+        "band": 650,
+        "prompt": "Program — A Documentary · B Animation · C Short Films · D Classics. Where will the documentary be shown?",
+        "options": [
+          "A. Hall A",
+          "B. Hall C",
+          "C. Hall B",
+          "D. Hall D"
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Phim tài liệu sẽ chiếu ở phòng nào? — Phòng C.",
+        "explanation_vi": "Tra phòng ban đầu của phim ngắn là C. Thời gian không đổi nhưng địa điểm đã đổi.",
+        "options_vi": [
+          "A. Phòng A",
+          "B. Phòng C",
+          "C. Phòng B",
+          "D. Phòng D"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "originally assigned",
+          "meaning": "được phân ban đầu"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part4",
+        "tag": "part3_4_gist_detail",
+        "band": 650,
+        "prompt": "What benefit does a ticket stub provide?",
+        "options": [
+          "A. Free festival admission",
+          "B. Priority seating",
+          "C. A discount on a discussion",
+          "D. A refund"
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Cuống vé đem lại lợi ích gì? — Giảm phí buổi thảo luận.",
+        "explanation_vi": "Half price nghĩa là chỉ trả nửa giá khi dự thảo luận tối nay, không phải miễn phí.",
+        "options_vi": [
+          "A. Vào lễ hội miễn phí",
+          "B. Ưu tiên chỗ ngồi",
+          "C. Giảm phí buổi thảo luận",
+          "D. Hoàn tiền"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "half price",
+          "meaning": "nửa giá"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X3-650-2",
+    "title": "Part 3 · Đặt in bao bì · 650",
+    "initial_tab": "exam",
+    "time_limit_sec": 145,
+    "instructions": "Từ khóa trước khi nghe • proof – bản in thử • batch – lô hàng • approve – duyệt • shade – sắc độ • dispatch – gửi đi. Đọc trước 3 câu rồi nghe một đoạn chung.",
+    "audio_script": [
+      {
+        "text": "The logo on the proof looks a shade lighter than the one on our boxes.",
+        "speaker": "F",
+        "pause_ms": 500
+      },
+      {
+        "text": "That's because the sample was printed on glossy paper. The full batch will be on the usual stock.",
+        "speaker": "M",
+        "pause_ms": 500
+      },
+      {
+        "text": "I'd still like to see one on that paper before I approve the run. Could you have it on my desk by noon?",
+        "speaker": "F",
+        "pause_ms": 500
+      },
+      {
+        "text": "I can dispatch a courier at eleven. Would you let our sales team know the launch date is safe?",
+        "speaker": "M",
+        "pause_ms": 500
+      },
+      {
+        "text": "Yes, I'll write to them now.",
+        "speaker": "F",
+        "pause_ms": 500
+      }
+    ],
+    "questions": [
+      {
+        "num": 1,
+        "part": "part3",
+        "tag": "part3_4_gist_detail",
+        "band": 650,
+        "prompt": "What concerns the woman?",
+        "options": [
+          "A. An incorrect price",
+          "B. A color difference",
+          "C. A damaged box",
+          "D. A misspelled name"
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Điều gì khiến người nữ lo ngại? — Chênh lệch màu.",
+        "explanation_vi": "Cô nhận thấy logo nhạt hơn trên hộp. Shade chỉ sắc độ màu, không nói kích thước hay giá.",
+        "options_vi": [
+          "A. Giá sai",
+          "B. Chênh lệch màu",
+          "C. Hộp bị hỏng",
+          "D. Tên viết sai"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "a shade lighter",
+          "meaning": "nhạt hơn một chút"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part3",
+        "tag": "part3_4_gist_detail",
+        "band": 650,
+        "prompt": "What does the woman want before approving production?",
+        "options": [
+          "A. A revised budget",
+          "B. A later launch",
+          "C. A glossy catalog",
+          "D. A sample on standard paper"
+        ],
+        "answer": "D",
+        "full_sentence_vi": "Trước khi duyệt sản xuất cô cần gì? — Bản mẫu trên giấy thường dùng.",
+        "explanation_vi": "That paper chỉ loại giấy sẽ dùng cho cả lô. Mẫu giấy bóng chính là bản cô đã xem.",
+        "options_vi": [
+          "A. Ngân sách mới",
+          "B. Lùi ngày ra mắt",
+          "C. Ca-ta-lô giấy bóng",
+          "D. Bản mẫu trên giấy thường dùng"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "proof",
+          "meaning": "bản in thử"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part3",
+        "tag": "part3_4_gist_detail",
+        "band": 650,
+        "prompt": "What will the woman do next?",
+        "options": [
+          "A. Contact the sales team",
+          "B. Hire a courier",
+          "C. Print a sample",
+          "D. Move a deadline"
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Tiếp theo người nữ sẽ làm gì? — Liên hệ bộ phận bán hàng.",
+        "explanation_vi": "Người nam thu xếp chuyển mẫu. Cô nhận lời viết cho nhóm bán hàng ngay để xác nhận lịch ra mắt.",
+        "options_vi": [
+          "A. Liên hệ bộ phận bán hàng",
+          "B. Thuê người giao",
+          "C. In mẫu",
+          "D. Đổi hạn chót"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "dispatch",
+          "meaning": "gửi đi"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X4-650-2",
+    "title": "Part 4 · Kiểm kê cửa hàng · 650",
+    "initial_tab": "exam",
+    "time_limit_sec": 145,
+    "instructions": "Từ khóa trước khi nghe • inventory – kiểm kê • aisle – lối đi • count – đếm • seal – niêm phong • damaged – hư hỏng. Đọc trước 3 câu rồi nghe một đoạn chung.",
+    "audio_script": [
+      {
+        "text": "Before tonight's inventory, switch off your handheld scanners. The software update didn't go through, so use the paper forms in your folders. Count sealed cartons as full boxes without opening them. Set aside any damaged merchandise for me to review tomorrow. I'll enter the figures into the system myself. Please leave your completed forms in the tray by the staff entrance before you clock out.",
+        "speaker": "N",
+        "pause_ms": 500
+      }
+    ],
+    "questions": [
+      {
+        "num": 1,
+        "part": "part4",
+        "tag": "part3_4_gist_detail",
+        "band": 650,
+        "prompt": "Why are paper forms needed?",
+        "options": [
+          "A. The power is out",
+          "B. The folders are missing",
+          "C. The scanners were sold",
+          "D. An update failed"
+        ],
+        "answer": "D",
+        "full_sentence_vi": "Vì sao cần dùng biểu mẫu giấy? — Cập nhật thất bại.",
+        "explanation_vi": "Didn't go through nghĩa là cập nhật không thành công. Máy quét vẫn còn nhưng chưa dùng được.",
+        "options_vi": [
+          "A. Mất điện",
+          "B. Thất lạc bìa hồ sơ",
+          "C. Máy quét đã bán",
+          "D. Cập nhật thất bại"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "go through",
+          "meaning": "hoàn tất thành công"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part4",
+        "tag": "part3_4_gist_detail",
+        "band": 650,
+        "prompt": "What should workers do with damaged items?",
+        "options": [
+          "A. Discard them",
+          "B. Reseal them",
+          "C. Separate them",
+          "D. Sell them at a discount"
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Nhân viên cần làm gì với hàng hỏng? — Để riêng.",
+        "explanation_vi": "Set aside nghĩa là để riêng để người nói kiểm tra vào ngày mai. Không được tự vứt hàng.",
+        "options_vi": [
+          "A. Vứt đi",
+          "B. Niêm phong lại",
+          "C. Để riêng",
+          "D. Bán giảm giá"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "set aside",
+          "meaning": "để riêng"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part4",
+        "tag": "part3_4_gist_detail",
+        "band": 650,
+        "prompt": "What will the speaker do personally?",
+        "options": [
+          "A. Distribute scanners",
+          "B. Enter the totals",
+          "C. Open every carton",
+          "D. Collect customer orders"
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Chính người nói sẽ làm việc gì? — Nhập số liệu.",
+        "explanation_vi": "Myself nhấn mạnh người nói sẽ nhập số. Nhân viên chỉ điền phiếu rồi để vào khay.",
+        "options_vi": [
+          "A. Phát máy quét",
+          "B. Nhập số liệu",
+          "C. Mở mọi thùng",
+          "D. Nhận đơn khách"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "enter the figures",
+          "meaning": "nhập số liệu"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X3-750-1",
+    "title": "Part 3 · Gia hạn hợp đồng · 750",
+    "initial_tab": "exam",
+    "time_limit_sec": 145,
+    "instructions": "Từ khóa trước khi nghe • renewal – gia hạn • clause – điều khoản • waive – miễn • notice – thông báo • rate – đơn giá. Đọc trước 3 câu rồi nghe một đoạn chung.",
+    "audio_script": [
+      {
+        "text": "Our maintenance contract renews automatically on July first unless we give thirty days' notice. The new rate is steep.",
+        "speaker": "F",
+        "pause_ms": 500
+      },
+      {
+        "text": "True, but the competitor's quote leaves out emergency visits. Once you factor those in, we'd barely break even.",
+        "speaker": "M",
+        "pause_ms": 500
+      },
+      {
+        "text": "What if we stay, provided they waive the weekend surcharge?",
+        "speaker": "F",
+        "pause_ms": 500
+      },
+      {
+        "text": "I'll put that to them. In the meantime, draft a cancellation letter, but don't send it. We need a fallback if talks stall.",
+        "speaker": "M",
+        "pause_ms": 500
+      }
+    ],
+    "questions": [
+      {
+        "num": 1,
+        "part": "part3",
+        "tag": "part3_4_gist_detail",
+        "band": 750,
+        "prompt": "What does the man imply about switching providers?",
+        "options": [
+          "A. Emergency visits would be free",
+          "B. Savings would be minimal",
+          "C. Service would be faster",
+          "D. Notice would be unnecessary"
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Người nam ngụ ý gì về việc đổi nhà cung cấp? — Tiết kiệm rất ít.",
+        "explanation_vi": "Barely break even cho thấy sau khi cộng chi phí phát sinh, lợi ích tài chính gần như mất hết.",
+        "options_vi": [
+          "A. Miễn phí xử lý khẩn cấp",
+          "B. Tiết kiệm rất ít",
+          "C. Dịch vụ nhanh hơn",
+          "D. Không cần báo trước"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "break even",
+          "meaning": "hòa vốn"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part3",
+        "tag": "part3_4_gist_detail",
+        "band": 750,
+        "prompt": "Under what condition would the woman favor renewal?",
+        "options": [
+          "A. Shorter notice",
+          "B. A longer contract",
+          "C. Removal of an extra charge",
+          "D. A new service area"
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Điều kiện nào khiến người nữ muốn gia hạn? — Bỏ một khoản phụ phí.",
+        "explanation_vi": "Provided nêu điều kiện. Cô muốn nhà cung cấp miễn phụ phí cuối tuần, không yêu cầu đổi thời hạn.",
+        "options_vi": [
+          "A. Rút ngắn hạn báo trước",
+          "B. Hợp đồng dài hơn",
+          "C. Bỏ một khoản phụ phí",
+          "D. Đổi khu vực phục vụ"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "waive a surcharge",
+          "meaning": "miễn phụ phí"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part3",
+        "tag": "part3_4_gist_detail",
+        "band": 750,
+        "prompt": "Why should a letter be drafted?",
+        "options": [
+          "A. To prepare for failed negotiations",
+          "B. To accept an offer",
+          "C. To dispute a bill",
+          "D. To thank a technician"
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Vì sao cần soạn sẵn thư? — Đề phòng đàm phán thất bại.",
+        "explanation_vi": "Fallback là phương án dự phòng. Người nam dặn chỉ soạn, chưa gửi vì còn thương lượng.",
+        "options_vi": [
+          "A. Đề phòng đàm phán thất bại",
+          "B. Chấp nhận đề nghị",
+          "C. Khiếu nại hóa đơn",
+          "D. Cảm ơn kỹ thuật viên"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "fallback",
+          "meaning": "phương án dự phòng"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X4-750-1",
+    "title": "Part 4 · Chính sách hoàn phí · 750",
+    "initial_tab": "exam",
+    "time_limit_sec": 145,
+    "instructions": "Từ khóa trước khi nghe • claim – yêu cầu hoàn phí • receipt – biên lai • allowance – hạn mức • eligible – đủ điều kiện • itemized – liệt kê chi tiết. Đọc trước 3 câu rồi nghe một đoạn chung.",
+    "audio_script": [
+      {
+        "text": "A reminder for staff returning from field assignments. The daily meal allowance is a ceiling, not a flat payment. If you spent less, claim only what you paid. A card statement alone won't do for expenses above thirty dollars. Attach an itemized receipt. Normally claims are due on Friday, but with the payroll team moving offices, anything received by noon the following Monday will still make this month's payment cycle.",
+        "speaker": "N",
+        "pause_ms": 500
+      }
+    ],
+    "questions": [
+      {
+        "num": 1,
+        "part": "part4",
+        "tag": "part3_4_gist_detail",
+        "band": 750,
+        "prompt": "What does the speaker mean by calling the allowance a ceiling?",
+        "options": [
+          "A. It sets an upper limit",
+          "B. It guarantees a fixed amount",
+          "C. It includes accommodation",
+          "D. It applies only to managers"
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Gọi hạn mức là trần có nghĩa gì? — Đặt mức tối đa.",
+        "explanation_vi": "Nếu chi ít hơn thì chỉ được kê đúng thực chi. Do đó hạn mức không phải số tiền mặc định.",
+        "options_vi": [
+          "A. Đặt mức tối đa",
+          "B. Bảo đảm khoản cố định",
+          "C. Gồm tiền phòng",
+          "D. Chỉ áp dụng cho quản lý"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "ceiling",
+          "meaning": "mức trần"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part4",
+        "tag": "part3_4_gist_detail",
+        "band": 750,
+        "prompt": "What is required for a meal costing 36 dollars?",
+        "options": [
+          "A. Only a card statement",
+          "B. A hotel invoice",
+          "C. Written permission",
+          "D. An itemized receipt"
+        ],
+        "answer": "D",
+        "full_sentence_vi": "Bữa ăn 36 đô cần chứng từ nào? — Biên lai chi tiết.",
+        "explanation_vi": "36 vượt ngưỡng 30 nên sao kê đơn thuần không đủ. Cần đính kèm biên lai từng mục.",
+        "options_vi": [
+          "A. Chỉ sao kê thẻ",
+          "B. Hóa đơn khách sạn",
+          "C. Giấy phép",
+          "D. Biên lai chi tiết"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "itemized receipt",
+          "meaning": "biên lai chi tiết"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part4",
+        "tag": "part3_4_gist_detail",
+        "band": 750,
+        "prompt": "Why is more time being allowed?",
+        "options": [
+          "A. A bank is closed",
+          "B. A department is relocating",
+          "C. A holiday was added",
+          "D. Rates are under review"
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Vì sao hạn nộp được kéo dài? — Một bộ phận chuyển văn phòng.",
+        "explanation_vi": "Nhóm tính lương chuyển chỗ nên tạm nhận đến trưa thứ Hai thay cho hạn thứ Sáu.",
+        "options_vi": [
+          "A. Ngân hàng đóng cửa",
+          "B. Một bộ phận chuyển văn phòng",
+          "C. Thêm ngày nghỉ",
+          "D. Đang xét đơn giá"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "relocate",
+          "meaning": "chuyển địa điểm"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X3-750-2",
+    "title": "Part 3 · Đổi mặt bằng · 750",
+    "initial_tab": "exam",
+    "time_limit_sec": 145,
+    "instructions": "Từ khóa trước khi nghe • lease – hợp đồng thuê • foot traffic – lượng người qua lại • offset – bù đắp • vacant – trống • estimate – ước tính. Đọc trước 3 câu rồi nghe một đoạn chung.",
+    "audio_script": [
+      {
+        "text": "That vacant unit beside the station gets twice the foot traffic of our current shop.",
+        "speaker": "F",
+        "pause_ms": 500
+      },
+      {
+        "text": "At twice the rent, I'd hope so. Did the agent say who pays for the alterations?",
+        "speaker": "M",
+        "pause_ms": 500
+      },
+      {
+        "text": "The owner will cover the wiring, but the partitions are on us. Our contractor thinks we can reuse most of the existing panels.",
+        "speaker": "F",
+        "pause_ms": 500
+      },
+      {
+        "text": "That might tip the balance. I'll have her price both scenarios. Could you ask the agent how long the owner's offer stands?",
+        "speaker": "M",
+        "pause_ms": 500
+      }
+    ],
+    "questions": [
+      {
+        "num": 1,
+        "part": "part3",
+        "tag": "part3_4_gist_detail",
+        "band": 750,
+        "prompt": "What does the man suggest about the rent?",
+        "options": [
+          "A. The rent has been reduced",
+          "B. The shop is rent-free",
+          "C. The amount is unknown",
+          "D. The higher cost warrants more visitors"
+        ],
+        "answer": "D",
+        "full_sentence_vi": "Người nam ngụ ý gì về tiền thuê? — Giá cao thì phải có nhiều khách hơn.",
+        "explanation_vi": "Câu đáp mang ý dè dặt. Tiền thuê gấp đôi thì lượng người qua lại tăng cũng là điều anh kỳ vọng.",
+        "options_vi": [
+          "A. Giá đã giảm",
+          "B. Được miễn thuê",
+          "C. Chưa biết giá",
+          "D. Giá cao thì phải có nhiều khách hơn"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "foot traffic",
+          "meaning": "lượng người qua lại"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part3",
+        "tag": "part3_4_gist_detail",
+        "band": 750,
+        "prompt": "What might make the move more attractive?",
+        "options": [
+          "A. Reusing materials",
+          "B. Extending opening hours",
+          "C. Removing all wiring",
+          "D. Sharing space"
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Điều gì có thể khiến việc chuyển cửa hàng hấp dẫn hơn? — Tận dụng vật liệu.",
+        "explanation_vi": "That chỉ việc dùng lại các tấm ngăn. Khoản tiết kiệm có thể làm thay đổi quyết định vì bên thuê chịu phí vách ngăn.",
+        "options_vi": [
+          "A. Tận dụng vật liệu",
+          "B. Kéo dài giờ mở cửa",
+          "C. Tháo hết dây điện",
+          "D. Chia sẻ mặt bằng"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "tip the balance",
+          "meaning": "làm thay đổi quyết định"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part3",
+        "tag": "part3_4_gist_detail",
+        "band": 750,
+        "prompt": "What is the woman asked to find out?",
+        "options": [
+          "A. How much panels cost",
+          "B. Who installs wiring",
+          "C. When an offer expires",
+          "D. How many shoppers visit"
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Người nữ được nhờ tìm hiểu điều gì? — Khi nào đề nghị hết hạn.",
+        "explanation_vi": "How long the offer stands hỏi thời gian đề nghị còn hiệu lực. Chính người nam sẽ nhờ nhà thầu báo giá.",
+        "options_vi": [
+          "A. Giá tấm ngăn",
+          "B. Ai lắp dây",
+          "C. Khi nào đề nghị hết hạn",
+          "D. Lượng khách ghé"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "offer stands",
+          "meaning": "đề nghị còn hiệu lực"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "X4-750-2",
+    "title": "Part 4 · Tài trợ nghiên cứu · 750",
+    "initial_tab": "exam",
+    "time_limit_sec": 145,
+    "instructions": "Từ khóa trước khi nghe • grant – khoản tài trợ • panel – hội đồng • proposal – đề xuất • revise – chỉnh sửa • round – vòng xét. Đọc trước 3 câu rồi nghe một đoạn chung.",
+    "audio_script": [
+      {
+        "text": "Several applicants have asked whether a request for a revised budget means their grant has been approved. It doesn't. The panel is simply trying to compare proposals on an equal footing. This year, equipment is funded separately, so deduct equipment costs from your original total. Leave travel and staffing estimates untouched. If you submitted a budget without equipment in the first place, a brief email confirming that will suffice. There's no need to upload the form again.",
+        "speaker": "N",
+        "pause_ms": 500
+      }
+    ],
+    "questions": [
+      {
+        "num": 1,
+        "part": "part4",
+        "tag": "part3_4_gist_detail",
+        "band": 750,
+        "prompt": "What misconception is the speaker correcting?",
+        "options": [
+          "A. Travel is prohibited",
+          "B. A deadline has passed",
+          "C. A revision request guarantees funding",
+          "D. All projects were rejected"
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Người nói đang đính chính hiểu lầm nào? — Yêu cầu sửa là chắc chắn được tài trợ.",
+        "explanation_vi": "It doesn't phủ định suy đoán đã được duyệt. Hội đồng chỉ muốn so sánh theo cùng tiêu chí.",
+        "options_vi": [
+          "A. Cấm đi công tác",
+          "B. Đã hết hạn",
+          "C. Yêu cầu sửa là chắc chắn được tài trợ",
+          "D. Mọi dự án đều bị loại"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "grant",
+          "meaning": "khoản tài trợ"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part4",
+        "tag": "part3_4_gist_detail",
+        "band": 750,
+        "prompt": "Which expense should be removed from the total?",
+        "options": [
+          "A. Travel",
+          "B. Equipment",
+          "C. Staff salaries",
+          "D. All operating expenses"
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Khoản nào phải trừ khỏi tổng dự toán? — Thiết bị.",
+        "explanation_vi": "Thiết bị có nguồn tài trợ riêng. Chi phí đi lại và nhân sự phải giữ nguyên.",
+        "options_vi": [
+          "A. Đi lại",
+          "B. Thiết bị",
+          "C. Lương nhân viên",
+          "D. Mọi chi phí vận hành"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "deduct",
+          "meaning": "khấu trừ"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part4",
+        "tag": "part3_4_gist_detail",
+        "band": 750,
+        "prompt": "Who can simply send a confirmation email?",
+        "options": [
+          "A. All successful applicants",
+          "B. Only panel members",
+          "C. Applicants requesting more staff",
+          "D. Applicants who omitted equipment costs"
+        ],
+        "answer": "D",
+        "full_sentence_vi": "Ai chỉ cần gửi thư xác nhận? — Người vốn không kê phí thiết bị.",
+        "explanation_vi": "Điều kiện là bản đầu không có khoản thiết bị. Nhóm này không phải tải lại biểu mẫu.",
+        "options_vi": [
+          "A. Mọi người đã trúng tuyển",
+          "B. Chỉ thành viên hội đồng",
+          "C. Người xin thêm nhân sự",
+          "D. Người vốn không kê phí thiết bị"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "suffice",
+          "meaning": "là đủ"
+        }
+      }
+    ]
+  }
+]

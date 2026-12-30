@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "note": "Kho ảnh Part 1 dùng chung cho mọi phiên chat. Ảnh tạo theo phong cách ảnh chụp đen trắng của đề TOEIC (KHÔNG phải ảnh bản quyền ETS). Ảnh học viên tự thêm từ sách ETS chính chủ đặt trong official_user/ và khai báo vào mảng images với source = official_user. Ưu tiên ảnh chưa dùng (used_in rỗng) và ảnh official_user. Không dùng lại ảnh đã có trong used_in của đề học viên ĐÃ NỘP.",
+  "note": "Kho ảnh Part 1 dùng chung cho mọi phiên chat. Ảnh tự tạo hoặc ảnh Wikimedia Commons có thông tin tác giả và giấy phép trong credit và CREDITS.md. Ảnh học viên tự thêm từ sách ETS chính chủ đặt trong official_user/ và khai báo vào mảng images với source = official_user. Ưu tiên ảnh chưa dùng (used_in rỗng) và ảnh official_user. Không dùng lại ảnh đã có trong used_in của đề học viên ĐÃ NỘP.",
   "images": [
     {
       "id": "P1-001",
@@ -122,6 +122,886 @@
         "A railing is being installed."
       ],
       "used_in": ["LIS-P1P2-01"]
+    },
+    {
+      "id": "P1-007",
+      "file": "assets/part1/p1-007.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Petteri Sulonen",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Girl_Making_Espresso.jpg",
+        "title": "Girl Making Espresso.jpg"
+      },
+      "scene": "Người phụ nữ đang vận hành một chiếc máy.",
+      "true_statements": [
+        "The woman is operating a machine."
+      ],
+      "trap_ideas": [
+        "She's carrying a tray of food.",
+        "She's folding a towel.",
+        "She's sweeping the floor."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-008",
+      "file": "assets/part1/p1-008.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Warp Warp Warp",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "url": "https://commons.wikimedia.org/wiki/File:A_man_with_a_large_flesh_tunnel_holding_a_cat.jpg",
+        "title": "A man with a large flesh tunnel holding a cat.jpg"
+      },
+      "scene": "Một người đàn ông đang ôm một con mèo.",
+      "true_statements": [
+        "A man is holding a cat."
+      ],
+      "trap_ideas": [
+        "A man is feeding a dog.",
+        "A man is closing a window.",
+        "A man is carrying a suitcase."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-009",
+      "file": "assets/part1/p1-009.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Web Summit",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:2019_-_Exhibition_floor_-_Day_2_061119SMcC1225_(49025168037).jpg",
+        "title": "2019 - Exhibition floor - Day 2 061119SMcC1225 (49025168037).jpg"
+      },
+      "scene": "Hai người đàn ông đang ngồi trên ghế bành.",
+      "true_statements": [
+        "Two men are seated in armchairs."
+      ],
+      "trap_ideas": [
+        "Two men are moving a couch.",
+        "Some men are shaking hands.",
+        "One man is standing on a chair."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-010",
+      "file": "assets/part1/p1-010.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Department of Foreign Affairs and Trade",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Chillies_on_a_market_stall,_Caribbean,_2006._Photo-_AusAID_(10686331934).jpg",
+        "title": "Chillies on a market stall, Caribbean, 2006. Photo- AusAID (10686331934).jpg"
+      },
+      "scene": "Một ít rau củ nằm trong giỏ.",
+      "true_statements": [
+        "Some vegetables are in a basket."
+      ],
+      "trap_ideas": [
+        "A man is picking fruit from a tree.",
+        "A woman is slicing vegetables.",
+        "Both containers are empty."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-011",
+      "file": "assets/part1/p1-011.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Divyakantl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:0X8A2797.jpg",
+        "title": "0X8A2797.jpg"
+      },
+      "scene": "Có sách trên các kệ.",
+      "true_statements": [
+        "There are books on the shelves."
+      ],
+      "trap_ideas": [
+        "Someone is writing on a board.",
+        "The chairs are on the table.",
+        "A man is opening a book."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-012",
+      "file": "assets/part1/p1-012.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "National Museum of the U.S. Navy",
+        "license": "Public domain",
+        "license_url": "",
+        "url": "https://commons.wikimedia.org/wiki/File:060724-N-0068G-014_(25230565592).jpg",
+        "title": "060724-N-0068G-014 (25230565592).jpg"
+      },
+      "scene": "Một người đàn ông đang cúi người qua bàn làm việc.",
+      "true_statements": [
+        "A man is leaning over a desk."
+      ],
+      "trap_ideas": [
+        "A woman is standing behind a man.",
+        "Two people are facing each other.",
+        "A man is lifting a printer."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-013",
+      "file": "assets/part1/p1-013.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Rico Shen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:2008_WiMAX_Expo_Taipei_Shuttle_Bus_515FE_the_Interior.jpg",
+        "title": "2008 WiMAX Expo Taipei Shuttle Bus 515FE the Interior.jpg"
+      },
+      "scene": "Một người đàn ông đang đứng ở lối đi trên xe buýt.",
+      "true_statements": [
+        "A man is standing in the aisle of a bus."
+      ],
+      "trap_ideas": [
+        "A passenger is stepping off a train.",
+        "All the seats are occupied.",
+        "A driver is turning a steering wheel."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-014",
+      "file": "assets/part1/p1-014.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Cícero R. C. Omena",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Com%C3%A9rcio,_bicicletas_e_pessoas_%C3%A0_margem_da_estrada._(14990792866).jpg",
+        "title": "Comércio, bicicletas e pessoas à margem da estrada. (14990792866).jpg"
+      },
+      "scene": "Xe đạp được dựng cạnh các sạp hàng.",
+      "true_statements": [
+        "Bicycles are parked beside some stalls."
+      ],
+      "trap_ideas": [
+        "People are racing bicycles along the road.",
+        "A truck is blocking the road.",
+        "The stalls are inside a building."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-015",
+      "file": "assets/part1/p1-015.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "myself (User:Piotrus)",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:ASA_conference_2008_-_44.JPG",
+        "title": "ASA conference 2008 - 44.JPG"
+      },
+      "scene": "Vài người đang ngồi sau một chiếc bàn dài.",
+      "true_statements": [
+        "Several people are seated behind a long table."
+      ],
+      "trap_ideas": [
+        "The audience is standing in a circle.",
+        "A technician is removing a screen.",
+        "Every chair in the room is taken."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-016",
+      "file": "assets/part1/p1-016.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Shixart1985",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Barista_prepares_coffee_in_modern_caf%C3%A9_with_steam_rising_during_busy_morning_hours.jpg",
+        "title": "Barista prepares coffee in modern café with steam rising during busy morning hours.jpg"
+      },
+      "scene": "Hơi nước đang bốc lên gần một chiếc máy.",
+      "true_statements": [
+        "Steam is rising near a machine."
+      ],
+      "trap_ideas": [
+        "The man is putting on a jacket.",
+        "A man is carrying a stack of plates.",
+        "The shelves are being dismantled."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-017",
+      "file": "assets/part1/p1-017.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Shixart1985",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Barista_prepares_espresso_at_coffee_shop.jpg",
+        "title": "Barista prepares espresso at coffee shop.jpg"
+      },
+      "scene": "Có người đang ấn một dụng cụ nhỏ xuống.",
+      "true_statements": [
+        "Someone is pressing down on a small tool."
+      ],
+      "trap_ideas": [
+        "Some liquid is being poured into a glass.",
+        "A lid is being screwed onto a jar.",
+        "A machine is being carried away."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-018",
+      "file": "assets/part1/p1-018.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Ziko van Dijk",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:201608_WikiConvention_Paris_10.jpg",
+        "title": "201608 WikiConvention Paris 10.jpg"
+      },
+      "scene": "Vài máy tính xách tay đang mở được đặt sát nhau.",
+      "true_statements": [
+        "Several open laptops are positioned close together."
+      ],
+      "trap_ideas": [
+        "The computers have been packed in cases.",
+        "A monitor is being mounted on the wall.",
+        "One person is unplugging a power cord."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-019",
+      "file": "assets/part1/p1-019.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Baltazar1 at English Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:A_Piccadilly_Market_stall_on_04-07-13.jpg",
+        "title": "A Piccadilly Market stall on 04-07-13.jpg"
+      },
+      "scene": "Các đĩa trang trí được trưng bày dưới mái che.",
+      "true_statements": [
+        "Decorative plates are on display under a canopy."
+      ],
+      "trap_ideas": [
+        "A canopy is being taken down.",
+        "Customers are seated around a dining table.",
+        "A woman is washing dishes in a sink."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-020",
+      "file": "assets/part1/p1-020.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Maina Pat Mbae",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:A_young_carpenter_makes_funiture_outside_a_local_workshop.jpg",
+        "title": "A young carpenter makes funiture outside a local workshop.jpg"
+      },
+      "scene": "Các khung gỗ chưa hoàn thiện nằm trước các kệ.",
+      "true_statements": [
+        "Unfinished wooden frames are in front of some shelves."
+      ],
+      "trap_ideas": [
+        "All the shelves are filled with books.",
+        "A worker is loading furniture onto a truck.",
+        "A customer is sitting on a finished chair."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-021",
+      "file": "assets/part1/p1-021.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Sandstein",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Bernerhof_Large_Salon.jpg",
+        "title": "Bernerhof Large Salon.jpg"
+      },
+      "scene": "Một bộ đèn hình tròn được treo phía trên bàn.",
+      "true_statements": [
+        "A circular light fixture is suspended above a table."
+      ],
+      "trap_ideas": [
+        "Chairs have been stacked against the windows.",
+        "A table is being covered with a cloth.",
+        "Workers are replacing some light bulbs."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-022",
+      "file": "assets/part1/p1-022.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Ninara from Helsinki, Finland",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:2018_Oodi,_Central_Library,_Helsinki,_Finland_(45606702064).jpg",
+        "title": "2018 Oodi, Central Library, Helsinki, Finland (45606702064).jpg"
+      },
+      "scene": "Màn hình máy tính được đặt trên quầy trước các kệ.",
+      "true_statements": [
+        "Computer screens are positioned on a counter in front of some shelves."
+      ],
+      "trap_ideas": [
+        "A man is fastening a notice to a bookshelf.",
+        "All the computer monitors have been laid flat.",
+        "The shelving units have been cleared of their contents."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-023",
+      "file": "assets/part1/p1-023.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Ebere Jude",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:African_Carpenters_on_Site_in_Nigeria.jpg",
+        "title": "African Carpenters on Site in Nigeria.jpg"
+      },
+      "scene": "Một hệ khung chạy dọc phía trên một bức tường thấp.",
+      "true_statements": [
+        "A framework extends along the top of a low wall."
+      ],
+      "trap_ideas": [
+        "The entire structure has been enclosed with glass.",
+        "A trench is being filled by an excavator.",
+        "A finished roof spans the entire building."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-024",
+      "file": "assets/part1/p1-024.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Feriarte",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Artesan%C3%ADas.jpg",
+        "title": "Artesanías.jpg"
+      },
+      "scene": "Một phần hàng hóa được treo phía trên bàn.",
+      "true_statements": [
+        "Some of the merchandise is suspended above the table."
+      ],
+      "trap_ideas": [
+        "All the merchandise has been sealed in identical cartons.",
+        "The vendor is rolling up the tablecloth.",
+        "A customer is trying on a hat in front of a mirror."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-025",
+      "file": "assets/part1/p1-025.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Globetrotter19",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Bosnyak_square_market_on_Sunday,_2017_Zuglo.jpg",
+        "title": "Bosnyak square market on Sunday, 2017 Zuglo.jpg"
+      },
+      "scene": "Một số sạp chợ được phủ bằng bạt.",
+      "true_statements": [
+        "Some of the market stands are covered with tarps."
+      ],
+      "trap_ideas": [
+        "Customers are lining up to pay for produce.",
+        "The entire roof has been removed.",
+        "A delivery vehicle is backing into the aisle."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-026",
+      "file": "assets/part1/p1-026.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "U.S. Secretary of Defense",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:230605-D-TT977-0243.jpg",
+        "title": "230605-D-TT977-0243.jpg"
+      },
+      "scene": "Hai nhóm ngồi ở hai phía đối diện của một lối đi giữa phòng.",
+      "true_statements": [
+        "Two groups are seated on opposite sides of a central aisle."
+      ],
+      "trap_ideas": [
+        "Some floral arrangements are being carried out of the room.",
+        "The participants have gathered around a single round table.",
+        "The participants are standing to applaud a speaker."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-027",
+      "file": "assets/part1/p1-027.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Andrevruas",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Carrinhosupermercado.JPG",
+        "title": "Carrinhosupermercado.JPG"
+      },
+      "scene": "Một chiếc xe đẩy hàng đang trống.",
+      "true_statements": [
+        "A shopping cart is empty."
+      ],
+      "trap_ideas": [
+        "A child is sitting in a cart.",
+        "A worker is pushing a cart.",
+        "Some boxes are stacked in a cart."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-028",
+      "file": "assets/part1/p1-028.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "User:LN9267",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Anywheel_bicycle_in_Singapore.jpg",
+        "title": "Anywheel bicycle in Singapore.jpg"
+      },
+      "scene": "Một chiếc xe đạp có giỏ phía trước.",
+      "true_statements": [
+        "A bicycle has a basket at the front."
+      ],
+      "trap_ideas": [
+        "A man is pumping up a tire.",
+        "A bicycle is lying on its side.",
+        "A cyclist is crossing a bridge."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-029",
+      "file": "assets/part1/p1-029.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Syced",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "url": "https://commons.wikimedia.org/wiki/File:Bus_bay_Shilparamam.jpg",
+        "title": "Bus bay Shilparamam.jpg"
+      },
+      "scene": "Một số ghế nằm cạnh tường.",
+      "true_statements": [
+        "Some seats are next to a wall."
+      ],
+      "trap_ideas": [
+        "A passenger is sleeping on a bench.",
+        "A man is mopping the floor.",
+        "Bags are hanging from the ceiling."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-030",
+      "file": "assets/part1/p1-030.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Official U.S. Navy Page from United States of America",
+        "license": "Public domain",
+        "license_url": "",
+        "url": "https://commons.wikimedia.org/wiki/File:A_Sailor_welds_a_radar_mount._(8202178523).jpg",
+        "title": "A Sailor welds a radar mount. (8202178523).jpg"
+      },
+      "scene": "Một người thợ đang đeo mặt nạ bảo hộ.",
+      "true_statements": [
+        "A worker is wearing a protective mask."
+      ],
+      "trap_ideas": [
+        "A worker is taking off his shoes.",
+        "A man is painting a door with a brush.",
+        "A man is reading a newspaper."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-031",
+      "file": "assets/part1/p1-031.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Bobak Ha'Eri",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:2012-0609-ParkInn-SkylightRoom.jpg",
+        "title": "2012-0609-ParkInn-SkylightRoom.jpg"
+      },
+      "scene": "Có một tấm thảm trên sàn.",
+      "true_statements": [
+        "A rug is on the floor."
+      ],
+      "trap_ideas": [
+        "People are sitting on the sofas.",
+        "A woman is arranging flowers.",
+        "A man is opening a suitcase."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-032",
+      "file": "assets/part1/p1-032.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Rjcastillo",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Carro_de_supermercado_-_DSC0062.jpg",
+        "title": "Carro de supermercado - DSC0062.jpg"
+      },
+      "scene": "Một xe đẩy được để gần hàng rào.",
+      "true_statements": [
+        "A cart has been left near a fence."
+      ],
+      "trap_ideas": [
+        "Some groceries are being put into a cart.",
+        "A fence is being painted.",
+        "A shopper is pulling a cart into a building."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-033",
+      "file": "assets/part1/p1-033.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "BogTar201213",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:At_the_bus_stop_13.jpg",
+        "title": "At the bus stop 13.jpg"
+      },
+      "scene": "Một số người đang ngồi dưới mái nhà chờ.",
+      "true_statements": [
+        "Some people are sitting under a shelter."
+      ],
+      "trap_ideas": [
+        "Everyone is boarding a bus.",
+        "A machine is being loaded onto a truck.",
+        "The sidewalk is completely deserted."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-034",
+      "file": "assets/part1/p1-034.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Chabe01",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Acc%C3%A8s_Gare_Hauptwache_S-Bahn_Biebergasse_-_Francfort-sur-le-Main_(DE71)_-_2025-11-29_-_10.jpg",
+        "title": "Accès Gare Hauptwache S-Bahn Biebergasse - Francfort-sur-le-Main (DE71) - 2025-11-29 - 10.jpg"
+      },
+      "scene": "Một thang cuốn nằm dọc bên cầu thang bộ.",
+      "true_statements": [
+        "An escalator runs alongside a staircase."
+      ],
+      "trap_ideas": [
+        "A worker is repainting the steps.",
+        "The entire staircase is blocked by boxes.",
+        "A bicycle is leaning against the handrail."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-035",
+      "file": "assets/part1/p1-035.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "KelvinJM",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:A_man_is_welding.jpg",
+        "title": "A man is welding.jpg"
+      },
+      "scene": "Một người thợ đang khom thấp gần các thanh kim loại.",
+      "true_statements": [
+        "A worker is crouching near some metal pieces."
+      ],
+      "trap_ideas": [
+        "A worker is climbing a ladder.",
+        "Someone is hanging a picture.",
+        "Someone is carrying lumber on one shoulder."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-036",
+      "file": "assets/part1/p1-036.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Photo: Andreas Praefcke",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:BMF_Europasaal.jpg",
+        "title": "BMF Europasaal.jpg"
+      },
+      "scene": "Ghế được xếp thành hàng dọc theo bàn dài.",
+      "true_statements": [
+        "Chairs are lined up along a long table."
+      ],
+      "trap_ideas": [
+        "All the windows are covered with curtains.",
+        "Some people are exchanging documents.",
+        "Several chairs have been turned upside down."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-037",
+      "file": "assets/part1/p1-037.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Clark Young clark1",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "url": "https://commons.wikimedia.org/wiki/File:Clark_Young_2016-09-30_(Unsplash_ueZXMrZFFKQ).jpg",
+        "title": "Clark Young 2016-09-30 (Unsplash ueZXMrZFFKQ).jpg"
+      },
+      "scene": "Một hàng xe đẩy chiếm một phần tiền cảnh.",
+      "true_statements": [
+        "A row of carts occupies part of the foreground."
+      ],
+      "trap_ideas": [
+        "A shopper is pushing a cart through a doorway.",
+        "The storefront is completely dark.",
+        "A vehicle is being unloaded beside the carts."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-038",
+      "file": "assets/part1/p1-038.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Endearing9721",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "url": "https://commons.wikimedia.org/wiki/File:Bus_stop_station_Sinan-gun,_Jeollanam-do_20260920_174655.jpg",
+        "title": "Bus stop station Sinan-gun, Jeollanam-do 20260920 174655.jpg"
+      },
+      "scene": "Một nhà chờ ven đường có các tấm vách trong suốt.",
+      "true_statements": [
+        "A roadside shelter has transparent panels."
+      ],
+      "trap_ideas": [
+        "A bus is pulling away from a crowded stop.",
+        "Passengers are storing luggage beneath a seat.",
+        "Workers are removing the roof of a shelter."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-039",
+      "file": "assets/part1/p1-039.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Vikkkuprabhu",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:BM_mall_inside_2.jpg",
+        "title": "BM mall inside 2.jpg"
+      },
+      "scene": "Hai thang cuốn dẫn lên tầng trên.",
+      "true_statements": [
+        "Two escalators lead to an upper level."
+      ],
+      "trap_ideas": [
+        "The ceiling is being painted from a ladder.",
+        "Passengers are lined up on both escalators.",
+        "A balcony has been filled with cartons."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-040",
+      "file": "assets/part1/p1-040.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "StagiaireMGIMO",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Bibliotheksaal.jpg",
+        "title": "Bibliotheksaal.jpg"
+      },
+      "scene": "Bàn được bố trí quanh một khoảng trống ở giữa.",
+      "true_statements": [
+        "Tables have been arranged around an open central area."
+      ],
+      "trap_ideas": [
+        "All the chairs are facing a single window.",
+        "A speaker is pointing to a graph on the screen.",
+        "The artwork is being taken off the wall."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-041",
+      "file": "assets/part1/p1-041.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "RanaHafez",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:A_carpenter_Life.jpg",
+        "title": "A carpenter Life.jpg"
+      },
+      "scene": "Một người đàn ông đang cúi xuống bàn thao tác.",
+      "true_statements": [
+        "A man is bending over a workbench."
+      ],
+      "trap_ideas": [
+        "A man is hanging a sign above a doorway.",
+        "A carpenter is carrying a board on his shoulder.",
+        "A man is locking up a workshop."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-042",
+      "file": "assets/part1/p1-042.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Danielbaise",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Caddies%C2%A9.jpg",
+        "title": "Caddies©.jpg"
+      },
+      "scene": "Nhiều xe đẩy hàng được lồng vào nhau.",
+      "true_statements": [
+        "Numerous shopping carts have been nested together."
+      ],
+      "trap_ideas": [
+        "Several carts have been overturned for repairs.",
+        "Shoppers are maneuvering carts around an obstacle.",
+        "The carts are spaced several meters apart."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-043",
+      "file": "assets/part1/p1-043.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Aliyev_airport,_Baku_(P1090549).jpg",
+        "title": "Aliyev airport, Baku (P1090549).jpg"
+      },
+      "scene": "Một vách kính chạy chéo qua tiền cảnh.",
+      "true_statements": [
+        "A glass barrier extends diagonally across the foreground."
+      ],
+      "trap_ideas": [
+        "Seats have been installed along the glass barrier.",
+        "Workers are dismantling the handrail.",
+        "A stack of suitcases obstructs the passageway."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-044",
+      "file": "assets/part1/p1-044.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Bärbel Miemietz",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:2021-02-08_Aegidientorplatz_Rolltreppe.JPG",
+        "title": "2021-02-08 Aegidientorplatz Rolltreppe.JPG"
+      },
+      "scene": "Tuyết đã đọng trên các bậc của hai thang cuốn.",
+      "true_statements": [
+        "Snow has accumulated on the steps of two escalators."
+      ],
+      "trap_ideas": [
+        "Snow is being swept off the steps.",
+        "One of the escalators has been fully enclosed by a wall.",
+        "Several commuters are descending side by side."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-045",
+      "file": "assets/part1/p1-045.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Fridolin freudenfett",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:BMI_Konferenzsaal.JPG",
+        "title": "BMI Konferenzsaal.JPG"
+      },
+      "scene": "Một màn hình gắn trên tường nằm giữa hai cửa sổ lớn.",
+      "true_statements": [
+        "A wall-mounted display is flanked by two large windows."
+      ],
+      "trap_ideas": [
+        "Blinds have been lowered over both windows.",
+        "The conference tables are being folded away.",
+        "Attendees are distributing papers along the tables."
+      ],
+      "used_in": []
+    },
+    {
+      "id": "P1-046",
+      "file": "assets/part1/p1-046.jpg",
+      "source": "wikimedia_commons",
+      "credit": {
+        "author": "Rakoon",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "url": "https://commons.wikimedia.org/wiki/File:20200703-_Shuk_Hatikva_Tel_Aviv_July_2020.jpg",
+        "title": "20200703- Shuk Hatikva Tel Aviv July 2020.jpg"
+      },
+      "scene": "Nhiều loại thực phẩm được bày trong các vật đựng để mở.",
+      "true_statements": [
+        "Assorted foods are displayed in open containers."
+      ],
+      "trap_ideas": [
+        "All the goods have been individually wrapped.",
+        "The vendors are lowering the shutters of their stalls.",
+        "A customer is wheeling a cart down an empty aisle."
+      ],
+      "used_in": []
     }
   ]
 }

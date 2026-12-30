@@ -5,7 +5,10 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { randomUUID } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import { attemptEntry, contentIds, findPreviousAttempt, sameAnswers } from './attempt_log.mjs';
+import { gradeExam } from './src/submission.js';
 
 export const WORKSPACE_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const MEMORY_DIR = path.join(WORKSPACE_ROOT, 'memory');
@@ -16,6 +19,7 @@ export const SESSIONS_PATH = path.join(MEMORY_DIR, 'sessions_log.json');
 export const SNAPSHOT_PATH = path.join(MEMORY_DIR, 'STUDENT_SNAPSHOT.md');
 export const ACTIVE_EXAM_PATH = path.join(MEMORY_DIR, 'last_exam_state.json');
 export const PROGRESS_PATH = path.join(MEMORY_DIR, 'exam_progress.json');
+export const OPENED_EXAMS_PATH = path.join(MEMORY_DIR, 'opened_exams.json');
 export const MAX_SAVED_PROGRESS = 30;
 
 export const LISTENING_PARTS = ['part1', 'part2', 'part3', 'part4'];
@@ -446,24 +450,47 @@ export function gradeSrsReview({ id, result, curDate }) {
 }
 
 /**
- * One opening of an exam counts once. `attemptId` identifies the opening; exams opened before it
- * existed fall back to the exam id. CLI records carry neither and are always logged.
+ * Every channel records through here, and one opening of an exam counts once. `attemptId` identifies the
+ * opening; exams opened before it existed fall back to the exam id. Records with neither are always logged.
+ * `about` is what is known of the sitting (see `attemptEntry`).
  */
-function isAlreadySubmitted(attempts, { attemptId, examId }) {
-  if (attemptId) return attempts.some(a => a.attempt_id === attemptId);
-  return Boolean(examId) && attempts.some(a => a.exam_id === examId);
-}
-
-export function recordExamSubmission({ examId, attemptId, examTitle, records, autoVocabItems = [], srsOutcomes = [], curDate }) {
+export function recordExamSubmission({
+  examId,
+  attemptId,
+  examTitle,
+  records,
+  autoVocabItems = [],
+  srsOutcomes = [],
+  about = {},
+  curDate
+}) {
   const date = localTodayStr(curDate);
   const profile = loadJson(PROFILE_PATH);
   const vault = loadJson(VAULT_PATH);
   const ledger = loadJson(LEDGER_PATH);
   const sessions = loadJson(SESSIONS_PATH);
 
-  if (isAlreadySubmitted(ledger.attempts, { attemptId, examId })) {
-    return { duplicate: true, evaluation: ledger.current_evaluation, totalVaultItems: vault.items.length };
+  const previous = findPreviousAttempt(ledger, { attemptId, examId });
+  if (previous) {
+    return {
+      duplicate: true,
+      conflict: !sameAnswers(previous, records),
+      evaluation: ledger.current_evaluation,
+      totalVaultItems: vault.items.length
+    };
   }
+  const recordedId = attemptId || randomUUID();
+  ledger.exam_attempts = ledger.exam_attempts || [];
+  ledger.exam_attempts.push(
+    attemptEntry({
+      attemptId: recordedId,
+      examId,
+      date,
+      title: examTitle || null,
+      recorded_at: new Date().toISOString(),
+      ...about
+    })
+  );
 
   const needCloneTags = new Set();
   let correctCount = 0;
@@ -482,10 +509,13 @@ export function recordExamSubmission({ examId, attemptId, examTitle, records, au
     ledger.attempts.push({
       date,
       exam_id: examId || null,
-      ...(attemptId && { attempt_id: attemptId }),
+      attempt_id: recordedId,
+      ...(rec.num !== undefined && { num: rec.num }),
+      ...(rec.question_id && { question_id: rec.question_id, stimulus_id: rec.stimulus_id }),
       part,
       tag,
       band,
+      ...(rec.choice && { choice: rec.choice, answer: rec.answer }),
       correct,
       uncertain
     });
@@ -599,6 +629,7 @@ export function recordExamSubmission({ examId, attemptId, examTitle, records, au
 
   return {
     duplicate: false,
+    conflict: false,
     correctCount,
     totalCount: records.length,
     uncertainCount,
@@ -609,6 +640,53 @@ export function recordExamSubmission({ examId, attemptId, examTitle, records, au
     evaluation: ev,
     totalVaultItems: vault.items.length
   };
+}
+
+/** Exams as they were opened, oldest first, so answers from any channel are graded against the original. */
+export function saveOpenedExam(exam) {
+  const others = loadJson(OPENED_EXAMS_PATH, []).filter(e => e.attempt_id !== exam.attempt_id);
+  saveJson(OPENED_EXAMS_PATH, [...others, exam].slice(-MAX_SAVED_PROGRESS));
+}
+
+/** The exam behind an attempt id, or the latest opening of an exam id when there is no attempt id. */
+export function findOpenedExam({ attemptId, examId }) {
+  const last = loadJson(ACTIVE_EXAM_PATH, {});
+  const opened = [...(last.exam_id ? [last] : []), ...loadJson(OPENED_EXAMS_PATH, [])];
+  return opened.findLast(e => (attemptId ? e.attempt_id === attemptId : e.exam_id === examId)) ?? null;
+}
+
+function assertAnswersFit(exam, answers) {
+  const questions = exam.questions || [];
+  const missing = questions.filter(q => !answers[q.num]).map(q => q.num);
+  if (missing.length) throw new Error(`Gói kết quả thiếu câu ${missing.join(', ')}. Câu bỏ trống phải ghi là ${missing[0]}_.`);
+  const unknown = Object.keys(answers).filter(num => !questions.some(q => String(q.num) === num));
+  if (unknown.length) throw new Error(`Đề ${exam.exam_id} không có câu ${unknown.join(', ')}.`);
+}
+
+/** Grades the choices against the exam itself and records them. `answers` must cover every question. */
+export function submitAnswers({ exam, attemptId, answers, channel, gradedBy, submittedAt = null, curDate }) {
+  assertAnswersFit(exam, answers);
+  const { records, blanks, autoVocabItems, srsOutcomes } = gradeExam(exam, answers);
+  const ids = contentIds(exam);
+  const identify = q => ({ ...q, ...ids.get(q.num) });
+  return recordExamSubmission({
+    examId: exam.exam_id,
+    attemptId,
+    examTitle: exam.title,
+    records: records.map(identify),
+    autoVocabItems,
+    srsOutcomes,
+    about: {
+      mode: exam.mode || 'unknown',
+      channel,
+      graded_by: gradedBy,
+      question_source: exam.source ?? null,
+      started_at: exam.opened_at ?? null,
+      submitted_at: submittedAt,
+      blank_questions: blanks.map(identify)
+    },
+    curDate
+  });
 }
 
 /** Answers and results of recently opened exams, oldest first, so a rebuilt exam view can restore them. */
