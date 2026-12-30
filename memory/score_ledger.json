@@ -26,7 +26,7 @@
         {
           "reason": "practice",
           "label": "bài học hoặc củng cố",
-          "questions": 12
+          "questions": 17
         }
       ],
       "toeic_estimate": null,
@@ -223,7 +223,7 @@
             "accuracy": 66,
             "adjusted_accuracy": 66,
             "stimuli": 0,
-            "unknown_stimuli": 45
+            "unknown_stimuli": 40
           },
           {
             "part": "part6",
@@ -264,12 +264,12 @@
         "warning": true
       },
       "reading": {
-        "correct": 8,
+        "correct": 6,
         "total": 12,
-        "accuracy": 66.7,
-        "expected": 65.7,
-        "shortfall": 0,
-        "warning": false
+        "accuracy": 50,
+        "expected": 68,
+        "shortfall": 18,
+        "warning": true
       }
     },
     "retention": {
@@ -2581,6 +2581,97 @@
       "term": "have someone do something",
       "suggested_cause": "grammar",
       "confirmed_cause": "grammar"
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P5-3012-W2",
+      "attempt_id": "8028c656-7ab5-47cb-b7dd-61062ad38deb",
+      "num": 1,
+      "question_id": "Q-8beb74a2ae91",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 450,
+      "choice": "C",
+      "answer": "C",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 22
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P5-3012-W2",
+      "attempt_id": "8028c656-7ab5-47cb-b7dd-61062ad38deb",
+      "num": 2,
+      "question_id": "Q-a55170ad2bed",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 450,
+      "choice": "C",
+      "answer": "A",
+      "correct": false,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 14,
+      "term": "have someone do something",
+      "suggested_cause": "grammar",
+      "confirmed_cause": null
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P5-3012-W2",
+      "attempt_id": "8028c656-7ab5-47cb-b7dd-61062ad38deb",
+      "num": 3,
+      "question_id": "Q-35af34cd40cd",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 450,
+      "choice": "D",
+      "answer": "D",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 19
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P5-3012-W2",
+      "attempt_id": "8028c656-7ab5-47cb-b7dd-61062ad38deb",
+      "num": 4,
+      "question_id": "Q-c9d65f4a51f7",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 450,
+      "choice": "C",
+      "answer": "B",
+      "correct": false,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 54,
+      "term": "have someone do something",
+      "suggested_cause": "grammar",
+      "confirmed_cause": null
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P5-3012-W2",
+      "attempt_id": "8028c656-7ab5-47cb-b7dd-61062ad38deb",
+      "num": 5,
+      "question_id": "Q-343fcc6ec8d2",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 450,
+      "choice": "A",
+      "answer": "A",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 22
     }
   ],
   "history_snapshots": [
@@ -3540,6 +3631,33 @@
         "active_sec": 125,
         "stimulus_sec": 0,
         "limit_sec": 180,
+        "timed_out": false
+      },
+      "assistance": null,
+      "mock": null,
+      "audio_incidents": [],
+      "void_questions": [],
+      "rules_version": "v2",
+      "blank_questions": []
+    },
+    {
+      "attempt_id": "8028c656-7ab5-47cb-b7dd-61062ad38deb",
+      "exam_id": "P5-3012-W2",
+      "date": "2026-12-30",
+      "title": "Học cấu trúc nhờ người khác làm · 450",
+      "mode": "learn",
+      "channel": "mcp",
+      "graded_by": "stored_exam",
+      "question_source": "ai_generated",
+      "started_at": "2026-12-30T12:18:44.368Z",
+      "submitted_at": "2026-12-30T12:20:56.391Z",
+      "recorded_at": "2026-12-30T12:20:56.393Z",
+      "conditions": null,
+      "timing": {
+        "total_sec": 131,
+        "active_sec": 131,
+        "stimulus_sec": 0,
+        "limit_sec": 300,
         "timed_out": false
       },
       "assistance": null,
