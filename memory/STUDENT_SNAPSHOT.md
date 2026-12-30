@@ -4,14 +4,14 @@
 - **Mục tiêu**: **TOEIC 650+** (Listening ~345 | Reading ~305) — Giao diện Phòng Thi Tương Tác Trực Tiếp (CBT)
 - **Giai đoạn hiện tại**: `ADAPTIVE_TRAINING`
 - **Đánh giá điểm hiện tại**: **🎯 ĐIỂM ƯỚC TÍNH CÔNG TÂM: 645 / 990** (Khoảng tin cậy: `625 - 665 (±20)`)
-  - Listening: `310 / 495` (70 câu) | Reading: `335 / 495` (80 câu)
+  - Listening: `310 / 495` (73 câu) | Reading: `335 / 495` (80 câu)
   - Khoảng cách tới mục tiêu 650: `5` điểm
-  - Đã trừ vì phong độ gần đây kém: Nghe `-5` | Đọc `-0` (hết trừ khi làm tốt trở lại)
 
 ## 🧠 Đặc điểm & Yêu cầu Giải thích của Học viên
 - Từ vựng hiện còn khá yếu và dễ hoang mang/mất bình tĩnh khi gặp từ không biết trong đề.
 - Sau khi nộp bài (cả Reading lẫn Listening), LUÔN cần: (1) dịch nghĩa tiếng Việt đầy đủ cả câu hoàn chỉnh sau khi ghép đáp án đúng, (2) giải nghĩa các đáp án/từ khóa dễ gây hoang mang để hiểu rõ vì sao chọn và vì sao loại.
 - Phần Nghe: nghe kịp tốc độ, sai chủ yếu vì thiếu từ (học viên xác nhận 2026-12-30). Trước mỗi bài nghe, cho 5–6 từ khóa kèm nghĩa (gồm từ trong câu hỏi và đáp án, không lộ đáp án), rồi mới mở đề.
+- Bẫy nghe hay mắc: (1) nhầm việc người nói tự làm (I will...) với việc nhờ người kia (Could you / Please...); (2) chọn đáp án có từ nghe thấy trong bài (lunch, printer...) mà không kiểm tra ý. Vẫn sai dù đã học từ trước (L550-P3, 2026-12-30).
 
 ## 🎯 Kế hoạch & Bàn giao cho Phiên học Tiếp theo
 1. **Ôn tập SRS đến hạn hôm nay**: `0` mục cần đưa vào đề thi kiểm tra độ thuần thục.
@@ -29,4 +29,4 @@
 - *(Chưa phát hiện lỗ hổng lớn — tiếp tục làm đề tương tác để phân hóa)*
 
 ## 📌 Kho Từ vựng & Ngữ pháp cần ôn (SRS Vault)
-- Tổng số mục đã lưu: `68` | Đến hạn ôn hôm nay: `0` | Đã thành thạo: `0`
+- Tổng số mục đã lưu: `71` | Đến hạn ôn hôm nay: `0` | Đã thành thạo: `0`

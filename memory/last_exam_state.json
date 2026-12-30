@@ -1,134 +1,129 @@
 {
-  "exam_id": "LIS-P4-CLONE-03",
-  "title": "Nghe Part 4 — Lời nhắn từ câu lạc bộ thể thao",
+  "exam_id": "L550-P3",
+  "title": "Nghe Part 3 — Chuẩn bị phòng cho ngày mai",
   "initial_tab": "exam",
-  "instructions": "Đọc trước 3 câu hỏi rồi bấm phát audio. Chưa chắc thì bấm Phân vân (?).",
-  "time_limit_sec": 180,
+  "instructions": "Từ cần biết: conference room = phòng họp; product launch = buổi ra mắt sản phẩm; available = còn trống, dùng được; sign up = đăng ký; register = ghi danh; notice = tờ thông báo. Đọc trước 3 câu hỏi rồi bấm phát audio.",
+  "time_limit_sec": 240,
   "audio_script": [
     {
       "speaker": "N",
-      "text": "Questions 1 through 3 refer to the following telephone message.",
-      "pause_ms": 1000
-    },
-    {
-      "speaker": "F",
-      "text": "Hello. This is a message for all members of the Sunny Sports Club.",
+      "text": "Questions 1 through 3 refer to the following conversation.",
       "pause_ms": 900
     },
     {
       "speaker": "F",
-      "text": "The yoga class on Tuesday has been postponed.",
-      "pause_ms": 900
+      "text": "Have you set up the small conference room for tomorrow's training session?",
+      "pause_ms": 500
+    },
+    {
+      "speaker": "M",
+      "text": "I was about to, but ten more people just signed up. There aren't enough seats in there now.",
+      "pause_ms": 500
     },
     {
       "speaker": "F",
-      "text": "The teacher is sick, so the class will be on Thursday.",
-      "pause_ms": 900
+      "text": "The cafeteria is available after lunch, and it has a projector. Why don't we use that space instead?",
+      "pause_ms": 500
     },
     {
-      "speaker": "F",
-      "text": "If you want to join the class, please call us in advance.",
-      "pause_ms": 900
-    },
-    {
-      "speaker": "F",
-      "text": "We only have twenty places. Thank you.",
-      "pause_ms": 700
+      "speaker": "M",
+      "text": "Good idea. I'll email everyone the new location right away. Could you put a sign on the conference room door?",
+      "pause_ms": 500
     }
   ],
   "passage": null,
   "questions": [
     {
       "num": 1,
-      "part": "part4",
+      "part": "part3",
       "tag": "part3_4_gist_detail",
-      "band": 450,
+      "band": 550,
       "hide_option_text_until_submit": false,
-      "prompt": "Who is the message intended for?",
+      "prompt": "What are the speakers preparing for?",
       "options": [
-        "A. Yoga teachers",
-        "B. Doctors",
-        "C. Club members",
-        "D. Building residents"
+        "A. A lunch order",
+        "B. A job interview",
+        "C. A product launch",
+        "D. A training event"
       ],
-      "answer": "C",
-      "explanation_vi": "'intended for' nghĩa là 'dành cho'. Nghe câu chào đầu bài: 'This is a message for all members of the Sunny Sports Club'. Sau 'for' là người nhận lời nhắn: các thành viên của câu lạc bộ.",
-      "full_sentence_vi": "Lời nhắn dành cho ai? Thành viên câu lạc bộ. Câu chốt: 'This is a message for all members of the Sunny Sports Club' (Đây là lời nhắn cho tất cả thành viên Câu lạc bộ Thể thao Sunny).",
+      "answer": "D",
+      "explanation_vi": "Câu hỏi về chủ đề thì nghe câu đầu tiên: 'Have you set up the small conference room for tomorrow's training session?'. 'training session' (buổi đào tạo) được nói lại thành 'training event'.",
+      "full_sentence_vi": "Hai người đang chuẩn bị cho việc gì? Một buổi đào tạo. Câu chốt: 'Have you set up the small conference room for tomorrow's training session?' (Anh đã chuẩn bị phòng họp nhỏ cho buổi đào tạo ngày mai chưa?).",
       "options_vi": [
-        "A. Giáo viên yoga. Sai: giáo viên là người bị ốm, không phải người nghe.",
-        "B. Bác sĩ. Sai: bài không nhắc đến.",
-        "C. Thành viên câu lạc bộ. Đúng.",
-        "D. Cư dân tòa nhà. Sai: đây là câu lạc bộ thể thao, không phải tòa nhà ở.",
-        "Từ khác: member = thành viên, club = câu lạc bộ."
+        "A. Đặt bữa trưa. Sai: 'after lunch' chỉ là thời điểm căng tin còn trống.",
+        "B. Buổi phỏng vấn xin việc. Sai: bài không nhắc đến.",
+        "C. Buổi ra mắt sản phẩm. Sai: bài không nhắc đến.",
+        "D. Một buổi đào tạo. Đúng.",
+        "Từ khác: set up = sắp xếp, chuẩn bị, prepare for = chuẩn bị cho."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "be intended for + người",
-        "meaning": "dành cho ai",
-        "example": "This message is intended for club members.",
-        "trap": "Cách nhớ: bỏ chữ 'intended' đi vẫn hiểu: 'Who is the message for?'. Nghe lời chào đầu bài."
+        "term": "set up a room",
+        "meaning": "sắp xếp, chuẩn bị phòng",
+        "example": "Have you set up the conference room for tomorrow?",
+        "trap": "Cách nhớ: set = đặt, up = lên. Đặt bàn ghế lên cho sẵn tức là chuẩn bị phòng."
       }
     },
     {
       "num": 2,
-      "part": "part4",
+      "part": "part3",
       "tag": "part3_4_gist_detail",
-      "band": 450,
+      "band": 550,
       "hide_option_text_until_submit": false,
-      "prompt": "Why was the class postponed?",
+      "prompt": "Why is a different space needed?",
       "options": [
-        "A. The teacher is ill.",
-        "B. The club is closed.",
-        "C. The room is too small.",
-        "D. Few people joined."
+        "A. More people have registered.",
+        "B. A projector is broken.",
+        "C. Lunch has been delayed.",
+        "D. A door is locked."
       ],
       "answer": "A",
-      "explanation_vi": "'postponed' nghĩa là 'bị hoãn'. Lý do đứng trước 'so': 'The teacher is sick, so the class will be on Thursday'. 'sick' và 'ill' cùng nghĩa là bị ốm.",
-      "full_sentence_vi": "Vì sao lớp học bị hoãn? Vì giáo viên bị ốm. Câu chốt: 'The teacher is sick, so the class will be on Thursday' (Giáo viên bị ốm, nên lớp học sẽ chuyển sang thứ Năm).",
+      "explanation_vi": "Lý do nằm sau 'but': 'but ten more people just signed up. There aren't enough seats in there now'. 'signed up' (đăng ký) được nói lại thành 'registered' (ghi danh).",
+      "full_sentence_vi": "Vì sao cần một chỗ khác? Vì có thêm người đăng ký. Câu chốt: 'ten more people just signed up. There aren't enough seats in there now' (vừa có thêm mười người đăng ký. Giờ trong đó không đủ chỗ ngồi).",
       "options_vi": [
-        "A. Giáo viên bị ốm. Đúng: ill = sick.",
-        "B. Câu lạc bộ đóng cửa. Sai: bài không nhắc đến.",
-        "C. Phòng quá nhỏ. Sai: bài chỉ nói có hai mươi chỗ, không phải lý do hoãn.",
-        "D. Ít người tham gia. Sai: bài không nhắc đến.",
-        "Từ khác: sick / ill = bị ốm, class = lớp học, join = tham gia."
+        "A. Có thêm người đăng ký. Đúng.",
+        "B. Máy chiếu bị hỏng. Sai: bài chỉ nói căng tin có máy chiếu.",
+        "C. Bữa trưa bị trễ. Sai: bài không nhắc đến.",
+        "D. Cửa bị khóa. Sai: cửa chỉ là nơi dán biển.",
+        "Từ khác: seat = chỗ ngồi, enough = đủ, space = chỗ, không gian."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "sick ≈ ill",
-        "meaning": "bị ốm",
-        "example": "The teacher is ill today.",
-        "trap": "Câu hỏi Why: lý do đứng ngay trước 'so'. Đáp án hay đổi từ: sick thành ill."
+        "term": "sign up ≈ register",
+        "meaning": "đăng ký, ghi danh",
+        "example": "Ten more people signed up for the training.",
+        "trap": "Cách nhớ: sign = ký tên. Ký tên vào danh sách tức là đăng ký."
       }
     },
     {
       "num": 3,
-      "part": "part4",
+      "part": "part3",
       "tag": "part3_4_gist_detail",
       "band": 550,
       "hide_option_text_until_submit": false,
-      "prompt": "What should listeners do if they want to join the class?",
+      "prompt": "What does the man ask the woman to do?",
       "options": [
-        "A. Arrive early",
-        "B. Phone beforehand",
-        "C. Send an e-mail",
-        "D. Bring a friend"
+        "A. Send a group email",
+        "B. Order more chairs",
+        "C. Post a notice",
+        "D. Reserve a projector"
       ],
-      "answer": "B",
-      "explanation_vi": "Nghe ngay sau 'If you want to join the class': 'please call us in advance'. 'call' = 'phone' (gọi điện), 'in advance' = 'beforehand' (trước).",
-      "full_sentence_vi": "Người nghe nên làm gì nếu muốn tham gia lớp học? Gọi điện trước. Câu chốt: 'If you want to join the class, please call us in advance' (Nếu muốn tham gia lớp học, vui lòng gọi trước cho chúng tôi).",
+      "answer": "C",
+      "explanation_vi": "Lời nhờ của người đàn ông bắt đầu bằng 'Could you': 'Could you put a sign on the conference room door?'. 'put a sign' (dán biển) được nói lại thành 'post a notice' (dán thông báo). Gửi email là việc anh ấy tự làm: 'I'll email everyone'.",
+      "full_sentence_vi": "Người đàn ông nhờ người phụ nữ làm gì? Dán một tờ thông báo. Câu chốt: 'Could you put a sign on the conference room door?' (Chị dán biển lên cửa phòng họp giúp tôi được không?).",
       "options_vi": [
-        "A. Đến sớm. Sai: bài yêu cầu gọi trước, không phải đến sớm.",
-        "B. Gọi điện trước. Đúng: phone beforehand = call in advance.",
-        "C. Gửi email. Sai: bài nói gọi điện, không nói email.",
-        "D. Rủ một người bạn. Sai: bài không nhắc đến.",
-        "Từ khác: phone (động từ) = gọi điện, place = chỗ."
+        "A. Gửi email cho cả nhóm. Sai: đây là việc người đàn ông tự làm.",
+        "B. Đặt thêm ghế. Sai: họ đổi phòng, không đặt ghế.",
+        "C. Dán một tờ thông báo. Đúng.",
+        "D. Đặt trước máy chiếu. Sai: căng tin đã có máy chiếu.",
+        "Từ khác: sign (danh từ) = biển báo, post = dán, đăng, location = địa điểm, cafeteria = căng tin."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "in advance ≈ beforehand",
-        "meaning": "trước, từ trước",
-        "example": "Please call us in advance.",
-        "trap": "Cách nhớ: beforehand có chữ 'before' = trước. call in advance = phone beforehand = gọi trước."
+        "term": "put a sign ≈ post a notice",
+        "meaning": "dán biển, dán thông báo",
+        "example": "Please post a notice on the door.",
+        "trap": "Phân biệt 'I'll ...' (việc người nói tự làm) với 'Could you ...?' (việc nhờ người kia). Câu hỏi 'ask ... to do' thì nghe 'Could you'."
       }
     }
   ]

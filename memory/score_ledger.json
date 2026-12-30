@@ -13,7 +13,7 @@
   },
   "current_evaluation": {
     "status": "OFFICIAL_ESTIMATE",
-    "listening_count": 70,
+    "listening_count": 73,
     "reading_count": 80,
     "listening_required_prelim": 12,
     "reading_required_prelim": 16,
@@ -27,10 +27,10 @@
     "confidence_band": "625 - 665 (±20)",
     "gap_to_650": 5,
     "recent_form_penalty": {
-      "listening": 5,
+      "listening": 0,
       "reading": 0
     },
-    "reason": "Điểm ước tính chính thức theo trọng số ETS, đã hiệu chỉnh độ khó câu hỏi và khấu trừ câu phân vân/đoán (?). Đã trừ 5 điểm phần Nghe vì 12 câu gần nhất kém hơn mức năng lực ước tính."
+    "reason": "Điểm ước tính chính thức theo trọng số ETS, đã hiệu chỉnh độ khó câu hỏi và khấu trừ câu phân vân/đoán (?)."
   },
   "attempts": [
     {
@@ -1408,6 +1408,33 @@
       "tag": "part3_4_gist_detail",
       "band": 550,
       "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "L550-P3",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "L550-P3",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "L550-P3",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "correct": false,
       "uncertain": false
     }
   ],
