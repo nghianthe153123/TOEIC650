@@ -1357,8 +1357,8 @@
       "type": "grammar",
       "term": "ask someone to do something",
       "meaning_vi": "nhờ hoặc yêu cầu ai làm gì",
-      "example_toeic": "Could you ask the security guard to unlock that door?",
-      "trap_note": "Người đứng sau ask là người thực hiện hành động sau to.",
+      "example_toeic": "The supervisor asked the technician to repair the projector.",
+      "trap_note": "Người đứng sau ask là người làm việc sau to.",
       "source": "mistake_auto",
       "srs_stage": 1,
       "next_review_date": "2026-12-31",
@@ -1383,34 +1383,89 @@
           "skill": "listen",
           "helped": true,
           "new_context": true
+        },
+        {
+          "date": "2026-12-30",
+          "result": "fail",
+          "new_stage": 1,
+          "due": false,
+          "confidence": null,
+          "skill": "use",
+          "helped": false,
+          "new_context": true
+        },
+        {
+          "date": "2026-12-30",
+          "result": "pass_confident",
+          "new_stage": 1,
+          "due": false,
+          "confidence": null,
+          "skill": "read",
+          "helped": false,
+          "new_context": true
         }
-      ]
+      ],
+      "updated_at": "2026-12-30"
     },
     {
       "id": "GRM-011",
       "type": "grammar",
       "term": "have someone do something",
       "meaning_vi": "nhờ hoặc giao ai làm gì",
-      "example_toeic": "Could you have Dana book the conference room?",
-      "trap_note": "Sau have + người là động từ nguyên mẫu, không có to. Người đó là người làm việc.",
+      "example_toeic": "Please have Mark print the name tags.",
+      "trap_note": "Người đứng sau have là người làm việc, người nghe chỉ đi nhờ.",
       "source": "mistake_auto",
       "srs_stage": 1,
       "next_review_date": "2026-12-31",
       "created_at": "2026-12-30",
-      "review_history": []
+      "review_history": [
+        {
+          "date": "2026-12-30",
+          "result": "fail",
+          "new_stage": 1,
+          "due": false,
+          "confidence": null,
+          "skill": "use",
+          "helped": false,
+          "new_context": true
+        },
+        {
+          "date": "2026-12-30",
+          "result": "fail",
+          "new_stage": 1,
+          "due": false,
+          "confidence": null,
+          "skill": "read",
+          "helped": false,
+          "new_context": true
+        }
+      ],
+      "updated_at": "2026-12-30"
     },
     {
       "id": "GRM-012",
       "type": "grammar",
       "term": "tell someone to do something",
       "meaning_vi": "bảo hoặc báo ai làm gì",
-      "example_toeic": "Please tell the driver to come at eight.",
-      "trap_note": "Người đứng sau tell là người làm việc sau to, không phải người được nhờ chuyển lời.",
+      "example_toeic": "Please tell the visitors to wait at the front desk.",
+      "trap_note": "Người đứng sau tell là người làm việc sau to.",
       "source": "mistake_auto",
       "srs_stage": 1,
       "next_review_date": "2026-12-31",
       "created_at": "2026-12-30",
-      "review_history": []
+      "review_history": [
+        {
+          "date": "2026-12-30",
+          "result": "fail",
+          "new_stage": 1,
+          "due": false,
+          "confidence": null,
+          "skill": "use",
+          "helped": false,
+          "new_context": true
+        }
+      ],
+      "updated_at": "2026-12-30"
     },
     {
       "id": "VOC-071",

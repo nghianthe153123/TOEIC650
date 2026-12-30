@@ -24,14 +24,14 @@
     "completed": true,
     "listening_completed": 115,
     "listening_required": 12,
-    "reading_completed": 92,
+    "reading_completed": 97,
     "reading_required": 16,
     "parts_covered": {
       "part1": 4,
       "part2": 28,
       "part3": 57,
       "part4": 26,
-      "part5": 63,
+      "part5": 68,
       "part6": 16,
       "part7": 13
     }
@@ -72,8 +72,8 @@
     "part5": {
       "name": "Incomplete Sentences",
       "weight_in_section": 0.3,
-      "attempts": 63,
-      "correct": 45,
+      "attempts": 68,
+      "correct": 46,
       "uncertain": 2,
       "mastery": "developing"
     },
@@ -182,13 +182,13 @@
     "gerunds_infinitives": {
       "label": "Danh động từ (V-ing) & To-V",
       "category": "grammar",
-      "attempts": 10,
-      "correct": 7,
+      "attempts": 15,
+      "correct": 8,
       "uncertain": 0,
       "status": "developing",
       "last_practiced": "2026-12-30",
       "recent": {
-        "correct": 7,
+        "correct": 6,
         "total": 10,
         "uncertain": 0
       }
@@ -321,9 +321,9 @@
     "Part 3-4: Bắt ý chính & Chi tiết Paraphrase (Đúng 3/10 câu gần nhất, Phân vân 0)"
   ],
   "next_session_plan": {
-    "focus": "Vừa hoàn thành \"Nghe câu ngắn · Ai làm việc gì · 550\" (1/4). Lượt tới cần giao bài tương tự củng cố: part3_4_gist_detail.",
+    "focus": "Vừa hoàn thành \"Đọc câu ngắn · Ai làm việc gì · 550\" (1/5). Lượt tới cần giao bài tương tự củng cố: gerunds_infinitives.",
     "pending_drill_tags": [
-      "part3_4_gist_detail"
+      "gerunds_infinitives"
     ]
   }
 }

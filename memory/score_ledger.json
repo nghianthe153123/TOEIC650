@@ -26,7 +26,7 @@
         {
           "reason": "practice",
           "label": "bài học hoặc củng cố",
-          "questions": 7
+          "questions": 12
         }
       ],
       "toeic_estimate": null,
@@ -208,7 +208,7 @@
         ]
       },
       "reading": {
-        "weighted_accuracy": 77.1,
+        "weighted_accuracy": 76.5,
         "missing_parts": [],
         "few_answers": [],
         "parts": [
@@ -217,13 +217,13 @@
             "label": "Part 5 (điền câu)",
             "window": 50,
             "weight": 30,
-            "correct": 34,
+            "correct": 33,
             "total": 50,
             "uncertain": 0,
-            "accuracy": 68,
-            "adjusted_accuracy": 68,
+            "accuracy": 66,
+            "adjusted_accuracy": 66,
             "stimuli": 0,
-            "unknown_stimuli": 50
+            "unknown_stimuli": 45
           },
           {
             "part": "part6",
@@ -264,10 +264,10 @@
         "warning": true
       },
       "reading": {
-        "correct": 12,
+        "correct": 8,
         "total": 12,
-        "accuracy": 100,
-        "expected": 66.9,
+        "accuracy": 66.7,
+        "expected": 65.7,
         "shortfall": 0,
         "warning": false
       }
@@ -321,7 +321,7 @@
       },
       "unknown_skill": 29,
       "assisted_reviews": 0,
-      "early_reviews": 23
+      "early_reviews": 28
     },
     "mock": {
       "results": [],
@@ -2484,6 +2484,103 @@
       "term": "tell someone to do something",
       "suggested_cause": null,
       "confirmed_cause": null
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P5-3012-W",
+      "attempt_id": "499da6f5-d230-4b70-ad8d-d02e7558331a",
+      "num": 1,
+      "question_id": "Q-ce429b8a7641",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 550,
+      "choice": "C",
+      "answer": "B",
+      "correct": false,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 18,
+      "term": "ask someone to do something",
+      "suggested_cause": "grammar",
+      "confirmed_cause": "grammar"
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P5-3012-W",
+      "attempt_id": "499da6f5-d230-4b70-ad8d-d02e7558331a",
+      "num": 2,
+      "question_id": "Q-060f4a5aca36",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 550,
+      "choice": "B",
+      "answer": "A",
+      "correct": false,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 43,
+      "term": "have someone do something",
+      "suggested_cause": "grammar",
+      "confirmed_cause": "grammar"
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P5-3012-W",
+      "attempt_id": "499da6f5-d230-4b70-ad8d-d02e7558331a",
+      "num": 3,
+      "question_id": "Q-16ce7b5ded08",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 550,
+      "choice": "B",
+      "answer": "D",
+      "correct": false,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 12,
+      "term": "tell someone to do something",
+      "suggested_cause": "grammar",
+      "confirmed_cause": "grammar"
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P5-3012-W",
+      "attempt_id": "499da6f5-d230-4b70-ad8d-d02e7558331a",
+      "num": 4,
+      "question_id": "Q-b712f7238265",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 550,
+      "choice": "B",
+      "answer": "B",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 20
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P5-3012-W",
+      "attempt_id": "499da6f5-d230-4b70-ad8d-d02e7558331a",
+      "num": 5,
+      "question_id": "Q-0f2d13db988b",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 550,
+      "choice": "B",
+      "answer": "C",
+      "correct": false,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 32,
+      "term": "have someone do something",
+      "suggested_cause": "grammar",
+      "confirmed_cause": "grammar"
     }
   ],
   "history_snapshots": [
@@ -3419,6 +3516,33 @@
         "hints": 0,
         "transcript_views": 0
       },
+      "mock": null,
+      "audio_incidents": [],
+      "void_questions": [],
+      "rules_version": "v2",
+      "blank_questions": []
+    },
+    {
+      "attempt_id": "499da6f5-d230-4b70-ad8d-d02e7558331a",
+      "exam_id": "P5-3012-W",
+      "date": "2026-12-30",
+      "title": "Đọc câu ngắn · Ai làm việc gì · 550",
+      "mode": "drill",
+      "channel": "mcp",
+      "graded_by": "stored_exam",
+      "question_source": "ai_generated",
+      "started_at": "2026-12-30T12:14:05.708Z",
+      "submitted_at": "2026-12-30T12:16:11.498Z",
+      "recorded_at": "2026-12-30T12:16:11.501Z",
+      "conditions": null,
+      "timing": {
+        "total_sec": 125,
+        "active_sec": 125,
+        "stimulus_sec": 0,
+        "limit_sec": 180,
+        "timed_out": false
+      },
+      "assistance": null,
       "mock": null,
       "audio_incidents": [],
       "void_questions": [],

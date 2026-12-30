@@ -1,180 +1,169 @@
 {
-  "exam_id": "P3-3012-S1",
-  "attempt_id": "c96c5f06-16ca-490c-a480-c05b0e7c0985",
-  "opened_at": "2026-12-30T12:06:13.422Z",
+  "exam_id": "P5-3012-W",
+  "attempt_id": "499da6f5-d230-4b70-ad8d-d02e7558331a",
+  "opened_at": "2026-12-30T12:14:05.708Z",
   "mode": "drill",
   "source": "ai_generated",
-  "title": "Nghe câu ngắn · Ai làm việc gì · 550",
+  "title": "Đọc câu ngắn · Ai làm việc gì · 550",
   "initial_tab": "exam",
-  "instructions": "Từ khóa trước khi nghe • caterer – đơn vị phục vụ tiệc • agenda – chương trình họp • conference room – phòng họp • reserve – đặt chỗ • invoice – hóa đơn • lead a tour – dẫn đoàn tham quan. Mỗi câu có một đoạn nghe ngắn riêng. Đọc câu hỏi trước, rồi nghe xem ai là người làm việc đó.",
-  "time_limit_sec": 150,
+  "instructions": "Bài đọc, không có âm thanh. Câu 1–3: chọn dạng từ đúng. Câu 4–5: đọc lời nói rồi xác định ai làm việc gì. Câu nào đoán thì bấm Phân vân.",
+  "time_limit_sec": 180,
   "audio_script": [],
   "passage": null,
   "questions": [
     {
       "num": 1,
-      "part": "part3",
-      "tag": "part3_4_gist_detail",
+      "part": "part5",
+      "tag": "gerunds_infinitives",
       "band": 550,
       "srs_id": "GRM-010",
-      "srs_skill": "listen",
-      "audio_lines": [
-        {
-          "speaker": "F",
-          "text": "Could you ask the caterer to bring extra chairs on Monday?",
-          "pause_ms": 600
-        },
-        {
-          "speaker": "M",
-          "text": "Sure. I'll do that this afternoon.",
-          "pause_ms": 500
-        }
-      ],
-      "prompt": "What does the woman want the man to do?",
+      "srs_skill": "use",
+      "prompt": "The supervisor asked the technician _______ the projector before the meeting.",
       "options": [
-        "A. Bring extra chairs",
-        "B. Order some food",
-        "C. Speak with a caterer",
-        "D. Change a meeting date"
+        "A. repair",
+        "B. to repair",
+        "C. repaired",
+        "D. repairing"
       ],
-      "answer": "C",
-      "explanation_vi": "Could you ask the caterer to bring...: người nam chỉ chuyển lời, còn bên phục vụ tiệc mới mang ghế. Bẫy A dùng lại nguyên cụm bring extra chairs nhưng sai người làm.",
-      "full_sentence_vi": "Người nữ muốn người nam làm gì? — Nói chuyện với đơn vị phục vụ tiệc. Câu chốt: \"Anh nhờ bên phục vụ tiệc mang thêm ghế vào thứ Hai được không?\"",
+      "answer": "B",
+      "explanation_vi": "Ask + người + to V. Technician đứng sau asked nên technician là người sửa máy, không phải supervisor.",
+      "full_sentence_vi": "Người giám sát đã nhờ kỹ thuật viên sửa máy chiếu trước cuộc họp.",
       "options_vi": [
-        "A. Mang thêm ghế: việc của bên phục vụ tiệc",
-        "B. Đặt đồ ăn: không được nhắc tới, chỉ gợi từ caterer",
-        "C. Nói chuyện với đơn vị phục vụ tiệc (Đúng)",
-        "D. Đổi ngày họp: Monday chỉ là ngày mang ghế"
+        "A. repair: nguyên mẫu, thiếu to",
+        "B. to repair: sửa (Đúng, ask + người + to V)",
+        "C. repaired: dạng quá khứ, câu đã có động từ chính asked",
+        "D. repairing: dạng V-ing, không đi sau ask + người"
       ],
       "key_vocab": {
         "type": "grammar",
         "term": "ask someone to do something",
         "meaning": "nhờ hoặc yêu cầu ai làm gì",
-        "example": "Could you ask the caterer to bring extra chairs?",
-        "trap": "Người đứng sau ask là người thực hiện hành động sau to."
+        "example": "The supervisor asked the technician to repair the projector.",
+        "trap": "Người đứng sau ask là người làm việc sau to."
       }
     },
     {
       "num": 2,
-      "part": "part3",
-      "tag": "part3_4_gist_detail",
+      "part": "part5",
+      "tag": "gerunds_infinitives",
       "band": 550,
-      "audio_lines": [
-        {
-          "speaker": "M",
-          "text": "I'll print the agendas. Could you have Dana book the conference room?",
-          "pause_ms": 600
-        },
-        {
-          "speaker": "F",
-          "text": "No problem. She's at her desk now.",
-          "pause_ms": 500
-        }
-      ],
-      "prompt": "What will Dana most likely do?",
+      "srs_id": "GRM-011",
+      "srs_skill": "use",
+      "prompt": "Ms. Lee will have her assistant _______ the hotel rooms this afternoon.",
       "options": [
-        "A. Print some documents",
-        "B. Reserve a meeting space",
-        "C. Clean an office",
-        "D. Write an agenda"
+        "A. book",
+        "B. to book",
+        "C. books",
+        "D. has booked"
       ],
-      "answer": "B",
-      "explanation_vi": "Have Dana book = nhờ Dana đặt phòng. Book the conference room được đổi thành reserve a meeting space. In chương trình họp là việc người nam tự làm (I'll print).",
-      "full_sentence_vi": "Dana có thể sẽ làm gì? — Đặt một chỗ họp. Câu chốt: \"Tôi sẽ in chương trình họp. Chị nhờ Dana đặt phòng họp được không?\"",
+      "answer": "A",
+      "explanation_vi": "Have + người + động từ nguyên mẫu, không có to. Người đặt phòng là trợ lý, không phải cô Lee.",
+      "full_sentence_vi": "Cô Lee sẽ nhờ trợ lý của mình đặt phòng khách sạn chiều nay.",
       "options_vi": [
-        "A. In tài liệu: việc người nam tự làm",
-        "B. Đặt một chỗ họp (Đúng)",
-        "C. Dọn văn phòng: không được nhắc tới",
-        "D. Viết chương trình họp: chỉ nói in, không nói viết"
+        "A. book: đặt (Đúng, nguyên mẫu sau have + người)",
+        "B. to book: sai vì have + người không dùng to",
+        "C. books: động từ chia, không đứng được ở đây",
+        "D. has booked: động từ chia, không đứng được ở đây"
       ],
       "key_vocab": {
         "type": "grammar",
         "term": "have someone do something",
         "meaning": "nhờ hoặc giao ai làm gì",
-        "example": "Could you have Dana book the conference room?",
-        "trap": "Sau have + người là động từ nguyên mẫu, không có to. Người đó là người làm việc."
+        "example": "Ms. Lee will have her assistant book the rooms.",
+        "trap": "Không có to sau have + người. Have ở đây không có nghĩa là có."
       }
     },
     {
       "num": 3,
-      "part": "part3",
-      "tag": "part3_4_gist_detail",
+      "part": "part5",
+      "tag": "gerunds_infinitives",
       "band": 550,
-      "audio_lines": [
-        {
-          "speaker": "M",
-          "text": "Did the client call this morning?",
-          "pause_ms": 600
-        },
-        {
-          "speaker": "F",
-          "text": "Yes, he asked me to send the invoice again. I'll do it after lunch.",
-          "pause_ms": 500
-        }
-      ],
-      "prompt": "What will the woman do after lunch?",
+      "srs_id": "GRM-012",
+      "srs_skill": "use",
+      "prompt": "Please tell the visitors _______ at the front desk when they arrive.",
       "options": [
-        "A. Meet with a client",
-        "B. Pay an invoice",
-        "C. Order a meal",
-        "D. Send a document again"
+        "A. waiting",
+        "B. waited",
+        "C. waits",
+        "D. to wait"
       ],
       "answer": "D",
-      "explanation_vi": "He asked me to send...: người được nhờ là me, tức người nữ, và cô nói I'll do it. Invoice được đổi thành a document. Lunch chỉ là mốc thời gian.",
-      "full_sentence_vi": "Người nữ sẽ làm gì sau bữa trưa? — Gửi lại một tài liệu. Câu chốt: \"Anh ấy nhờ tôi gửi lại hóa đơn. Tôi sẽ làm việc đó sau bữa trưa.\"",
+      "explanation_vi": "Tell + người + to V. Visitors đứng sau tell nên visitors là người đợi. Người nghe chỉ báo lại cho họ.",
+      "full_sentence_vi": "Vui lòng bảo khách đợi ở quầy lễ tân khi họ đến.",
       "options_vi": [
-        "A. Gặp khách hàng: khách chỉ gọi điện",
-        "B. Thanh toán hóa đơn: cô gửi, không trả tiền",
-        "C. Gọi món ăn: bẫy từ lunch",
-        "D. Gửi lại một tài liệu (Đúng)"
-      ],
-      "key_vocab": {
-        "type": "collocation",
-        "term": "send the invoice again ≈ resend a document",
-        "meaning": "gửi lại hóa đơn, tức là gửi lại một tài liệu",
-        "example": "He asked me to send the invoice again.",
-        "trap": "Đáp án hay đổi từ cụ thể (invoice) thành từ chung (document)."
-      }
-    },
-    {
-      "num": 4,
-      "part": "part3",
-      "tag": "part3_4_gist_detail",
-      "band": 550,
-      "audio_lines": [
-        {
-          "speaker": "M",
-          "text": "My manager wants me to lead the tour tomorrow. Please tell the driver to come at eight.",
-          "pause_ms": 600
-        },
-        {
-          "speaker": "F",
-          "text": "All right. I have his number.",
-          "pause_ms": 500
-        }
-      ],
-      "prompt": "What does the man ask the woman to do?",
-      "options": [
-        "A. Contact a driver",
-        "B. Lead a tour",
-        "C. Call a manager",
-        "D. Arrive at eight o'clock"
-      ],
-      "answer": "A",
-      "explanation_vi": "Please tell the driver to come: người nữ báo cho tài xế, còn tài xế mới là người đến lúc tám giờ. Dẫn đoàn là việc của người nam (wants me to lead).",
-      "full_sentence_vi": "Người nam nhờ người nữ làm gì? — Liên hệ với tài xế. Câu chốt: \"Quản lý muốn tôi dẫn đoàn tham quan ngày mai. Chị báo tài xế đến lúc tám giờ nhé.\"",
-      "options_vi": [
-        "A. Liên hệ với tài xế (Đúng)",
-        "B. Dẫn đoàn tham quan: việc của người nam",
-        "C. Gọi cho quản lý: quản lý là người giao việc",
-        "D. Đến lúc tám giờ: việc của tài xế"
+        "A. waiting: V-ing, không đi sau tell + người",
+        "B. waited: dạng quá khứ, sai cấu trúc",
+        "C. waits: động từ chia, sai cấu trúc",
+        "D. to wait: đợi (Đúng, tell + người + to V)"
       ],
       "key_vocab": {
         "type": "grammar",
         "term": "tell someone to do something",
         "meaning": "bảo hoặc báo ai làm gì",
-        "example": "Please tell the driver to come at eight.",
-        "trap": "Người đứng sau tell là người làm việc sau to, không phải người được nhờ chuyển lời."
+        "example": "Please tell the visitors to wait at the front desk.",
+        "trap": "Người đứng sau tell là người làm việc sau to."
+      }
+    },
+    {
+      "num": 4,
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 550,
+      "srs_id": "GRM-010",
+      "srs_skill": "read",
+      "prompt": "\"Could you ask the cleaner to lock the storage room?\" Who will lock the storage room?",
+      "options": [
+        "A. The speaker",
+        "B. The cleaner",
+        "C. The listener",
+        "D. The manager"
+      ],
+      "answer": "B",
+      "explanation_vi": "Cleaner đứng ngay trước to lock nên cleaner là người khóa cửa. Người nghe (you) chỉ đi nhờ hộ.",
+      "full_sentence_vi": "\"Anh nhờ nhân viên vệ sinh khóa phòng kho được không?\" Ai sẽ khóa phòng kho? — Nhân viên vệ sinh.",
+      "options_vi": [
+        "A. Người nói: chỉ đưa ra lời nhờ",
+        "B. Nhân viên vệ sinh (Đúng)",
+        "C. Người nghe: chỉ chuyển lời",
+        "D. Quản lý: không được nhắc tới"
+      ],
+      "key_vocab": {
+        "type": "grammar",
+        "term": "ask someone to do something",
+        "meaning": "nhờ hoặc yêu cầu ai làm gì",
+        "example": "Could you ask the cleaner to lock the storage room?",
+        "trap": "Người đứng sau ask là người làm việc sau to."
+      }
+    },
+    {
+      "num": 5,
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 550,
+      "srs_id": "GRM-011",
+      "srs_skill": "read",
+      "prompt": "\"I'll e-mail the schedule. Please have Mark print the name tags.\" What should the listener do?",
+      "options": [
+        "A. E-mail the schedule",
+        "B. Print the name tags",
+        "C. Speak to Mark",
+        "D. Write a schedule"
+      ],
+      "answer": "C",
+      "explanation_vi": "Have Mark print: Mark là người in, người nghe chỉ cần nói với Mark. Gửi lịch là việc của người nói (I'll e-mail).",
+      "full_sentence_vi": "\"Tôi sẽ gửi lịch qua email. Anh nhờ Mark in thẻ tên nhé.\" Người nghe nên làm gì? — Nói với Mark.",
+      "options_vi": [
+        "A. Gửi lịch qua email: việc của người nói",
+        "B. In thẻ tên: việc của Mark",
+        "C. Nói với Mark (Đúng)",
+        "D. Viết lịch: không được nhắc tới"
+      ],
+      "key_vocab": {
+        "type": "grammar",
+        "term": "have someone do something",
+        "meaning": "nhờ hoặc giao ai làm gì",
+        "example": "Please have Mark print the name tags.",
+        "trap": "Người đứng sau have là người làm việc, người nghe chỉ đi nhờ."
       }
     }
   ]
