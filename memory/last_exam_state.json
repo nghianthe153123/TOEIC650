@@ -1,199 +1,116 @@
 {
-  "exam_id": "P3-3012-C",
-  "attempt_id": "b9bca703-358e-488d-a1c4-7a7a350255f3",
-  "opened_at": "2026-12-30T12:53:13.663Z",
-  "mode": "drill",
-  "source": "ai_generated",
-  "title": "Từ khó và việc tự làm · 500",
+  "exam_id": "X3-550-2",
+  "attempt_id": "7aecf279-45c8-47ee-af08-ce66d57a89eb",
+  "opened_at": "2026-12-30T12:55:46.731Z",
+  "mode": "learn",
+  "source": "assets/exams/talks_extra.json",
+  "title": "Part 3 · Thẻ ra vào · 550",
   "initial_tab": "exam",
-  "instructions": "Câu 1–3 là câu đọc, không có âm thanh. Câu 4–5 nghe, mỗi câu một đoạn 3 lượt nói. Từ khóa • front desk – quầy lễ tân • opening hours – giờ mở cửa • heater – máy sưởi • strange – lạ • downstairs – ở tầng dưới • sales team – đội bán hàng. Câu nào đoán thì bấm Phân vân.",
-  "time_limit_sec": 240,
-  "audio_script": [],
+  "instructions": "Từ khóa trước khi nghe • badge – thẻ • temporary – tạm thời • valid – còn hiệu lực • shift – ca làm • storage room – phòng kho • laboratory – phòng thí nghiệm. Đọc trước 3 câu rồi nghe một đoạn chung.",
+  "time_limit_sec": 145,
+  "audio_script": [
+    {
+      "speaker": "F",
+      "text": "My badge won't open the storage room. My shift starts in ten minutes.",
+      "pause_ms": 500
+    },
+    {
+      "speaker": "M",
+      "text": "Your badge was valid through yesterday. I'll issue a temporary one. Can you send security a recent photo for the permanent card?",
+      "pause_ms": 500
+    },
+    {
+      "speaker": "F",
+      "text": "I have one on my phone. Will the temporary card work upstairs too?",
+      "pause_ms": 500
+    },
+    {
+      "speaker": "M",
+      "text": "Yes, except in the laboratory.",
+      "pause_ms": 500
+    }
+  ],
   "passage": null,
   "questions": [
     {
       "num": 1,
-      "part": "part5",
-      "tag": "vocab_business_collocation",
-      "band": 500,
-      "srs_id": "VOC-081",
-      "srs_skill": "read",
-      "prompt": "\"The light above my desk flickers all day.\" What is the light doing?",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "prompt": "Why is the woman unable to enter a room?",
       "options": [
-        "A. It stays off.",
-        "B. It changes color.",
-        "C. It makes a loud noise.",
-        "D. It goes on and off quickly."
+        "A. Her badge has expired",
+        "B. The door is broken",
+        "C. Her shift was canceled",
+        "D. The room is occupied"
       ],
-      "answer": "D",
-      "explanation_vi": "Flicker là nhấp nháy, tức đèn sáng rồi tắt liên tục.",
-      "full_sentence_vi": "\"Bóng đèn trên bàn tôi nhấp nháy cả ngày.\" Bóng đèn bị sao? — Nó sáng tắt liên tục.",
+      "answer": "A",
+      "explanation_vi": "Thẻ chỉ có hiệu lực đến hết hôm qua. Ca làm sắp bắt đầu, không bị hủy.",
+      "full_sentence_vi": "Vì sao người nữ không thể vào phòng? — Thẻ hết hạn.",
       "options_vi": [
-        "A. Nó tắt hẳn",
-        "B. Nó đổi màu",
-        "C. Nó kêu to",
-        "D. Nó sáng tắt liên tục (Đúng)"
+        "A. Thẻ hết hạn",
+        "B. Cửa hỏng",
+        "C. Ca bị hủy",
+        "D. Phòng có người"
       ],
       "key_vocab": {
         "type": "vocab",
-        "term": "flicker",
-        "meaning": "nhấp nháy",
-        "example": "The light above my desk flickers all day.",
-        "trap": "Cùng nghĩa với flash. Hay dùng cho đèn và màn hình."
+        "term": "expire",
+        "meaning": "hết hiệu lực"
       }
     },
     {
       "num": 2,
-      "part": "part5",
-      "tag": "vocab_business_collocation",
-      "band": 500,
-      "srs_id": "VOC-082",
-      "srs_skill": "read",
-      "prompt": "\"Please notify the front desk before you leave.\" What should the listener do?",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "prompt": "What is the woman asked to provide?",
       "options": [
-        "A. Clean the front desk",
-        "B. Tell the front desk",
-        "C. Wait at the front desk",
-        "D. Pay at the front desk"
+        "A. A phone number",
+        "B. A work schedule",
+        "C. A key",
+        "D. A photograph"
       ],
-      "answer": "B",
-      "explanation_vi": "Notify + người hoặc bộ phận là báo cho họ biết, cùng nghĩa với tell.",
-      "full_sentence_vi": "\"Vui lòng báo cho quầy lễ tân trước khi rời đi.\" Người nghe nên làm gì? — Báo cho quầy lễ tân.",
+      "answer": "D",
+      "explanation_vi": "Anh yêu cầu gửi ảnh gần đây cho bảo vệ để làm thẻ lâu dài. Điện thoại là nơi lưu ảnh.",
+      "full_sentence_vi": "Người nữ được yêu cầu cung cấp gì? — Ảnh.",
       "options_vi": [
-        "A. Lau dọn quầy lễ tân",
-        "B. Báo cho quầy lễ tân (Đúng)",
-        "C. Đợi ở quầy lễ tân",
-        "D. Trả tiền ở quầy lễ tân"
+        "A. Số điện thoại",
+        "B. Lịch làm việc",
+        "C. Chìa khóa",
+        "D. Ảnh"
       ],
       "key_vocab": {
         "type": "vocab",
-        "term": "notify",
-        "meaning": "thông báo",
-        "example": "Please notify the front desk before you leave.",
-        "trap": "Đáp án hay đổi call hoặc tell someone thành notify someone."
+        "term": "recent photo",
+        "meaning": "ảnh gần đây"
       }
     },
     {
       "num": 3,
-      "part": "part5",
-      "tag": "vocab_business_collocation",
-      "band": 450,
-      "srs_id": "VOC-080",
-      "srs_skill": "read",
-      "prompt": "\"The manager made a sign to show the new opening hours.\" What did the manager make?",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "prompt": "Where will the temporary badge fail to work?",
       "options": [
-        "A. A notice for people to read",
-        "B. A phone call to a customer",
-        "C. A signature on a form",
-        "D. A new clock"
+        "A. In the storage room",
+        "B. In the laboratory",
+        "C. At the main entrance",
+        "D. In every upstairs office"
       ],
-      "answer": "A",
-      "explanation_vi": "Made a sign là làm một tấm biển, dùng để mọi người đọc giờ mở cửa.",
-      "full_sentence_vi": "\"Quản lý đã làm một tấm biển ghi giờ mở cửa mới.\" Quản lý đã làm gì? — Một thông báo cho mọi người đọc.",
+      "answer": "B",
+      "explanation_vi": "Sau except là nơi bị loại trừ duy nhất được nêu, tức phòng thí nghiệm.",
+      "full_sentence_vi": "Thẻ tạm không dùng được ở đâu? — Phòng thí nghiệm.",
       "options_vi": [
-        "A. Một thông báo cho mọi người đọc (Đúng)",
-        "B. Một cuộc gọi cho khách: không được nhắc tới",
-        "C. Chữ ký trên mẫu đơn: nhầm sign là ký tên",
-        "D. Một cái đồng hồ mới: bẫy từ hours"
+        "A. Kho",
+        "B. Phòng thí nghiệm",
+        "C. Cổng chính",
+        "D. Mọi văn phòng tầng trên"
       ],
       "key_vocab": {
         "type": "vocab",
-        "term": "make a sign",
-        "meaning": "làm biển hiệu",
-        "example": "The manager made a sign to show the new opening hours.",
-        "trap": "A sign là tấm biển. Sign a contract mới là ký hợp đồng."
-      }
-    },
-    {
-      "num": 4,
-      "part": "part3",
-      "tag": "part3_4_gist_detail",
-      "band": 500,
-      "audio_lines": [
-        {
-          "speaker": "F",
-          "text": "The heater in my office is making a strange noise.",
-          "pause_ms": 600
-        },
-        {
-          "speaker": "M",
-          "text": "I'll take a look this afternoon. Could you open the window for now?",
-          "pause_ms": 600
-        },
-        {
-          "speaker": "F",
-          "text": "Sure. I'll tell my team to work downstairs.",
-          "pause_ms": 500
-        }
-      ],
-      "prompt": "What will the man do this afternoon?",
-      "options": [
-        "A. Open a window",
-        "B. Work downstairs",
-        "C. Check a heater",
-        "D. Meet with a team"
-      ],
-      "answer": "C",
-      "explanation_vi": "I'll take a look = tôi sẽ xem thử, được đổi thành check. Mở cửa sổ là việc anh nhờ người nữ (Could you).",
-      "full_sentence_vi": "Người nam sẽ làm gì chiều nay? — Kiểm tra máy sưởi. Câu chốt: \"Chiều nay tôi sẽ xem thử. Tạm thời chị mở cửa sổ được không?\"",
-      "options_vi": [
-        "A. Mở cửa sổ: việc người nữ được nhờ",
-        "B. Làm việc ở tầng dưới: việc của nhóm người nữ",
-        "C. Kiểm tra máy sưởi (Đúng)",
-        "D. Gặp một nhóm: bẫy từ team"
-      ],
-      "key_vocab": {
-        "type": "collocation",
-        "term": "take a look ≈ check",
-        "meaning": "xem thử, kiểm tra",
-        "example": "I'll take a look this afternoon.",
-        "trap": "Đáp án hay đổi take a look thành check hoặc inspect."
-      }
-    },
-    {
-      "num": 5,
-      "part": "part3",
-      "tag": "part3_4_gist_detail",
-      "band": 500,
-      "audio_lines": [
-        {
-          "speaker": "M",
-          "text": "Nora, some of our prices are changing next week.",
-          "pause_ms": 600
-        },
-        {
-          "speaker": "F",
-          "text": "Could you send me the new prices? I'll e-mail the sales team about the change.",
-          "pause_ms": 600
-        },
-        {
-          "speaker": "M",
-          "text": "No problem. You'll have them in five minutes.",
-          "pause_ms": 500
-        }
-      ],
-      "prompt": "What will the woman do herself?",
-      "options": [
-        "A. Provide new prices",
-        "B. Meet a customer",
-        "C. Order a product",
-        "D. Contact the sales team"
-      ],
-      "answer": "D",
-      "explanation_vi": "Câu hỏi có herself nên chờ I'll của người nữ: I'll e-mail the sales team, được đổi thành contact the sales team. Gửi giá mới là việc cô nhờ người nam.",
-      "full_sentence_vi": "Người nữ sẽ tự làm gì? — Liên hệ với đội bán hàng. Câu chốt: \"Anh gửi tôi giá mới được không? Tôi sẽ gửi email cho đội bán hàng về thay đổi này.\"",
-      "options_vi": [
-        "A. Cung cấp giá mới: việc của người nam",
-        "B. Gặp khách hàng: không được nhắc tới",
-        "C. Đặt sản phẩm: không được nhắc tới",
-        "D. Liên hệ với đội bán hàng (Đúng)"
-      ],
-      "key_vocab": {
-        "type": "collocation",
-        "term": "e-mail someone ≈ contact someone",
-        "meaning": "gửi email cho ai, tức là liên hệ với ai",
-        "example": "I'll e-mail the sales team about the change.",
-        "trap": "Câu hỏi có himself hoặc herself: chọn việc sau I'll, bỏ việc sau Could you."
+        "term": "except",
+        "meaning": "ngoại trừ"
       }
     }
   ]

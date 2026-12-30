@@ -4,8 +4,8 @@
 - **Mục tiêu**: **TOEIC 650+** (Listening ~345 | Reading ~305) — Giao diện Phòng Thi Tương Tác Trực Tiếp (CBT)
 - **Giai đoạn hiện tại**: `ADAPTIVE_TRAINING`
 - **Đánh giá theo mô hình V2** (ba chỉ số riêng, chưa quy đổi sang thang 990):
-  - **Kiểm tra độc lập**: Chưa có dữ liệu kiểm tra độc lập. Không tính: 200 câu lượt cũ, không rõ điều kiện làm bài; 57 câu bài học hoặc củng cố.
-  - **Mức thành thạo**: Nghe: đúng 68,2% (Part 1 còn ít câu). Đọc: đúng 79,5%. Tính cả bài có gợi ý và bài làm lại, không phải điểm thi.
+  - **Kiểm tra độc lập**: Chưa có dữ liệu kiểm tra độc lập. Không tính: 200 câu lượt cũ, không rõ điều kiện làm bài; 60 câu bài học hoặc củng cố.
+  - **Mức thành thạo**: Nghe: đúng 67,5% (Part 1 còn ít câu). Đọc: đúng 79,5%. Tính cả bài có gợi ý và bài làm lại, không phải điểm thi.
   - **Khả năng ghi nhớ**: Sau 1 ngày: nhớ 16/29 lượt. 29 lượt cũ không rõ là đọc, nghe hay vận dụng.
   - **Thi thử đủ 200 câu**: Chưa có đề nào.
   - **Mức bằng chứng**: Thấp, vì chủ yếu là bài luyện có hỗ trợ; 7/7 Part chưa đủ 10 câu kiểm tra độc lập, chưa có đề 200 câu nào. Chưa đối chiếu dự đoán với đề nào. Chưa dự đoán điểm TOEIC: mới có 0/5 đề vừa đối chiếu được vừa có bảng quy đổi riêng.
@@ -20,7 +20,10 @@
 
 ## 🎯 Kế hoạch & Bàn giao cho Phiên học Tiếp theo
 1. **Ôn tập SRS đến hạn hôm nay**: `0` mục cần đưa vào đề thi kiểm tra độ thuần thục.
-2. **Trọng tâm bàn giao từ phiên trước**: Tiếp tục P3-3012-R1 chưa nộp, mức 550, 1 hội thoại về máy photocopy và tài liệu tập huấn, 6 từ khóa, VOC-069 GRM-010 VOC-070. Sau đó Part 5 gồm VOC-050 VOC-048 VOC-039 VOC-058 VOC-049, luyện thêm provided that và as long as, rồi R550-P7 không gợi ý. 49 mục đến hạn 31/12/2026, chia nhỏ. Part 1 mới 4 câu, cần ảnh mới. 5 mục ngữ pháp đã ôn hẹn 02/01/2027.
+2. **Trọng tâm bàn giao từ phiên trước**: 65 mục đến hạn 31/12/2026, chia nhỏ, tối đa 40-50 câu cả ngày, dừng sau 6-7 đề mỗi buổi. Thứ tự: (1) P3-3112-A 4-5 câu ngắn: đọc VOC-083, nghe VOC-080, VOC-081, VOC-082, VOC-074, không nhắc trước các từ này; (2) Part 5 gồm 5 câu GRM-010, GRM-011, GRM-012, GRM-005, GRM-008; (3) X4-550-1 Part 4 gửi hàng, có 5-6 từ khóa; (4) X1-450-1 Part 1 vì mới có 4 câu (kho còn 34 ảnh chưa dùng); (5) X5-550-1 ở mode check để có dữ liệu kiểm tra độc lập đầu tiên, không đưa gợi ý; (6) nếu còn sức: Part 5 từ vựng VOC-050, VOC-048, VOC-039, VOC-058, VOC-049. Hội thoại vẫn giữ mức 550, chưa lên 650. Nhắc học viên bấm Chắc chắn hoặc Phân vân và chọn nguyên nhân sai.
+
+## 🔧 Lỗi cần sửa trước
+- Sai 3 trong 10 câu gần nhất: Part 3-4: Bắt ý chính & Chi tiết Paraphrase, "recent photo". Cách sửa: chưa rõ nguyên nhân, kiểm tra đọc cụm này bằng một câu ngắn (VOC-083)
 
 ## 💪 Điểm mạnh đã xác nhận
 - Từ loại (N/V/Adj/Adv) (2/2 câu gần nhất)
@@ -31,7 +34,6 @@
 - Part 1: Tả hành động người & Trạng thái vật (4/4 câu gần nhất)
 - Part 2: Câu hỏi Wh- (Who/When/Where/Why/How) (4/4 câu gần nhất)
 - Part 2: Câu trả lời gián tiếp & Bẫy đồng âm (9/10 câu gần nhất)
-- Part 3-4: Bắt ý chính & Chi tiết Paraphrase (8/10 câu gần nhất)
 - Part 6: Điền câu & Liên kết mạch văn (3/4 câu gần nhất)
 - Part 7: Đọc quét tìm thông tin chi tiết/NOT true (6/7 câu gần nhất)
 - Part 7: Suy luận & Đồng nghĩa trong ngữ cảnh (5/6 câu gần nhất)
@@ -40,4 +42,4 @@
 - *(Chưa phát hiện lỗ hổng lớn — tiếp tục làm đề tương tác để phân hóa)*
 
 ## 📌 Kho Từ vựng & Ngữ pháp cần ôn (SRS Vault)
-- Tổng số mục đã lưu: `94` | Đến hạn ôn hôm nay: `0` | Đã thành thạo: `0`
+- Tổng số mục đã lưu: `96` | Đến hạn ôn hôm nay: `0` | Đã thành thạo: `0`

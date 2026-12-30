@@ -636,9 +636,9 @@
       "id": "VOC-030",
       "type": "vocab",
       "term": "lobby",
-      "meaning_vi": "Từ/cấu trúc lưu trực tiếp từ Phòng Thi CBT (kiểm tra vào ngày mai)",
+      "meaning_vi": "(n) sảnh chờ của tòa nhà, khách sạn",
       "example_toeic": "Please wait in the main lobby until the receptionist calls your name.",
-      "trap_note": "Hay gặp trong cụm 'main lobby / hotel lobby / front desk in the lobby' ở Part 1, 3, 4.",
+      "trap_note": "Hay gặp trong cụm main lobby, hotel lobby ở Part 1, 3, 4.",
       "source": "user_saved",
       "srs_stage": 1,
       "next_review_date": "2026-12-31",
@@ -936,7 +936,7 @@
       "id": "VOC-042",
       "type": "vocab",
       "term": "receipt",
-      "meaning_vi": "Từ/cấu trúc lưu trực tiếp từ Phòng Thi CBT (kiểm tra vào ngày mai)",
+      "meaning_vi": "(n) biên lai, giấy xác nhận đã trả tiền",
       "example_toeic": "Customers can return the shoes as long as they have the receipt.",
       "trap_note": "Chữ p không đọc: /rɪˈsiːt/. receipt là giấy đã trả tiền, invoice là giấy yêu cầu trả tiền.",
       "source": "user_saved",
@@ -1514,7 +1514,7 @@
       "id": "VOC-074",
       "type": "vocab",
       "term": "inspect",
-      "meaning_vi": "Từ/cấu trúc lưu trực tiếp từ Phòng Thi CBT (kiểm tra vào ngày mai)",
+      "meaning_vi": "(v) kiểm tra kỹ",
       "example_toeic": "The technician will inspect the lights.",
       "trap_note": "Đáp án hay đổi check thành inspect.",
       "source": "mistake_auto",
@@ -1737,6 +1737,33 @@
           "new_context": true
         }
       ]
+    },
+    {
+      "id": "VOC-083",
+      "type": "vocab",
+      "term": "recent photo",
+      "meaning_vi": "ảnh gần đây",
+      "example_toeic": "What is the woman asked to provide?",
+      "trap_note": "",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
+    },
+    {
+      "id": "VOC-084",
+      "type": "vocab",
+      "term": "badge",
+      "meaning_vi": "(n) thẻ nhân viên, thẻ ra vào",
+      "example_toeic": "Please show your badge at the entrance.",
+      "trap_note": "Gần nghĩa với ID card. Hay gặp cùng valid (còn hiệu lực), expired (hết hạn).",
+      "source": "user_saved",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": [],
+      "updated_at": "2026-12-30"
     }
   ]
 }

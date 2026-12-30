@@ -22,14 +22,14 @@
   },
   "diagnostic": {
     "completed": true,
-    "listening_completed": 139,
+    "listening_completed": 142,
     "listening_required": 12,
     "reading_completed": 118,
     "reading_required": 16,
     "parts_covered": {
       "part1": 4,
       "part2": 28,
-      "part3": 81,
+      "part3": 84,
       "part4": 26,
       "part5": 89,
       "part6": 16,
@@ -56,8 +56,8 @@
     "part3": {
       "name": "Conversations",
       "weight_in_section": 0.39,
-      "attempts": 81,
-      "correct": 52,
+      "attempts": 84,
+      "correct": 54,
       "uncertain": 0,
       "mastery": "developing"
     },
@@ -252,13 +252,13 @@
     "part3_4_gist_detail": {
       "label": "Part 3-4: Bắt ý chính & Chi tiết Paraphrase",
       "category": "listening",
-      "attempts": 107,
-      "correct": 69,
+      "attempts": 110,
+      "correct": 71,
       "uncertain": 0,
-      "status": "solid",
+      "status": "developing",
       "last_practiced": "2026-12-30",
       "recent": {
-        "correct": 8,
+        "correct": 7,
         "total": 10,
         "uncertain": 0
       }
@@ -315,14 +315,15 @@
     "Part 1: Tả hành động người & Trạng thái vật (4/4 câu gần nhất)",
     "Part 2: Câu hỏi Wh- (Who/When/Where/Why/How) (4/4 câu gần nhất)",
     "Part 2: Câu trả lời gián tiếp & Bẫy đồng âm (9/10 câu gần nhất)",
-    "Part 3-4: Bắt ý chính & Chi tiết Paraphrase (8/10 câu gần nhất)",
     "Part 6: Điền câu & Liên kết mạch văn (3/4 câu gần nhất)",
     "Part 7: Đọc quét tìm thông tin chi tiết/NOT true (6/7 câu gần nhất)",
     "Part 7: Suy luận & Đồng nghĩa trong ngữ cảnh (5/6 câu gần nhất)"
   ],
   "weaknesses": [],
   "next_session_plan": {
-    "focus": "Vừa hoàn thành xuất sắc \"Từ khó và việc tự làm · 500\" (5/5). Lượt tới nâng độ khó hoặc sang chặng tiếp theo.",
-    "pending_drill_tags": []
+    "focus": "65 mục đến hạn 31/12/2026, chia nhỏ, tối đa 40-50 câu cả ngày, dừng sau 6-7 đề mỗi buổi. Thứ tự: (1) P3-3112-A 4-5 câu ngắn: đọc VOC-083, nghe VOC-080, VOC-081, VOC-082, VOC-074, không nhắc trước các từ này; (2) Part 5 gồm 5 câu GRM-010, GRM-011, GRM-012, GRM-005, GRM-008; (3) X4-550-1 Part 4 gửi hàng, có 5-6 từ khóa; (4) X1-450-1 Part 1 vì mới có 4 câu (kho còn 34 ảnh chưa dùng); (5) X5-550-1 ở mode check để có dữ liệu kiểm tra độc lập đầu tiên, không đưa gợi ý; (6) nếu còn sức: Part 5 từ vựng VOC-050, VOC-048, VOC-039, VOC-058, VOC-049. Hội thoại vẫn giữ mức 550, chưa lên 650. Nhắc học viên bấm Chắc chắn hoặc Phân vân và chọn nguyên nhân sai.",
+    "pending_drill_tags": [
+      "part3_4_gist_detail"
+    ]
   }
 }
