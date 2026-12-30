@@ -26,7 +26,7 @@
         {
           "reason": "practice",
           "label": "bài học hoặc củng cố",
-          "questions": 39
+          "questions": 42
         }
       ],
       "toeic_estimate": null,
@@ -189,8 +189,8 @@
             "uncertain": 0,
             "accuracy": 61.7,
             "adjusted_accuracy": 61.7,
-            "stimuli": 1,
-            "unknown_stimuli": 42
+            "stimuli": 2,
+            "unknown_stimuli": 39
           },
           {
             "part": "part4",
@@ -259,8 +259,8 @@
         "correct": 7,
         "total": 12,
         "accuracy": 58.3,
-        "expected": 64.3,
-        "shortfall": 6,
+        "expected": 62.7,
+        "shortfall": 4.4,
         "warning": false
       },
       "reading": {
@@ -3061,6 +3061,63 @@
       "uncertain": false,
       "confidence": null,
       "time_sec": 14
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "X3-450-1",
+      "attempt_id": "84304978-c146-433e-9d1e-ca79eb0ad7d2",
+      "num": 1,
+      "question_id": "Q-10b4c732ccd2",
+      "stimulus_id": "S-025d8924ca79",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 450,
+      "choice": "A",
+      "answer": "C",
+      "correct": false,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 18,
+      "term": "by train",
+      "suggested_cause": null,
+      "confirmed_cause": null
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "X3-450-1",
+      "attempt_id": "84304978-c146-433e-9d1e-ca79eb0ad7d2",
+      "num": 2,
+      "question_id": "Q-fcd38d8e554d",
+      "stimulus_id": "S-025d8924ca79",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 450,
+      "choice": "B",
+      "answer": "B",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 11
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "X3-450-1",
+      "attempt_id": "84304978-c146-433e-9d1e-ca79eb0ad7d2",
+      "num": 3,
+      "question_id": "Q-dbc540217555",
+      "stimulus_id": "S-025d8924ca79",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 450,
+      "choice": "D",
+      "answer": "A",
+      "correct": false,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 5,
+      "term": "make a sign",
+      "suggested_cause": null,
+      "confirmed_cause": null
     }
   ],
   "history_snapshots": [
@@ -4207,6 +4264,39 @@
           "q2": 1,
           "q3": 2,
           "q4": 1
+        },
+        "hints": 0,
+        "transcript_views": 0
+      },
+      "mock": null,
+      "audio_incidents": [],
+      "void_questions": [],
+      "rules_version": "v2",
+      "blank_questions": []
+    },
+    {
+      "attempt_id": "84304978-c146-433e-9d1e-ca79eb0ad7d2",
+      "exam_id": "X3-450-1",
+      "date": "2026-12-30",
+      "title": "Part 3 · Đón khách · 450",
+      "mode": "learn",
+      "channel": "mcp",
+      "graded_by": "stored_exam",
+      "question_source": "assets/exams/talks_extra.json",
+      "started_at": "2026-12-30T12:40:14.452Z",
+      "submitted_at": "2026-12-30T12:41:44.155Z",
+      "recorded_at": "2026-12-30T12:41:44.157Z",
+      "conditions": null,
+      "timing": {
+        "total_sec": 89,
+        "active_sec": 89,
+        "stimulus_sec": 55,
+        "limit_sec": 145,
+        "timed_out": false
+      },
+      "assistance": {
+        "plays": {
+          "shared": 3
         },
         "hints": 0,
         "transcript_views": 0

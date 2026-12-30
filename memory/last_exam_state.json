@@ -1,14 +1,30 @@
 {
-  "exam_id": "P3-3012-S4",
-  "attempt_id": "401dbe82-eb28-41f0-8ed6-2b2470f73ae3",
-  "opened_at": "2026-12-30T12:36:46.296Z",
-  "mode": "drill",
-  "source": "ai_generated",
-  "title": "Nghe câu ngắn · Tìm ý tương đương · 450",
+  "exam_id": "X3-450-1",
+  "attempt_id": "84304978-c146-433e-9d1e-ca79eb0ad7d2",
+  "opened_at": "2026-12-30T12:40:14.452Z",
+  "mode": "learn",
+  "source": "assets/exams/talks_extra.json",
+  "title": "Part 3 · Đón khách · 450",
   "initial_tab": "exam",
-  "instructions": "Từ khóa trước khi nghe • form – mẫu đơn • package – gói hàng • price list – bảng giá • furniture – đồ nội thất • rearrange – sắp xếp lại • locked – bị khóa. Mỗi câu một đoạn ngắn. Nghe xong, tự nói lại ý bằng tiếng Việt rồi mới chọn đáp án.",
-  "time_limit_sec": 180,
-  "audio_script": [],
+  "instructions": "Từ khóa trước khi nghe • guest – khách • platform – sân ga • sign – biển hiệu • train – tàu hỏa • entrance – lối vào. Đọc trước 3 câu rồi nghe một đoạn chung.",
+  "time_limit_sec": 145,
+  "audio_script": [
+    {
+      "speaker": "F",
+      "text": "Is our guest coming by bus, Leo?",
+      "pause_ms": 500
+    },
+    {
+      "speaker": "M",
+      "text": "No, her train arrives at ten. I'll wait on platform six. Could you make a sign with her name on it?",
+      "pause_ms": 500
+    },
+    {
+      "speaker": "F",
+      "text": "Of course. I'll bring it to you at the station entrance at nine forty.",
+      "pause_ms": 500
+    }
+  ],
   "passage": null,
   "questions": [
     {
@@ -16,42 +32,26 @@
       "part": "part3",
       "tag": "part3_4_gist_detail",
       "band": 450,
-      "srs_id": "VOC-076",
-      "srs_skill": "listen",
-      "audio_lines": [
-        {
-          "speaker": "F",
-          "text": "Can you print these forms for me?",
-          "pause_ms": 600
-        },
-        {
-          "speaker": "M",
-          "text": "Sorry, this machine is out of paper.",
-          "pause_ms": 500
-        }
-      ],
-      "prompt": "What is the problem?",
+      "prompt": "How will the guest travel?",
       "options": [
-        "A. A form is missing.",
-        "B. A machine is broken.",
-        "C. There is no paper.",
-        "D. A room is locked."
+        "A. By bus",
+        "B. By taxi",
+        "C. By train",
+        "D. By boat"
       ],
       "answer": "C",
-      "explanation_vi": "Out of paper = hết giấy, được đổi thành there is no paper. Máy không hỏng.",
-      "full_sentence_vi": "Vấn đề là gì? — Không còn giấy. Câu chốt: \"Xin lỗi, máy này hết giấy rồi.\"",
+      "explanation_vi": "Người nam bác bỏ xe buýt và nói tàu của khách đến lúc 10 giờ.",
+      "full_sentence_vi": "Khách đi bằng gì? — Tàu hỏa.",
       "options_vi": [
-        "A. Thiếu một mẫu đơn: bẫy từ forms",
-        "B. Máy bị hỏng: bẫy từ machine, máy chỉ hết giấy",
-        "C. Không còn giấy (Đúng)",
-        "D. Phòng bị khóa: không được nhắc tới"
+        "A. Xe buýt",
+        "B. Taxi",
+        "C. Tàu hỏa",
+        "D. Thuyền"
       ],
       "key_vocab": {
-        "type": "collocation",
-        "term": "be out of paper",
-        "meaning": "hết giấy",
-        "example": "This machine is out of paper.",
-        "trap": "Out of + vật là hết. Out of order mới là hỏng."
+        "type": "vocab",
+        "term": "by train",
+        "meaning": "đi bằng tàu hỏa"
       }
     },
     {
@@ -59,42 +59,26 @@
       "part": "part3",
       "tag": "part3_4_gist_detail",
       "band": 450,
-      "srs_id": "VOC-077",
-      "srs_skill": "listen",
-      "audio_lines": [
-        {
-          "speaker": "M",
-          "text": "Are you coming to lunch?",
-          "pause_ms": 600
-        },
-        {
-          "speaker": "F",
-          "text": "Go ahead. I need to finish this letter.",
-          "pause_ms": 500
-        }
-      ],
-      "prompt": "What does the woman need to do?",
+      "prompt": "Where will Leo wait for the guest?",
       "options": [
-        "A. Order lunch",
-        "B. Complete a letter",
-        "C. Mail a package",
-        "D. Invite a client"
+        "A. At a hotel",
+        "B. On a platform",
+        "C. At a bus stop",
+        "D. In a shop"
       ],
       "answer": "B",
-      "explanation_vi": "Finish this letter = viết xong lá thư, được đổi thành complete a letter. Go ahead là anh cứ đi trước.",
-      "full_sentence_vi": "Người nữ cần làm gì? — Viết xong một lá thư. Câu chốt: \"Anh cứ đi trước. Tôi cần viết xong lá thư này.\"",
+      "explanation_vi": "Leo sẽ chờ trên sân ga số 6. Cổng ga là chỗ nhận biển từ đồng nghiệp.",
+      "full_sentence_vi": "Leo sẽ đợi khách ở đâu? — Trên sân ga.",
       "options_vi": [
-        "A. Đặt bữa trưa: bẫy từ lunch",
-        "B. Viết xong một lá thư (Đúng)",
-        "C. Gửi gói hàng: gần nghĩa với letter nhưng không được nhắc tới",
-        "D. Mời khách hàng: không được nhắc tới"
+        "A. Tại khách sạn",
+        "B. Trên sân ga",
+        "C. Ở trạm xe buýt",
+        "D. Trong cửa hàng"
       ],
       "key_vocab": {
         "type": "vocab",
-        "term": "finish ≈ complete",
-        "meaning": "hoàn thành, làm xong",
-        "example": "I need to finish this letter.",
-        "trap": "Đáp án hay đổi finish thành complete."
+        "term": "platform",
+        "meaning": "sân ga"
       }
     },
     {
@@ -102,81 +86,26 @@
       "part": "part3",
       "tag": "part3_4_gist_detail",
       "band": 450,
-      "audio_lines": [
-        {
-          "speaker": "M",
-          "text": "Should I e-mail the price list to Mr. Reed?",
-          "pause_ms": 600
-        },
-        {
-          "speaker": "F",
-          "text": "Yes, please. He needs it before noon.",
-          "pause_ms": 500
-        }
-      ],
-      "prompt": "What will the man do?",
+      "prompt": "What does Leo ask the woman to do?",
       "options": [
-        "A. Meet with Mr. Reed",
-        "B. Change a price",
-        "C. Have lunch",
-        "D. Send a document"
-      ],
-      "answer": "D",
-      "explanation_vi": "E-mail the price list được đổi thành send a document. Ông Reed chỉ là người nhận.",
-      "full_sentence_vi": "Người nam sẽ làm gì? — Gửi một tài liệu. Câu chốt: \"Tôi gửi bảng giá cho ông Reed nhé?\" — \"Vâng, ông ấy cần trước buổi trưa.\"",
-      "options_vi": [
-        "A. Gặp ông Reed: đúng tên người, sai hành động",
-        "B. Đổi giá: bẫy từ price",
-        "C. Ăn trưa: bẫy từ noon",
-        "D. Gửi một tài liệu (Đúng)"
-      ],
-      "key_vocab": {
-        "type": "collocation",
-        "term": "e-mail the price list ≈ send a document",
-        "meaning": "gửi bảng giá, tức là gửi một tài liệu",
-        "example": "Should I e-mail the price list to Mr. Reed?",
-        "trap": "Tên người sau to là người nhận, không phải người sẽ gặp."
-      }
-    },
-    {
-      "num": 4,
-      "part": "part3",
-      "tag": "part3_4_gist_detail",
-      "band": 450,
-      "audio_lines": [
-        {
-          "speaker": "F",
-          "text": "The chairs in the lobby are too close together.",
-          "pause_ms": 600
-        },
-        {
-          "speaker": "M",
-          "text": "I'll move them after the tour.",
-          "pause_ms": 500
-        }
-      ],
-      "prompt": "What will the man do after the tour?",
-      "options": [
-        "A. Rearrange some furniture",
-        "B. Clean the lobby",
-        "C. Buy new chairs",
-        "D. Speak to visitors"
+        "A. Make a sign",
+        "B. Buy a ticket",
+        "C. Call the guest",
+        "D. Check the timetable"
       ],
       "answer": "A",
-      "explanation_vi": "Move them = chuyển ghế, được đổi thành rearrange some furniture. Them thay cho the chairs ở câu trước.",
-      "full_sentence_vi": "Người nam sẽ làm gì sau chuyến tham quan? — Sắp xếp lại đồ nội thất. Câu chốt: \"Ghế ở sảnh kê sát nhau quá.\" — \"Tôi sẽ chuyển chúng sau chuyến tham quan.\"",
+      "explanation_vi": "Sau Could you là việc làm biển ghi tên khách. Đón khách là phần Leo nhận làm.",
+      "full_sentence_vi": "Leo nhờ người nữ làm gì? — Làm biển tên.",
       "options_vi": [
-        "A. Sắp xếp lại đồ nội thất (Đúng)",
-        "B. Dọn sảnh: bẫy từ lobby",
-        "C. Mua ghế mới: đúng danh từ chairs, sai hành động",
-        "D. Nói chuyện với khách: gợi từ tour, không được nhắc tới"
+        "A. Làm biển tên",
+        "B. Mua vé",
+        "C. Gọi khách",
+        "D. Xem lịch tàu"
       ],
       "key_vocab": {
         "type": "vocab",
-        "term": "rearrange",
-        "meaning": "sắp xếp lại",
-        "example": "He will rearrange the chairs in the lobby.",
-        "trap": "Move the chairs hay được đổi thành rearrange some furniture."
+        "term": "make a sign",
+        "meaning": "làm biển hiệu"
       }
     }
   ]
