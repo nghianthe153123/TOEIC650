@@ -13,7 +13,7 @@
   },
   "current_evaluation": {
     "status": "OFFICIAL_ESTIMATE",
-    "listening_count": 79,
+    "listening_count": 80,
     "reading_count": 80,
     "listening_required_prelim": 12,
     "reading_required_prelim": 16,
@@ -21,11 +21,11 @@
     "reading_required_official": 20,
     "listening_parts_covered": 4,
     "reading_parts_covered": 3,
-    "listening_estimate": 310,
+    "listening_estimate": 315,
     "reading_estimate": 335,
-    "total_estimate": 645,
-    "confidence_band": "625 - 665 (±20)",
-    "gap_to_650": 5,
+    "total_estimate": 650,
+    "confidence_band": "630 - 670 (±20)",
+    "gap_to_650": 0,
     "recent_form_penalty": {
       "listening": 0,
       "reading": 0
@@ -1488,6 +1488,51 @@
       "part": "part3",
       "tag": "part3_4_gist_detail",
       "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P1P2-01",
+      "part": "part1",
+      "tag": "part1_action_state",
+      "band": 450,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P1P2-01",
+      "part": "part2",
+      "tag": "part2_wh_questions",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P1P2-01",
+      "part": "part2",
+      "tag": "part2_wh_questions",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P1P2-01",
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 650,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P1P2-01",
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 650,
       "correct": true,
       "uncertain": false
     }

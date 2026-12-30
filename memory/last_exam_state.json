@@ -1,134 +1,268 @@
 {
-  "exam_id": "LIS-P3-CLONE-07",
-  "title": "Nghe Part 3 — Chuẩn bị cho nhân viên mới",
+  "exam_id": "LIS-P1P2-01",
+  "title": "Nghe Part 1 và Part 2 — Câu ngắn",
   "initial_tab": "exam",
-  "instructions": "Từ cần biết: storage room = phòng kho; name tag = thẻ tên; bring up = mang lên; order = đặt mua; worker = nhân viên; take place = diễn ra. Đọc trước 3 câu hỏi, xem câu nào hỏi việc của ai, rồi bấm phát audio.",
+  "instructions": "Từ cần biết: railing = lan can; workshop = buổi tập huấn, xưởng; sample = hàng mẫu; forward an invoice = chuyển tiếp hóa đơn; venue = địa điểm tổ chức; block = dãy nhà. Mỗi câu có audio riêng, đáp án chỉ nghe, không hiện chữ.",
   "time_limit_sec": 240,
-  "audio_script": [
-    {
-      "speaker": "N",
-      "text": "Questions 1 through 3 refer to the following conversation.",
-      "pause_ms": 900
-    },
-    {
-      "speaker": "F",
-      "text": "Tom, the new employee starts tomorrow. Is his desk ready?",
-      "pause_ms": 800
-    },
-    {
-      "speaker": "M",
-      "text": "Not yet. His computer is still in the storage room.",
-      "pause_ms": 800
-    },
-    {
-      "speaker": "F",
-      "text": "OK. Could you bring it up to the office today?",
-      "pause_ms": 800
-    },
-    {
-      "speaker": "M",
-      "text": "No problem. I'll do it after lunch. And could you order a name tag for him?",
-      "pause_ms": 800
-    },
-    {
-      "speaker": "F",
-      "text": "Sure. I'll do that now.",
-      "pause_ms": 700
-    }
-  ],
+  "audio_script": [],
   "passage": null,
   "questions": [
     {
       "num": 1,
-      "part": "part3",
-      "tag": "part3_4_gist_detail",
+      "part": "part1",
+      "tag": "part1_action_state",
       "band": 450,
-      "hide_option_text_until_submit": false,
-      "prompt": "What will happen tomorrow?",
-      "options": [
-        "A. An office will close.",
-        "B. A desk will be delivered.",
-        "C. A new worker will start.",
-        "D. A meeting will take place."
+      "hide_option_text_until_submit": true,
+      "image_path": "assets/part1/p1_bicycles_railing.jpg",
+      "audio_lines": [
+        {
+          "speaker": "F",
+          "text": "A. A man is fixing a wheel.",
+          "pause_ms": 1200
+        },
+        {
+          "speaker": "F",
+          "text": "B. Some bicycles are parked beside a railing.",
+          "pause_ms": 1200
+        },
+        {
+          "speaker": "F",
+          "text": "C. Several cyclists are crossing the bridge.",
+          "pause_ms": 1200
+        },
+        {
+          "speaker": "F",
+          "text": "D. A worker is painting the fence.",
+          "pause_ms": 1200
+        }
       ],
-      "answer": "C",
-      "explanation_vi": "Nghe từ 'tomorrow' ở câu đầu: 'the new employee starts tomorrow'. 'new employee' (nhân viên mới) được nói lại thành 'new worker'.",
-      "full_sentence_vi": "Ngày mai sẽ có chuyện gì? Một nhân viên mới bắt đầu làm việc. Câu chốt: 'the new employee starts tomorrow' (nhân viên mới bắt đầu làm từ ngày mai).",
+      "prompt": "Look at the picture. Choose the statement that best describes it.",
+      "options": [
+        "A. A man is fixing a wheel.",
+        "B. Some bicycles are parked beside a railing.",
+        "C. Several cyclists are crossing the bridge.",
+        "D. A worker is painting the fence."
+      ],
+      "answer": "B",
+      "explanation_vi": "Ảnh chụp xe đạp đỗ thành hàng cạnh lan can. 'are parked' là trạng thái đang đỗ. Ba câu còn lại đều cần có người đang sửa xe, đạp xe hoặc sơn, mà trong ảnh không có.",
+      "full_sentence_vi": "Một số xe đạp đang đỗ cạnh lan can.",
       "options_vi": [
-        "A. Văn phòng đóng cửa. Sai: bài không nhắc đến.",
-        "B. Bàn làm việc được giao đến. Sai: có nghe từ 'desk', nhưng chỉ là hỏi bàn đã sẵn sàng chưa.",
-        "C. Một nhân viên mới bắt đầu làm việc. Đúng.",
-        "D. Một cuộc họp diễn ra. Sai: bài không nhắc đến.",
-        "Từ khác: start = bắt đầu, ready = sẵn sàng, desk = bàn làm việc."
+        "A. Một người đàn ông đang sửa bánh xe. Sai: không có ai sửa xe.",
+        "B. Một số xe đạp đang đỗ cạnh lan can. Đúng.",
+        "C. Vài người đang đạp xe qua cầu. Sai: xe đang đỗ, không có ai đạp.",
+        "D. Một công nhân đang sơn hàng rào. Sai: không có ai sơn.",
+        "Từ khác: wheel = bánh xe, cyclist = người đi xe đạp, fence = hàng rào."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "new employee ≈ new worker",
-        "meaning": "nhân viên mới",
-        "example": "The new employee starts tomorrow.",
-        "trap": "Đáp án có từ nghe được (desk) vẫn có thể sai. Kiểm tra cả động từ đi kèm."
+        "term": "be parked beside a railing",
+        "meaning": "đang đỗ cạnh lan can",
+        "example": "Some bicycles are parked beside a railing.",
+        "trap": "Ảnh chỉ có đồ vật thì loại câu tả người đang làm gì (is fixing, is painting)."
       }
     },
     {
       "num": 2,
-      "part": "part3",
-      "tag": "part3_4_gist_detail",
+      "part": "part2",
+      "tag": "part2_wh_questions",
       "band": 550,
-      "hide_option_text_until_submit": false,
-      "prompt": "What does the woman ask the man to do?",
-      "options": [
-        "A. Order a name tag",
-        "B. Clean the desk",
-        "C. Buy a printer",
-        "D. Move a computer"
+      "hide_option_text_until_submit": true,
+      "audio_lines": [
+        {
+          "speaker": "F",
+          "text": "Who is leading the sales workshop?",
+          "pause_ms": 1000
+        },
+        {
+          "speaker": "M",
+          "text": "A. Sales rose last year.",
+          "pause_ms": 900
+        },
+        {
+          "speaker": "M",
+          "text": "B. In the workshop downstairs.",
+          "pause_ms": 900
+        },
+        {
+          "speaker": "M",
+          "text": "C. Ms. Park from marketing.",
+          "pause_ms": 900
+        }
       ],
-      "answer": "D",
-      "explanation_vi": "Câu hỏi: người phụ nữ nhờ người đàn ông. Vậy nghe giọng nữ, sau 'Could you': 'Could you bring it up to the office today?'. 'it' là máy tính vừa nhắc ở câu trước. Mang máy tính từ kho lên văn phòng chính là 'move a computer'.",
-      "full_sentence_vi": "Người phụ nữ nhờ người đàn ông làm gì? Chuyển một chiếc máy tính. Câu chốt: 'Could you bring it up to the office today?' (Hôm nay anh mang nó lên văn phòng giúp tôi được không?).",
+      "prompt": "Mark the best response to what you hear.",
+      "options": [
+        "A. Sales rose last year.",
+        "B. In the workshop downstairs.",
+        "C. Ms. Park from marketing."
+      ],
+      "answer": "C",
+      "explanation_vi": "'Who' hỏi người, nên chọn câu có tên người. Đáp án A lặp từ 'sales', đáp án B lặp từ 'workshop', cả hai đều là bẫy lặp từ.",
+      "full_sentence_vi": "Ai phụ trách buổi tập huấn bán hàng? Park ở bộ phận tiếp thị.",
       "options_vi": [
-        "A. Đặt mua thẻ tên. Sai: đây là việc người đàn ông nhờ người phụ nữ.",
-        "B. Lau bàn. Sai: bài không nhắc đến.",
-        "C. Mua máy in. Sai: bài không nhắc đến máy in.",
-        "D. Chuyển một chiếc máy tính. Đúng.",
-        "Từ khác: move = di chuyển, still = vẫn còn, today = hôm nay."
+        "A. Doanh số tăng vào năm ngoái. Sai: không chỉ người, bẫy lặp từ 'sales'.",
+        "B. Ở xưởng tầng dưới. Sai: chỉ nơi chốn, bẫy lặp từ 'workshop'.",
+        "C. Park ở bộ phận tiếp thị. Đúng: chỉ người.",
+        "Từ khác: lead = phụ trách, dẫn dắt, downstairs = tầng dưới, marketing = bộ phận tiếp thị."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "bring up ≈ move",
-        "meaning": "mang lên, chuyển đi",
-        "example": "Could you bring the computer up to the office?",
-        "trap": "'What does the woman ask the man to do?': nghe giọng NỮ, sau 'Could you'. Người đứng trước 'ask' là người nói câu nhờ."
+        "term": "lead a workshop",
+        "meaning": "phụ trách, chủ trì buổi tập huấn",
+        "example": "Who is leading the sales workshop?",
+        "trap": "Bắt chữ đầu tiên: Who thì tìm người, Where thì tìm nơi. Đáp án lặp lại từ trong câu hỏi hay là bẫy."
       }
     },
     {
       "num": 3,
-      "part": "part3",
-      "tag": "part3_4_gist_detail",
+      "part": "part2",
+      "tag": "part2_wh_questions",
       "band": 550,
-      "hide_option_text_until_submit": false,
-      "prompt": "What does the man ask the woman to do?",
-      "options": [
-        "A. Get a name tag",
-        "B. Move a computer",
-        "C. Clean a room",
-        "D. Call the new employee"
+      "hide_option_text_until_submit": true,
+      "audio_lines": [
+        {
+          "speaker": "F",
+          "text": "How did you send the samples?",
+          "pause_ms": 1000
+        },
+        {
+          "speaker": "M",
+          "text": "A. They were simple to make.",
+          "pause_ms": 900
+        },
+        {
+          "speaker": "M",
+          "text": "B. By express mail.",
+          "pause_ms": 900
+        },
+        {
+          "speaker": "M",
+          "text": "C. Three samples in all.",
+          "pause_ms": 900
+        }
       ],
-      "answer": "A",
-      "explanation_vi": "Lần này người đàn ông nhờ người phụ nữ. Vậy nghe giọng nam, sau 'could you': 'could you order a name tag for him?'. 'Đặt mua thẻ tên' được nói lại thành 'get a name tag'.",
-      "full_sentence_vi": "Người đàn ông nhờ người phụ nữ làm gì? Lấy một thẻ tên. Câu chốt: 'And could you order a name tag for him?' (Và chị đặt thẻ tên cho anh ấy giúp tôi được không?).",
+      "prompt": "Mark the best response to what you hear.",
+      "options": [
+        "A. They were simple to make.",
+        "B. By express mail.",
+        "C. Three samples in all."
+      ],
+      "answer": "B",
+      "explanation_vi": "'How did you send' hỏi cách gửi, nên chọn 'By express mail' (bằng chuyển phát nhanh). Đáp án A có 'simple' nghe giống 'sample', đáp án C lặp từ 'samples'.",
+      "full_sentence_vi": "Bạn đã gửi hàng mẫu bằng cách nào? Bằng chuyển phát nhanh.",
       "options_vi": [
-        "A. Lấy một thẻ tên. Đúng.",
-        "B. Chuyển máy tính. Sai: đây là việc người phụ nữ nhờ người đàn ông.",
-        "C. Dọn phòng. Sai: bài không nhắc đến.",
-        "D. Gọi cho nhân viên mới. Sai: bài không nhắc đến.",
-        "Từ khác: get = lấy, có được, sure = được, chắc chắn rồi."
+        "A. Chúng rất dễ làm. Sai: bẫy âm giống, 'simple' với 'sample'.",
+        "B. Bằng chuyển phát nhanh. Đúng: chỉ cách gửi.",
+        "C. Tổng cộng ba mẫu. Sai: chỉ số lượng.",
+        "Từ khác: send = gửi, simple = đơn giản, in all = tổng cộng."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "order a name tag ≈ get a name tag",
-        "meaning": "đặt thẻ tên, lấy thẻ tên",
-        "example": "Could you order a name tag for the new employee?",
-        "trap": "'What does the man ask the woman to do?': nghe giọng NAM, sau 'could you'. Đừng lấy việc mà người đàn ông phải làm."
+        "term": "by express mail",
+        "meaning": "bằng chuyển phát nhanh",
+        "example": "We sent the samples by express mail.",
+        "trap": "How + động từ gửi, đi, trả tiền thì đáp án hay bắt đầu bằng 'By ...'."
+      }
+    },
+    {
+      "num": 4,
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 650,
+      "hide_option_text_until_submit": true,
+      "audio_lines": [
+        {
+          "speaker": "F",
+          "text": "Would you like me to forward the invoice?",
+          "pause_ms": 1000
+        },
+        {
+          "speaker": "M",
+          "text": "A. Accounting already sent me a copy.",
+          "pause_ms": 900
+        },
+        {
+          "speaker": "M",
+          "text": "B. Straight ahead on the left.",
+          "pause_ms": 900
+        },
+        {
+          "speaker": "M",
+          "text": "C. Our voices sound alike.",
+          "pause_ms": 900
+        }
+      ],
+      "prompt": "Mark the best response to what you hear.",
+      "options": [
+        "A. Accounting already sent me a copy.",
+        "B. Straight ahead on the left.",
+        "C. Our voices sound alike."
+      ],
+      "answer": "A",
+      "explanation_vi": "Người hỏi đề nghị chuyển hóa đơn. Người đáp nói kế toán đã gửi một bản rồi, tức là không cần nữa. Đây là cách từ chối gián tiếp, không cần nói 'No'.",
+      "full_sentence_vi": "Bạn có muốn tôi chuyển tiếp hóa đơn không? Kế toán đã gửi cho tôi một bản rồi.",
+      "options_vi": [
+        "A. Kế toán đã gửi cho tôi một bản rồi. Đúng: ý là không cần gửi nữa.",
+        "B. Đi thẳng, ở bên trái. Sai: bẫy hiểu 'forward' là hướng đi.",
+        "C. Giọng chúng tôi giống nhau. Sai: bẫy âm giống, 'voices' với 'invoice'.",
+        "Từ khác: accounting = bộ phận kế toán, copy = bản sao, alike = giống nhau."
+      ],
+      "key_vocab": {
+        "type": "collocation",
+        "term": "forward an invoice",
+        "meaning": "chuyển tiếp hóa đơn",
+        "example": "Could you forward the invoice to me?",
+        "trap": "Câu đề nghị 'Would you like me to ...?': đáp án '... already ...' (đã ... rồi) là cách từ chối gián tiếp."
+      }
+    },
+    {
+      "num": 5,
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 650,
+      "hide_option_text_until_submit": true,
+      "audio_lines": [
+        {
+          "speaker": "F",
+          "text": "Should we take a taxi or walk to the venue?",
+          "pause_ms": 1000
+        },
+        {
+          "speaker": "M",
+          "text": "A. A tax form, I think.",
+          "pause_ms": 900
+        },
+        {
+          "speaker": "M",
+          "text": "B. She gave a great talk.",
+          "pause_ms": 900
+        },
+        {
+          "speaker": "M",
+          "text": "C. It's only a block away.",
+          "pause_ms": 900
+        }
+      ],
+      "prompt": "Mark the best response to what you hear.",
+      "options": [
+        "A. A tax form, I think.",
+        "B. She gave a great talk.",
+        "C. It's only a block away."
+      ],
+      "answer": "C",
+      "explanation_vi": "Câu hỏi chọn taxi hay đi bộ. 'Địa điểm chỉ cách một dãy nhà' nghĩa là rất gần, nên đi bộ là được. Đáp án A có 'tax' nghe giống 'taxi', đáp án B có 'talk' nghe giống 'walk'.",
+      "full_sentence_vi": "Chúng ta nên đi taxi hay đi bộ đến địa điểm tổ chức? Chỗ đó chỉ cách đây một dãy nhà.",
+      "options_vi": [
+        "A. Tôi nghĩ là mẫu khai thuế. Sai: bẫy âm giống, 'tax' với 'taxi'.",
+        "B. Bài nói của cô ấy rất hay. Sai: bẫy âm giống, 'talk' với 'walk'.",
+        "C. Chỗ đó chỉ cách đây một dãy nhà. Đúng: ý là đi bộ được.",
+        "Từ khác: tax form = mẫu khai thuế, give a talk = có bài nói chuyện."
+      ],
+      "key_vocab": {
+        "type": "collocation",
+        "term": "a block away",
+        "meaning": "cách một dãy nhà, tức là rất gần",
+        "example": "The venue is only a block away.",
+        "trap": "Câu hỏi 'A or B?': đáp án đúng có thể chỉ nêu lý do, không nhắc lại A hay B."
       }
     }
   ]
