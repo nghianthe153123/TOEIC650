@@ -1,190 +1,139 @@
 {
-  "exam_id": "CLONE-V5-09",
-  "title": "Đọc Part 5 — Động từ đi với danh từ",
+  "exam_id": "LIS-P3-CLONE-04",
+  "title": "Nghe Part 3 — Gọi điện đến phòng khám",
   "initial_tab": "exam",
-  "instructions": "6 câu điền từ. Nhìn danh từ ngay sau chỗ trống. Chưa chắc thì bấm Phân vân (?).",
-  "time_limit_sec": 240,
-  "audio_script": [],
+  "instructions": "Đọc trước 3 câu hỏi rồi bấm phát audio. Chưa chắc thì bấm Phân vân (?).",
+  "time_limit_sec": 180,
+  "audio_script": [
+    {
+      "speaker": "N",
+      "text": "Questions 1 through 3 refer to the following conversation.",
+      "pause_ms": 900
+    },
+    {
+      "speaker": "F",
+      "text": "Good morning, Green Dental Clinic. How can I help you?",
+      "pause_ms": 500
+    },
+    {
+      "speaker": "M",
+      "text": "Hi, this is Daniel Park. I'd like to schedule an appointment for a teeth cleaning. Are you open this Thursday?",
+      "pause_ms": 500
+    },
+    {
+      "speaker": "F",
+      "text": "We are, but we're fully booked that day. Dr. Moore can see you on Friday at ten o'clock or at three o'clock.",
+      "pause_ms": 500
+    },
+    {
+      "speaker": "M",
+      "text": "I have a meeting on Friday morning, so three o'clock is better for me.",
+      "pause_ms": 500
+    },
+    {
+      "speaker": "F",
+      "text": "Great. This is your first visit, so please come fifteen minutes before your appointment to fill out a form.",
+      "pause_ms": 500
+    },
+    {
+      "speaker": "M",
+      "text": "No problem. See you on Friday.",
+      "pause_ms": 500
+    }
+  ],
   "passage": null,
   "questions": [
     {
       "num": 1,
-      "part": "part5",
-      "tag": "vocab_business_collocation",
-      "band": 450,
-      "prompt": "All new employees must _______ a training session on Monday morning.",
-      "options": [
-        "A. operate",
-        "B. attend",
-        "C. repair",
-        "D. extend"
-      ],
-      "answer": "B",
-      "explanation_vi": "Danh từ sau chỗ trống là 'a training session' (một buổi đào tạo). Với buổi học, cuộc họp, sự kiện thì dùng 'attend' (tham dự).",
-      "full_sentence_vi": "Tất cả nhân viên mới phải tham dự một buổi đào tạo vào sáng thứ Hai.",
-      "options_vi": [
-        "A. operate: vận hành (máy móc). Sai: buổi đào tạo không phải máy.",
-        "B. attend: tham dự. Đúng.",
-        "C. repair: sửa chữa (đồ hỏng). Sai nghĩa.",
-        "D. extend: kéo dài, gia hạn. Sai: nhân viên mới không kéo dài buổi đào tạo.",
-        "Từ khác: employee = nhân viên, training session = buổi đào tạo."
-      ],
-      "key_vocab": {
-        "type": "collocation",
-        "term": "attend + a meeting / session / event",
-        "meaning": "tham dự cuộc họp, buổi học, sự kiện",
-        "example": "All new employees must attend a training session.",
-        "trap": "attend chỉ đi với sự kiện. Không dùng cho chỗ ngồi, phòng hay máy móc. Không có giới từ 'to' phía sau."
-      }
-    },
-    {
-      "num": 2,
-      "part": "part5",
-      "tag": "vocab_business_collocation",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
       "band": 550,
-      "prompt": "Ms. Tran called the restaurant to _______ a table for six people.",
+      "hide_option_text_until_submit": false,
+      "prompt": "Why is the man calling?",
       "options": [
-        "A. extend",
-        "B. attend",
-        "C. reserve",
-        "D. operate"
+        "A. To reserve a table",
+        "B. To attend a training session",
+        "C. To schedule an appointment",
+        "D. To repair a machine"
       ],
       "answer": "C",
-      "explanation_vi": "Danh từ là 'a table' (một bàn ăn). Giữ chỗ trước ở nhà hàng, khách sạn, bãi đỗ xe thì dùng 'reserve' (đặt trước).",
-      "full_sentence_vi": "Tran đã gọi cho nhà hàng để đặt trước một bàn cho sáu người.",
+      "explanation_vi": "Lý do gọi thường nằm ở câu đầu tiên của người gọi, sau 'I'd like to'. Người đàn ông nói 'I'd like to schedule an appointment', tức là muốn đặt lịch hẹn.",
+      "full_sentence_vi": "Vì sao người đàn ông gọi điện? Để đặt lịch hẹn. Câu chốt: 'I'd like to schedule an appointment for a teeth cleaning' (Tôi muốn đặt lịch hẹn làm sạch răng).",
       "options_vi": [
-        "A. extend: kéo dài, gia hạn (thời gian). Sai: không đi với bàn ăn.",
-        "B. attend: tham dự (sự kiện). Sai: bàn ăn không phải sự kiện.",
-        "C. reserve: đặt trước (chỗ, bàn, phòng). Đúng.",
-        "D. operate: vận hành (máy móc). Sai nghĩa.",
-        "Từ khác: restaurant = nhà hàng, table = bàn."
-      ],
-      "key_vocab": {
-        "type": "collocation",
-        "term": "reserve + a table / room / seat / space",
-        "meaning": "đặt trước bàn, phòng, ghế, chỗ đỗ xe",
-        "example": "She called to reserve a table for six people.",
-        "trap": "Danh từ là một chỗ (bàn, phòng, ghế) thì chọn reserve. Gần nghĩa với book."
-      }
-    },
-    {
-      "num": 3,
-      "part": "part5",
-      "tag": "vocab_business_collocation",
-      "band": 550,
-      "prompt": "Please call our office to _______ an appointment with Dr. Lee.",
-      "options": [
-        "A. schedule",
-        "B. operate",
-        "C. deliver",
-        "D. expand"
-      ],
-      "answer": "A",
-      "explanation_vi": "Danh từ là 'an appointment' (một cuộc hẹn). Chọn ngày giờ cho cuộc hẹn, cuộc họp, lượt giao hàng thì dùng 'schedule' (đặt lịch), giống 'schedule a pickup' ở đề trước.",
-      "full_sentence_vi": "Vui lòng gọi cho văn phòng của chúng tôi để đặt lịch hẹn với bác sĩ Lee.",
-      "options_vi": [
-        "A. schedule: đặt lịch. Đúng.",
-        "B. operate: vận hành (máy móc). Sai nghĩa.",
-        "C. deliver: giao hàng. Sai: cuộc hẹn không phải món hàng.",
-        "D. expand: mở rộng (quy mô). Sai: không đi với cuộc hẹn.",
-        "Từ khác: appointment = cuộc hẹn, office = văn phòng."
+        "A. Để đặt bàn. Sai: anh ấy gọi phòng khám, không phải nhà hàng.",
+        "B. Để tham dự buổi đào tạo. Sai: bài không nhắc đến đào tạo.",
+        "C. Để đặt lịch hẹn. Đúng.",
+        "D. Để sửa máy. Sai: bài không nhắc đến máy móc.",
+        "Từ khác: dental clinic = phòng khám răng, teeth cleaning = làm sạch răng."
       ],
       "key_vocab": {
         "type": "collocation",
         "term": "schedule + an appointment / a meeting / a pickup",
         "meaning": "đặt lịch hẹn, lịch họp, lịch lấy hàng",
-        "example": "Please call us to schedule an appointment.",
-        "trap": "schedule là chọn ngày giờ, reserve là giữ một chỗ."
+        "example": "I'd like to schedule an appointment for Friday.",
+        "trap": "schedule vừa là danh từ (lịch trình) vừa là động từ (đặt lịch). Gặp appointment, meeting thì nghĩ ngay đến schedule."
       }
     },
     {
-      "num": 4,
-      "part": "part5",
-      "tag": "vocab_business_collocation",
+      "num": 2,
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
       "band": 550,
-      "prompt": "Workers must wear safety glasses while they _______ this machine.",
+      "hide_option_text_until_submit": false,
+      "prompt": "Why does the man choose three o'clock?",
       "options": [
-        "A. attend",
-        "B. reserve",
-        "C. extend",
-        "D. operate"
-      ],
-      "answer": "D",
-      "explanation_vi": "Danh từ là 'this machine' (cái máy này). Với máy móc, thiết bị thì dùng 'operate' (vận hành). Kính bảo hộ cũng là manh mối cho thấy họ đang chạy máy.",
-      "full_sentence_vi": "Công nhân phải đeo kính bảo hộ trong khi vận hành máy này.",
-      "options_vi": [
-        "A. attend: tham dự (sự kiện). Sai: máy không phải sự kiện.",
-        "B. reserve: đặt trước. Sai: đặt trước thì không cần đeo kính bảo hộ.",
-        "C. extend: kéo dài, gia hạn. Sai nghĩa.",
-        "D. operate: vận hành. Đúng.",
-        "Từ khác: safety glasses = kính bảo hộ, wear = đeo, while = trong khi."
-      ],
-      "key_vocab": {
-        "type": "collocation",
-        "term": "operate + a machine / equipment",
-        "meaning": "vận hành máy móc, thiết bị",
-        "example": "Wear safety glasses while you operate this machine.",
-        "trap": "Danh từ là machine, equipment, vehicle thì chọn operate."
-      }
-    },
-    {
-      "num": 5,
-      "part": "part5",
-      "tag": "vocab_business_collocation",
-      "band": 450,
-      "prompt": "The store will _______ your new desk to your home on Thursday.",
-      "options": [
-        "A. attend",
-        "B. deliver",
-        "C. reserve",
-        "D. operate"
+        "A. The clinic opens in the afternoon.",
+        "B. He is busy in the morning.",
+        "C. He lives far from the clinic.",
+        "D. The doctor is away in the morning."
       ],
       "answer": "B",
-      "explanation_vi": "Danh từ là 'your new desk' (cái bàn mới) và có 'to your home' (đến nhà bạn). Đưa hàng đến một nơi thì dùng 'deliver ... to'.",
-      "full_sentence_vi": "Cửa hàng sẽ giao cái bàn mới đến nhà bạn vào thứ Năm.",
+      "explanation_vi": "Anh ấy nói 'I have a meeting on Friday morning, so three o'clock is better'. Lý do đứng trước 'so'. 'Đang có cuộc họp' được nói lại thành 'busy' (bận) trong đáp án.",
+      "full_sentence_vi": "Vì sao người đàn ông chọn ba giờ? Vì buổi sáng anh ấy bận. Câu chốt: 'I have a meeting on Friday morning, so three o'clock is better for me' (Sáng thứ Sáu tôi có cuộc họp, nên ba giờ hợp với tôi hơn).",
       "options_vi": [
-        "A. attend: tham dự (sự kiện). Sai nghĩa.",
-        "B. deliver: giao hàng. Đúng: deliver + món hàng + to + nơi nhận.",
-        "C. reserve: đặt trước. Sai: không đi với 'to your home'.",
-        "D. operate: vận hành (máy móc). Sai nghĩa.",
-        "Từ khác: store = cửa hàng, desk = bàn làm việc."
+        "A. Phòng khám mở cửa vào buổi chiều. Sai: phòng khám có cả lịch mười giờ sáng.",
+        "B. Buổi sáng anh ấy bận. Đúng: anh ấy có cuộc họp.",
+        "C. Anh ấy sống xa phòng khám. Sai: bài không nhắc đến.",
+        "D. Bác sĩ vắng mặt buổi sáng. Sai: bác sĩ khám được lúc mười giờ.",
+        "Từ khác: fully booked = đã kín lịch, busy = bận, away = vắng mặt."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "deliver + món hàng + to + nơi nhận",
-        "meaning": "giao hàng đến đâu",
-        "example": "The store will deliver your desk to your home.",
-        "trap": "Thấy món hàng kèm 'to + địa điểm' thì nghĩ đến deliver, send, ship."
+        "term": "have a meeting ≈ be busy",
+        "meaning": "có cuộc họp, tức là bận (cách nói lại hay gặp trong đáp án)",
+        "example": "I have a meeting in the morning, so I'm busy until noon.",
+        "trap": "Câu hỏi Why: lý do thường đứng ngay trước 'so' hoặc ngay sau 'because'."
       }
     },
     {
-      "num": 6,
-      "part": "part5",
-      "tag": "vocab_business_collocation",
+      "num": 3,
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
       "band": 550,
-      "prompt": "The hotel is very busy in summer, so guests should _______ their rooms early.",
+      "hide_option_text_until_submit": false,
+      "prompt": "What does the woman ask the man to do?",
       "options": [
-        "A. reserve",
-        "B. attend",
-        "C. deliver",
-        "D. repair"
+        "A. Arrive early",
+        "B. Bring a receipt",
+        "C. Call again on Thursday",
+        "D. Pay online"
       ],
       "answer": "A",
-      "explanation_vi": "Danh từ là 'their rooms' (phòng). Khách sạn đông khách vào mùa hè nên khách cần 'reserve' (đặt trước) sớm.",
-      "full_sentence_vi": "Khách sạn rất đông vào mùa hè, vì vậy khách nên đặt phòng trước từ sớm.",
+      "explanation_vi": "Câu hỏi về lời yêu cầu thì nghe sau 'please' của người phụ nữ: 'please come fifteen minutes before your appointment'. Đến trước 15 phút chính là 'arrive early' (đến sớm).",
+      "full_sentence_vi": "Người phụ nữ yêu cầu người đàn ông làm gì? Đến sớm. Câu chốt: 'please come fifteen minutes before your appointment to fill out a form' (vui lòng đến trước giờ hẹn mười lăm phút để điền biểu mẫu).",
       "options_vi": [
-        "A. reserve: đặt trước. Đúng.",
-        "B. attend: tham dự (sự kiện). Sai: phòng không phải sự kiện.",
-        "C. deliver: giao hàng. Sai nghĩa.",
-        "D. repair: sửa chữa. Sai: khách không sửa phòng.",
-        "Từ khác: busy = đông khách, bận, guest = khách, early = sớm."
+        "A. Đến sớm. Đúng.",
+        "B. Mang theo hóa đơn. Sai: bài không nhắc đến hóa đơn.",
+        "C. Gọi lại vào thứ Năm. Sai: thứ Năm là ngày đã kín lịch, không phải ngày cần gọi.",
+        "D. Trả tiền qua mạng. Sai: bài không nhắc đến thanh toán.",
+        "Từ khác: fill out a form = điền biểu mẫu, first visit = lần đến đầu tiên."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "reserve + a table / room / seat / space",
-        "meaning": "đặt trước bàn, phòng, ghế, chỗ đỗ xe",
-        "example": "Guests should reserve their rooms early.",
-        "trap": "Danh từ là một chỗ (bàn, phòng, ghế) thì chọn reserve, không chọn attend."
+        "term": "fill out a form",
+        "meaning": "điền vào biểu mẫu",
+        "example": "Please come early to fill out a form.",
+        "trap": "'come fifteen minutes before' được nói lại thành 'arrive early'. Đáp án Part 3 hay đổi từ nhưng giữ nghĩa."
       }
     }
   ]
