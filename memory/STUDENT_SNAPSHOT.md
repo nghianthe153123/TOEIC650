@@ -3,10 +3,9 @@
 - **Cập nhật lần cuối**: `2026-12-30`
 - **Mục tiêu**: **TOEIC 650+** (Listening ~345 | Reading ~305) — Giao diện Phòng Thi Tương Tác Trực Tiếp (CBT)
 - **Giai đoạn hiện tại**: `ADAPTIVE_TRAINING`
-- **Đánh giá điểm hiện tại**: **🎯 ĐIỂM ƯỚC TÍNH CÔNG TÂM: 635 / 990** (Khoảng tin cậy: `615 - 655 (±20)`)
-  - Listening: `300 / 495` (76 câu) | Reading: `335 / 495` (80 câu)
-  - Khoảng cách tới mục tiêu 650: `15` điểm
-  - Đã trừ vì phong độ gần đây kém: Nghe `-10` | Đọc `-0` (hết trừ khi làm tốt trở lại)
+- **Đánh giá điểm hiện tại**: **🎯 ĐIỂM ƯỚC TÍNH CÔNG TÂM: 645 / 990** (Khoảng tin cậy: `625 - 665 (±20)`)
+  - Listening: `310 / 495` (79 câu) | Reading: `335 / 495` (80 câu)
+  - Khoảng cách tới mục tiêu 650: `5` điểm
 
 ## 🧠 Đặc điểm & Yêu cầu Giải thích của Học viên
 - Từ vựng hiện còn khá yếu và dễ hoang mang/mất bình tĩnh khi gặp từ không biết trong đề.

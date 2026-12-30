@@ -13,7 +13,7 @@
   },
   "current_evaluation": {
     "status": "OFFICIAL_ESTIMATE",
-    "listening_count": 76,
+    "listening_count": 79,
     "reading_count": 80,
     "listening_required_prelim": 12,
     "reading_required_prelim": 16,
@@ -21,16 +21,16 @@
     "reading_required_official": 20,
     "listening_parts_covered": 4,
     "reading_parts_covered": 3,
-    "listening_estimate": 300,
+    "listening_estimate": 310,
     "reading_estimate": 335,
-    "total_estimate": 635,
-    "confidence_band": "615 - 655 (±20)",
-    "gap_to_650": 15,
+    "total_estimate": 645,
+    "confidence_band": "625 - 665 (±20)",
+    "gap_to_650": 5,
     "recent_form_penalty": {
-      "listening": 10,
+      "listening": 0,
       "reading": 0
     },
-    "reason": "Điểm ước tính chính thức theo trọng số ETS, đã hiệu chỉnh độ khó câu hỏi và khấu trừ câu phân vân/đoán (?). Đã trừ 10 điểm phần Nghe vì 12 câu gần nhất kém hơn mức năng lực ước tính."
+    "reason": "Điểm ước tính chính thức theo trọng số ETS, đã hiệu chỉnh độ khó câu hỏi và khấu trừ câu phân vân/đoán (?)."
   },
   "attempts": [
     {
@@ -1462,6 +1462,33 @@
       "tag": "part3_4_gist_detail",
       "band": 550,
       "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P3-CLONE-07",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 450,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P3-CLONE-07",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P3-CLONE-07",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "correct": true,
       "uncertain": false
     }
   ],

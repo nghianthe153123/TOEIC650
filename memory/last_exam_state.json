@@ -1,8 +1,8 @@
 {
-  "exam_id": "LIS-P3-CLONE-06",
-  "title": "Nghe Part 3 — Buổi dã ngoại của công ty",
+  "exam_id": "LIS-P3-CLONE-07",
+  "title": "Nghe Part 3 — Chuẩn bị cho nhân viên mới",
   "initial_tab": "exam",
-  "instructions": "Từ cần biết: picnic = buổi dã ngoại; weather report = bản tin thời tiết; sports hall = nhà thi đấu; suggest = đề xuất; inform = báo cho biết; cancel = hủy. Đọc trước 3 câu hỏi rồi bấm phát audio.",
+  "instructions": "Từ cần biết: storage room = phòng kho; name tag = thẻ tên; bring up = mang lên; order = đặt mua; worker = nhân viên; take place = diễn ra. Đọc trước 3 câu hỏi, xem câu nào hỏi việc của ai, rồi bấm phát audio.",
   "time_limit_sec": 240,
   "audio_script": [
     {
@@ -11,28 +11,28 @@
       "pause_ms": 900
     },
     {
+      "speaker": "F",
+      "text": "Tom, the new employee starts tomorrow. Is his desk ready?",
+      "pause_ms": 800
+    },
+    {
       "speaker": "M",
-      "text": "Hi, Sarah. Is everything ready for the company picnic on Saturday?",
-      "pause_ms": 700
+      "text": "Not yet. His computer is still in the storage room.",
+      "pause_ms": 800
     },
     {
       "speaker": "F",
-      "text": "Almost, but the weather report says it will rain. We can't have it in the park.",
-      "pause_ms": 700
+      "text": "OK. Could you bring it up to the office today?",
+      "pause_ms": 800
     },
     {
       "speaker": "M",
-      "text": "Oh. How about the sports hall? It's big, and it's free that day.",
-      "pause_ms": 700
+      "text": "No problem. I'll do it after lunch. And could you order a name tag for him?",
+      "pause_ms": 800
     },
     {
       "speaker": "F",
-      "text": "Great idea. I'll call the hall this afternoon. Could you tell the staff about the change?",
-      "pause_ms": 700
-    },
-    {
-      "speaker": "M",
-      "text": "Sure. I'll do it now.",
+      "text": "Sure. I'll do that now.",
       "pause_ms": 700
     }
   ],
@@ -44,29 +44,29 @@
       "tag": "part3_4_gist_detail",
       "band": 450,
       "hide_option_text_until_submit": false,
-      "prompt": "What is the problem?",
+      "prompt": "What will happen tomorrow?",
       "options": [
-        "A. The park is closed.",
-        "B. The food is not ready.",
-        "C. The weather will be bad.",
-        "D. The hall is too small."
+        "A. An office will close.",
+        "B. A desk will be delivered.",
+        "C. A new worker will start.",
+        "D. A meeting will take place."
       ],
       "answer": "C",
-      "explanation_vi": "Vấn đề nằm sau 'but': 'but the weather report says it will rain'. 'it will rain' (trời sẽ mưa) được nói lại thành 'the weather will be bad' (thời tiết sẽ xấu).",
-      "full_sentence_vi": "Vấn đề là gì? Thời tiết sẽ xấu. Câu chốt: 'the weather report says it will rain. We can't have it in the park' (bản tin thời tiết nói trời sẽ mưa. Chúng ta không thể tổ chức trong công viên).",
+      "explanation_vi": "Nghe từ 'tomorrow' ở câu đầu: 'the new employee starts tomorrow'. 'new employee' (nhân viên mới) được nói lại thành 'new worker'.",
+      "full_sentence_vi": "Ngày mai sẽ có chuyện gì? Một nhân viên mới bắt đầu làm việc. Câu chốt: 'the new employee starts tomorrow' (nhân viên mới bắt đầu làm từ ngày mai).",
       "options_vi": [
-        "A. Công viên đóng cửa. Sai: có nghe từ 'park', nhưng lý do là trời mưa.",
-        "B. Đồ ăn chưa sẵn sàng. Sai: bài không nhắc đến đồ ăn.",
-        "C. Thời tiết sẽ xấu. Đúng.",
-        "D. Nhà thi đấu quá nhỏ. Sai: bài nói 'It's big' (nó rộng).",
-        "Từ khác: ready = sẵn sàng, almost = gần như, rain = mưa."
+        "A. Văn phòng đóng cửa. Sai: bài không nhắc đến.",
+        "B. Bàn làm việc được giao đến. Sai: có nghe từ 'desk', nhưng chỉ là hỏi bàn đã sẵn sàng chưa.",
+        "C. Một nhân viên mới bắt đầu làm việc. Đúng.",
+        "D. Một cuộc họp diễn ra. Sai: bài không nhắc đến.",
+        "Từ khác: start = bắt đầu, ready = sẵn sàng, desk = bàn làm việc."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "it will rain ≈ the weather will be bad",
-        "meaning": "trời sẽ mưa, tức là thời tiết sẽ xấu",
-        "example": "The weather report says it will rain on Saturday.",
-        "trap": "Câu hỏi 'What is the problem?': nghe ngay sau 'but'."
+        "term": "new employee ≈ new worker",
+        "meaning": "nhân viên mới",
+        "example": "The new employee starts tomorrow.",
+        "trap": "Đáp án có từ nghe được (desk) vẫn có thể sai. Kiểm tra cả động từ đi kèm."
       }
     },
     {
@@ -75,29 +75,29 @@
       "tag": "part3_4_gist_detail",
       "band": 550,
       "hide_option_text_until_submit": false,
-      "prompt": "What does the man suggest?",
+      "prompt": "What does the woman ask the man to do?",
       "options": [
-        "A. Using a different place",
-        "B. Changing the date",
-        "C. Buying more food",
-        "D. Canceling the picnic"
+        "A. Order a name tag",
+        "B. Clean the desk",
+        "C. Buy a printer",
+        "D. Move a computer"
       ],
-      "answer": "A",
-      "explanation_vi": "'How about ...?' là mẫu câu đề xuất: 'How about the sports hall?' (Hay là dùng nhà thi đấu?). Đổi từ công viên sang nhà thi đấu là dùng một địa điểm khác.",
-      "full_sentence_vi": "Người đàn ông đề xuất điều gì? Dùng một địa điểm khác. Câu chốt: 'How about the sports hall? It's big, and it's free that day' (Hay là nhà thi đấu? Chỗ đó rộng, và hôm đó còn trống).",
+      "answer": "D",
+      "explanation_vi": "Câu hỏi: người phụ nữ nhờ người đàn ông. Vậy nghe giọng nữ, sau 'Could you': 'Could you bring it up to the office today?'. 'it' là máy tính vừa nhắc ở câu trước. Mang máy tính từ kho lên văn phòng chính là 'move a computer'.",
+      "full_sentence_vi": "Người phụ nữ nhờ người đàn ông làm gì? Chuyển một chiếc máy tính. Câu chốt: 'Could you bring it up to the office today?' (Hôm nay anh mang nó lên văn phòng giúp tôi được không?).",
       "options_vi": [
-        "A. Dùng một địa điểm khác. Đúng.",
-        "B. Đổi ngày. Sai: vẫn tổ chức vào thứ Bảy.",
-        "C. Mua thêm đồ ăn. Sai: bài không nhắc đến.",
-        "D. Hủy buổi dã ngoại. Sai: họ chỉ đổi chỗ, không hủy.",
-        "Từ khác: free (ở đây) = còn trống, place = địa điểm, date = ngày."
+        "A. Đặt mua thẻ tên. Sai: đây là việc người đàn ông nhờ người phụ nữ.",
+        "B. Lau bàn. Sai: bài không nhắc đến.",
+        "C. Mua máy in. Sai: bài không nhắc đến máy in.",
+        "D. Chuyển một chiếc máy tính. Đúng.",
+        "Từ khác: move = di chuyển, still = vẫn còn, today = hôm nay."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "How about ...? (đề xuất)",
-        "meaning": "hay là ...? (mẫu câu nêu đề xuất)",
-        "example": "How about the sports hall?",
-        "trap": "Câu hỏi 'suggest': nghe sau 'How about', 'Why don't we', 'Let's'."
+        "term": "bring up ≈ move",
+        "meaning": "mang lên, chuyển đi",
+        "example": "Could you bring the computer up to the office?",
+        "trap": "'What does the woman ask the man to do?': nghe giọng NỮ, sau 'Could you'. Người đứng trước 'ask' là người nói câu nhờ."
       }
     },
     {
@@ -106,29 +106,29 @@
       "tag": "part3_4_gist_detail",
       "band": 550,
       "hide_option_text_until_submit": false,
-      "prompt": "What does the woman ask the man to do?",
+      "prompt": "What does the man ask the woman to do?",
       "options": [
-        "A. Call the sports hall",
-        "B. Check the weather",
-        "C. Clean the park",
-        "D. Inform the employees"
+        "A. Get a name tag",
+        "B. Move a computer",
+        "C. Clean a room",
+        "D. Call the new employee"
       ],
-      "answer": "D",
-      "explanation_vi": "Câu hỏi 'ask the man to do' thì nghe sau 'Could you': 'Could you tell the staff about the change?'. 'tell the staff' (nói với nhân viên) được nói lại thành 'inform the employees'. Gọi nhà thi đấu là việc người phụ nữ tự làm: 'I'll call the hall'.",
-      "full_sentence_vi": "Người phụ nữ nhờ người đàn ông làm gì? Báo cho nhân viên. Câu chốt: 'Could you tell the staff about the change?' (Anh báo cho nhân viên về thay đổi này giúp tôi được không?).",
+      "answer": "A",
+      "explanation_vi": "Lần này người đàn ông nhờ người phụ nữ. Vậy nghe giọng nam, sau 'could you': 'could you order a name tag for him?'. 'Đặt mua thẻ tên' được nói lại thành 'get a name tag'.",
+      "full_sentence_vi": "Người đàn ông nhờ người phụ nữ làm gì? Lấy một thẻ tên. Câu chốt: 'And could you order a name tag for him?' (Và chị đặt thẻ tên cho anh ấy giúp tôi được không?).",
       "options_vi": [
-        "A. Gọi cho nhà thi đấu. Sai: người phụ nữ nói 'I'll call the hall', tức là cô ấy tự làm.",
-        "B. Xem thời tiết. Sai: đã có bản tin thời tiết rồi.",
-        "C. Dọn công viên. Sai: bài không nhắc đến.",
-        "D. Báo cho nhân viên. Đúng.",
-        "Từ khác: staff = nhân viên (cả nhóm), employee = nhân viên, change = sự thay đổi."
+        "A. Lấy một thẻ tên. Đúng.",
+        "B. Chuyển máy tính. Sai: đây là việc người phụ nữ nhờ người đàn ông.",
+        "C. Dọn phòng. Sai: bài không nhắc đến.",
+        "D. Gọi cho nhân viên mới. Sai: bài không nhắc đến.",
+        "Từ khác: get = lấy, có được, sure = được, chắc chắn rồi."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "tell the staff ≈ inform the employees",
-        "meaning": "báo cho nhân viên",
-        "example": "Could you tell the staff about the change?",
-        "trap": "'I'll ...' là việc người nói tự làm. 'Could you ...?' là việc nhờ người kia. Câu hỏi 'ask ... to do' chỉ lấy phần sau 'Could you'."
+        "term": "order a name tag ≈ get a name tag",
+        "meaning": "đặt thẻ tên, lấy thẻ tên",
+        "example": "Could you order a name tag for the new employee?",
+        "trap": "'What does the man ask the woman to do?': nghe giọng NAM, sau 'could you'. Đừng lấy việc mà người đàn ông phải làm."
       }
     }
   ]
