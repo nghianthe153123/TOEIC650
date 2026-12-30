@@ -1,38 +1,33 @@
 {
-  "exam_id": "LIS-P4-UP-04",
-  "title": "Nghe Part 4 — Thông báo ở cửa hàng",
+  "exam_id": "LIS-P4-CLONE-05",
+  "title": "Nghe Part 4 — Lời nhắn về chuyến đi",
   "initial_tab": "exam",
-  "instructions": "Từ cần biết: escalator = thang cuốn; equipment = thiết bị; out of service = ngừng hoạt động; membership = tư cách thành viên; present = xuất trình; register = quầy tính tiền. Đọc trước 3 câu hỏi rồi bấm phát audio.",
+  "instructions": "Từ cần biết: travel agency = công ty du lịch; airline = hãng hàng không; unfortunately = đáng tiếc là; as planned = đúng như kế hoạch; extra fee = phí thêm; return a call = gọi lại. Đọc trước 3 câu hỏi rồi bấm phát audio.",
   "time_limit_sec": 240,
   "audio_script": [
     {
       "speaker": "N",
-      "text": "Questions 1 through 3 refer to the following announcement.",
+      "text": "Questions 1 through 3 refer to the following telephone message.",
       "pause_ms": 900
     },
     {
       "speaker": "F",
-      "text": "Attention, shoppers. Thank you for visiting Hilltop Department Store.",
-      "pause_ms": 500
-    },
-    {
-      "speaker": "F",
-      "text": "The escalator near the main entrance is being repaired, so please use the elevators at the back of the store to reach the second floor. We are sorry for the trouble.",
+      "text": "Hello, Mr. Grant. This is Lisa from Sunrise Travel. I'm calling about your trip to Singapore on the tenth.",
       "pause_ms": 600
     },
     {
       "speaker": "F",
-      "text": "Today only, all winter coats are thirty percent off. To get this discount, just show your membership card at the register.",
+      "text": "Unfortunately, the airline has canceled your morning flight because of a problem with the plane.",
       "pause_ms": 600
     },
     {
       "speaker": "F",
-      "text": "If you are not a member yet, please visit the customer service desk on the first floor. Signing up takes only five minutes, and it's free.",
+      "text": "I found another flight that leaves at two in the afternoon, and you won't have to pay anything more.",
       "pause_ms": 600
     },
     {
       "speaker": "F",
-      "text": "The store will close at nine o'clock tonight. Enjoy your shopping.",
+      "text": "There are only a few seats left, so please call me back before five o'clock today if you'd like me to book it for you. Thank you.",
       "pause_ms": 500
     }
   ],
@@ -42,93 +37,93 @@
       "num": 1,
       "part": "part4",
       "tag": "part3_4_gist_detail",
-      "band": 650,
+      "band": 550,
       "hide_option_text_until_submit": false,
-      "prompt": "What problem does the speaker mention?",
+      "prompt": "Where does the speaker most likely work?",
       "options": [
-        "A. An item is sold out.",
-        "B. Some equipment is out of service.",
-        "C. A parking area is full.",
-        "D. The store will close early."
+        "A. At a hotel",
+        "B. At an airport shop",
+        "C. At a travel agency",
+        "D. At a bank"
       ],
-      "answer": "B",
-      "explanation_vi": "Vấn đề được nêu ở đầu bài: 'The escalator near the main entrance is being repaired'. Thang cuốn đang sửa thì chưa dùng được, nên đáp án nói lại thành 'some equipment is out of service'.",
-      "full_sentence_vi": "Người nói nhắc đến vấn đề gì? Một thiết bị đang ngừng hoạt động. Câu chốt: 'The escalator near the main entrance is being repaired' (Thang cuốn gần lối vào chính đang được sửa chữa).",
+      "answer": "C",
+      "explanation_vi": "Người nói tự giới thiệu ở câu đầu: 'This is Lisa from Sunrise Travel. I'm calling about your trip'. Người lo vé và chuyến đi cho khách làm ở công ty du lịch.",
+      "full_sentence_vi": "Người nói nhiều khả năng làm ở đâu? Ở một công ty du lịch. Câu chốt: 'This is Lisa from Sunrise Travel. I'm calling about your trip to Singapore' (Tôi là Lisa ở Sunrise Travel. Tôi gọi về chuyến đi Singapore của anh).",
       "options_vi": [
-        "A. Một món hàng đã hết. Sai: bài chỉ nói áo khoác đang giảm giá.",
-        "B. Một thiết bị đang ngừng hoạt động. Đúng: thang cuốn đang sửa.",
-        "C. Bãi đỗ xe đã đầy. Sai: bài không nhắc đến.",
-        "D. Cửa hàng đóng cửa sớm. Sai: bài chỉ báo giờ đóng cửa là chín giờ, không nói là sớm hơn.",
-        "Từ khác: main entrance = lối vào chính, repair = sửa chữa, reach = đến được."
+        "A. Ở khách sạn. Sai: bài không nhắc đến phòng.",
+        "B. Ở cửa hàng trong sân bay. Sai: người nói đặt vé, không bán hàng.",
+        "C. Ở công ty du lịch. Đúng.",
+        "D. Ở ngân hàng. Sai: bài không nhắc đến.",
+        "Từ khác: trip = chuyến đi, most likely = nhiều khả năng nhất."
       ],
       "key_vocab": {
-        "type": "collocation",
-        "term": "be being repaired ≈ out of service",
-        "meaning": "đang được sửa, tức là đang ngừng hoạt động",
-        "example": "The escalator is out of service today.",
-        "trap": "Đáp án hay đổi từ cụ thể (escalator) thành từ chung (equipment). Câu hỏi 'What problem': tìm câu có 'sorry' hoặc 'repaired'."
+        "type": "vocab",
+        "term": "travel agency",
+        "meaning": "(n) công ty du lịch, nơi đặt vé và chuyến đi",
+        "example": "She works at a travel agency.",
+        "trap": "Câu hỏi 'Where does the speaker work?': nghe phần tự giới thiệu 'This is ... from ...' ở đầu bài."
       }
     },
     {
       "num": 2,
       "part": "part4",
       "tag": "part3_4_gist_detail",
-      "band": 550,
+      "band": 650,
       "hide_option_text_until_submit": false,
-      "prompt": "What must customers do to get a discount?",
+      "prompt": "What problem does the speaker mention?",
       "options": [
-        "A. Spend thirty dollars",
-        "B. Pay in cash",
-        "C. Fill out a survey",
-        "D. Present a card"
+        "A. A ticket is too expensive.",
+        "B. A hotel is full.",
+        "C. A bag has been lost.",
+        "D. A flight will not leave as planned."
       ],
       "answer": "D",
-      "explanation_vi": "Nghe ngay sau 'To get this discount': 'just show your membership card at the register'. 'show' (đưa ra) được nói lại thành 'present' (xuất trình).",
-      "full_sentence_vi": "Khách phải làm gì để được giảm giá? Xuất trình thẻ. Câu chốt: 'To get this discount, just show your membership card at the register' (Để được giảm giá, chỉ cần đưa thẻ thành viên ở quầy tính tiền).",
+      "explanation_vi": "Vấn đề nằm ngay sau 'Unfortunately' (đáng tiếc là): 'the airline has canceled your morning flight'. Chuyến bay bị hủy thì sẽ không cất cánh như kế hoạch.",
+      "full_sentence_vi": "Người nói nhắc đến vấn đề gì? Một chuyến bay sẽ không cất cánh như kế hoạch. Câu chốt: 'Unfortunately, the airline has canceled your morning flight' (Đáng tiếc là hãng hàng không đã hủy chuyến bay buổi sáng của anh).",
       "options_vi": [
-        "A. Chi ba mươi đô la. Sai: 'thirty' trong bài là giảm ba mươi phần trăm.",
-        "B. Trả bằng tiền mặt. Sai: bài không nhắc đến.",
-        "C. Điền phiếu khảo sát. Sai: bài không nhắc đến.",
-        "D. Xuất trình thẻ. Đúng.",
-        "Từ khác: discount = giảm giá, cash = tiền mặt, survey = phiếu khảo sát, coat = áo khoác."
+        "A. Vé quá đắt. Sai: bài nói không phải trả thêm tiền.",
+        "B. Khách sạn hết phòng. Sai: bài chỉ nói chuyến bay sắp hết ghế.",
+        "C. Một chiếc túi bị mất. Sai: bài không nhắc đến.",
+        "D. Một chuyến bay sẽ không cất cánh như kế hoạch. Đúng.",
+        "Từ khác: cancel = hủy, flight = chuyến bay, because of = bởi vì."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "show a card ≈ present a card",
-        "meaning": "đưa thẻ ra, xuất trình thẻ",
-        "example": "Please present your membership card at the register.",
-        "trap": "Số nghe được trong bài (thirty) hay bị dùng làm bẫy. Kiểm tra đơn vị đi kèm: phần trăm hay đô la."
+        "term": "be canceled ≈ not leave as planned",
+        "meaning": "bị hủy, tức là không đi đúng kế hoạch",
+        "example": "Unfortunately, your flight has been canceled.",
+        "trap": "Câu hỏi 'What problem': nghe ngay sau 'Unfortunately', 'I'm sorry', 'but'. Đó là tín hiệu báo tin không vui."
       }
     },
     {
       "num": 3,
       "part": "part4",
       "tag": "part3_4_gist_detail",
-      "band": 550,
+      "band": 650,
       "hide_option_text_until_submit": false,
-      "prompt": "Why should some listeners visit the customer service desk?",
+      "prompt": "What is the listener asked to do before five o'clock?",
       "options": [
-        "A. To become a member",
-        "B. To return an item",
-        "C. To ask for directions",
-        "D. To report a problem"
+        "A. Pay an extra fee",
+        "B. Return a call",
+        "C. Go to the airport",
+        "D. Choose a seat"
       ],
-      "answer": "A",
-      "explanation_vi": "Nghe câu có 'customer service desk': 'If you are not a member yet, please visit the customer service desk'. Câu sau là 'Signing up takes only five minutes' (đăng ký chỉ mất năm phút). Đăng ký thành viên chính là 'become a member'.",
-      "full_sentence_vi": "Vì sao một số người nghe nên đến quầy chăm sóc khách hàng? Để trở thành thành viên. Câu chốt: 'If you are not a member yet, please visit the customer service desk on the first floor' (Nếu chưa là thành viên, vui lòng đến quầy chăm sóc khách hàng ở tầng một).",
+      "answer": "B",
+      "explanation_vi": "Nghe câu có 'please' và 'before five o'clock': 'please call me back before five o'clock today'. 'call me back' (gọi lại cho tôi) được nói lại thành 'return a call'.",
+      "full_sentence_vi": "Người nghe được yêu cầu làm gì trước năm giờ? Gọi lại. Câu chốt: 'please call me back before five o'clock today if you'd like me to book it for you' (vui lòng gọi lại cho tôi trước năm giờ hôm nay nếu anh muốn tôi đặt vé giúp).",
       "options_vi": [
-        "A. Để trở thành thành viên. Đúng.",
-        "B. Để trả lại hàng. Sai: bài không nhắc đến.",
-        "C. Để hỏi đường. Sai: bài đã chỉ chỗ thang máy rồi.",
-        "D. Để báo sự cố. Sai: thang cuốn đang được sửa, không cần ai báo.",
-        "Từ khác: customer service desk = quầy chăm sóc khách hàng, sign up = đăng ký, free = miễn phí."
+        "A. Trả phí thêm. Sai: bài nói 'you won't have to pay anything more' (không phải trả thêm).",
+        "B. Gọi lại. Đúng.",
+        "C. Ra sân bay. Sai: chuyến đi là ngày mười, không phải hôm nay.",
+        "D. Chọn ghế. Sai: 'seats' trong bài chỉ để nói còn ít ghế.",
+        "Từ khác: seat = ghế, left = còn lại, book = đặt."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "sign up for membership ≈ become a member",
-        "meaning": "đăng ký thành viên, trở thành thành viên",
-        "example": "Visit the customer service desk to become a member.",
-        "trap": "Trong bài nghe, 'If you ...' cho biết lời dặn dành cho ai, 'please ...' cho biết phải làm gì."
+        "term": "call back ≈ return a call",
+        "meaning": "gọi lại",
+        "example": "Please call me back before five o'clock.",
+        "trap": "Trong câu hỏi có mốc giờ (before five o'clock) thì chờ đúng mốc đó trong bài, đáp án nằm cùng câu."
       }
     }
   ]

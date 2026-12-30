@@ -1276,6 +1276,19 @@
       "next_review_date": "2026-12-31",
       "created_at": "2026-12-30",
       "review_history": []
+    },
+    {
+      "id": "VOC-070",
+      "type": "collocation",
+      "term": "call back ≈ return a call",
+      "meaning_vi": "gọi lại",
+      "example_toeic": "Please call me back before five o'clock.",
+      "trap_note": "Trong câu hỏi có mốc giờ (before five o'clock) thì chờ đúng mốc đó trong bài, đáp án nằm cùng câu.",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
     }
   ]
 }
