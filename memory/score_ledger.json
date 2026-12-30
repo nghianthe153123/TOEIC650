@@ -13,7 +13,7 @@
   },
   "current_evaluation": {
     "status": "OFFICIAL_ESTIMATE",
-    "listening_count": 64,
+    "listening_count": 61,
     "reading_count": 44,
     "listening_required_prelim": 12,
     "reading_required_prelim": 16,
@@ -890,33 +890,6 @@
       "part": "part4",
       "tag": "part3_4_gist_detail",
       "band": 600,
-      "correct": true,
-      "uncertain": false
-    },
-    {
-      "date": "2026-12-30",
-      "exam_id": "L650-P4",
-      "part": "part4",
-      "tag": "part3_4_gist_detail",
-      "band": 650,
-      "correct": false,
-      "uncertain": false
-    },
-    {
-      "date": "2026-12-30",
-      "exam_id": "L650-P4",
-      "part": "part4",
-      "tag": "part3_4_gist_detail",
-      "band": 650,
-      "correct": true,
-      "uncertain": false
-    },
-    {
-      "date": "2026-12-30",
-      "exam_id": "L650-P4",
-      "part": "part4",
-      "tag": "part3_4_gist_detail",
-      "band": 650,
       "correct": true,
       "uncertain": false
     },
