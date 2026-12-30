@@ -709,6 +709,19 @@
       "next_review_date": "2026-12-31",
       "created_at": "2026-12-30",
       "review_history": []
+    },
+    {
+      "id": "VOC-034",
+      "type": "collocation",
+      "term": "prompt a change ≈ cause a change",
+      "meaning_vi": "dẫn đến / gây ra sự thay đổi (prompt ở đây là động từ, nghĩa là 'thúc đẩy, khiến cho')",
+      "example_toeic": "What prompted the program change?",
+      "trap_note": "Thấy 'What prompted...?' thì hiểu là 'Why...?' rồi nghe câu đứng trước 'so' hoặc sau 'because'.",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
     }
   ]
 }

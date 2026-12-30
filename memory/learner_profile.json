@@ -20,7 +20,7 @@
   },
   "diagnostic": {
     "completed": true,
-    "listening_completed": 52,
+    "listening_completed": 58,
     "listening_required": 12,
     "reading_completed": 44,
     "reading_required": 16,
@@ -28,7 +28,7 @@
       "part1": 3,
       "part2": 24,
       "part3": 14,
-      "part4": 11,
+      "part4": 17,
       "part5": 34,
       "part6": 4,
       "part7": 6
@@ -62,8 +62,8 @@
     "part4": {
       "name": "Talks",
       "weight_in_section": 0.3,
-      "attempts": 11,
-      "correct": 8,
+      "attempts": 17,
+      "correct": 12,
       "uncertain": 0,
       "mastery": "developing"
     },
@@ -195,8 +195,8 @@
     "part3_4_gist_detail": {
       "label": "Part 3-4: Bắt ý chính & Chi tiết Paraphrase",
       "category": "listening",
-      "attempts": 25,
-      "correct": 18,
+      "attempts": 31,
+      "correct": 22,
       "uncertain": 0,
       "status": "developing",
       "last_practiced": "2026-12-30"
@@ -238,7 +238,7 @@
   ],
   "weaknesses": [],
   "next_session_plan": {
-    "focus": "Vừa hoàn thành \"Chốt Sổ 100% SRS Hôm Nay — Nghe Part 4 + Bảng Biểu (Band 600–650)\" (2/3). Lượt tới cần giao bài tương tự củng cố: part3_4_gist_detail.",
+    "focus": "Vừa hoàn thành \"Nghe Part 4 + Bảng Lịch — Thay đổi chương trình hội thảo (Band 650)\" (2/3). Lượt tới cần giao bài tương tự củng cố: part3_4_gist_detail.",
     "pending_drill_tags": [
       "part3_4_gist_detail"
     ]
