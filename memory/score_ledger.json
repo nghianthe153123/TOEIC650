@@ -1,0 +1,898 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-30",
+  "scoring_policy": {
+    "min_listening_items": 15,
+    "min_listening_parts": 3,
+    "min_reading_items": 20,
+    "min_reading_parts": 3,
+    "preliminary_diagnostic_min_listening": 12,
+    "preliminary_diagnostic_min_reading": 16,
+    "uncertain_correct_weight": 0.55,
+    "recent_window_size": 80
+  },
+  "current_evaluation": {
+    "status": "OFFICIAL_ESTIMATE",
+    "listening_count": 52,
+    "reading_count": 44,
+    "listening_required_prelim": 12,
+    "reading_required_prelim": 16,
+    "listening_required_official": 15,
+    "reading_required_official": 20,
+    "listening_parts_covered": 4,
+    "reading_parts_covered": 3,
+    "listening_estimate": 325,
+    "reading_estimate": 350,
+    "total_estimate": 675,
+    "confidence_band": "655 - 695 (±20)",
+    "gap_to_650": 0,
+    "reason": "Điểm ước tính chính thức theo trọng số ETS, đã hiệu chỉnh độ khó câu hỏi và khấu trừ câu phân vân/đoán (?)."
+  },
+  "attempts": [
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-2",
+      "part": "part1",
+      "tag": "part1_action_state",
+      "band": 450,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-2",
+      "part": "part2",
+      "tag": "part2_wh_questions",
+      "band": 450,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-2",
+      "part": "part2",
+      "tag": "part2_wh_questions",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-2",
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 650,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-2",
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 650,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-3",
+      "part": "part6",
+      "tag": "verb_tense_voice",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-3",
+      "part": "part6",
+      "tag": "prepositions_conjunctions",
+      "band": 650,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-3",
+      "part": "part6",
+      "tag": "part6_context_insertion",
+      "band": 650,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-3",
+      "part": "part6",
+      "tag": "vocab_business_collocation",
+      "band": 550,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-4A",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-4A",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 650,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-4A",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 650,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-4B",
+      "part": "part4",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-4B",
+      "part": "part4",
+      "tag": "part3_4_gist_detail",
+      "band": 650,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-4B",
+      "part": "part4",
+      "tag": "part3_4_gist_detail",
+      "band": 650,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-4B",
+      "part": "part4",
+      "tag": "part3_4_gist_detail",
+      "band": 750,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-5",
+      "part": "part7",
+      "tag": "part7_scanning_detail",
+      "band": 450,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-5",
+      "part": "part7",
+      "tag": "part7_scanning_detail",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-5",
+      "part": "part7",
+      "tag": "part7_scanning_detail",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-5",
+      "part": "part7",
+      "tag": "part7_scanning_detail",
+      "band": 650,
+      "correct": false,
+      "uncertain": true
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-5",
+      "part": "part7",
+      "tag": "part7_paraphrase_inference",
+      "band": 650,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-5",
+      "part": "part7",
+      "tag": "part7_paraphrase_inference",
+      "band": 750,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-1B",
+      "part": "part5",
+      "tag": "pos_word_family",
+      "band": 450,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-1B",
+      "part": "part5",
+      "tag": "pronouns_possessives",
+      "band": 450,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-1B",
+      "part": "part5",
+      "tag": "verb_tense_voice",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-1B",
+      "part": "part5",
+      "tag": "prepositions_conjunctions",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-1B",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 650,
+      "correct": false,
+      "uncertain": true
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "DIAG-STAGE-1B",
+      "part": "part5",
+      "tag": "relative_clauses_participles",
+      "band": 650,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "ADAPT-01",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 550,
+      "correct": true,
+      "uncertain": true
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "ADAPT-01",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "ADAPT-01",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 650,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "ADAPT-01",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 650,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "ADAPT-02",
+      "part": "part1",
+      "tag": "part1_action_state",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "ADAPT-02",
+      "part": "part1",
+      "tag": "part1_action_state",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "ADAPT-02",
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 650,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "ADAPT-02",
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 650,
+      "correct": true,
+      "uncertain": true
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "ADAPT-03",
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "ADAPT-03",
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 650,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "ADAPT-03",
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 650,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-28",
+      "exam_id": "ADAPT-03",
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 650,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "SRS-DRILL-01",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "SRS-DRILL-01",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "SRS-DRILL-01",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "SRS-DRILL-01",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 550,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "SRS-DRILL-01",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 550,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "SRS-DRILL-02B",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "SRS-DRILL-02B",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "SRS-DRILL-02B",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 550,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "SRS-DRILL-02B",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "SRS-DRILL-02B",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "ADAPT-03",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "ADAPT-03",
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 550,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "ADAPT-03",
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 600,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "ADAPT-03",
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 600,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "ADAPT-03",
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 600,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "LIS-P2-TRAP-01",
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 500,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "LIS-P2-TRAP-01",
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 500,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "LIS-P2-TRAP-01",
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 500,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "LIS-P2-TRAP-01",
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 500,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "LIS-P2-TRAP-01",
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "LIS-P4-SRS-01",
+      "part": "part4",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "LIS-P4-SRS-01",
+      "part": "part4",
+      "tag": "part3_4_gist_detail",
+      "band": 600,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "LIS-P4-SRS-01",
+      "part": "part4",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "LIS-P4-SRS-01",
+      "part": "part4",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "LIS-P3-SRS-01",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "LIS-P3-SRS-01",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 600,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "LIS-P3-SRS-01",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 600,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-29",
+      "exam_id": "LIS-P3-SRS-01",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 600,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P3-SRS-02",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P3-SRS-02",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P3-SRS-02",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 600,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P3-SRS-02",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 600,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P3-CLONE-03",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P3-CLONE-03",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P3-CLONE-03",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "ADAPT-R5-04",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 550,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "ADAPT-R5-04",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 550,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "ADAPT-R5-04",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "ADAPT-R5-04",
+      "part": "part5",
+      "tag": "subject_verb_agreement",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "ADAPT-R5-04",
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 600,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "ADAPT-R5-05",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "ADAPT-R5-05",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "ADAPT-R5-05",
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 550,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "ADAPT-R5-05",
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 600,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "ADAPT-R5-06",
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "ADAPT-R5-06",
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "ADAPT-R5-06",
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "ADAPT-R5-06",
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P2-UPGRADE-02",
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P2-UPGRADE-02",
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P2-UPGRADE-02",
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 600,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P2-UPGRADE-02",
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 600,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P2-UPGRADE-02",
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 600,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P4-FINALE-02",
+      "part": "part4",
+      "tag": "part3_4_gist_detail",
+      "band": 600,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P4-FINALE-02",
+      "part": "part4",
+      "tag": "part3_4_gist_detail",
+      "band": 650,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P4-FINALE-02",
+      "part": "part4",
+      "tag": "part3_4_gist_detail",
+      "band": 600,
+      "correct": true,
+      "uncertain": false
+    }
+  ],
+  "history_snapshots": []
+}

@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0.0",
+  "note": "Kho ảnh Part 1 dùng chung cho mọi phiên chat. Ảnh tạo theo phong cách ảnh chụp đen trắng của đề TOEIC (KHÔNG phải ảnh bản quyền ETS). Ảnh học viên tự thêm từ sách ETS chính chủ đặt trong official_user/ và khai báo vào mảng images với source = official_user. Ưu tiên ảnh chưa dùng (used_in rỗng) và ảnh official_user. Không dùng lại ảnh đã có trong used_in của đề học viên ĐÃ NỘP.",
+  "images": [
+    {
+      "id": "P1-001",
+      "file": "assets/part1/p1_meeting_pointing.jpg",
+      "source": "generated",
+      "scene": "Phòng họp: một người phụ nữ đứng chỉ tay vào biểu đồ cột trên màn hình treo tường; ba đồng nghiệp ngồi quanh bàn họp nhìn về màn hình, có laptop, sổ tay, giấy tờ, cốc cà phê giấy trên bàn; bảng trắng trống ở tường phải; hai ghế trống phía gần máy ảnh.",
+      "true_statements": [
+        "A woman is pointing at a chart on a screen.",
+        "Some people are seated at a conference table.",
+        "Laptops have been placed on a table.",
+        "A presentation is being given."
+      ],
+      "trap_ideas": [
+        "A man is writing on a whiteboard.",
+        "Coffee is being poured into cups.",
+        "Some people are arranging chairs around a table.",
+        "All of the chairs are occupied."
+      ],
+      "used_in": [
+        "DIAG-STAGE-2"
+      ]
+    },
+    {
+      "id": "P1-002",
+      "file": "assets/part1/p1_counter_document.jpg",
+      "source": "generated",
+      "scene": "Quầy dịch vụ: một người phụ nữ và một người đàn ông cúi nhìn tờ tài liệu trên mặt quầy; người phụ nữ cầm bút chỉ vào trang giấy; người đàn ông đặt hai tay lên quầy; màn hình máy tính, bàn phím, ống cắm bút ở bên phải quầy.",
+      "true_statements": [
+        "They're looking at a document on a counter.",
+        "A woman is holding a pen.",
+        "A computer monitor has been placed on a counter."
+      ],
+      "trap_ideas": [
+        "A man is typing on a keyboard.",
+        "A monitor is being installed.",
+        "They're filing papers in a cabinet.",
+        "The man is handing the woman a pen."
+      ],
+      "used_in": [
+        "DIAG-STAGE-2B"
+      ]
+    },
+    {
+      "id": "P1-003",
+      "file": "assets/part1/p1_warehouse_boxes.jpg",
+      "source": "generated",
+      "scene": "Lối đi trong nhà kho giữa các kệ sắt cao đầy thùng các-tông; một người đàn ông mặc áo phản quang dùng hai tay đặt một thùng các-tông lên kệ ngang vai; một xe đẩy hàng hai bánh để trống đứng giữa lối đi.",
+      "true_statements": [
+        "A man is placing a box on a shelf.",
+        "Boxes have been stacked on shelves.",
+        "A hand truck is standing in an aisle.",
+        "A worker is wearing a safety vest."
+      ],
+      "trap_ideas": [
+        "A hand truck is being pushed down an aisle.",
+        "Some boxes are being loaded onto a truck.",
+        "A man is climbing a ladder.",
+        "The shelves are empty."
+      ],
+      "used_in": [
+        "ADAPT-02"
+      ]
+    },
+    {
+      "id": "P1-004",
+      "file": "assets/part1/p1_ladder_light.jpg",
+      "source": "generated",
+      "scene": "Hành lang văn phòng vắng người; một thợ bảo trì đứng trên thang chữ A, giơ hai tay lên trần nâng tấm đèn trần hình chữ nhật; một hộp dụng cụ đóng kín đặt trên sàn cạnh chân thang; các cửa phòng hai bên đều đóng.",
+      "true_statements": [
+        "A man is standing on a ladder.",
+        "A man is reaching up toward the ceiling.",
+        "A toolbox has been placed on the floor.",
+        "A ceiling light is being worked on."
+      ],
+      "trap_ideas": [
+        "A toolbox is being carried down a hallway.",
+        "A man is opening a door.",
+        "Some doors are being painted.",
+        "A ladder is being folded up."
+      ],
+      "used_in": [
+        "DIAG-STAGE-2B"
+      ]
+    },
+    {
+      "id": "P1-005",
+      "file": "assets/part1/p1_cafe_empty_chairs.jpg",
+      "source": "generated",
+      "scene": "Hiên quán cà phê ngoài trời trước tòa nhà đá, không có người; ghế bistro được úp ngược lên mặt các bàn tròn nhỏ; hai chiếc ô che nắng đang cụp lại; vỉa hè lát đá.",
+      "true_statements": [
+        "Chairs have been placed on top of tables.",
+        "Some umbrellas are closed.",
+        "The café's outdoor seating area is unoccupied."
+      ],
+      "trap_ideas": [
+        "Some people are dining outdoors.",
+        "Umbrellas are being opened.",
+        "A server is wiping a table.",
+        "Chairs are being stacked by a worker."
+      ],
+      "used_in": [
+        "ADAPT-02"
+      ]
+    },
+    {
+      "id": "P1-006",
+      "file": "assets/part1/p1_bicycles_railing.jpg",
+      "source": "generated",
+      "scene": "Vỉa hè lát gạch dọc theo con kênh trong thành phố; khoảng năm chiếc xe đạp có giỏ phía trước đỗ thành hàng sát lan can kim loại; một người đi bộ ở rất xa phía cuối đường; bên kia kênh là nhà cao tầng và một cây cầu.",
+      "true_statements": [
+        "Some bicycles are parked along a railing.",
+        "Bicycles have been lined up next to a waterway.",
+        "A walkway runs beside a canal."
+      ],
+      "trap_ideas": [
+        "Some people are riding bicycles.",
+        "A bicycle is being repaired.",
+        "A boat is passing under a bridge.",
+        "A railing is being installed."
+      ],
+      "used_in": []
+    }
+  ]
+}

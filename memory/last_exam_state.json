@@ -1,0 +1,124 @@
+{
+  "exam_id": "LIS-P4-FINALE-02",
+  "title": "Chốt Sổ 100% SRS Hôm Nay — Nghe Part 4 + Bảng Biểu (Band 600–650)",
+  "initial_tab": "exam",
+  "instructions": "Đề chốt sổ 100% kho SRS hôm nay (còn đúng 1 mục cuối cùng!) — Nghe Part 4 + Bảng chỉ dẫn (Band 600–650) để kéo Listening sát mốc 345+. Nhớ đọc trước 3 câu hỏi và bảng bên dưới rồi mới bấm Phát Audio nhé!",
+  "time_limit_sec": 210,
+  "audio_script": [
+    {
+      "speaker": "M",
+      "text": "Good morning, everyone, and welcome to our Annual Staff Training Day.",
+      "pause_ms": 600
+    },
+    {
+      "speaker": "M",
+      "text": "Before we begin, I have one room update to share. Because more employees signed up for Data Privacy Basics than expected, we've moved that session to the ground-floor auditorium.",
+      "pause_ms": 650
+    },
+    {
+      "speaker": "M",
+      "text": "All other workshops, including Budget Planning, will stay in their assigned rooms as listed on the floor directory.",
+      "pause_ms": 650
+    },
+    {
+      "speaker": "M",
+      "text": "Also, refreshments will be served in the cafeteria at noon, and please remember to complete the short online survey before you leave at four o'clock.",
+      "pause_ms": 500
+    }
+  ],
+  "passage": null,
+  "questions": [
+    {
+      "num": 1,
+      "part": "part4",
+      "tag": "part3_4_gist_detail",
+      "band": 600,
+      "hide_option_text_until_submit": false,
+      "prompt": "Why was the Data Privacy Basics workshop moved to a different location?",
+      "options": [
+        "A. A projector broke in Room 210.",
+        "B. More people registered than anticipated.",
+        "C. The speaker requested a smaller space.",
+        "D. The second floor is being renovated."
+      ],
+      "answer": "B",
+      "explanation_vi": "Người nói giải thích lý do dời phòng: 'Because more employees signed up for Data Privacy Basics than expected' (Vì có nhiều nhân viên đăng ký hơn dự kiến). Trong TOEIC: 'signed up' = 'registered', 'expected' = 'anticipated' -> chọn B!",
+      "full_sentence_vi": "Hỏi: Tại sao buổi hội thảo Cơ bản về Bảo mật Dữ liệu lại bị chuyển sang địa điểm khác? — Câu chốt bài nghe: 'Bởi vì số lượng nhân viên đăng ký buổi Data Privacy Basics nhiều hơn dự kiến, chúng tôi đã chuyển buổi đó xuống khán phòng tầng trệt.'",
+      "options_vi": [
+        "A. Máy chiếu bị hỏng ở Phòng 210 -> SAI (không nhắc đến máy chiếu)",
+        "B. Có nhiều người đăng ký hơn dự kiến -> ĐÚNG ('more employees signed up ... than expected')",
+        "C. Diễn giả yêu cầu không gian nhỏ hơn -> SAI (ngược nghĩa — họ chuyển sang khán phòng lớn hơn)",
+        "D. Tầng hai đang được cải tạo -> SAI (không nhắc đến cải tạo)"
+      ],
+      "key_vocab": {
+        "type": "collocation",
+        "term": "sign up ≈ register / expected ≈ anticipated",
+        "meaning": "đăng ký nhiều hơn dự kiến — cặp paraphrase kinh điển TOEIC: 'sign up' = 'register', 'expected' = 'anticipated'.",
+        "example": "More employees signed up for the workshop than expected.",
+        "trap": "Nghe từ 'more ... than expected' là dấu hiệu chỉ số lượng vượt dự kiến -> tìm ngay đáp án có 'more people registered than anticipated'."
+      }
+    },
+    {
+      "num": 2,
+      "part": "part4",
+      "tag": "part3_4_gist_detail",
+      "band": 650,
+      "srs_id": "VOC-014",
+      "hide_option_text_until_submit": false,
+      "scene_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 215\" style=\"width:100%;max-width:560px;background:#ffffff;border-radius:10px;border:1px solid #cbd5e1;font-family:system-ui,-apple-system,sans-serif\"><rect width=\"560\" height=\"40\" rx=\"9\" fill=\"#0f172a\"/><text x=\"280\" y=\"25\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"14\" font-weight=\"700\">Annual Staff Training — Floor Directory</text><rect x=\"0\" y=\"40\" width=\"560\" height=\"32\" fill=\"#f1f5f9\"/><text x=\"20\" y=\"61\" fill=\"#334155\" font-size=\"13\" font-weight=\"700\">Workshop</text><text x=\"290\" y=\"61\" fill=\"#334155\" font-size=\"13\" font-weight=\"700\">Floor</text><text x=\"430\" y=\"61\" fill=\"#334155\" font-size=\"13\" font-weight=\"700\">Room</text><line x1=\"0\" y1=\"72\" x2=\"560\" y2=\"72\" stroke=\"#cbd5e1\"/><text x=\"20\" y=\"98\" fill=\"#0f172a\" font-size=\"13\">Data Privacy Basics</text><text x=\"290\" y=\"98\" fill=\"#0f172a\" font-size=\"13\">2nd Floor</text><text x=\"430\" y=\"98\" fill=\"#0f172a\" font-size=\"13\">Room 210</text><line x1=\"0\" y1=\"108\" x2=\"560\" y2=\"108\" stroke=\"#e2e8f0\"/><text x=\"20\" y=\"134\" fill=\"#0f172a\" font-size=\"13\">Customer Service Skills</text><text x=\"290\" y=\"134\" fill=\"#0f172a\" font-size=\"13\">3rd Floor</text><text x=\"430\" y=\"134\" fill=\"#0f172a\" font-size=\"13\">Room 308</text><line x1=\"0\" y1=\"144\" x2=\"560\" y2=\"144\" stroke=\"#e2e8f0\"/><text x=\"20\" y=\"170\" fill=\"#0f172a\" font-size=\"13\">Budget Planning</text><text x=\"290\" y=\"170\" fill=\"#0f172a\" font-size=\"13\">4th Floor</text><text x=\"430\" y=\"170\" fill=\"#0f172a\" font-size=\"13\">Room 412</text><line x1=\"0\" y1=\"180\" x2=\"560\" y2=\"180\" stroke=\"#e2e8f0\"/><text x=\"20\" y=\"203\" fill=\"#0f172a\" font-size=\"13\">Leadership Roundtable</text><text x=\"290\" y=\"203\" fill=\"#0f172a\" font-size=\"13\">5th Floor</text><text x=\"430\" y=\"203\" fill=\"#0f172a\" font-size=\"13\">Room 505</text></svg>",
+      "prompt": "Look at the graphic. Where will the Budget Planning workshop take place?",
+      "options": [
+        "A. Room 210",
+        "B. Room 308",
+        "C. Room 412",
+        "D. Room 505"
+      ],
+      "answer": "C",
+      "explanation_vi": "Câu chốt: 'All other workshops, including Budget Planning, will stay in their assigned rooms' (Tất cả các buổi khác, bao gồm Lập kế hoạch Ngân sách, sẽ giữ nguyên ở phòng đã phân công). Tra bảng dòng 'Budget Planning' -> 'Room 412' -> chọn C!",
+      "full_sentence_vi": "Hỏi: Nhìn vào bảng biểu. Buổi hội thảo Lập kế hoạch Ngân sách sẽ diễn ra ở đâu? — Câu chốt bài nghe: 'Tất cả các buổi hội thảo khác, bao gồm Budget Planning, sẽ vẫn giữ nguyên ở các phòng đã phân công như liệt kê trên bảng chỉ dẫn.' (Tra bảng -> Phòng 412).",
+      "options_vi": [
+        "A. Phòng 210 -> SAI (là phòng cũ của Data Privacy Basics — đã dời xuống khán phòng)",
+        "B. Phòng 308 -> SAI (là phòng của buổi Customer Service Skills)",
+        "C. Phòng 412 -> ĐÚNG (tra đúng dòng 'Budget Planning' trên bảng biểu)",
+        "D. Phòng 505 -> SAI (là phòng của buổi Leadership Roundtable)"
+      ],
+      "key_vocab": {
+        "type": "collocation",
+        "term": "assigned room (Graphic Question)",
+        "meaning": "vẫn giữ nguyên ở phòng đã phân công ban đầu (tín hiệu tra thẳng đúng dòng tương ứng trên bảng biểu!).",
+        "example": "All other workshops, including Budget Planning, will stay in their assigned rooms.",
+        "trap": "Đừng nhầm với buổi 'Data Privacy Basics' (Room 210) đã bị dời đi — nghe tên buổi hỏi ('Budget Planning') + 'stay in their assigned rooms' rồi tra thẳng cột Room!"
+      }
+    },
+    {
+      "num": 3,
+      "part": "part4",
+      "tag": "part3_4_gist_detail",
+      "band": 600,
+      "hide_option_text_until_submit": false,
+      "prompt": "What are listeners asked to do before leaving?",
+      "options": [
+        "A. Pick up a printed directory",
+        "B. Sign up for next year's training",
+        "C. Return their visitor badges",
+        "D. Fill out an online survey"
+      ],
+      "answer": "D",
+      "explanation_vi": "Câu cuối bài nói: 'please remember to complete the short online survey before you leave at four o'clock' (vui lòng nhớ hoàn thành khảo sát trực tuyến ngắn trước khi ra về lúc 4 giờ). Trong TOEIC, 'complete a survey' = 'fill out a survey' -> chọn D!",
+      "full_sentence_vi": "Hỏi: Người nghe được yêu cầu làm gì trước khi ra về? — Câu chốt bài nghe: '...và xin hãy nhớ hoàn thành bản khảo sát trực tuyến ngắn trước khi bạn ra về lúc bốn giờ.'",
+      "options_vi": [
+        "A. Lấy một bảng chỉ dẫn bản in -> SAI (bẫy từ 'directory')",
+        "B. Đăng ký khóa đào tạo năm sau -> SAI (bẫy từ 'signed up' ở đầu bài)",
+        "C. Trả lại thẻ khách tham quan -> SAI (không nhắc đến)",
+        "D. Điền một bản khảo sát trực tuyến -> ĐÚNG ('complete the short online survey' = 'fill out an online survey')"
+      ],
+      "key_vocab": {
+        "type": "collocation",
+        "term": "complete ≈ fill out (a survey/form)",
+        "meaning": "điền / hoàn thành bản khảo sát — 'complete' luôn paraphrase thành 'fill out' trong TOEIC!",
+        "example": "Please remember to complete the short online survey before you leave.",
+        "trap": "Câu hỏi 'What are listeners asked to do before leaving?' luôn nằm ở 1 câu cuối cùng của bài nói Part 4!"
+      }
+    }
+  ]
+}

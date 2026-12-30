@@ -1,0 +1,714 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-30",
+  "srs_intervals_days": {
+    "0": 1,
+    "1": 1,
+    "2": 3,
+    "3": 7,
+    "4": 14,
+    "5": 30
+  },
+  "items": [
+    {
+      "id": "VOC-001",
+      "type": "collocation",
+      "term": "Actually, ... (Indirect Response)",
+      "meaning_vi": "Thực ra là... — Dấu hiệu vàng mở đầu câu trả lời gián tiếp đúng trong Part 2 (tỷ lệ đúng rất cao!).",
+      "example_toeic": "Where is the projector? — Actually, Sarah borrowed it.",
+      "trap_note": "Thấy 'Yes/No' trong câu hỏi When/Where/Who thì loại ngay lập tức, dù có nghe thấy từ lặp lại ('presented')!",
+      "source": "mistake_auto",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-01",
+      "created_at": "2026-12-28",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "result": "fail",
+          "new_stage": 1
+        },
+        {
+          "date": "2026-12-29",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
+    },
+    {
+      "id": "VOC-002",
+      "type": "vocab",
+      "term": "shipments",
+      "meaning_vi": "(n) các lô hàng / chuyến hàng vận chuyển (số nhiều của shipment)",
+      "example_toeic": "Morning shipments will be dispatched before 7:00 A.M.",
+      "trap_note": "Hay paraphrase với delivery / order / freight trong Part 3, 4, 6, 7.",
+      "source": "user_saved",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-01",
+      "created_at": "2026-12-28",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
+    },
+    {
+      "id": "VOC-003",
+      "type": "vocab",
+      "term": "inventory",
+      "meaning_vi": "(n) hàng tồn kho, danh mục kiểm kê kho hàng",
+      "example_toeic": "Please update your inventory logs every Thursday.",
+      "trap_note": "Rất hay đi trong cụm: inventory log / inventory list / take inventory (kiểm kê).",
+      "source": "user_saved",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-01",
+      "created_at": "2026-12-28",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
+    },
+    {
+      "id": "VOC-004",
+      "type": "vocab",
+      "term": "adequate (+ stock/funding/notice)",
+      "meaning_vi": "đầy đủ, thỏa đáng, đáp ứng đủ nhu cầu (hay đi với: stock levels, staffing, funding, notice).",
+      "example_toeic": "We need to maintain adequate staffing levels during peak hours.",
+      "trap_note": "Từ vựng cực kỳ hay ra ở Part 5, 6, 7 thay thế cho 'enough / sufficient'.",
+      "source": "mistake_auto",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-01",
+      "created_at": "2026-12-28",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
+    },
+    {
+      "id": "VOC-005",
+      "type": "vocab",
+      "term": "temporary",
+      "meaning_vi": "(adj) tạm thời, ngắn hạn (trái nghĩa với permanent = lâu dài, vĩnh viễn)",
+      "example_toeic": "We hired two temporary assistants for the holiday rush.",
+      "trap_note": "Mẹo TEM = TẠM: cứ thấy mốc thời gian ngắn (for the summer, for two weeks, during the holidays) là chọn 'temporary'.",
+      "source": "user_saved",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-01",
+      "created_at": "2026-12-28",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "result": "fail",
+          "new_stage": 1
+        },
+        {
+          "date": "2026-12-29",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
+    },
+    {
+      "id": "VOC-006",
+      "type": "vocab",
+      "term": "reluctant",
+      "meaning_vi": "(adj) miễn cưỡng, ngần ngại, không sẵn lòng (dùng cho người: be reluctant to V)",
+      "example_toeic": "Some clients were reluctant to switch to the new billing software.",
+      "trap_note": "Chỉ dùng cho người; cấu trúc chuẩn là 'be reluctant to + V nguyên mẫu'.",
+      "source": "user_saved",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-01",
+      "created_at": "2026-12-28",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "result": "fail",
+          "new_stage": 1
+        },
+        {
+          "date": "2026-12-29",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
+    },
+    {
+      "id": "VOC-007",
+      "type": "vocab",
+      "term": "adequate",
+      "meaning_vi": "(adj) đầy đủ, thỏa đáng (= enough / sufficient)",
+      "example_toeic": "Please give adequate notice before taking leave.",
+      "trap_note": "Cụm vàng TOEIC: adequate notice / adequate stock / adequate funding.",
+      "source": "user_saved",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-01",
+      "created_at": "2026-12-28",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
+    },
+    {
+      "id": "VOC-008",
+      "type": "vocab",
+      "term": "vacant",
+      "meaning_vi": "(adj) bỏ trống, chưa có người dùng/ngồi/đảm nhiệm (= empty / unoccupied)",
+      "example_toeic": "The company is looking to fill two vacant positions in accounting.",
+      "trap_note": "Cụm vàng TOEIC: fill a vacant position (tuyển vào vị trí trống), vacant office/room (văn phòng/phòng trống).",
+      "source": "user_saved",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-01",
+      "created_at": "2026-12-28",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "result": "fail",
+          "new_stage": 1
+        },
+        {
+          "date": "2026-12-29",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ],
+      "updated_at": "2026-12-29"
+    },
+    {
+      "id": "VOC-009",
+      "type": "collocation",
+      "term": "call right away ≈ contact",
+      "meaning_vi": "liên hệ / gọi ngay cho ai — 'I'll call right away' = chính người nói sẽ 'contact' (phân biệt với 'Please + V' là nhờ người kia làm!).",
+      "example_toeic": "I'll reach out to the vendor right away.",
+      "trap_note": "Bẫy nhầm người thực hiện: 'Please greet the clients' là người NAM nhờ người NỮ làm; còn câu hỏi hỏi 'What will the MAN do next?' -> phải bám vào vế 'I'll...'!",
+      "source": "mistake_auto",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-02",
+      "created_at": "2026-12-28",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "result": "fail",
+          "new_stage": 1
+        },
+        {
+          "date": "2026-12-30",
+          "result": "fail",
+          "new_stage": 1
+        },
+        {
+          "date": "2026-12-30",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
+    },
+    {
+      "id": "VOC-010",
+      "type": "vocab",
+      "term": "booth",
+      "meaning_vi": "(n) gian hàng triển lãm / quầy nhỏ (tại hội chợ, hội nghị)",
+      "example_toeic": "We handed out promotional brochures at our trade show booth.",
+      "trap_note": "Từ cực phổ biến trong Part 3 & 4 chủ đề hội chợ/triển lãm (trade show / exhibition).",
+      "source": "user_saved",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-01",
+      "created_at": "2026-12-28",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
+    },
+    {
+      "id": "VOC-011",
+      "type": "collocation",
+      "term": "assigned room",
+      "meaning_vi": "phòng đã được phân công ban đầu (không đổi)",
+      "example_toeic": "The workshop will stay in its assigned room.",
+      "trap_note": "Trong câu hỏi Bảng biểu Part 3/4, nghe 'stay/remain in its assigned room' thì tra thẳng đúng dòng của buổi đó trên bảng.",
+      "source": "user_question",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-01",
+      "created_at": "2026-12-28",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
+    },
+    {
+      "id": "VOC-012",
+      "type": "collocation",
+      "term": "in its place",
+      "meaning_vi": "thay vào chỗ đó / thế chỗ cho mục trước",
+      "example_toeic": "The keynote was moved. In its place, please join the workshop.",
+      "trap_note": "Dễ nhầm phòng của buổi bị dời đi (bẫy dòng đầu bảng) với phòng của buổi được nhắc đến.",
+      "source": "user_question",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-01",
+      "created_at": "2026-12-28",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
+    },
+    {
+      "id": "VOC-013",
+      "type": "collocation",
+      "term": "stop by ≈ visit",
+      "meaning_vi": "ghé qua (một địa điểm trong công ty/hội nghị) — trong đáp án thường paraphrase thành 'visit / go to'.",
+      "example_toeic": "Please stop by the front desk to pick up your visitor badge.",
+      "trap_note": "Câu hỏi 'What should listeners do / do next?' luôn nằm ở 1–2 câu cuối bài nói!",
+      "source": "mistake_auto",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-01",
+      "created_at": "2026-12-28",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
+    },
+    {
+      "id": "VOC-014",
+      "type": "collocation",
+      "term": "assigned room (Graphic Question)",
+      "meaning_vi": "vẫn giữ nguyên ở phòng đã phân công ban đầu (tín hiệu tra thẳng đúng dòng tương ứng trên bảng biểu!).",
+      "example_toeic": "The training session will remain in its assigned room.",
+      "trap_note": "Đừng nhầm với buổi 'Data Privacy Basics' (Room 210) đã bị dời đi — nghe tên buổi hỏi ('Budget Planning') + 'stay in their assigned rooms' rồi tra thẳng cột Room!",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-28",
+      "review_history": [
+        {
+          "date": "2026-12-30",
+          "result": "fail",
+          "new_stage": 1
+        }
+      ]
+    },
+    {
+      "id": "VOC-015",
+      "type": "collocation",
+      "term": "in excellent condition",
+      "meaning_vi": "trong tình trạng rất tốt / nguyên vẹn (trái nghĩa với damaged / scratched / defective).",
+      "example_toeic": "All returned products must be in excellent condition.",
+      "trap_note": "Với câu hỏi 'NOT true', hãy gạch chân chữ NOT và kiểm tra loại trừ nhanh từng đáp án trên bài đọc.",
+      "source": "mistake_auto",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-01",
+      "created_at": "2026-12-28",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
+    },
+    {
+      "id": "VOC-016",
+      "type": "vocab",
+      "term": "scratches",
+      "meaning_vi": "(n) vết trầy xước (số nhiều của scratch)",
+      "example_toeic": "The furniture arrived with visible scratches on the surface.",
+      "trap_note": "Hay xuất hiện trong email khiếu nại hàng lỗi ở Part 7 (đối lập với in excellent condition).",
+      "source": "user_saved",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-01",
+      "created_at": "2026-12-28",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
+    },
+    {
+      "id": "VOC-017",
+      "type": "vocab",
+      "term": "subway",
+      "meaning_vi": "(n) tàu điện ngầm",
+      "example_toeic": "Many commuters take the subway to avoid downtown traffic.",
+      "trap_note": "Hay đi với động từ take the subway / commute by subway.",
+      "source": "user_saved",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-02",
+      "created_at": "2026-12-28",
+      "review_history": [
+        {
+          "date": "2026-12-30",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
+    },
+    {
+      "id": "VOC-018",
+      "type": "vocab",
+      "term": "laboratory",
+      "meaning_vi": "(n) phòng thí nghiệm (thường viết tắt là lab)",
+      "example_toeic": "Visitors entering the laboratory must wear safety goggles.",
+      "trap_note": "Hay đi với safety procedures / protective equipment trong Part 5 & 7.",
+      "source": "user_saved",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-02",
+      "created_at": "2026-12-28",
+      "review_history": [
+        {
+          "date": "2026-12-30",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
+    },
+    {
+      "id": "VOC-019",
+      "type": "collocation",
+      "term": "comply with",
+      "meaning_vi": "tuân thủ, chấp hành (luôn đi với giới từ 'with' + rules / regulations / policies / standards).",
+      "example_toeic": "All contractors must comply with local safety regulations.",
+      "trap_note": "Bốn động từ đi với 4 giới từ khác nhau: comply WITH, rely ON, depend ON, consist OF — nhìn ngay giới từ sau chỗ trống!",
+      "source": "mistake_auto",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-01",
+      "created_at": "2026-12-28",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
+    },
+    {
+      "id": "VOC-020",
+      "type": "collocation",
+      "term": "consist of",
+      "meaning_vi": "bao gồm, gồm có (luôn đi với giới từ 'of', KHÔNG chia bị động).",
+      "example_toeic": "The orientation packet consists of three brochures and a map.",
+      "trap_note": "Bộ tứ động từ hay bẫy giới từ ở Part 5: consist OF, comply WITH, rely ON, refer TO.",
+      "source": "uncertain_auto",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-01",
+      "created_at": "2026-12-28",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
+    },
+    {
+      "id": "VOC-021",
+      "type": "collocation",
+      "term": "strictly comply with",
+      "meaning_vi": "tuân thủ nghiêm ngặt (= strictly follow + rules / regulations / standards)",
+      "example_toeic": "Contractors must strictly comply with environmental guidelines.",
+      "trap_note": "Cặp paraphrase kinh điển TOEIC: 'comply with rules' = 'follow regulations' (tuân thủ quy định).",
+      "source": "mistake_auto",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-02",
+      "created_at": "2026-12-28",
+      "review_history": [
+        {
+          "date": "2026-12-30",
+          "result": "fail",
+          "new_stage": 1
+        },
+        {
+          "date": "2026-12-30",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
+    },
+    {
+      "id": "VOC-022",
+      "type": "collocation",
+      "term": "Let me double-check... (Indirect)",
+      "meaning_vi": "Để tôi kiểm tra kỹ lại... — mẫu câu trả lời gián tiếp tỷ lệ đúng rất cao trong Part 2!",
+      "example_toeic": "Who's running the workshop? — Let me check the email from HR.",
+      "trap_note": "Đáp án (A) cố tình lặp cụm 'trade show' để đánh lừa người nghe bắt từ khóa — nghe thấy lặp từ là phải cảnh giác ngay!",
+      "source": "mistake_auto",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-01",
+      "created_at": "2026-12-28",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "result": "fail",
+          "new_stage": 1
+        },
+        {
+          "date": "2026-12-29",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
+    },
+    {
+      "id": "GRM-001",
+      "type": "grammar",
+      "term": "Negative Question -> Reason/Status",
+      "meaning_vi": "Với câu hỏi phủ định (Didn't/Haven't/Isn't...?), đáp án đúng thường giải thích trực tiếp lý do hoặc tình trạng thực tế mà không cần Yes/No.",
+      "example_toeic": "Hasn't the technician fixed the copier yet? — He's waiting for a part.",
+      "trap_note": "Cả (B) và (C) đều dùng bẫy lặp từ rất kinh điển của Part 2: 'supplies -> supply' và 'driver -> drive'.",
+      "source": "uncertain_auto",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-01",
+      "created_at": "2026-12-28",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "result": "fail",
+          "new_stage": 1
+        },
+        {
+          "date": "2026-12-29",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
+    },
+    {
+      "id": "VOC-023",
+      "type": "collocation",
+      "term": "I'm still waiting for... (Indirect)",
+      "meaning_vi": "Tôi vẫn đang chờ... — mẫu câu trả lời gián tiếp cực phổ biến khi chưa thể chốt mốc thời gian ('When?').",
+      "example_toeic": "When will the report be ready? — I'm still waiting for the sales figures.",
+      "trap_note": "Bẫy đổi nghĩa từ đồng âm/lặp từ: 'sales report' (báo cáo doanh số) bị gài thành 'The sale ends' (đợt giảm giá kết thúc)!",
+      "source": "mistake_auto",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-02",
+      "created_at": "2026-12-28",
+      "review_history": [
+        {
+          "date": "2026-12-29",
+          "result": "fail",
+          "new_stage": 1
+        },
+        {
+          "date": "2026-12-29",
+          "result": "fail",
+          "new_stage": 1
+        },
+        {
+          "date": "2026-12-30",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ]
+    },
+    {
+      "id": "VOC-024",
+      "type": "vocab",
+      "term": "strictly",
+      "meaning_vi": "(adv) một cách nghiêm ngặt, chặt chẽ, tuyệt đối (từ gốc: strict = nghiêm khắc/nghiêm ngặt)",
+      "example_toeic": "Smoking is strictly prohibited inside the building.",
+      "trap_note": "Hay đứng trước động từ/phân từ để nhấn mạnh mức độ tuyệt đối: strictly comply with (tuân thủ nghiêm ngặt), strictly prohibited (nghiêm cấm tuyệt đối), strictly confidential (tuyệt mật).",
+      "source": "user_saved",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-29",
+      "review_history": [],
+      "updated_at": "2026-12-30"
+    },
+    {
+      "id": "VOC-025",
+      "type": "vocab",
+      "term": "comply",
+      "meaning_vi": "(v) tuân thủ, chấp hành (luôn đi với giới từ 'with': comply with rules/standards)",
+      "example_toeic": "All vendors must comply with our shipping guidelines.",
+      "trap_note": "Nhìn ngay giới từ 'with' sau chỗ trống để phân biệt với consist OF, rely ON, refer TO.",
+      "source": "user_saved",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-02",
+      "created_at": "2026-12-29",
+      "review_history": [
+        {
+          "date": "2026-12-30",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ],
+      "updated_at": "2026-12-30"
+    },
+    {
+      "id": "VOC-026",
+      "type": "vocab",
+      "term": "hygiene",
+      "meaning_vi": "Từ/cấu trúc lưu trực tiếp từ Phòng Thi CBT (kiểm tra vào ngày mai)",
+      "example_toeic": "Restaurant staff must follow strict hygiene standards.",
+      "trap_note": "Phân biệt nhanh: 'hygiene' (vệ sinh), 'inventory' (hàng tồn kho), 'entrance' (lối vào), 'shipment' (lô hàng).",
+      "source": "user_saved",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-02",
+      "created_at": "2026-12-29",
+      "review_history": [
+        {
+          "date": "2026-12-30",
+          "result": "fail",
+          "new_stage": 1
+        },
+        {
+          "date": "2026-12-30",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ],
+      "updated_at": "2026-12-30"
+    },
+    {
+      "id": "VOC-027",
+      "type": "vocab",
+      "term": "entrance",
+      "meaning_vi": "(n) lối vào, cổng vào (hay gặp: main entrance, front entrance; trái nghĩa: exit)",
+      "example_toeic": "The registration desk is located near the main entrance.",
+      "trap_note": "Thấy 'main ___' hoặc 'front ___' gắn với quầy lễ tân/bảo vệ -> chọn ngay 'entrance'!",
+      "source": "user_saved",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-02",
+      "created_at": "2026-12-29",
+      "review_history": [
+        {
+          "date": "2026-12-30",
+          "result": "fail",
+          "new_stage": 1
+        },
+        {
+          "date": "2026-12-30",
+          "result": "pass_confident",
+          "new_stage": 2
+        }
+      ],
+      "updated_at": "2026-12-30"
+    },
+    {
+      "id": "VOC-028",
+      "type": "vocab",
+      "term": "furniture",
+      "meaning_vi": "Từ/cấu trúc lưu trực tiếp từ Phòng Thi CBT (kiểm tra vào ngày mai)",
+      "example_toeic": "",
+      "trap_note": "",
+      "source": "user_saved",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
+    },
+    {
+      "id": "VOC-029",
+      "type": "vocab",
+      "term": "warehouse",
+      "meaning_vi": "Từ/cấu trúc lưu trực tiếp từ Phòng Thi CBT (kiểm tra vào ngày mai)",
+      "example_toeic": "",
+      "trap_note": "",
+      "source": "user_saved",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
+    },
+    {
+      "id": "VOC-030",
+      "type": "vocab",
+      "term": "obby",
+      "meaning_vi": "Từ/cấu trúc lưu trực tiếp từ Phòng Thi CBT (kiểm tra vào ngày mai)",
+      "example_toeic": "",
+      "trap_note": "",
+      "source": "user_saved",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
+    },
+    {
+      "id": "GRM-002",
+      "type": "grammar",
+      "term": "look forward to + V-ing",
+      "meaning_vi": "mong chờ làm gì — sau 'look forward to' LUÔN dùng V-ing (KHÔNG dùng V nguyên mẫu).",
+      "example_toeic": "We look forward to welcoming all corporate clients to our grand opening.",
+      "trap_note": "Bẫy kinh điển Part 5: 80% thí sinh nhìn thấy 'to' liền chọn V nguyên mẫu (A) — cứ gặp 'look forward to' là chọn ngay đuôi -ing!",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
+    },
+    {
+      "id": "VOC-031",
+      "type": "vocab",
+      "term": "strict",
+      "meaning_vi": "Từ/cấu trúc lưu trực tiếp từ Phòng Thi CBT (kiểm tra vào ngày mai)",
+      "example_toeic": "",
+      "trap_note": "",
+      "source": "user_saved",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
+    },
+    {
+      "id": "VOC-032",
+      "type": "vocab",
+      "term": "collaborate",
+      "meaning_vi": "Từ/cấu trúc lưu trực tiếp từ Phòng Thi CBT (kiểm tra vào ngày mai)",
+      "example_toeic": "",
+      "trap_note": "",
+      "source": "user_saved",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
+    },
+    {
+      "id": "GRM-003",
+      "type": "grammar",
+      "term": "be committed to + V-ing",
+      "meaning_vi": "cam kết / tận tâm làm gì — sau 'be committed to' LUÔN dùng V-ing (cùng nhóm với 'look forward to' và 'be dedicated to').",
+      "example_toeic": "Our company is fully committed to delivering every package on schedule.",
+      "trap_note": "Thuộc lòng bộ 3 'to + V-ing' siêu hay thi TOEIC: look forward to / be committed to / be dedicated to + V-ing!",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
+    },
+    {
+      "id": "VOC-033",
+      "type": "vocab",
+      "term": "proposal",
+      "meaning_vi": "Từ/cấu trúc lưu trực tiếp từ Phòng Thi CBT (kiểm tra vào ngày mai)",
+      "example_toeic": "",
+      "trap_note": "",
+      "source": "user_saved",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
+    }
+  ]
+}

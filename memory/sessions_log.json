@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "sessions": [
+    {
+      "session_id": "INIT-2026-12-28",
+      "date": "2026-12-28",
+      "type": "system_setup",
+      "summary": "Khởi tạo hệ thống trí nhớ liên phiên, bộ Rule và Skills luyện thi TOEIC 650 cá nhân hóa (Listening + Reading, giao diện Hybrid Markdown + HTML Widget, chấm điểm công tâm).",
+      "items_practiced": 0,
+      "new_vault_items": 0,
+      "handover_for_next_session": "Bắt đầu Chặng 1 của bài Test Chẩn đoán (Diagnostic Test) để đo năng lực nền tảng."
+    },
+    {
+      "session_id": "SESS-2026-12-28-02",
+      "date": "2026-12-28",
+      "type": "study_session",
+      "summary": "Hoàn tất 28 câu Chẩn đoán đầu vào (12 Listening + 16 Reading). Mở khóa Khoảng điểm Chẩn đoán Sơ bộ: 670 (630-710, L:315 | R:355). Chuyển sang ADAPTIVE_TRAINING.",
+      "handover_for_next_session": "Ưu tiên kéo Listening từ 315 lên 345+ (Part 2 gián tiếp, Part 3-4 hành động tiếp theo & Graphic) và củng cố Từ vựng/Collocation thương mại Part 5 (comply with, adequate). Hoàn tất thêm >=3 câu Nghe & >=4 câu Đọc để mở khóa Điểm Chính Thức. Ngày mai (2026-12-29) lồng các mục SRS đến hạn vào đề."
+    },
+    {
+      "session_id": "SESS-2026-12-28-03",
+      "date": "2026-12-28",
+      "type": "study_session",
+      "summary": "Mở khóa Điểm TOEIC Chính Thức (36 câu): 665/990 (Khoảng tin cậy 621–709 ±44 | Listening: 310 | Reading: 355). Part 1 đạt 3/3.",
+      "handover_for_next_session": "Mục tiêu ưu tiên: kéo Listening từ 310 lên 345+ (đặc biệt Part 2 gián tiếp & chống bẫy Yes/No với câu hỏi Wh-) và khóa chắc Collocations Part 5 (comply with, consist of). Ngày 2026-12-29 đưa các mục SRS đến hạn vào đề kiểm tra."
+    },
+    {
+      "session_id": "SESS-2026-12-29-04",
+      "date": "2026-12-29",
+      "type": "study_session",
+      "summary": "Kết thúc buổi học đầu tiên xuất sắc: 40 câu (20 Listening + 20 Reading, đủ cả 7 Part). Điểm ước tính chính thức IRT: 670/990 (Khoảng tin cậy 627–713 ±43 | Listening: 315 | Reading: 355). Đã khắc phục xong Part 2 câu gián tiếp!",
+      "handover_for_next_session": "Đầu buổi tới có 24 mục SRS đến hạn (từ ngày 2026-12-28) — mở Đề Ôn Tập SRS theo cụm 4–5 từ/lượt (gắn srs_id để nâng bậc), ưu tiên các từ thương mại cốt lõi (comply with, consist of, adequate, reluctant, vacant, inventory, shipments) và tiếp tục kéo Listening từ 315 lên 345+ (Part 3-4 Graphic & paraphrase hành động)."
+    },
+    {
+      "session_id": "SESS-2026-12-30-05",
+      "date": "2026-12-30",
+      "type": "study_session",
+      "summary": "Hoàn thành xuất sắc phiên luyện tập thích ứng & quét sạch 100% 24 mục SRS đến hạn (0 mục quá hạn, 0 điểm yếu). Phá gọn bộ 4 tính từ vàng (temporary, vacant, reluctant, adequate), bộ 3 to + V-ing (4/4), bẫy lặp từ Part 2 (5/5) và bẫy nhầm người Part 3 (3/3). Điểm công tâm đạt 675/990 (Listening 325 | Reading 350, cận dưới 655 đã vượt 650).",
+      "handover_for_next_session": ""
+    }
+  ]
+}
