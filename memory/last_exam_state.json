@@ -1,103 +1,133 @@
 {
-  "exam_id": "R650-P7",
-  "title": "Đọc Part 7 — Thuê phòng ở trung tâm nghệ thuật",
+  "exam_id": "CLONE-R7-01",
+  "title": "Đọc Part 7 — Thuê xe đạp",
   "initial_tab": "exam",
-  "instructions": "3 câu, đọc 2 văn bản: thông tin thuê phòng và email. Chưa chắc thì bấm Phân vân (?).",
+  "instructions": "4 câu, đọc 2 văn bản: bảng giá và email. Chưa chắc thì bấm Phân vân (?).",
   "time_limit_sec": 300,
   "audio_script": [],
   "passage": {
-    "label": "Questions 1-3 refer to the following information and e-mail.",
-    "content": "Harbor Arts Center • Room rentals\n\nStudio A seats 24 and comes with a projector. Studio B seats 36. A portable projector can be rented for use in Studio B for an additional $15.\n\nThere is no extra charge for arranging chairs in rows. Other seating layouts require two business days’ notice and a $20 setup fee.\n\nAll bookings include a 15-minute period before the event for organizers to prepare the room. The doors remain closed to guests during that time.\n\n──────────────\n\nFrom: Nora Bell\nTo: Harbor Arts Center\nSubject: June 18 reservation\n\nOur guest list has grown from 20 to 30, so please move us from Studio A to the larger space. We will keep the chairs in rows. Our speaker has decided to give a demonstration instead of showing slides, so we won’t need any audiovisual equipment.\n\nCould you confirm that I can get in at 1:45 p.m. to lay out the samples before our 2 p.m. event?"
+    "label": "Questions 1-4 refer to the following information and e-mail.",
+    "content": "City Bike Rental • Prices\n\nRegular bike: $10 per day\nElectric bike: $25 per day\nChild seat: $5 per day\nHelmet: free with every bike\n\nWe can bring your bike to your hotel for $20. There is no charge if you pick it up at our shop.\n\nOur shop is open from 8 a.m. to 6 p.m. If you return a bike after 6 p.m., you must pay an extra $10.\n\n──────────────\n\nFrom: Laura Chen\nTo: City Bike Rental\nSubject: Saturday rental\n\nHello,\n\nI would like to rent one regular bike this Saturday. I also need a helmet and a child seat for my son. My hotel is only five minutes from your shop, so I will pick up the bike myself at 9 a.m. We have dinner plans at 5:30 p.m., so I will return it before then.\n\nCan I pay by credit card?\n\nLaura Chen"
   },
   "questions": [
     {
       "num": 1,
       "part": "part7",
       "tag": "part7_paraphrase_inference",
-      "band": 650,
-      "prompt": "Why does Ms. Bell want to change studios?",
+      "band": 550,
+      "prompt": "Why will Ms. Chen pick up the bike herself?",
       "options": [
-        "A. To avoid a setup fee",
-        "B. To accommodate more guests",
-        "C. To use a built-in projector",
-        "D. To start earlier"
+        "A. The shop does not offer delivery.",
+        "B. She lives in the city.",
+        "C. Her hotel is near the shop.",
+        "D. She wants to try the bike first."
       ],
-      "answer": "B",
-      "explanation_vi": "Email nói 'Our guest list has grown from 20 to 30, so please move us ... to the larger space'. Lý do đứng trước 'so'. Studio A chỉ có 24 chỗ, Studio B có 36 chỗ. 'Đủ chỗ cho nhiều khách hơn' chính là 'accommodate more guests'.",
-      "full_sentence_vi": "Vì sao Bell muốn đổi phòng? Để có đủ chỗ cho nhiều khách hơn. Câu chốt: 'Our guest list has grown from 20 to 30, so please move us from Studio A to the larger space' (Danh sách khách đã tăng từ 20 lên 30, vì vậy vui lòng chuyển chúng tôi từ Studio A sang phòng lớn hơn).",
+      "answer": "C",
+      "explanation_vi": "Lý do đứng ngay trước 'so': 'My hotel is only five minutes from your shop, so I will pick up the bike myself'. 'only five minutes from' (chỉ cách năm phút) được nói lại thành 'near' (gần).",
+      "full_sentence_vi": "Vì sao Chen sẽ tự đến lấy xe? Vì khách sạn gần cửa hàng. Câu chốt: 'My hotel is only five minutes from your shop, so I will pick up the bike myself at 9 a.m.' (Khách sạn của tôi chỉ cách cửa hàng năm phút, nên tôi sẽ tự đến lấy xe lúc 9 giờ sáng).",
       "options_vi": [
-        "A. Để tránh phí sắp xếp. Sai: xếp ghế theo hàng vốn đã miễn phí.",
-        "B. Để có đủ chỗ cho nhiều khách hơn. Đúng: 30 khách, vượt quá 24 chỗ của Studio A.",
-        "C. Để dùng máy chiếu có sẵn. Sai: diễn giả không cần máy chiếu, và máy có sẵn nằm ở Studio A.",
-        "D. Để bắt đầu sớm hơn. Sai: sự kiện vẫn lúc 2 giờ chiều.",
-        "Từ khác: seat (động từ) = có chỗ cho, guest list = danh sách khách, built-in = có sẵn."
+        "A. Cửa hàng không giao xe. Sai: cửa hàng có giao xe đến khách sạn với giá 20 đô la.",
+        "B. Khách sống trong thành phố. Sai: Chen đang ở khách sạn.",
+        "C. Khách sạn gần cửa hàng. Đúng.",
+        "D. Khách muốn thử xe trước. Sai: email không nói.",
+        "Từ khác: rental = việc cho thuê, pick up = đến lấy, delivery = giao hàng."
       ],
       "key_vocab": {
-        "type": "vocab",
-        "term": "accommodate",
-        "meaning": "(v) có đủ chỗ cho, đáp ứng",
-        "example": "The larger room can accommodate 36 guests.",
-        "trap": "Bài viết 'seats 36', đáp án nói lại thành 'accommodate'. Cả hai đều chỉ sức chứa."
+        "type": "collocation",
+        "term": "only five minutes from ≈ near",
+        "meaning": "chỉ cách năm phút, tức là ở gần",
+        "example": "The hotel is only five minutes from the station.",
+        "trap": "Câu hỏi Why: tìm 'so' hoặc 'because' trong bài, lý do nằm ngay cạnh."
       }
     },
     {
       "num": 2,
       "part": "part7",
-      "tag": "part7_paraphrase_inference",
-      "band": 650,
-      "prompt": "What additional charge for seating and projection should Ms. Bell expect based on her request?",
+      "tag": "part7_scanning_detail",
+      "band": 550,
+      "prompt": "What will Ms. Chen get for free?",
       "options": [
-        "A. $35",
-        "B. $20",
-        "C. $15",
-        "D. $0"
+        "A. A child seat",
+        "B. Hotel delivery",
+        "C. An electric bike",
+        "D. A helmet"
       ],
       "answer": "D",
-      "explanation_vi": "Phải ghép hai văn bản. Ghế: email nói giữ ghế theo hàng, thông tin thuê phòng nói xếp theo hàng không mất phí. Máy chiếu: email nói không cần thiết bị nghe nhìn, nên không phải thuê máy 15 đô la. Tổng phụ phí là 0.",
-      "full_sentence_vi": "Theo yêu cầu trong email, Bell sẽ phải trả thêm bao nhiêu cho ghế ngồi và máy chiếu? 0 đô la. Câu chốt: 'There is no extra charge for arranging chairs in rows' (Xếp ghế theo hàng không mất thêm phí) và 'we won’t need any audiovisual equipment' (chúng tôi không cần thiết bị nghe nhìn).",
+      "explanation_vi": "Bước 1: email cho biết Chen cần xe thường, mũ bảo hiểm và ghế trẻ em. Bước 2: tra bảng giá, chỉ có 'Helmet: free with every bike' (mũ bảo hiểm miễn phí kèm mỗi xe).",
+      "full_sentence_vi": "Chen sẽ được nhận miễn phí thứ gì? Một chiếc mũ bảo hiểm. Câu chốt: 'Helmet: free with every bike' (Mũ bảo hiểm: miễn phí kèm mỗi chiếc xe).",
       "options_vi": [
-        "A. 35 đô la. Sai: chỉ đúng nếu vừa đổi kiểu xếp ghế vừa thuê máy chiếu.",
-        "B. 20 đô la. Sai: đây là phí cho kiểu xếp ghế khác, không phải xếp theo hàng.",
-        "C. 15 đô la. Sai: đây là phí thuê máy chiếu, mà diễn giả không cần.",
-        "D. 0 đô la. Đúng: không phụ phí nào áp dụng.",
-        "Từ khác: row = hàng, seating layout = cách xếp ghế, setup fee = phí sắp xếp, audiovisual equipment = thiết bị nghe nhìn."
+        "A. Ghế trẻ em. Sai: ghế giá 5 đô la mỗi ngày.",
+        "B. Giao xe đến khách sạn. Sai: dịch vụ này giá 20 đô la và Chen không dùng.",
+        "C. Xe đạp điện. Sai: xe điện giá 25 đô la và Chen thuê xe thường.",
+        "D. Mũ bảo hiểm. Đúng.",
+        "Từ khác: helmet = mũ bảo hiểm, child seat = ghế trẻ em, electric = chạy điện."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "additional charge ≈ extra charge",
-        "meaning": "phụ phí, tiền phải trả thêm",
-        "example": "There is no additional charge for this service.",
-        "trap": "Câu hỏi về tiền trong bài hai văn bản: lấy yêu cầu ở email rồi tra giá ở bảng thông tin. Đừng chọn ngay con số nhìn thấy."
+        "term": "free ≈ at no charge",
+        "meaning": "miễn phí",
+        "example": "A helmet is free with every bike.",
+        "trap": "Trong bài, 'free' và 'no charge' cùng nghĩa. Nhớ đọc xem cái nào miễn phí và có điều kiện gì."
       }
     },
     {
       "num": 3,
       "part": "part7",
-      "tag": "part7_scanning_detail",
+      "tag": "part7_paraphrase_inference",
       "band": 650,
-      "prompt": "Under the rental policy, what is true at 1:45 p.m. on June 18?",
+      "prompt": "How much will Ms. Chen most likely pay in total?",
       "options": [
-        "A. Only organizers may enter to prepare.",
-        "B. Guests may begin taking their seats.",
-        "C. Staff members will show slides.",
-        "D. The center will open for the day."
+        "A. $10",
+        "B. $15",
+        "C. $25",
+        "D. $35"
       ],
-      "answer": "A",
-      "explanation_vi": "Sự kiện bắt đầu lúc 2 giờ, nên 1 giờ 45 nằm trong 15 phút chuẩn bị. Quy định nói khoảng này dành cho ban tổ chức, và 'The doors remain closed to guests' (cửa vẫn đóng với khách).",
-      "full_sentence_vi": "Theo quy định thuê phòng, điều gì đúng vào lúc 1 giờ 45 chiều ngày 18 tháng Sáu? Chỉ ban tổ chức được vào để chuẩn bị. Câu chốt: 'All bookings include a 15-minute period before the event for organizers to prepare the room' (Mọi lượt đặt phòng đều có 15 phút trước sự kiện để ban tổ chức chuẩn bị phòng).",
+      "answer": "B",
+      "explanation_vi": "Lập danh sách yêu cầu trong email rồi tra từng giá: xe thường 10 đô la, mũ bảo hiểm 0, ghế trẻ em 5 đô la. Tự đến lấy nên phí giao là 0. Trả xe trước 5 giờ 30 chiều, trước 6 giờ, nên không có phí trả muộn. Tổng: 10 + 5 = 15 đô la.",
+      "full_sentence_vi": "Nhiều khả năng Chen sẽ trả tổng cộng bao nhiêu? 15 đô la. Câu chốt: 'Regular bike: $10 per day' (Xe thường: 10 đô la mỗi ngày) và 'Child seat: $5 per day' (Ghế trẻ em: 5 đô la mỗi ngày).",
       "options_vi": [
-        "A. Chỉ ban tổ chức được vào để chuẩn bị. Đúng.",
-        "B. Khách có thể bắt đầu vào chỗ ngồi. Sai: cửa vẫn đóng với khách.",
-        "C. Nhân viên sẽ chiếu slide. Sai: buổi này không chiếu slide.",
-        "D. Trung tâm bắt đầu mở cửa trong ngày. Sai: bài không nói giờ mở cửa.",
-        "Từ khác: organizer = người tổ chức, booking = lượt đặt chỗ, remain closed = vẫn đóng, lay out = bày ra, sample = mẫu."
+        "A. 10 đô la. Sai: mới tính tiền xe, quên ghế trẻ em.",
+        "B. 15 đô la. Đúng: 10 tiền xe cộng 5 tiền ghế.",
+        "C. 25 đô la. Sai: đã cộng thêm 10 đô la phí trả muộn, mà Chen trả xe sớm.",
+        "D. 35 đô la. Sai: đã cộng thêm 20 đô la phí giao xe, mà Chen tự đến lấy.",
+        "Từ khác: per day = mỗi ngày, in total = tổng cộng, most likely = nhiều khả năng nhất."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "lay out",
-        "meaning": "bày ra, sắp sẵn",
-        "example": "I need to lay out the samples before the event.",
-        "trap": "Câu hỏi về giờ giấc: tính khoảng cách với giờ bắt đầu rồi đối chiếu quy định."
+        "term": "additional charge ≈ extra charge",
+        "meaning": "phụ phí, tiền phải trả thêm",
+        "example": "There is an extra charge if you return the bike late.",
+        "trap": "Với mỗi khoản phí, hỏi: điều kiện này có đúng với người viết email không? Không đúng thì không cộng."
+      }
+    },
+    {
+      "num": 4,
+      "part": "part7",
+      "tag": "part7_scanning_detail",
+      "band": 550,
+      "prompt": "What does Ms. Chen ask about?",
+      "options": [
+        "A. A way to pay",
+        "B. The price of a helmet",
+        "C. The address of the shop",
+        "D. A place to have dinner"
+      ],
+      "answer": "A",
+      "explanation_vi": "Câu hỏi duy nhất trong email là 'Can I pay by credit card?' (Tôi có thể trả bằng thẻ tín dụng không?). Hỏi về thẻ tín dụng là hỏi về cách trả tiền.",
+      "full_sentence_vi": "Chen hỏi về điều gì? Về cách trả tiền. Câu chốt: 'Can I pay by credit card?' (Tôi có thể trả bằng thẻ tín dụng không?).",
+      "options_vi": [
+        "A. Cách trả tiền. Đúng.",
+        "B. Giá mũ bảo hiểm. Sai: Chen chỉ nói cần mũ, không hỏi giá.",
+        "C. Địa chỉ cửa hàng. Sai: Chen đã biết cửa hàng cách khách sạn năm phút.",
+        "D. Nơi ăn tối. Sai: Chen chỉ nói có hẹn ăn tối, không hỏi chỗ ăn.",
+        "Từ khác: credit card = thẻ tín dụng, address = địa chỉ."
+      ],
+      "key_vocab": {
+        "type": "collocation",
+        "term": "pay by credit card ≈ a way to pay",
+        "meaning": "trả bằng thẻ tín dụng, một cách trả tiền",
+        "example": "You can pay by credit card or in cash.",
+        "trap": "Câu hỏi 'What does ... ask about?': tìm câu có dấu hỏi trong email."
       }
     }
   ]

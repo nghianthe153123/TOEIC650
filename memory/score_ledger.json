@@ -14,7 +14,7 @@
   "current_evaluation": {
     "status": "OFFICIAL_ESTIMATE",
     "listening_count": 64,
-    "reading_count": 79,
+    "reading_count": 80,
     "listening_required_prelim": 12,
     "reading_required_prelim": 16,
     "listening_required_official": 15,
@@ -1317,6 +1317,42 @@
       "part": "part7",
       "tag": "part7_scanning_detail",
       "band": 650,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "CLONE-R7-01",
+      "part": "part7",
+      "tag": "part7_paraphrase_inference",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "CLONE-R7-01",
+      "part": "part7",
+      "tag": "part7_scanning_detail",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "CLONE-R7-01",
+      "part": "part7",
+      "tag": "part7_paraphrase_inference",
+      "band": 650,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "CLONE-R7-01",
+      "part": "part7",
+      "tag": "part7_scanning_detail",
+      "band": 550,
       "correct": true,
       "uncertain": false
     }
