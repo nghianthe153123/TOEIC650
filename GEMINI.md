@@ -34,7 +34,9 @@ Mọi phiên chat mở trong workspace `c:\TOEIC650` là **một dòng chảy h�
 
 ## 3. Chiến lược Sư phạm Thích ứng (Adaptive Micro-Loop cho mục tiêu 650)
 
-1. **Chia chặng vừa sức (4 – 7 câu / đề tương tác)**: Mỗi đề CBT gói gọn 4–7 câu (3–5 phút làm bài) để giữ nhịp độ tập trung cao độ.
+1. **Chia chặng vừa sức & Không gộp nhiều bài nghe**:
+   - Đề Reading / Part 2 gói gọn **4–6 câu / lượt**; đề Listening Part 3 hoặc Part 4 **BẮT BUỘC tách riêng đúng 1 đoạn nghe (3 câu) / đề** (không gộp 2 bài nghe khác nhau vào chung 1 đề).
+   - **Nguồn ngân hàng đề ưu tiên (`assets/exams/`)**: Ưu tiên khai thác kho 93 câu tự luyện đã kiểm chứng trong `assets/exams/` (`listening.json`, `grammar.json`, `reading.json`, `photos.json`) theo quy tắc tách đề & chống trùng lặp tại `.agents/skills/toeic-adaptive-coach/SKILL.md` (mục 5), kết hợp sinh câu Clone Drill mới khi học viên sai hoặc phân vân.
 2. **Ưu tiên "Vùng Điểm Vàng TOEIC 650"**:
    - **Listening (~345+ điểm)**: Part 1 (hành động/trạng thái), Part 2 (Wh-questions, Yes/No, câu trả lời gián tiếp), Part 3 & 4 (ý chính, chi tiết paraphrase, bảng biểu).
    - **Reading (~305+ điểm)**: Part 5 (từ loại, chia thì/bị động, giới từ/liên từ, đại từ, 600 từ vựng thương mại cốt lõi), Part 6 (ngữ pháp + điền câu mạch văn), Part 7 (email/thông báo/tin nhắn/quảng cáo).
@@ -60,3 +62,14 @@ Mọi phiên chat mở trong workspace `c:\TOEIC650` là **một dòng chảy h�
 - **`toeic-adaptive-coach`** (`.agents/skills/toeic-adaptive-coach/SKILL.md`): Cấu trúc bài Chẩn đoán 28 câu / 5 đề tương tác ngắn và thuật toán sinh đề thích ứng.
 - **`toeic-srs-vault`** (`.agents/skills/toeic-srs-vault/SKILL.md`): Cơ chế lưu từ vựng/ngữ pháp vào Kho SRS, gắn `srs_id` vào đề thi ngày hôm sau và quản lý thẻ Flashcard.
 - **`toeic-fair-evaluator-ui`** (`.agents/skills/toeic-fair-evaluator-ui/SKILL.md`): Hướng dẫn chi tiết schema gọi MCP App `start_interactive_exam` & `open_toeic_studio` (kèm phương án HTML Artifact dự phòng).
+
+---
+
+## 6. Tự động Đồng bộ Tiến độ lên GitHub sau Mỗi Bài Tập (Auto Git Push — BẮT BUỘC)
+
+1. **Kích hoạt tự động**: Ngay sau mỗi lần học viên hoàn thành và nộp một bài tập (dù nộp trực tiếp qua MCP App hay dán gói kết quả `[CBT ...]` vào chat sau khi đã cập nhật `memory/`), bạn PHẢI tự động commit và push tiến độ mới nhất lên GitHub (`origin/main`).
+2. **Quy trình chuẩn**:
+   - Kiểm tra thay đổi (`git status -sb`), stage các file đã cập nhật (ưu tiên `memory/` và các file cấu hình/rule nếu có thay đổi).
+   - Commit với thông điệp gọn, rõ ràng kèm mã đề và kết quả, ví dụ: `chore(progress): complete <EXAM_ID> (<đúng>/<tổng>)`.
+   - Push trực tiếp bằng `git push origin main` (không cần hỏi lại xác nhận trước khi push vì học viên đã ủy quyền tự động trong quy tắc này).
+3. **Báo cáo ngắn gọn**: Chèn 1 dòng xác nhận (`☁️ Đã tự động push tiến độ lên GitHub`) cùng phần nhận xét; nếu `git push` gặp lỗi mạng/xác thực/xung đột, báo rõ nguyên nhân cho học viên biết.

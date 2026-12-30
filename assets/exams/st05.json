@@ -1,0 +1,426 @@
+{
+  "title": "ETS · TOEIC L&R Sample Tests · ST-05",
+  "url": "https://www.jp.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+  "questions": [
+    {
+      "num": 1,
+      "part": "part1",
+      "band": 450,
+      "answer": "A",
+      "explanation_vi": "Nhìn tay và lưỡi xẻng đang xúc đất. Xe cút kít chỉ là vật trong cảnh, người đàn ông không đẩy xe."
+    },
+    {
+      "num": 2,
+      "part": "part1",
+      "band": 550,
+      "answer": "D",
+      "explanation_vi": "Theo dõi vị trí bàn tay ở ổ điện. Người phụ nữ đang cắm dây nguồn, chiếc TV gần đó dễ làm ta chọn nhầm hành động."
+    },
+    {
+      "num": 7,
+      "part": "part2",
+      "band": 450,
+      "answer": "A",
+      "explanation_vi": "Câu hỏi tìm vị trí máy fax. Chọn địa điểm cạnh vòi nước uống, loại hai câu nói về thời gian."
+    },
+    {
+      "num": 8,
+      "part": "part2",
+      "band": 550,
+      "answer": "B",
+      "explanation_vi": "Câu hỏi hỏi trình độ chơi đàn. Chi tiết anh ấy là nghệ sĩ chuyên nghiệp cho biết anh ấy chơi giỏi."
+    },
+    {
+      "num": 9,
+      "part": "part2",
+      "band": 650,
+      "answer": "A",
+      "explanation_vi": "Lời đề nghị cho đi nhờ ngầm xác nhận Martin sẽ lái xe. Đừng đợi một tiếng đồng ý trực tiếp."
+    },
+    {
+      "num": 10,
+      "part": "part2",
+      "band": 550,
+      "answer": "C",
+      "explanation_vi": "Thâm niên 25 năm là lời bình phù hợp với tin nghỉ hưu. Cẩn thận với từ có âm gần giống mang nghĩa mệt."
+    },
+    {
+      "num": 32,
+      "part": "part3",
+      "band": 450,
+      "answer": "B",
+      "explanation_vi": "Máy pha cà phê ngừng chạy là lý do gọi. Bảo hành chỉ xuất hiện khi bàn cách xử lý."
+    },
+    {
+      "num": 33,
+      "part": "part3",
+      "band": 450,
+      "answer": "D",
+      "explanation_vi": "Thời hạn bảo hành tính từ khi mua nên nhân viên cần biết ngày mua."
+    },
+    {
+      "num": 34,
+      "part": "part3",
+      "band": 550,
+      "answer": "A",
+      "explanation_vi": "Máy đã quá hạn bảo hành. Đề nghị cuối cùng là giảm 40% cho lần mua sau, không phải đổi máy."
+    },
+    {
+      "num": 35,
+      "part": "part3",
+      "band": 450,
+      "answer": "A",
+      "explanation_vi": "Hai người nhắc quầy lễ tân và ca làm tại khách sạn. Kết hợp hai dấu hiệu để xác định nơi làm việc."
+    },
+    {
+      "num": 36,
+      "part": "part3",
+      "band": 550,
+      "answer": "C",
+      "explanation_vi": "Người nam muốn lên quản lý nên hỏi vị trí giám sát còn nhận hồ sơ hay không."
+    },
+    {
+      "num": 37,
+      "part": "part3",
+      "band": 550,
+      "answer": "D",
+      "explanation_vi": "Điều kiện trước lời nhận xét về cơ hội trúng tuyển là sẵn sàng làm buổi tối. Phỏng vấn tuần này chỉ là mốc tuyển dụng."
+    },
+    {
+      "num": 38,
+      "part": "part3",
+      "band": 550,
+      "answer": "A",
+      "explanation_vi": "Cả ba cùng bàn về phần văn phòng mở rộng trên lầu. Phòng nghiên cứu chỉ được nhắc như đơn vị có thể chuyển lên."
+    },
+    {
+      "num": 39,
+      "part": "part3",
+      "band": 650,
+      "answer": "D",
+      "explanation_vi": "Lời khen cảnh thành phố ngay sau câu cảm thán cho thấy cô ấy ngạc nhiên thích thú."
+    },
+    {
+      "num": 40,
+      "part": "part3",
+      "band": 650,
+      "answer": "C",
+      "explanation_vi": "Hai người cho rằng công ty đủ tiền mở rộng văn phòng. Từ khoản đầu tư này suy ra tình hình tài chính tốt."
+    },
+    {
+      "num": 41,
+      "part": "part3",
+      "band": 450,
+      "answer": "A",
+      "explanation_vi": "Yêu cầu ban đầu là đặt mua thiết bị cho nhân viên thiết kế mới. Kiểm tra giá chỉ là bước chuẩn bị."
+    },
+    {
+      "num": 42,
+      "part": "part3",
+      "band": 550,
+      "answer": "B",
+      "explanation_vi": "So sánh giá hiện tại với trước đây cho thấy nhà cung cấp đã tăng giá. Mức ngân sách là ràng buộc của bên mua."
+    },
+    {
+      "num": 43,
+      "part": "part3",
+      "band": 650,
+      "answer": "C",
+      "explanation_vi": "Loại màn hình 17 inch vì vượt trần 1.000 USD. Trong các mẫu còn lại, 15 inch giá 999 USD là lớn nhất."
+    },
+    {
+      "num": 71,
+      "part": "part4",
+      "band": 550,
+      "answer": "B",
+      "explanation_vi": "Linh kiện về sớm nên xe đã sửa xong trước dự kiến. Tuần sau là dự báo cũ."
+    },
+    {
+      "num": 72,
+      "part": "part4",
+      "band": 450,
+      "answer": "B",
+      "explanation_vi": "Xưởng sắp đóng cửa hôm nay. Khách có thể đến lấy xe ngày mai."
+    },
+    {
+      "num": 73,
+      "part": "part4",
+      "band": 550,
+      "answer": "D",
+      "explanation_vi": "Để ý đề nghị ở cuối tin nhắn. Xưởng có thể thu xếp xe đưa khách đến lấy ô tô."
+    },
+    {
+      "num": 74,
+      "part": "part4",
+      "band": 450,
+      "answer": "A",
+      "explanation_vi": "Chia bàn cho nhân viên và giới thiệu món ăn là công việc tại nhà hàng."
+    },
+    {
+      "num": 75,
+      "part": "part4",
+      "band": 550,
+      "answer": "B",
+      "explanation_vi": "Một đồng nghiệp bị cảm khiến ca tối thiếu người. Mỗi nhân viên vì thế phải phụ trách thêm một bàn."
+    },
+    {
+      "num": 76,
+      "part": "part4",
+      "band": 450,
+      "answer": "C",
+      "explanation_vi": "Điều cần nói với khách là món cơm rau củ nướng đặc biệt. Thiếu nhân viên là chuyện nội bộ."
+    },
+    {
+      "num": 77,
+      "part": "part4",
+      "band": 650,
+      "answer": "D",
+      "explanation_vi": "Người nói lo đối tác ưu tiên tiết kiệm chi phí hơn chất lượng quảng cáo. Đó là nguyên nhân khiến ông cân nhắc hợp đồng."
+    },
+    {
+      "num": 78,
+      "part": "part4",
+      "band": 750,
+      "answer": "D",
+      "explanation_vi": "Ngay sau câu chuyển ý, người nói nêu nghĩa vụ thanh toán nếu dừng hợp tác. Cụm dẫn này báo hiệu một điểm cần cân nhắc."
+    },
+    {
+      "num": 79,
+      "part": "part4",
+      "band": 450,
+      "answer": "B",
+      "explanation_vi": "Lời yêu cầu cuối buổi hướng mọi người đến hợp đồng để kiểm tra điều khoản thanh toán."
+    },
+    {
+      "num": 80,
+      "part": "part4",
+      "band": 450,
+      "answer": "D",
+      "explanation_vi": "Lời chào đầu buổi xác định đây là hội thảo. Lịch diễn giả củng cố bối cảnh đó."
+    },
+    {
+      "num": 81,
+      "part": "part4",
+      "band": 550,
+      "answer": "B",
+      "explanation_vi": "Máy tính xách tay được phép để lại, nhưng tiền và điện thoại cần mang theo. Chọn phương án khái quát về đồ có giá trị."
+    },
+    {
+      "num": 82,
+      "part": "part4",
+      "band": 750,
+      "answer": "C",
+      "explanation_vi": "Đổi hai lượt cuối vì bà Ohta phải về sớm. Ông Chambers chuyển từ lượt áp chót sang lượt cuối."
+    },
+    {
+      "num": 101,
+      "part": "part5",
+      "band": 450,
+      "answer": "D",
+      "explanation_vi": "Sau động từ nối và trạng từ chỉ mức độ cần tính từ mô tả thiết bị phức tạp. Các dạng danh từ và động từ không phù hợp."
+    },
+    {
+      "num": 102,
+      "part": "part5",
+      "band": 550,
+      "answer": "C",
+      "explanation_vi": "Hiện tại hoàn thành kết hợp với mệnh đề quá khứ chỉ mốc bắt đầu. Dùng since, còn during cần cụm danh từ."
+    },
+    {
+      "num": 103,
+      "part": "part5",
+      "band": 550,
+      "answer": "D",
+      "explanation_vi": "Từ cần điền bổ nghĩa cho hành động học kỹ năng. Chọn trạng từ regularly dù cả cụm làm chủ ngữ."
+    },
+    {
+      "num": 104,
+      "part": "part5",
+      "band": 750,
+      "answer": "D",
+      "explanation_vi": "Đưa tên hai nhân viên về đầu câu để tháo đảo ngữ. Sau among cần đại từ chỉ những người được vinh danh, theo sau là phân từ bị động."
+    },
+    {
+      "num": 105,
+      "part": "part5",
+      "band": 550,
+      "answer": "B",
+      "explanation_vi": "Vật liệu tự nhiên tạo thế đối lập với thuốc nhuộm tổng hợp. Chú ý từ phủ định trước chỗ trống."
+    },
+    {
+      "num": 131,
+      "part": "part6",
+      "band": 450,
+      "answer": "C",
+      "explanation_vi": "Nhân viên là người cảm thấy hứng thú nên dùng interested. Đuôi -ing mô tả thứ gây hứng thú."
+    },
+    {
+      "num": 132,
+      "part": "part6",
+      "band": 550,
+      "answer": "A",
+      "explanation_vi": "Cụm develop an understanding diễn tả quá trình dần hiểu sâu. Sau động từ tình thái dùng nguyên mẫu."
+    },
+    {
+      "num": 133,
+      "part": "part6",
+      "band": 650,
+      "answer": "D",
+      "explanation_vi": "Hiểu quy trình và giao tiếp tốt hơn là hai lợi ích song song. Chọn từ nối bổ sung, loại quan hệ nhượng bộ."
+    },
+    {
+      "num": 134,
+      "part": "part6",
+      "band": 650,
+      "answer": "B",
+      "explanation_vi": "Câu trước kêu gọi trưởng dự án tham dự. Lời mời lịch sự nối tự nhiên với phần cảm ơn cuối thư."
+    },
+    {
+      "num": 147,
+      "part": "part7",
+      "band": 550,
+      "answer": "A",
+      "explanation_vi": "Việc mới thay bộ phận giảm xóc hai tuần trước cho thấy xe vừa được sửa. Sáu tháng là mốc thay lốp và phanh."
+    },
+    {
+      "num": 148,
+      "part": "part7",
+      "band": 450,
+      "answer": "D",
+      "explanation_vi": "Chủ xe sắp ra nước ngoài nên cần bán gấp. Máy sưởi chậm nóng chỉ là mô tả tình trạng xe."
+    },
+    {
+      "num": 149,
+      "part": "part7",
+      "band": 550,
+      "answer": "B",
+      "explanation_vi": "Phân biệt dự định đấu giá với quyết định cuối cùng. Chủ chuỗi đã đồng ý bán trực tiếp cho Salinas."
+    },
+    {
+      "num": 150,
+      "part": "part7",
+      "band": 450,
+      "answer": "A",
+      "explanation_vi": "Tìm từ chỉ quê nhà ở đoạn nói về quầy ăn đầu tiên. Cancún là quê của ông, còn Mexico City là trụ sở bên mua."
+    },
+    {
+      "num": 151,
+      "part": "part7",
+      "band": 550,
+      "answer": "C",
+      "explanation_vi": "Mốc 40 năm gắn với lúc khởi nghiệp. Hơn 50 là số nhà hàng hiện nay."
+    },
+    {
+      "num": 152,
+      "part": "part7",
+      "band": 650,
+      "answer": "C",
+      "explanation_vi": "Cuộc hẹn với khách hàng cho thấy mục đích chuyến đi là công tác. Bắc Kinh chỉ là nơi nối chuyến."
+    },
+    {
+      "num": 153,
+      "part": "part7",
+      "band": 550,
+      "answer": "C",
+      "explanation_vi": "Đọc tin nhắn ngay trước lời đồng ý. Người đón chấp nhận chờ ở cửa sau khu hải quan."
+    },
+    {
+      "num": 161,
+      "part": "part7",
+      "band": 450,
+      "answer": "A",
+      "explanation_vi": "Thư viện cho nhóm cộng đồng đăng miễn phí. Thời hạn tối đa bốn tuần loại khả năng đăng vô thời hạn."
+    },
+    {
+      "num": 162,
+      "part": "part7",
+      "band": 650,
+      "answer": "D",
+      "explanation_vi": "Với câu phủ định, gạch ba điều có trong bài gồm khổ giấy, ngày đăng và xét duyệt trước. Không có yêu cầu chữ ký thủ thư."
+    },
+    {
+      "num": 163,
+      "part": "part7",
+      "band": 550,
+      "answer": "B",
+      "explanation_vi": "Thông báo phải được mang đến đúng hình thức sẽ trưng bày, tức bản hoàn chỉnh."
+    },
+    {
+      "num": 164,
+      "part": "part7",
+      "band": 750,
+      "answer": "A",
+      "explanation_vi": "Đặt yêu cầu ghi thông tin ở mặt sau ngay sau hướng dẫn ghi ngày ở mặt trước. Câu tiếp theo tổng kết các điều kiện."
+    },
+    {
+      "num": 176,
+      "part": "part7",
+      "band": 450,
+      "answer": "A",
+      "explanation_vi": "Trang web cho khách nghe thử giọng để chọn người thu âm phù hợp."
+    },
+    {
+      "num": 177,
+      "part": "part7",
+      "band": 650,
+      "answer": "B",
+      "explanation_vi": "Thư khách hàng nói đã đọc tin trên báo. Dùng chi tiết này để xác định kênh quảng cáo của nhà cung cấp."
+    },
+    {
+      "num": 178,
+      "part": "part7",
+      "band": 650,
+      "answer": "D",
+      "explanation_vi": "Người viết gọi doanh nghiệp và khách hàng là của mình, đồng thời đặt dịch vụ cho công ty. Khả năng cao bà là chủ doanh nghiệp."
+    },
+    {
+      "num": 179,
+      "part": "part7",
+      "band": 750,
+      "answer": "B",
+      "explanation_vi": "Đối chiếu yêu cầu viết lời, thu âm và dùng hai ngôn ngữ với danh mục dịch vụ. Không có yêu cầu phát lời nhắn khi chờ máy."
+    },
+    {
+      "num": 180,
+      "part": "part7",
+      "band": 650,
+      "answer": "D",
+      "explanation_vi": "Ghép cam kết gọi lại trong 24 giờ với số di động khách cung cấp. Bước tiếp theo là trao đổi với đại diện."
+    },
+    {
+      "num": 196,
+      "part": "part7",
+      "band": 550,
+      "answer": "B",
+      "explanation_vi": "Khách chọn màu mình thích để nhận mẫu. Trong ngữ cảnh này top chỉ sở thích, không chỉ vị trí."
+    },
+    {
+      "num": 197,
+      "part": "part7",
+      "band": 550,
+      "answer": "D",
+      "explanation_vi": "Màu trên màn hình có thể lệch màu thật. Vì vậy hãng khuyên đặt nhiều mẫu gần tông."
+    },
+    {
+      "num": 198,
+      "part": "part7",
+      "band": 750,
+      "answer": "A",
+      "explanation_vi": "Giỏ hàng có phụ phí giao nhanh. Đối chiếu chính sách để suy ra thời gian giao trong hai ngày làm việc."
+    },
+    {
+      "num": 199,
+      "part": "part7",
+      "band": 750,
+      "answer": "C",
+      "explanation_vi": "Thư khen mẫu SP 722. Tra mã trong giỏ hàng được Stormy Blue, tránh nhầm với mã sơn mua theo gallon."
+    },
+    {
+      "num": 200,
+      "part": "part7",
+      "band": 550,
+      "answer": "A",
+      "explanation_vi": "So mã đặt 944 với mã nhận 945. Vấn đề là giao sai sản phẩm, không liên quan phí vận chuyển."
+    }
+  ]
+}

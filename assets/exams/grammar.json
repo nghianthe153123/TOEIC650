@@ -1,0 +1,742 @@
+[
+  {
+    "exam_id": "G450",
+    "title": "Part 5 · Hoàn thành câu · Band 450",
+    "initial_tab": "exam",
+    "instructions": "Chọn từ hoặc cụm từ phù hợp nhất cho mỗi chỗ trống. Đánh dấu Phân vân nếu bạn chưa chắc chắn.",
+    "time_limit_sec": 280,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part5",
+        "tag": "pos_word_family",
+        "band": 450,
+        "prompt": "Please print the shipping label _______ so the driver can read it.",
+        "options": [
+          "A. clear",
+          "B. clearly",
+          "C. clarity",
+          "D. clearness"
+        ],
+        "answer": "B",
+        "explanation_vi": "Động từ print đã có tân ngữ the shipping label. Cần trạng từ chỉ cách in để người lái xe đọc được.",
+        "full_sentence_vi": "Vui lòng in nhãn vận chuyển thật rõ để tài xế có thể đọc được.",
+        "options_vi": [
+          "A. clear — rõ, tính từ",
+          "B. clearly — rõ ràng, trạng từ",
+          "C. clarity — sự rõ ràng, danh từ",
+          "D. clearness — độ rõ, danh từ"
+        ]
+      },
+      {
+        "num": 2,
+        "part": "part5",
+        "tag": "pronouns_possessives",
+        "band": 450,
+        "prompt": "All visitors must show _______ tickets at the main gate.",
+        "options": [
+          "A. they",
+          "B. them",
+          "C. theirs",
+          "D. their"
+        ],
+        "answer": "D",
+        "explanation_vi": "Tickets là danh từ cần từ chỉ sở hữu đứng ngay trước. Chủ sở hữu là visitors, số nhiều.",
+        "full_sentence_vi": "Tất cả khách tham quan phải xuất trình vé của mình ở cổng chính.",
+        "options_vi": [
+          "A. they — họ, chủ ngữ",
+          "B. them — họ, tân ngữ",
+          "C. theirs — của họ, đứng độc lập",
+          "D. their — của họ, đứng trước danh từ"
+        ]
+      },
+      {
+        "num": 3,
+        "part": "part5",
+        "tag": "verb_tense_voice",
+        "band": 450,
+        "prompt": "The hotel shuttle _______ the station every hour.",
+        "options": [
+          "A. leaves",
+          "B. leave",
+          "C. leaving",
+          "D. to leave"
+        ],
+        "answer": "A",
+        "explanation_vi": "Every hour báo hiệu lịch cố định. Chủ ngữ số ít the hotel shuttle cần động từ hiện tại đơn có đuôi -s.",
+        "full_sentence_vi": "Xe đưa đón của khách sạn rời nhà ga mỗi giờ một lần.",
+        "options_vi": [
+          "A. leaves — rời đi, ngôi thứ ba số ít",
+          "B. leave — rời đi, chưa chia cho số ít",
+          "C. leaving — đang rời đi, thiếu trợ động từ",
+          "D. to leave — để rời đi, nguyên mẫu có to"
+        ]
+      },
+      {
+        "num": 4,
+        "part": "part5",
+        "tag": "prepositions_conjunctions",
+        "band": 450,
+        "prompt": "The new bakery will open _______ Monday morning.",
+        "options": [
+          "A. at",
+          "B. in",
+          "C. on",
+          "D. to"
+        ],
+        "answer": "C",
+        "explanation_vi": "Dùng in the morning khi nói chung, nhưng thêm thứ vào buổi sáng thì dùng on Monday morning.",
+        "full_sentence_vi": "Tiệm bánh mới sẽ mở cửa vào sáng thứ Hai.",
+        "options_vi": [
+          "A. at — vào một giờ cụ thể",
+          "B. in — trong một khoảng như tháng hoặc năm",
+          "C. on — vào một ngày cụ thể",
+          "D. to — đến, chỉ đích"
+        ]
+      },
+      {
+        "num": 5,
+        "part": "part5",
+        "tag": "vocab_business_collocation",
+        "band": 450,
+        "prompt": "Please keep the _______ as proof of payment for your purchase.",
+        "options": [
+          "A. menu",
+          "B. map",
+          "C. calendar",
+          "D. receipt"
+        ],
+        "answer": "D",
+        "explanation_vi": "Tìm vật chứng minh việc thanh toán qua cụm proof of payment. Biên lai ghi số tiền khách đã trả.",
+        "full_sentence_vi": "Vui lòng giữ biên lai làm bằng chứng thanh toán cho lần mua hàng của quý khách.",
+        "options_vi": [
+          "A. menu — thực đơn, chỉ liệt kê món",
+          "B. map — bản đồ, chỉ đường",
+          "C. calendar — lịch, ghi ngày tháng",
+          "D. receipt — biên lai, chứng minh đã trả tiền"
+        ]
+      },
+      {
+        "num": 6,
+        "part": "part5",
+        "tag": "pos_word_family",
+        "band": 450,
+        "prompt": "The receptionist gave us a _______ welcome.",
+        "options": [
+          "A. warm",
+          "B. warmly",
+          "C. warmth",
+          "D. warming"
+        ],
+        "answer": "A",
+        "explanation_vi": "Trong a … welcome, welcome là danh từ. Cụm a warm welcome diễn tả sự đón tiếp thân tình.",
+        "full_sentence_vi": "Nhân viên lễ tân đã đón tiếp chúng tôi rất nồng nhiệt.",
+        "options_vi": [
+          "A. warm — nồng nhiệt, tính từ",
+          "B. warmly — một cách nồng nhiệt, trạng từ",
+          "C. warmth — sự ấm áp, danh từ",
+          "D. warming — làm nóng, chỉ sự tăng nhiệt"
+        ]
+      },
+      {
+        "num": 7,
+        "part": "part5",
+        "tag": "pronouns_possessives",
+        "band": 450,
+        "prompt": "Please call _______ when the delivery truck arrives.",
+        "options": [
+          "A. I",
+          "B. my",
+          "C. me",
+          "D. mine"
+        ],
+        "answer": "C",
+        "explanation_vi": "Người nhận cuộc gọi đứng sau call làm tân ngữ. Dạng tân ngữ của I là me.",
+        "full_sentence_vi": "Vui lòng gọi cho tôi khi xe tải giao hàng đến.",
+        "options_vi": [
+          "A. I — tôi, chủ ngữ",
+          "B. my — của tôi, cần danh từ theo sau",
+          "C. me — tôi, tân ngữ",
+          "D. mine — cái của tôi, chỉ vật sở hữu"
+        ]
+      },
+      {
+        "num": 8,
+        "part": "part5",
+        "tag": "verb_tense_voice",
+        "band": 450,
+        "prompt": "Our team _______ ten new desks yesterday.",
+        "options": [
+          "A. orders",
+          "B. ordered",
+          "C. will order",
+          "D. is ordering"
+        ],
+        "answer": "B",
+        "explanation_vi": "Yesterday xác định thời điểm đã kết thúc trong quá khứ. Dùng quá khứ đơn của order.",
+        "full_sentence_vi": "Hôm qua nhóm chúng tôi đã đặt mua mười bàn làm việc mới.",
+        "options_vi": [
+          "A. orders — đặt, hiện tại đơn",
+          "B. ordered — đã đặt, quá khứ đơn",
+          "C. will order — sẽ đặt, tương lai",
+          "D. is ordering — đang đặt, hiện tại tiếp diễn"
+        ]
+      }
+    ]
+  },
+  {
+    "exam_id": "G550",
+    "title": "Part 5 · Hoàn thành câu · Band 550",
+    "initial_tab": "exam",
+    "instructions": "Chọn từ hoặc cụm từ phù hợp nhất cho mỗi chỗ trống. Đánh dấu Phân vân nếu bạn chưa chắc chắn.",
+    "time_limit_sec": 240,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part5",
+        "tag": "prepositions_conjunctions",
+        "band": 550,
+        "prompt": "_______ the heavy rain, the outdoor market opened on time.",
+        "options": [
+          "A. Although",
+          "B. Even though",
+          "C. Despite",
+          "D. Because"
+        ],
+        "answer": "C",
+        "explanation_vi": "The heavy rain chỉ là cụm danh từ. Việc chợ vẫn mở đúng giờ trái với dự đoán khi trời mưa to, nên chọn despite.",
+        "full_sentence_vi": "Dù mưa to, chợ ngoài trời vẫn mở cửa đúng giờ.",
+        "options_vi": [
+          "A. Although — mặc dù, cần mệnh đề",
+          "B. Even though — dù cho, cần mệnh đề",
+          "C. Despite — bất chấp, đi với cụm danh từ",
+          "D. Because — vì, cần mệnh đề nguyên nhân"
+        ]
+      },
+      {
+        "num": 2,
+        "part": "part5",
+        "tag": "verb_tense_voice",
+        "band": 550,
+        "prompt": "All returned laptops must _______ before they are sold again.",
+        "options": [
+          "A. be inspected",
+          "B. inspect",
+          "C. inspecting",
+          "D. inspected"
+        ],
+        "answer": "A",
+        "explanation_vi": "Máy tính là vật được kiểm tra. Sau must dùng nguyên mẫu, nên dạng bị động là must be + phân từ quá khứ.",
+        "full_sentence_vi": "Tất cả máy tính xách tay bị trả lại đều phải được kiểm tra trước khi bán lại.",
+        "options_vi": [
+          "A. be inspected — được kiểm tra, bị động",
+          "B. inspect — kiểm tra, chủ động",
+          "C. inspecting — đang kiểm tra, dạng -ing",
+          "D. inspected — đã kiểm tra, thiếu be"
+        ]
+      },
+      {
+        "num": 3,
+        "part": "part5",
+        "tag": "gerunds_infinitives",
+        "band": 550,
+        "prompt": "To save paper, the office manager suggested _______ both sides of each sheet.",
+        "options": [
+          "A. use",
+          "B. to use",
+          "C. used",
+          "D. using"
+        ],
+        "answer": "D",
+        "explanation_vi": "Khi nêu trực tiếp một hoạt động sau suggest, dùng V-ing. Nếu dùng động từ nguyên mẫu trong mệnh đề, cần thêm chủ ngữ như suggested that we use.",
+        "full_sentence_vi": "Để tiết kiệm giấy, quản lý văn phòng đề nghị dùng cả hai mặt của mỗi tờ giấy.",
+        "options_vi": [
+          "A. use — dùng, nguyên mẫu không to",
+          "B. to use — để dùng, nguyên mẫu có to",
+          "C. used — đã dùng, quá khứ",
+          "D. using — việc dùng, danh động từ"
+        ]
+      },
+      {
+        "num": 4,
+        "part": "part5",
+        "tag": "pos_word_family",
+        "band": 550,
+        "prompt": "The online form requires a brief _______ of the problem.",
+        "options": [
+          "A. describe",
+          "B. description",
+          "C. descriptive",
+          "D. descriptively"
+        ],
+        "answer": "B",
+        "explanation_vi": "Mạo từ a và tính từ brief cần một danh từ đếm được số ít theo sau. Cụm description of cho biết nội dung được mô tả.",
+        "full_sentence_vi": "Biểu mẫu trực tuyến yêu cầu mô tả ngắn gọn về vấn đề gặp phải.",
+        "options_vi": [
+          "A. describe — mô tả, động từ",
+          "B. description — bản mô tả, danh từ",
+          "C. descriptive — mang tính mô tả, tính từ",
+          "D. descriptively — theo lối mô tả, trạng từ"
+        ]
+      },
+      {
+        "num": 5,
+        "part": "part5",
+        "tag": "vocab_business_collocation",
+        "band": 550,
+        "prompt": "Customers who receive damaged goods can request a full _______ of the purchase price.",
+        "options": [
+          "A. refund",
+          "B. budget",
+          "C. salary",
+          "D. discount"
+        ],
+        "answer": "A",
+        "explanation_vi": "Khách đã nhận hàng hỏng và muốn lấy lại toàn bộ tiền mua. Cụm a full refund of the purchase price diễn đạt chính xác yêu cầu này.",
+        "full_sentence_vi": "Khách hàng nhận phải hàng hư hỏng có thể yêu cầu hoàn lại toàn bộ tiền mua hàng.",
+        "options_vi": [
+          "A. refund — khoản hoàn tiền, trả lại số đã chi",
+          "B. budget — ngân sách, khoản dự kiến chi",
+          "C. salary — lương, tiền công định kỳ",
+          "D. discount — giảm giá, thường đi với on hoặc off"
+        ]
+      },
+      {
+        "num": 6,
+        "part": "part5",
+        "tag": "pronouns_possessives",
+        "band": 550,
+        "prompt": "Ms. Vega designed the store logo _______ without hiring an artist.",
+        "options": [
+          "A. her",
+          "B. she",
+          "C. hers",
+          "D. herself"
+        ],
+        "answer": "D",
+        "explanation_vi": "Câu đã đủ chủ ngữ, động từ và tân ngữ. Without hiring an artist cho thấy cần nhấn mạnh chính bà Vega tự thiết kế.",
+        "full_sentence_vi": "Bà Vega đã tự thiết kế biểu trưng của cửa hàng mà không thuê họa sĩ.",
+        "options_vi": [
+          "A. her — cô ấy, tân ngữ thường",
+          "B. she — cô ấy, chủ ngữ",
+          "C. hers — của cô ấy, chỉ sở hữu",
+          "D. herself — đích thân cô ấy, nhấn mạnh"
+        ]
+      },
+      {
+        "num": 7,
+        "part": "part5",
+        "tag": "prepositions_conjunctions",
+        "band": 550,
+        "prompt": "The west entrance will be closed _______ workers replace the broken doors.",
+        "options": [
+          "A. during",
+          "B. while",
+          "C. despite",
+          "D. because of"
+        ],
+        "answer": "B",
+        "explanation_vi": "Workers là chủ ngữ và replace là động từ. Dùng while để nối hai sự việc xảy ra đồng thời.",
+        "full_sentence_vi": "Lối vào phía tây sẽ đóng trong khi công nhân thay các cánh cửa bị hỏng.",
+        "options_vi": [
+          "A. during — trong suốt, đi với danh từ",
+          "B. while — trong khi, nối mệnh đề",
+          "C. despite — mặc dù, đi với cụm danh từ",
+          "D. because of — do, đi với cụm danh từ"
+        ]
+      },
+      {
+        "num": 8,
+        "part": "part5",
+        "tag": "verb_tense_voice",
+        "band": 550,
+        "prompt": "Since opening in May, the downtown branch _______ more than 800 accounts.",
+        "options": [
+          "A. opens",
+          "B. will open",
+          "C. has opened",
+          "D. is opening"
+        ],
+        "answer": "C",
+        "explanation_vi": "Since đánh dấu điểm bắt đầu trong quá khứ. Con số 800 là tổng lũy kế đến hiện tại, và branch số ít đi với has.",
+        "full_sentence_vi": "Kể từ khi khai trương vào tháng Năm, chi nhánh ở trung tâm thành phố đã mở hơn 800 tài khoản.",
+        "options_vi": [
+          "A. opens — mở, hiện tại đơn",
+          "B. will open — sẽ mở, tương lai",
+          "C. has opened — đã mở tính đến nay, hiện tại hoàn thành",
+          "D. is opening — đang mở, hiện tại tiếp diễn"
+        ]
+      }
+    ]
+  },
+  {
+    "exam_id": "G650",
+    "title": "Part 5 · Hoàn thành câu · Band 650",
+    "initial_tab": "exam",
+    "instructions": "Chọn từ hoặc cụm từ phù hợp nhất cho mỗi chỗ trống. Đánh dấu Phân vân nếu bạn chưa chắc chắn.",
+    "time_limit_sec": 200,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part5",
+        "tag": "relative_clauses_participles",
+        "band": 650,
+        "prompt": "The estimates _______ by three local contractors differ by less than two percent.",
+        "options": [
+          "A. submitting",
+          "B. submit",
+          "C. submission",
+          "D. submitted"
+        ],
+        "answer": "D",
+        "explanation_vi": "Differ là động từ chính. Nhà thầu nộp báo giá nên rút gọn estimates that were submitted by thành estimates submitted by.",
+        "full_sentence_vi": "Các báo giá do ba nhà thầu địa phương gửi chênh nhau chưa tới hai phần trăm.",
+        "options_vi": [
+          "A. submitting — đang nộp, chủ động",
+          "B. submit — nộp, động từ chia thì",
+          "C. submission — sự đệ trình, danh từ",
+          "D. submitted — được nộp, phân từ bị động"
+        ]
+      },
+      {
+        "num": 2,
+        "part": "part5",
+        "tag": "vocab_business_collocation",
+        "band": 650,
+        "prompt": "The supplier agreed to _______ the delivery deadline by ten days to allow for additional testing.",
+        "options": [
+          "A. expand",
+          "B. extend",
+          "C. enlarge",
+          "D. stretching"
+        ],
+        "answer": "B",
+        "explanation_vi": "By ten days cho biết khoảng thời gian được cộng thêm. Dùng extend a deadline để nói lùi hạn, sau agreed to cần động từ nguyên mẫu.",
+        "full_sentence_vi": "Nhà cung cấp đồng ý gia hạn giao hàng thêm mười ngày để có thời gian kiểm tra bổ sung.",
+        "options_vi": [
+          "A. expand — mở rộng phạm vi, không đi với deadline",
+          "B. extend — gia hạn, kết hợp với deadline",
+          "C. enlarge — phóng to kích thước, sai ngữ cảnh",
+          "D. stretching — kéo dài, dạng -ing sai sau agreed to"
+        ]
+      },
+      {
+        "num": 3,
+        "part": "part5",
+        "tag": "gerunds_infinitives",
+        "band": 650,
+        "prompt": "The accounting team looks forward to _______ the revised figures from your department.",
+        "options": [
+          "A. receiving",
+          "B. receive",
+          "C. received",
+          "D. receipt"
+        ],
+        "answer": "A",
+        "explanation_vi": "To trong look forward to là giới từ. Sau nó dùng V-ing để có thể nhận trực tiếp tân ngữ the revised figures.",
+        "full_sentence_vi": "Nhóm kế toán mong nhận được các số liệu đã chỉnh sửa từ bộ phận của anh chị.",
+        "options_vi": [
+          "A. receiving — việc nhận, danh động từ có tân ngữ",
+          "B. receive — nhận, nguyên mẫu",
+          "C. received — đã nhận, phân từ",
+          "D. receipt — sự tiếp nhận, cần of trước đối tượng"
+        ]
+      },
+      {
+        "num": 4,
+        "part": "part5",
+        "tag": "prepositions_conjunctions",
+        "band": 650,
+        "prompt": "Employees may work remotely _______ they remain available by phone during business hours.",
+        "options": [
+          "A. in case of",
+          "B. regardless of",
+          "C. provided that",
+          "D. even so"
+        ],
+        "answer": "C",
+        "explanation_vi": "They remain là đầu một mệnh đề. Quyền làm từ xa đi kèm điều kiện có thể liên lạc bằng điện thoại, nên dùng provided that.",
+        "full_sentence_vi": "Nhân viên có thể làm việc từ xa miễn là vẫn liên lạc được qua điện thoại trong giờ làm việc.",
+        "options_vi": [
+          "A. in case of — trong trường hợp, cần danh từ",
+          "B. regardless of — bất kể, cần danh từ",
+          "C. provided that — miễn là, đặt điều kiện",
+          "D. even so — dù vậy, trạng từ nối"
+        ]
+      },
+      {
+        "num": 5,
+        "part": "part5",
+        "tag": "relative_clauses_participles",
+        "band": 650,
+        "prompt": "Applicants _______ portfolios include examples of packaging design will be interviewed first.",
+        "options": [
+          "A. who",
+          "B. whose",
+          "C. whom",
+          "D. which"
+        ],
+        "answer": "B",
+        "explanation_vi": "Portfolios là chủ ngữ của include và thuộc về applicants. Đặt whose trước danh từ để diễn đạt quan hệ này.",
+        "full_sentence_vi": "Những ứng viên có hồ sơ tác phẩm bao gồm các mẫu thiết kế bao bì sẽ được phỏng vấn trước.",
+        "options_vi": [
+          "A. who — người mà, làm chủ ngữ",
+          "B. whose — có, chỉ quan hệ sở hữu",
+          "C. whom — người mà, làm tân ngữ",
+          "D. which — cái mà, chỉ vật"
+        ]
+      },
+      {
+        "num": 6,
+        "part": "part5",
+        "tag": "pos_word_family",
+        "band": 650,
+        "prompt": "The change in fuel costs had a _______ greater impact on rural routes than on urban ones.",
+        "options": [
+          "A. consider",
+          "B. considerable",
+          "C. considerably",
+          "D. consideration"
+        ],
+        "answer": "C",
+        "explanation_vi": "Greater đã là tính từ so sánh hơn bổ nghĩa cho impact. Cần trạng từ chỉ mức độ để nói tác động lớn hơn bao nhiêu.",
+        "full_sentence_vi": "Thay đổi về chi phí nhiên liệu ảnh hưởng đến các tuyến nông thôn nhiều hơn đáng kể so với các tuyến đô thị.",
+        "options_vi": [
+          "A. consider — xem xét, động từ",
+          "B. considerable — đáng kể, tính từ",
+          "C. considerably — đáng kể, trạng từ chỉ mức độ",
+          "D. consideration — sự cân nhắc, danh từ"
+        ]
+      },
+      {
+        "num": 7,
+        "part": "part5",
+        "tag": "verb_tense_voice",
+        "band": 650,
+        "prompt": "By the time the auditors arrived last Tuesday, the finance team _______ all the discrepancies.",
+        "options": [
+          "A. resolves",
+          "B. will resolve",
+          "C. has resolved",
+          "D. had resolved"
+        ],
+        "answer": "D",
+        "explanation_vi": "Lấy arrived last Tuesday làm mốc quá khứ. Việc xử lý đã hoàn tất trước mốc đó nên dùng had + phân từ quá khứ.",
+        "full_sentence_vi": "Khi các kiểm toán viên đến vào thứ Ba tuần trước, nhóm tài chính đã xử lý xong mọi sai lệch.",
+        "options_vi": [
+          "A. resolves — giải quyết thường xuyên",
+          "B. will resolve — sẽ giải quyết, tương lai",
+          "C. has resolved — đã xử lý tính đến nay",
+          "D. had resolved — đã xử lý trước một mốc quá khứ"
+        ]
+      },
+      {
+        "num": 8,
+        "part": "part5",
+        "tag": "vocab_business_collocation",
+        "band": 650,
+        "prompt": "The warranty covers parts and labor, but it does not cover damage resulting from normal _______ and tear.",
+        "options": [
+          "A. wear",
+          "B. use",
+          "C. waste",
+          "D. loss"
+        ],
+        "answer": "A",
+        "explanation_vi": "Wear and tear là cụm cố định chỉ sự hao mòn do sử dụng theo thời gian. Normal cho biết đây là hao mòn thông thường.",
+        "full_sentence_vi": "Bảo hành áp dụng cho phụ tùng và công sửa chữa, nhưng không bao gồm hư hỏng do hao mòn thông thường.",
+        "options_vi": [
+          "A. wear — sự mòn, đúng cụm cố định",
+          "B. use — việc sử dụng, không ghép với tear",
+          "C. waste — sự lãng phí, sai nghĩa",
+          "D. loss — sự mất mát, sai cụm"
+        ]
+      }
+    ]
+  },
+  {
+    "exam_id": "G750",
+    "title": "Part 5 · Hoàn thành câu · Band 750",
+    "initial_tab": "exam",
+    "instructions": "Chọn từ hoặc cụm từ phù hợp nhất cho mỗi chỗ trống. Đánh dấu Phân vân nếu bạn chưa chắc chắn.",
+    "time_limit_sec": 180,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part5",
+        "tag": "verb_tense_voice",
+        "band": 750,
+        "prompt": "_______ the distributor informed us of the shortage earlier, we could have arranged an alternative shipment.",
+        "options": [
+          "A. Were",
+          "B. Had",
+          "C. Should",
+          "D. Has"
+        ],
+        "answer": "B",
+        "explanation_vi": "Could have arranged nói về cơ hội đã bỏ lỡ. Đảo điều kiện loại ba bằng cách bỏ if trong If the distributor had informed và đưa had lên đầu.",
+        "full_sentence_vi": "Nếu nhà phân phối báo tình trạng thiếu hàng cho chúng tôi sớm hơn, chúng tôi đã có thể thu xếp một chuyến hàng thay thế.",
+        "options_vi": [
+          "A. Were — nếu là, không tạo quá khứ hoàn thành",
+          "B. Had — đảo had lên trước chủ ngữ",
+          "C. Should — nếu có, cần động từ nguyên mẫu",
+          "D. Has — có, trợ động từ hiện tại hoàn thành"
+        ]
+      },
+      {
+        "num": 2,
+        "part": "part5",
+        "tag": "vocab_business_collocation",
+        "band": 750,
+        "prompt": "Under the revised lease, tenants must obtain written consent at least 30 days _______ making any structural alterations to the premises.",
+        "options": [
+          "A. in lieu of",
+          "B. on behalf of",
+          "C. with a view to",
+          "D. prior to"
+        ],
+        "answer": "D",
+        "explanation_vi": "Hợp đồng ấn định thời điểm phải có văn bản đồng ý. Prior to đi với danh động từ making để yêu cầu xin phép trước khi sửa ít nhất 30 ngày.",
+        "full_sentence_vi": "Theo hợp đồng thuê đã sửa đổi, người thuê phải có văn bản đồng ý ít nhất 30 ngày trước khi thay đổi bất kỳ phần kết cấu nào của mặt bằng.",
+        "options_vi": [
+          "A. in lieu of — thay cho, không thể thay việc sửa bằng việc xin phép",
+          "B. on behalf of — thay mặt, cần đối tượng được đại diện",
+          "C. with a view to — nhằm mục đích, không quy định trình tự",
+          "D. prior to — trước khi, quy định thời điểm"
+        ]
+      },
+      {
+        "num": 3,
+        "part": "part5",
+        "tag": "relative_clauses_participles",
+        "band": 750,
+        "prompt": "The board reviewed twelve proposals, only two of _______ met all the environmental criteria.",
+        "options": [
+          "A. them",
+          "B. that",
+          "C. which",
+          "D. whose"
+        ],
+        "answer": "C",
+        "explanation_vi": "Sau dấu phẩy là mệnh đề quan hệ bổ sung thông tin về một phần trong số mười hai đề xuất. Dùng số lượng + of which cho vật.",
+        "full_sentence_vi": "Hội đồng đã xem xét mười hai đề xuất, trong đó chỉ có hai đề xuất đáp ứng tất cả tiêu chí môi trường.",
+        "options_vi": [
+          "A. them — chúng, không thể nối hai mệnh đề chỉ bằng dấu phẩy",
+          "B. that — mà, không đứng sau giới từ trong cấu trúc này",
+          "C. which — trong số đó, thay cho các đề xuất",
+          "D. whose — của, cần danh từ theo sau"
+        ]
+      },
+      {
+        "num": 4,
+        "part": "part5",
+        "tag": "prepositions_conjunctions",
+        "band": 750,
+        "prompt": "The revised fare applies to all reservations, _______ of when the tickets were purchased.",
+        "options": [
+          "A. regardless",
+          "B. although",
+          "C. despite",
+          "D. irrespective of"
+        ],
+        "answer": "A",
+        "explanation_vi": "Đọc cả từ of có sẵn sau chỗ trống. Regardless of when diễn tả việc thời điểm mua vé không ảnh hưởng đến mức giá.",
+        "full_sentence_vi": "Mức giá vé điều chỉnh áp dụng cho tất cả các lượt đặt chỗ, bất kể vé được mua vào thời điểm nào.",
+        "options_vi": [
+          "A. regardless — bất kể, ghép với of",
+          "B. although — mặc dù, cần mệnh đề trực tiếp",
+          "C. despite — bất chấp, không thêm of ở đây",
+          "D. irrespective of — bất kể, đã có of nên bị lặp"
+        ]
+      },
+      {
+        "num": 5,
+        "part": "part5",
+        "tag": "verb_tense_voice",
+        "band": 750,
+        "prompt": "Only after the defective sensors had been replaced _______ the production line resume normal operation.",
+        "options": [
+          "A. had",
+          "B. was",
+          "C. did",
+          "D. has"
+        ],
+        "answer": "C",
+        "explanation_vi": "Only after đứng đầu khiến mệnh đề chính đảo trợ động từ lên trước chủ ngữ. Resume ở dạng nguyên mẫu nên dùng did cho sự việc đã xảy ra.",
+        "full_sentence_vi": "Chỉ sau khi các cảm biến bị lỗi được thay thế, dây chuyền sản xuất mới hoạt động bình thường trở lại.",
+        "options_vi": [
+          "A. had — đã, cần resumed",
+          "B. was — đã được, cần phân từ hoặc dạng tiếp diễn",
+          "C. did — trợ động từ quá khứ đi với resume",
+          "D. has — đã, cần resumed và không hợp mốc thời gian"
+        ]
+      },
+      {
+        "num": 6,
+        "part": "part5",
+        "tag": "vocab_business_collocation",
+        "band": 750,
+        "prompt": "The bank agreed to _______ the late fee as a one-time courtesy, so no extra charge will appear on the statement.",
+        "options": [
+          "A. waive",
+          "B. defer",
+          "C. levy",
+          "D. accrue"
+        ],
+        "answer": "A",
+        "explanation_vi": "As a one-time courtesy cho biết ngân hàng đặc cách một lần. Việc không tính thêm tiền trên sao kê phù hợp nhất với waive a fee.",
+        "full_sentence_vi": "Ngân hàng đồng ý đặc cách miễn phí trả chậm một lần, nên sao kê sẽ không có khoản thu thêm nào.",
+        "options_vi": [
+          "A. waive — miễn, bỏ hẳn khoản phí",
+          "B. defer — hoãn, vẫn phải trả sau",
+          "C. levy — áp thu, làm phát sinh phí",
+          "D. accrue — tích lũy, khiến phí tăng"
+        ]
+      },
+      {
+        "num": 7,
+        "part": "part5",
+        "tag": "relative_clauses_participles",
+        "band": 750,
+        "prompt": "_______ a second opinion from an independent engineer, the committee voted to reinforce the bridge.",
+        "options": [
+          "A. Sought",
+          "B. To have sought",
+          "C. Been seeking",
+          "D. Having sought"
+        ],
+        "answer": "D",
+        "explanation_vi": "Ủy ban chủ động xin thêm ý kiến rồi mới biểu quyết. Dùng Having + phân từ quá khứ để diễn tả hành động hoàn tất trước hành động chính cùng chủ ngữ.",
+        "full_sentence_vi": "Sau khi tham khảo thêm ý kiến của một kỹ sư độc lập, ủy ban đã biểu quyết gia cố cây cầu.",
+        "options_vi": [
+          "A. Sought — được tìm kiếm, khiến chủ thể bị động",
+          "B. To have sought — đã tìm, nguyên mẫu hoàn thành không nêu trình tự ở đây",
+          "C. Been seeking — đang tìm từ trước, thiếu trợ động từ",
+          "D. Having sought — sau khi đã tham khảo, phân từ hoàn thành"
+        ]
+      },
+      {
+        "num": 8,
+        "part": "part5",
+        "tag": "pos_word_family",
+        "band": 750,
+        "prompt": "The regulator questioned the _______ of relying on a single supplier for a component that is difficult to replace.",
+        "options": [
+          "A. advisable",
+          "B. advisability",
+          "C. advisably",
+          "D. advise"
+        ],
+        "answer": "B",
+        "explanation_vi": "Khung the … of đòi hỏi danh từ. Question the advisability of doing something nghĩa là đặt nghi vấn liệu có nên làm việc đó hay không.",
+        "full_sentence_vi": "Cơ quan quản lý đặt câu hỏi liệu có nên phụ thuộc vào một nhà cung cấp duy nhất cho một linh kiện khó thay thế hay không.",
+        "options_vi": [
+          "A. advisable — nên làm, tính từ",
+          "B. advisability — tính hợp lý của một quyết định, danh từ",
+          "C. advisably — một cách hợp lý, trạng từ",
+          "D. advise — khuyên, động từ"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "exam_id": "P450",
+    "title": "Part 1 · Mô tả ảnh · Band 450",
+    "initial_tab": "exam",
+    "instructions": "Nhìn ảnh và nghe bốn mô tả. Chọn mô tả đúng nhất.",
+    "time_limit_sec": 35,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part1",
+        "tag": "part1_action_state",
+        "band": 450,
+        "image_path": "assets/part1/p1_bicycles_railing.jpg",
+        "prompt": "Look at the picture.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "speaker": "F",
+            "text": "A. A man is fixing a wheel.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "B. Some bicycles are parked beside a railing.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "C. Several cyclists are crossing the bridge.",
+            "pause_ms": 1200
+          },
+          {
+            "speaker": "F",
+            "text": "D. A worker is painting the fence.",
+            "pause_ms": 1200
+          }
+        ],
+        "options": [
+          "A. A man is fixing a wheel.",
+          "B. Some bicycles are parked beside a railing.",
+          "C. Several cyclists are crossing the bridge.",
+          "D. A worker is painting the fence."
+        ],
+        "answer": "B",
+        "explanation_vi": "Hãy xác định trạng thái của xe. Cụm are parked diễn tả xe đang đỗ. Ba phương án còn lại đều cần có người đang thực hiện một hành động cụ thể.",
+        "full_sentence_vi": "Một số xe đạp đang đỗ cạnh lan can.",
+        "options_vi": [
+          "A. Người đàn ông sửa bánh xe — không thấy ai sửa xe.",
+          "B. Xe đạp đỗ cạnh lan can — đúng cả vị trí lẫn trạng thái.",
+          "C. Vài người đạp xe qua cầu — xe trong ảnh đang đỗ.",
+          "D. Công nhân sơn hàng rào — không thấy hoạt động sơn."
+        ]
+      }
+    ]
+  }
+]

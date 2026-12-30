@@ -1,0 +1,810 @@
+[
+  {
+    "exam_id": "R450",
+    "title": "Reading 450 — Phòng nghỉ và lớp làm bánh",
+    "initial_tab": "exam",
+    "instructions": "Câu 1–4 điền vào đoạn Part 6. Câu 5–7 dựa trên tài liệu Part 7. Chọn đáp án phù hợp nhất và đánh dấu Phân vân nếu chưa chắc.",
+    "time_limit_sec": 300,
+    "passage": {
+      "label": "Reading • Parts 6–7",
+      "content": "PART 6 • Questions 1–4\n\nTo: All staff\nSubject: New break room\n\nOur new break room (1) _____ yesterday. It is next to the stairs on the second floor. You can use the tables for lunch or for a short break. There is a large refrigerator near the window. Please (2) _____ your name on each lunch bag so that other people know which one is yours.\n\nThe room has a coffee machine (3) _____ a small sink. We do not have any cups yet. (4) _____ You can wash it in the sink after your break.\n\nThank you for keeping the room clean.\nOffice Services\n\n──────────────\nPART 7 • Questions 5–7\n\nSaturday Bread Class • Elm Bakery\n\nLearn to make two kinds of bread with our baker, Luis Diaz. The class starts at 9 a.m. on May 3 and ends at noon. Please arrive at 8:45 a.m. to sign in at the front counter. We provide all ingredients and tools. Bring a box to take your bread home. The fee is $30 per person. Call the bakery by April 29 to reserve a place."
+    },
+    "questions": [
+      {
+        "num": 1,
+        "part": "part6",
+        "tag": "verb_tense_voice",
+        "band": 450,
+        "prompt": "Which word or phrase best fits blank (1)?",
+        "options": [
+          "A. opens",
+          "B. opened",
+          "C. will open",
+          "D. opening"
+        ],
+        "answer": "B",
+        "explanation_vi": "Yesterday là mốc quá khứ đã kết thúc. Dùng quá khứ đơn của open khi nói một địa điểm bắt đầu hoạt động.",
+        "full_sentence_vi": "Phòng nghỉ mới của chúng ta đã mở cửa hôm qua.",
+        "options_vi": [
+          "A. mở cửa thường lệ, sai thì",
+          "B. đã mở cửa, đúng mốc hôm qua",
+          "C. sẽ mở cửa, chỉ tương lai",
+          "D. đang mở, thiếu trợ động từ"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "yesterday",
+          "meaning": "hôm qua"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part6",
+        "tag": "vocab_business_collocation",
+        "band": 450,
+        "prompt": "Which word or phrase best fits blank (2)?",
+        "options": [
+          "A. cook",
+          "B. drink",
+          "C. read",
+          "D. write"
+        ],
+        "answer": "D",
+        "explanation_vi": "Tìm tân ngữ your name và vị trí on each lunch bag. Muốn người khác nhận ra túi của mình, bạn cần ghi tên lên túi.",
+        "full_sentence_vi": "Vui lòng viết tên lên từng túi đựng bữa trưa để người khác biết túi nào là của bạn.",
+        "options_vi": [
+          "A. nấu, không đi với tên",
+          "B. uống, sai đối tượng",
+          "C. đọc, không tạo nhãn cho túi",
+          "D. viết, giúp nhận diện túi"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "write your name on",
+          "meaning": "viết tên của bạn lên"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part6",
+        "tag": "prepositions_conjunctions",
+        "band": 450,
+        "prompt": "Which word or phrase best fits blank (3)?",
+        "options": [
+          "A. and",
+          "B. because",
+          "C. during",
+          "D. but not"
+        ],
+        "answer": "A",
+        "explanation_vi": "Hai vật dụng đều có trong phòng vì câu sau hướng dẫn rửa cốc tại bồn. Nối hai cụm danh từ bằng and.",
+        "full_sentence_vi": "Trong phòng có một máy pha cà phê và một bồn rửa nhỏ.",
+        "options_vi": [
+          "A. và, liệt kê hai vật",
+          "B. bởi vì, cần mệnh đề",
+          "C. trong suốt, phải chỉ thời gian",
+          "D. nhưng không có, trái với câu sau"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "sink",
+          "meaning": "bồn rửa"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part6",
+        "tag": "part6_context_insertion",
+        "band": 450,
+        "prompt": "Which sentence best fits blank (4)?",
+        "options": [
+          "A. Please close the window.",
+          "B. We sell lunch bags downstairs.",
+          "C. Please bring your own cup.",
+          "D. There are no stairs here."
+        ],
+        "answer": "C",
+        "explanation_vi": "Trước chỗ trống là thông báo chưa có cốc. Sau đó it chỉ một đồ vật có thể rửa được. Your own cup giải quyết cả hai manh mối.",
+        "full_sentence_vi": "Vui lòng mang theo cốc riêng của bạn.",
+        "options_vi": [
+          "A. Hãy đóng cửa sổ, không liên quan việc thiếu cốc",
+          "B. Chúng tôi bán túi đựng bữa trưa ở tầng dưới, không giải quyết việc uống cà phê",
+          "C. Hãy mang cốc riêng, đúng vật cần rửa",
+          "D. Ở đây không có cầu thang, trái với vị trí phòng"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "your own cup",
+          "meaning": "cốc riêng của bạn"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part7",
+        "tag": "part7_scanning_detail",
+        "band": 450,
+        "prompt": "When should students arrive at the bakery?",
+        "options": [
+          "A. At 8:45 a.m.",
+          "B. At 9:00 a.m.",
+          "C. At noon",
+          "D. At 3:00 p.m."
+        ],
+        "answer": "A",
+        "explanation_vi": "Tìm arrive thay vì starts. Học viên có mặt trước giờ học 15 phút để đăng ký tại quầy.",
+        "full_sentence_vi": "Học viên nên đến lúc nào? Họ nên đến lúc 8 giờ 45 sáng.",
+        "options_vi": [
+          "A. 8 giờ 45 sáng, giờ có mặt",
+          "B. 9 giờ sáng, giờ bắt đầu",
+          "C. 12 giờ trưa, giờ kết thúc",
+          "D. 3 giờ chiều, số 3 chỉ ngày học"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "sign in",
+          "meaning": "ghi tên khi đến"
+        }
+      },
+      {
+        "num": 6,
+        "part": "part7",
+        "tag": "part7_scanning_detail",
+        "band": 450,
+        "prompt": "What are students asked to bring?",
+        "options": [
+          "A. Flour",
+          "B. A box",
+          "C. A mixing bowl",
+          "D. A recipe book"
+        ],
+        "answer": "B",
+        "explanation_vi": "Bring nghĩa là mang theo. Tiệm cung cấp nguyên liệu và dụng cụ, còn học viên tự chuẩn bị hộp đựng bánh.",
+        "full_sentence_vi": "Học viên được yêu cầu mang gì? Họ cần mang hộp để đem bánh về nhà.",
+        "options_vi": [
+          "A. bột mì, tiệm cung cấp",
+          "B. hộp, được yêu cầu rõ ràng",
+          "C. tô trộn, thuộc dụng cụ có sẵn",
+          "D. sách công thức, không được yêu cầu"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "ingredients",
+          "meaning": "nguyên liệu"
+        }
+      },
+      {
+        "num": 7,
+        "part": "part7",
+        "tag": "part7_scanning_detail",
+        "band": 450,
+        "prompt": "How can students reserve a place?",
+        "options": [
+          "A. Visit the front counter",
+          "B. Send an e-mail",
+          "C. Pay Luis in person",
+          "D. Telephone the bakery"
+        ],
+        "answer": "D",
+        "explanation_vi": "Đọc câu cuối chứa reserve a place. Telephone là động từ đồng nghĩa với call.",
+        "full_sentence_vi": "Học viên đặt chỗ bằng cách nào? Họ gọi điện cho tiệm bánh chậm nhất vào ngày 29 tháng 4.",
+        "options_vi": [
+          "A. đến quầy, chỉ để điểm danh",
+          "B. gửi email, không nêu",
+          "C. trả tiền trực tiếp cho Luis, không nêu",
+          "D. gọi cho tiệm, đúng hướng dẫn"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "reserve a place",
+          "meaning": "đặt chỗ"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "R550",
+    "title": "Reading 550 — Hội thảo và dịch vụ xe đạp",
+    "initial_tab": "exam",
+    "instructions": "Câu 1–4 điền vào đoạn Part 6. Câu 5–7 dựa trên tài liệu Part 7. Chọn đáp án phù hợp nhất và đánh dấu Phân vân nếu chưa chắc.",
+    "time_limit_sec": 345,
+    "passage": {
+      "label": "Reading • Parts 6–7",
+      "content": "PART 6 • Questions 1–4\n\nFrom: Dana Li, Staff Development\nSubject: Thursday’s design workshop\n\nThank you for signing up for Thursday’s workshop. We had planned (1) _____ the session in the training center, but the heating system there needs repairs. We have moved the workshop to Room 22 in the main building. Please (2) _____ your attendance by replying to this message before Tuesday at noon. We will use your replies to decide how many lunches to order.\n\nThe new room is larger than the old one. (3) _____, it has only six computers. (4) _____ If you do not own one, contact me today to reserve a computer in the room.\n\nDana\n\n──────────────\nPART 7 • Questions 5–7\n\nBrook Lane Cycles • Service Desk\n\nOur basic bicycle check costs $18 and includes a brake test and a tire pressure check. Replacement parts cost extra. Members of the Brook Lane Cycling Club receive a $5 discount on the basic check when they show a current membership card.\n\nFor same-day service, leave your bicycle with us before 10 a.m. from Monday through Friday. Bikes left later will be ready by noon the next business day. We will send you a text message when your bicycle is ready. Please bring the numbered ticket we give you when you drop off your bike. We need it to return the right bicycle to you."
+    },
+    "questions": [
+      {
+        "num": 1,
+        "part": "part6",
+        "tag": "gerunds_infinitives",
+        "band": 550,
+        "prompt": "Which word or phrase best fits blank (1)?",
+        "options": [
+          "A. holding",
+          "B. held",
+          "C. to hold",
+          "D. hold"
+        ],
+        "answer": "C",
+        "explanation_vi": "Sau plan dùng to + động từ nguyên mẫu để nêu dự định. Hold a session có nghĩa là tổ chức một buổi học.",
+        "full_sentence_vi": "Chúng tôi đã dự định tổ chức buổi học tại trung tâm đào tạo, nhưng hệ thống sưởi ở đó cần được sửa chữa.",
+        "options_vi": [
+          "A. việc tổ chức, thiếu on nếu dùng plan on doing",
+          "B. đã tổ chức, không thể nối trực tiếp sau planned",
+          "C. tổ chức, đúng cấu trúc plan to do",
+          "D. tổ chức, thiếu to"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "plan to do something",
+          "meaning": "dự định làm gì"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part6",
+        "tag": "vocab_business_collocation",
+        "band": 550,
+        "prompt": "Which word or phrase best fits blank (2)?",
+        "options": [
+          "A. confirm",
+          "B. deliver",
+          "C. repair",
+          "D. print"
+        ],
+        "answer": "A",
+        "explanation_vi": "Ban tổ chức dựa vào thư trả lời để đặt cơm. Họ cần người nhận xác nhận sẽ tham dự.",
+        "full_sentence_vi": "Vui lòng xác nhận việc tham dự bằng cách phản hồi thư này trước 12 giờ trưa thứ Ba.",
+        "options_vi": [
+          "A. xác nhận, đúng mục đích đếm người",
+          "B. giao hàng, không dùng với attendance",
+          "C. sửa chữa, dành cho thiết bị",
+          "D. in, không phù hợp việc trả lời thư"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "confirm your attendance",
+          "meaning": "xác nhận tham dự"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part6",
+        "tag": "prepositions_conjunctions",
+        "band": 550,
+        "prompt": "Which word or phrase best fits blank (3)?",
+        "options": [
+          "A. As a result",
+          "B. For example",
+          "C. Similarly",
+          "D. However"
+        ],
+        "answer": "D",
+        "explanation_vi": "Larger mô tả ưu điểm, còn only six nêu hạn chế. Dùng trạng từ chuyển ý tương phản.",
+        "full_sentence_vi": "Tuy nhiên, phòng này chỉ có sáu máy tính.",
+        "options_vi": [
+          "A. do đó, diện tích lớn không gây ra việc ít máy",
+          "B. ví dụ, số máy không minh họa diện tích",
+          "C. tương tự, không có thông tin số máy phòng cũ",
+          "D. tuy nhiên, nêu điểm hạn chế"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "however",
+          "meaning": "tuy nhiên"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part6",
+        "tag": "part6_context_insertion",
+        "band": 550,
+        "prompt": "Which sentence best fits blank (4)?",
+        "options": [
+          "A. Lunch will be served outside.",
+          "B. Please bring a laptop if possible.",
+          "C. The workshop has been canceled.",
+          "D. We have a new heating system."
+        ],
+        "answer": "B",
+        "explanation_vi": "Đọc cả hai phía. Phòng thiếu máy tính và câu sau hướng dẫn người không sở hữu one đặt máy. One thay cho laptop.",
+        "full_sentence_vi": "Nếu có thể, vui lòng mang theo máy tính xách tay.",
+        "options_vi": [
+          "A. Bữa trưa sẽ phục vụ ngoài trời, không giải thích one",
+          "B. Hãy mang máy tính xách tay nếu có thể, khớp với việc đặt máy",
+          "C. Hội thảo bị hủy, trái với việc đổi phòng",
+          "D. Chúng tôi có hệ thống sưởi mới, không liên quan số máy"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "if possible",
+          "meaning": "nếu có thể"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part7",
+        "tag": "part7_scanning_detail",
+        "band": 550,
+        "prompt": "What is included in the basic check?",
+        "options": [
+          "A. A new tire",
+          "B. A replacement chain",
+          "C. A brake test",
+          "D. A club membership"
+        ],
+        "answer": "C",
+        "explanation_vi": "Tìm includes để xác định dịch vụ có trong giá cơ bản. Kiểm tra phanh khác với thay phụ tùng.",
+        "full_sentence_vi": "Dịch vụ nào nằm trong gói kiểm tra cơ bản? Gói này bao gồm kiểm tra phanh.",
+        "options_vi": [
+          "A. lốp mới, phụ tùng tính riêng",
+          "B. xích thay thế, phụ tùng tính riêng",
+          "C. kiểm tra phanh, có trong gói",
+          "D. tư cách hội viên, là điều kiện giảm giá"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "brake test",
+          "meaning": "kiểm tra phanh"
+        }
+      },
+      {
+        "num": 6,
+        "part": "part7",
+        "tag": "part7_paraphrase_inference",
+        "band": 550,
+        "prompt": "How much will a member pay for a basic check with a valid card and no replacement parts?",
+        "options": [
+          "A. $5",
+          "B. $13",
+          "C. $18",
+          "D. $23"
+        ],
+        "answer": "B",
+        "explanation_vi": "Thẻ còn hiệu lực giúp giảm 5 đô la từ giá 18 đô la. Không thay phụ tùng nên chỉ cần lấy 18 trừ 5.",
+        "full_sentence_vi": "Một hội viên xuất trình thẻ còn hiệu lực và không cần thay phụ tùng sẽ trả bao nhiêu cho gói cơ bản? Người đó trả 13 đô la.",
+        "options_vi": [
+          "A. 5 đô la là số tiền được giảm",
+          "B. 13 đô la là giá sau giảm",
+          "C. 18 đô la là giá gốc",
+          "D. 23 đô la là kết quả cộng nhầm khoản giảm"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "current membership card",
+          "meaning": "thẻ hội viên còn hiệu lực"
+        }
+      },
+      {
+        "num": 7,
+        "part": "part7",
+        "tag": "part7_scanning_detail",
+        "band": 550,
+        "prompt": "What should customers bring when they pick up their bicycles?",
+        "options": [
+          "A. A numbered ticket",
+          "B. A copy of a text message",
+          "C. A sales receipt for the bicycle",
+          "D. A photo of the bicycle"
+        ],
+        "answer": "A",
+        "explanation_vi": "It ở câu cuối chỉ numbered ticket trong câu trước. Cửa hàng dùng phiếu để giao đúng xe.",
+        "full_sentence_vi": "Khách cần mang gì khi đến lấy xe? Họ cần mang phiếu có số được phát lúc gửi xe.",
+        "options_vi": [
+          "A. phiếu có số, dùng để đối chiếu",
+          "B. bản sao tin nhắn, tin chỉ báo xe đã xong",
+          "C. hóa đơn mua xe, không yêu cầu",
+          "D. ảnh xe, không yêu cầu"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "pick up",
+          "meaning": "đến lấy"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "R650",
+    "title": "Reading 650 — Thu hồi thùng và đặt phòng",
+    "initial_tab": "exam",
+    "instructions": "Câu 1–4 điền vào đoạn Part 6. Câu 5–7 dựa trên tài liệu Part 7. Chọn đáp án phù hợp nhất và đánh dấu Phân vân nếu chưa chắc.",
+    "time_limit_sec": 390,
+    "passage": {
+      "label": "Reading • Parts 6–7",
+      "content": "PART 6 • Questions 1–4\n\nTo: Retail partners\nSubject: Reusable produce crates\n\nSince we switched to reusable crates in March, the number of cardboard boxes we purchase each month (1) _____ by nearly half. We appreciate the part your stores have played in reducing waste. To keep the program running smoothly, please (2) _____ a pickup through our website as soon as you have ten empty crates. Our drivers cannot accept unscheduled returns.\n\nSeveral stores have reported that the printed codes on older crates are difficult to read. (3) _____, we have added a manual entry option to the pickup form. (4) _____ You will find this number just below the handle, stamped directly into the plastic.\n\nGreen Row Farms\n\n──────────────\nPART 7 • Questions 5–7\n\nHarbor Arts Center • Room rentals\n\nStudio A seats 24 and comes with a projector. Studio B seats 36. A portable projector can be rented for use in Studio B for an additional $15. There is no extra charge for arranging chairs in rows. Other seating layouts require two business days’ notice and a $20 setup fee. All bookings include a 15-minute period before the event for organizers to prepare the room. The doors remain closed to guests during that time.\n\nFrom: Nora Bell\nTo: Harbor Arts Center\nSubject: June 18 reservation\n\nOur guest list has grown from 20 to 30, so please move us from Studio A to the larger space. We will keep the chairs in rows. Our speaker has decided to give a demonstration instead of showing slides, so we won’t need any audiovisual equipment. Could you confirm that I can get in at 1:45 p.m. to lay out the samples before our 2 p.m. event?"
+    },
+    "questions": [
+      {
+        "num": 1,
+        "part": "part6",
+        "tag": "verb_tense_voice",
+        "band": 650,
+        "prompt": "Which word or phrase best fits blank (1)?",
+        "options": [
+          "A. have fallen",
+          "B. is falling",
+          "C. fall",
+          "D. has fallen"
+        ],
+        "answer": "D",
+        "explanation_vi": "Since mở đầu một giai đoạn kéo dài đến hiện tại. Chủ ngữ chính là the number, số ít, dù boxes đứng gần động từ hơn. Dùng has + fallen.",
+        "full_sentence_vi": "Kể từ khi chúng tôi chuyển sang thùng tái sử dụng vào tháng Ba, số hộp bìa cứng chúng tôi mua mỗi tháng đã giảm gần một nửa.",
+        "options_vi": [
+          "A. đã giảm, have dùng cho số nhiều",
+          "B. đang giảm, không diễn đạt kết quả tích lũy từ tháng Ba",
+          "C. giảm, sai hòa hợp với the number",
+          "D. đã giảm, đúng thì và chủ ngữ"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "the number of",
+          "meaning": "số lượng, dùng động từ số ít"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part6",
+        "tag": "vocab_business_collocation",
+        "band": 650,
+        "prompt": "Which word or phrase best fits blank (2)?",
+        "options": [
+          "A. attend",
+          "B. schedule",
+          "C. operate",
+          "D. extend"
+        ],
+        "answer": "B",
+        "explanation_vi": "Unscheduled returns là các lượt trả chưa hẹn. Muốn tài xế nhận thùng, cửa hàng cần đặt lịch nhận qua trang web.",
+        "full_sentence_vi": "Để chương trình vận hành suôn sẻ, vui lòng đặt lịch lấy thùng qua trang web của chúng tôi ngay khi có mười thùng rỗng.",
+        "options_vi": [
+          "A. tham dự, thường dùng cho sự kiện",
+          "B. đặt lịch, đúng yêu cầu của tài xế",
+          "C. vận hành, không phù hợp khi khách đặt dịch vụ",
+          "D. kéo dài, chưa có lịch để gia hạn"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "schedule a pickup",
+          "meaning": "đặt lịch đến lấy hàng"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part6",
+        "tag": "prepositions_conjunctions",
+        "band": 650,
+        "prompt": "Which word or phrase best fits blank (3)?",
+        "options": [
+          "A. In response",
+          "B. By contrast",
+          "C. For instance",
+          "D. Otherwise"
+        ],
+        "answer": "A",
+        "explanation_vi": "Vấn đề là mã khó đọc. Tùy chọn nhập tay là biện pháp mà đơn vị cung cấp đưa ra để xử lý phản ánh đó.",
+        "full_sentence_vi": "Để đáp lại phản ánh này, chúng tôi đã thêm tùy chọn nhập thủ công vào biểu mẫu đặt lịch lấy thùng.",
+        "options_vi": [
+          "A. để đáp lại, nối phản ánh với biện pháp",
+          "B. trái lại, giải pháp không phủ định vấn đề",
+          "C. chẳng hạn, tính năng mới không phải ví dụ về mã mờ",
+          "D. nếu không, không có điều kiện tương ứng"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "in response",
+          "meaning": "để đáp lại"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part6",
+        "tag": "part6_context_insertion",
+        "band": 650,
+        "prompt": "Which sentence best fits blank (4)?",
+        "options": [
+          "A. Our drivers will call before arriving.",
+          "B. All damaged crates must be returned.",
+          "C. Type in the serial number of each crate instead of scanning its code.",
+          "D. This option is available only on weekends."
+        ],
+        "answer": "C",
+        "explanation_vi": "This number cần một con số vừa được giới thiệu. Serial number là số sê-ri có thể nhập tay để thay thao tác quét mã.",
+        "full_sentence_vi": "Hãy nhập số sê-ri của từng thùng thay vì quét mã của thùng.",
+        "options_vi": [
+          "A. Tài xế sẽ gọi trước khi đến, không nêu số cần nhập",
+          "B. Phải trả lại mọi thùng hỏng, không liên quan nhập liệu",
+          "C. Nhập số sê-ri thay cho quét mã, tạo tiền đề cho this number",
+          "D. Tùy chọn này chỉ có vào cuối tuần, không nói đến con số"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "serial number",
+          "meaning": "số sê-ri"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part7",
+        "tag": "part7_paraphrase_inference",
+        "band": 650,
+        "prompt": "Why does Ms. Bell want to change studios?",
+        "options": [
+          "A. To avoid a setup fee",
+          "B. To accommodate more guests",
+          "C. To use a built-in projector",
+          "D. To start earlier"
+        ],
+        "answer": "B",
+        "explanation_vi": "Đối chiếu 30 khách với 24 chỗ ở A và 36 chỗ ở B. Chỉ phòng lớn đủ sức chứa.",
+        "full_sentence_vi": "Vì sao cô Bell muốn đổi phòng? Cô cần chỗ cho số khách đã tăng lên.",
+        "options_vi": [
+          "A. tránh phí bố trí, xếp hàng ngang vốn miễn phí ở cả hai phòng",
+          "B. đủ chỗ cho nhiều khách hơn, 30 vượt quá 24",
+          "C. dùng máy chiếu có sẵn, diễn giả không cần",
+          "D. bắt đầu sớm hơn, 1 giờ 45 là giờ chuẩn bị"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "accommodate",
+          "meaning": "có đủ chỗ cho"
+        }
+      },
+      {
+        "num": 6,
+        "part": "part7",
+        "tag": "part7_paraphrase_inference",
+        "band": 650,
+        "prompt": "What additional charge for seating and projection should Ms. Bell expect based on her request?",
+        "options": [
+          "A. $35",
+          "B. $20",
+          "C. $15",
+          "D. $0"
+        ],
+        "answer": "D",
+        "explanation_vi": "Rows được miễn phí và diễn giả bỏ phần trình chiếu. Cả hai phụ phí đều không phát sinh.",
+        "full_sentence_vi": "Theo yêu cầu trong thư, cô Bell dự kiến trả thêm bao nhiêu cho chỗ ngồi và máy chiếu? Cô không phải trả thêm.",
+        "options_vi": [
+          "A. 35 đô la nếu dùng cả hai dịch vụ có phí",
+          "B. 20 đô la cho kiểu ghế khác, không áp dụng",
+          "C. 15 đô la nếu thuê máy chiếu, không cần thuê",
+          "D. 0 đô la vì chọn xếp theo hàng và không thuê máy"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "additional charge",
+          "meaning": "phụ phí"
+        }
+      },
+      {
+        "num": 7,
+        "part": "part7",
+        "tag": "part7_scanning_detail",
+        "band": 650,
+        "prompt": "Under the rental policy, what is true at 1:45 p.m. on June 18?",
+        "options": [
+          "A. Only organizers may enter to prepare.",
+          "B. Guests may begin taking their seats.",
+          "C. Staff members will show slides.",
+          "D. The center will open for the day."
+        ],
+        "answer": "A",
+        "explanation_vi": "Lùi 15 phút từ giờ bắt đầu lúc 2 giờ chiều. Trong khoảng chuẩn bị, cửa vẫn đóng với khách mời.",
+        "full_sentence_vi": "Theo chính sách thuê phòng, điều gì đúng vào 1 giờ 45 chiều ngày 18 tháng Sáu? Chỉ ban tổ chức được vào để chuẩn bị.",
+        "options_vi": [
+          "A. chỉ ban tổ chức được vào chuẩn bị, đúng quy định",
+          "B. khách có thể ngồi vào chỗ, chưa được vào",
+          "C. nhân viên sẽ chiếu slide, diễn giả đã đổi kế hoạch",
+          "D. trung tâm bắt đầu mở cửa trong ngày, không có thông tin giờ mở cửa"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "lay out",
+          "meaning": "bày ra, sắp sẵn"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "R750",
+    "title": "Reading 750 — Quyền xuất bản và đối soát đơn hàng",
+    "initial_tab": "exam",
+    "instructions": "Câu 1–4 điền vào đoạn Part 6. Câu 5–7 dựa trên tài liệu Part 7. Chọn đáp án phù hợp nhất và đánh dấu Phân vân nếu chưa chắc.",
+    "time_limit_sec": 450,
+    "passage": {
+      "label": "Reading • Parts 6–7",
+      "content": "PART 6 • Questions 1–4\n\nFrom: Editorial Services\nSubject: Revised procedure for exhibition catalogs\n\nA recent audit revealed that several photographs (1) _____ for use in our printed catalogs had also appeared in their digital counterparts without the photographers’ consent. Although the images have since been removed from our website, the incident has prompted us to review the way we (2) _____ permission to reproduce material.\n\nEffective immediately, editors must specify every intended format when contacting a rights holder. A reply authorizing print publication alone will no longer suffice for an online edition. (3) _____, a reply that expressly covers both formats will be accepted without further correspondence.\n\nPlease retain all such replies. (4) _____ Only after that review may the production team release the final files.\n\n──────────────\nPART 7 • Questions 5–7\n\nPine Press • Trade terms for bookshops\n\nOrders for at least 40 copies of a single title qualify for a 25% discount off the cover price. Smaller orders receive 10% off. If we divide an order into shipments because of a stock shortage, the original order quantity determines the discount on every shipment. Freight is waived on the first shipment only. We cover freight on subsequent shipments if the delay is attributable to us.\n\nPurchase order 881 • Ridge Books • April 3\nRiver Atlas — 48 copies at a cover price of $20 each\nCity Walks — 12 copies at a cover price of $10 each\nDelivery requested in one shipment by April 12.\n\nApril 9 • Message from Pine Press to Ridge Books\nWe dispatched all copies of City Walks and 30 copies of River Atlas this morning. A binding defect has held up the balance of the atlas order at our plant. We expect to send those copies on April 15. Our automated invoice for the second shipment may show a freight charge. Please disregard that line when remitting payment. We will issue a credit for it separately."
+    },
+    "questions": [
+      {
+        "num": 1,
+        "part": "part6",
+        "tag": "relative_clauses_participles",
+        "band": 750,
+        "prompt": "Which word or phrase best fits blank (1)?",
+        "options": [
+          "A. licensing",
+          "B. licensed",
+          "C. were licensed",
+          "D. license"
+        ],
+        "answer": "B",
+        "explanation_vi": "Động từ chính của mệnh đề sau that là had appeared. Cụm bổ nghĩa cho photographs mang nghĩa bị động, rút gọn từ that had been licensed for use.",
+        "full_sentence_vi": "Một cuộc kiểm tra gần đây cho thấy một số ảnh được cấp phép dùng trong các ca-ta-lô in cũng đã xuất hiện trong các phiên bản số tương ứng mà chưa có sự đồng ý của các nhiếp ảnh gia.",
+        "options_vi": [
+          "A. đang cấp phép, gán hành động chủ động cho ảnh",
+          "B. được cấp phép, phân từ quá khứ bổ nghĩa cho ảnh",
+          "C. đã được cấp phép, tạo thêm vị ngữ mà thiếu đại từ quan hệ",
+          "D. cấp phép, vừa chủ động vừa thừa vị ngữ"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "licensed for use",
+          "meaning": "được cấp phép sử dụng"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part6",
+        "tag": "vocab_business_collocation",
+        "band": 750,
+        "prompt": "Which word or phrase best fits blank (2)?",
+        "options": [
+          "A. grant",
+          "B. waive",
+          "C. revoke",
+          "D. obtain"
+        ],
+        "answer": "D",
+        "explanation_vi": "Xác định vai trò từ câu sau. Biên tập viên liên hệ chủ sở hữu quyền để xin phép, nên họ là bên nhận sự cho phép.",
+        "full_sentence_vi": "Dù các hình ảnh đã được gỡ khỏi trang web của chúng tôi, sự việc đã khiến chúng tôi xem xét lại cách xin phép sao chép tài liệu.",
+        "options_vi": [
+          "A. cấp phép, là vai trò của chủ quyền tác giả",
+          "B. miễn yêu cầu, trái quy trình đang siết chặt",
+          "C. thu hồi, thuộc thẩm quyền bên cấp phép",
+          "D. xin được, đúng vai trò bên sử dụng ảnh"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "obtain permission",
+          "meaning": "xin được sự cho phép"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part6",
+        "tag": "prepositions_conjunctions",
+        "band": 750,
+        "prompt": "Which word or phrase best fits blank (3)?",
+        "options": [
+          "A. In other words",
+          "B. For that reason",
+          "C. By contrast",
+          "D. For instance"
+        ],
+        "answer": "C",
+        "explanation_vi": "Đặt print publication alone cạnh both formats. Hai loại thư nhận hai cách xử lý trái ngược, một loại không đủ và loại kia được chấp thuận ngay.",
+        "full_sentence_vi": "Ngược lại, thư trả lời nêu rõ rằng cả hai định dạng đều được phép sẽ được chấp nhận mà không cần trao đổi thêm.",
+        "options_vi": [
+          "A. nói cách khác, câu sau đổi trường hợp",
+          "B. vì lý do đó, hai trường hợp không tạo quan hệ nhân quả",
+          "C. ngược lại, đối chiếu phạm vi hai giấy phép",
+          "D. chẳng hạn, trường hợp đủ điều kiện không minh họa cho trường hợp thiếu"
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "expressly",
+          "meaning": "một cách rõ ràng, minh thị"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part6",
+        "tag": "part6_context_insertion",
+        "band": 750,
+        "prompt": "Which sentence best fits blank (4)?",
+        "options": [
+          "A. The legal team will review them against the proposed publication formats.",
+          "B. A digital edition usually costs less to distribute.",
+          "C. You may discard them as soon as the layout is complete.",
+          "D. We have already sent the final files to the printer."
+        ],
+        "answer": "A",
+        "explanation_vi": "Them nối với replies ở trước, còn that review đòi hỏi một bước rà soát vừa nêu. Chỉ câu về bộ phận pháp lý tạo đủ hai liên kết.",
+        "full_sentence_vi": "Bộ phận pháp lý sẽ đối chiếu các thư trả lời đó với những định dạng xuất bản dự kiến.",
+        "options_vi": [
+          "A. Pháp chế đối chiếu thư với định dạng dự kiến, khớp hai câu kề bên",
+          "B. Phân phối bản số thường rẻ hơn, không đề cập rà soát",
+          "C. Có thể bỏ thư khi dàn trang xong, mâu thuẫn yêu cầu lưu giữ",
+          "D. Đã gửi tệp cuối cho nhà in, bỏ qua bước rà soát"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "review something against",
+          "meaning": "rà soát bằng cách đối chiếu với"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part7",
+        "tag": "part7_paraphrase_inference",
+        "band": 750,
+        "prompt": "What is the discounted cost of the books in the second shipment?",
+        "options": [
+          "A. $360",
+          "B. $324",
+          "C. $240",
+          "D. $270"
+        ],
+        "answer": "D",
+        "explanation_vi": "Lô sau còn 48 − 30 = 18 cuốn River Atlas. Đơn ban đầu có 48 cuốn cùng tựa nên cả hai lô đều được giảm 25%. Tính 18 × 20 × 0,75 = 270.",
+        "full_sentence_vi": "Tiền sách trong lô thứ hai sau chiết khấu là bao nhiêu? Tổng cộng 270 đô la.",
+        "options_vi": [
+          "A. 360 đô la là giá bìa chưa giảm",
+          "B. 324 đô la nếu tính nhầm mức giảm 10% cho 18 cuốn",
+          "C. 240 đô la tương ứng 16 cuốn sau giảm, sai số lượng",
+          "D. 270 đô la cho 18 cuốn giá 15 đô la mỗi cuốn"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "cover price",
+          "meaning": "giá bìa"
+        }
+      },
+      {
+        "num": 6,
+        "part": "part7",
+        "tag": "part7_paraphrase_inference",
+        "band": 750,
+        "prompt": "In the April 9 message, what is closest in meaning to “the balance”?",
+        "options": [
+          "A. An unpaid amount",
+          "B. The remaining copies",
+          "C. A difference in weight",
+          "D. A financial statement"
+        ],
+        "answer": "B",
+        "explanation_vi": "Trong held up the balance of the atlas order, lỗi đóng sách làm chậm hàng tại xưởng. Those copies xác nhận balance là phần sách còn lại.",
+        "full_sentence_vi": "Trong thư ngày 9 tháng Tư, từ “balance” gần nghĩa nhất với cụm nào? Đó là số bản sách còn lại.",
+        "options_vi": [
+          "A. khoản chưa thanh toán, dễ nhầm vì đoạn sau nói hóa đơn",
+          "B. các bản còn lại, được nhắc lại bằng those copies",
+          "C. chênh lệch trọng lượng, không bàn về cân nặng",
+          "D. báo cáo tài chính, không phải vật được gửi từ xưởng"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "the balance of an order",
+          "meaning": "phần còn lại của một đơn hàng"
+        }
+      },
+      {
+        "num": 7,
+        "part": "part7",
+        "tag": "part7_paraphrase_inference",
+        "band": 750,
+        "prompt": "Why may Ridge Books disregard the freight charge on the second invoice?",
+        "options": [
+          "A. It placed a single order for more than 40 books.",
+          "B. It requested delivery before April 15.",
+          "C. The publisher caused the delay.",
+          "D. The second shipment contains only one title."
+        ],
+        "answer": "C",
+        "explanation_vi": "Chính sách cho biết nhà xuất bản chịu phí vận chuyển lô sau khi họ gây chậm trễ. Lỗi đóng sách tại xưởng của Pine Press thỏa điều kiện đó.",
+        "full_sentence_vi": "Vì sao Ridge Books có thể bỏ qua khoản phí vận chuyển trên hóa đơn thứ hai? Vì sự chậm trễ do nhà xuất bản gây ra.",
+        "options_vi": [
+          "A. đặt hơn 40 sách, số lượng liên quan đến chiết khấu",
+          "B. yêu cầu giao trước 15 tháng Tư, riêng ngày yêu cầu không quyết định phí",
+          "C. nhà xuất bản gây chậm trễ, đúng ngoại lệ về cước",
+          "D. lô sau chỉ có một tựa, không phải điều kiện miễn cước"
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "attributable to",
+          "meaning": "do, có nguyên nhân từ"
+        }
+      }
+    ]
+  }
+]

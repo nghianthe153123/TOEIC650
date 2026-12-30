@@ -319,6 +319,7 @@ async function handleSubmitExam() {
       if (res?.structuredContent?.dashboard) state.dashboard = res.structuredContent.dashboard;
     }
     state.submitted = true;
+    state.showTranscript = true;
     state.submitting = false;
     stopAudio();
     showToast('🎯 Đã chấm điểm & lưu hồ sơ năng lực thành công!', 'success');
@@ -565,15 +566,15 @@ function renderExamTab() {
           </select>
           ${
             hasGlobal
-              ? state.submitted
-                ? `<button class="btn btn-ghost btn-xs" data-action="toggle-transcript">📜 ${state.showTranscript ? 'Ẩn Transcript' : 'Xem Transcript'}</button>`
-                : `<span style="font-size:11px;opacity:0.65;">🔒 Transcript mở sau khi nộp</span>`
+              ? `<button class="btn ${state.showTranscript ? 'btn-primary' : 'btn-secondary'} btn-xs" data-action="toggle-transcript">📜 ${
+                  state.showTranscript ? 'Ẩn Transcript' : state.submitted ? 'Xem Transcript' : 'Xem Transcript (Hỗ trợ)'
+                }</button>`
               : ''
           }
         </div>
       </div>
       ${
-        hasGlobal && state.submitted && state.showTranscript
+        hasGlobal && state.showTranscript
           ? `<div class="transcript-box">${state.exam.audio_script
               .map(l => `<div><b>[${escapeHtml(l.speaker)}]:</b> ${escapeHtml(l.text)}</div>`)
               .join('')}</div>`

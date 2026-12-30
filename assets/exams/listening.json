@@ -1,0 +1,1186 @@
+[
+  {
+    "exam_id": "L450",
+    "title": "Listening 450 — Nhận hàng và tham quan bảo tàng",
+    "initial_tab": "exam",
+    "instructions": "Nghe riêng câu 1 và 2. Đọc trước từng nhóm câu hỏi, rồi phát hội thoại tại câu 3 cho câu 3–5 và bài nói tại câu 6 cho câu 6–8. Đánh dấu Phân vân nếu chưa chắc.",
+    "time_limit_sec": 300,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part2",
+        "band": 450,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Where are the extra chairs?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. Six chairs.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. In the next room.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. At noon.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. Six chairs.",
+          "B. In the next room.",
+          "C. At noon."
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Ghế dự phòng ở đâu? — Trong phòng bên cạnh.",
+        "explanation_vi": "Where hỏi địa điểm. In the next room chỉ vị trí của ghế.",
+        "options_vi": [
+          "A. Sáu cái ghế — số lượng.",
+          "B. Trong phòng bên cạnh — đúng địa điểm.",
+          "C. Vào buổi trưa — thời gian."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "extra chairs",
+          "meaning": "ghế dự phòng"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part2",
+        "band": 450,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "When does the bakery open?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. At seven in the morning.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. Across the street.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. A loaf of bread.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. At seven in the morning.",
+          "B. Across the street.",
+          "C. A loaf of bread."
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Tiệm bánh mở cửa lúc nào? — Lúc bảy giờ sáng.",
+        "explanation_vi": "Nghe When rồi tìm giờ mở cửa. Seven có thể là số lượng nhưng đi với at và in the morning nên chỉ giờ.",
+        "options_vi": [
+          "A. Lúc bảy giờ sáng — đúng giờ mở cửa.",
+          "B. Bên kia đường — địa điểm.",
+          "C. Một ổ bánh mì — sản phẩm."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "bakery",
+          "meaning": "tiệm bánh"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part3",
+        "band": 450,
+        "tag": "part3_4_gist_detail",
+        "prompt": "Why is the woman there?",
+        "audio_lines": [
+          {
+            "text": "Hello, I'm here to pick up a box of printer paper for North Bank.",
+            "speaker": "F",
+            "pause_ms": 500
+          },
+          {
+            "text": "Of course. Could I see your order number?",
+            "speaker": "M",
+            "pause_ms": 500
+          },
+          {
+            "text": "It's on this email. The box looks heavy. Can you help me carry it to my car?",
+            "speaker": "F",
+            "pause_ms": 500
+          },
+          {
+            "text": "Sure. I'll get a cart from the back room.",
+            "speaker": "M",
+            "pause_ms": 500
+          }
+        ],
+        "options": [
+          "A. To open a bank account",
+          "B. To return a printer",
+          "C. To buy a car",
+          "D. To collect paper"
+        ],
+        "answer": "D",
+        "full_sentence_vi": "Người phụ nữ đến đó làm gì? — Để nhận một thùng giấy in.",
+        "explanation_vi": "Cụm I'm here to nêu mục đích. Pick up có nghĩa là đến nhận món đã đặt.",
+        "options_vi": [
+          "A. Mở tài khoản — North Bank chỉ là tên đơn vị.",
+          "B. Trả máy in — cô đến nhận giấy.",
+          "C. Mua ô tô — cô đã có xe.",
+          "D. Nhận giấy — collect đồng nghĩa với pick up."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "pick up",
+          "meaning": "đến nhận"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part3",
+        "band": 450,
+        "tag": "part3_4_gist_detail",
+        "prompt": "What does the man ask to see?",
+        "options": [
+          "A. A business card",
+          "B. An order number",
+          "C. A map",
+          "D. A passport"
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Người đàn ông muốn xem gì? — Mã đơn hàng của cô ấy.",
+        "explanation_vi": "Sau Could I see là thứ người đàn ông cần kiểm tra. Email chỉ là nơi lưu mã.",
+        "options_vi": [
+          "A. Danh thiếp — không được hỏi.",
+          "B. Mã đơn hàng — đúng thông tin cần xem.",
+          "C. Bản đồ — không hỏi đường.",
+          "D. Hộ chiếu — không yêu cầu giấy tờ tùy thân."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "order number",
+          "meaning": "mã đơn hàng"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part3",
+        "band": 450,
+        "tag": "part3_4_gist_detail",
+        "prompt": "What will the man do next?",
+        "options": [
+          "A. Get a cart",
+          "B. Send an email",
+          "C. Drive to a bank",
+          "D. Print a receipt"
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Người đàn ông sẽ làm gì tiếp theo? — Đi lấy xe đẩy.",
+        "explanation_vi": "I'll get a cart là lời hứa hành động ngay sau khi cô nhờ giúp chuyển thùng.",
+        "options_vi": [
+          "A. Lấy xe đẩy — anh vừa hứa.",
+          "B. Gửi email — cô đã có thư.",
+          "C. Lái xe đến ngân hàng — chỉ mang hàng ra xe.",
+          "D. In biên lai — không được nói tới."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "cart",
+          "meaning": "xe đẩy"
+        }
+      },
+      {
+        "num": 6,
+        "part": "part4",
+        "band": 450,
+        "tag": "part3_4_gist_detail",
+        "prompt": "Who is Eva?",
+        "audio_lines": [
+          {
+            "text": "Welcome to the Lake Street Museum. My name is Eva, and I'll be your guide today. Our tour starts in the garden. There, we'll see a collection of stone animals. We'll then go upstairs to look at some paintings. You can take photos in the garden, but please put your cameras away before we go upstairs. Photography is not allowed in the painting rooms. Now, please follow me through the green doors.",
+            "speaker": "F",
+            "pause_ms": 500
+          }
+        ],
+        "options": [
+          "A. An artist",
+          "B. A gardener",
+          "C. A tour guide",
+          "D. A photographer"
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Eva là ai? — Cô ấy là hướng dẫn viên tham quan.",
+        "explanation_vi": "Eva tự giới thiệu bằng I'll be your guide và dẫn khách đi qua các phòng.",
+        "options_vi": [
+          "A. Họa sĩ — cô giới thiệu tranh.",
+          "B. Người làm vườn — vườn là điểm dừng.",
+          "C. Hướng dẫn viên — đúng vai trò.",
+          "D. Nhiếp ảnh gia — cô chỉ nêu quy định chụp ảnh."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "tour guide",
+          "meaning": "hướng dẫn viên"
+        }
+      },
+      {
+        "num": 7,
+        "part": "part4",
+        "band": 450,
+        "tag": "part3_4_gist_detail",
+        "prompt": "Where will the group go first?",
+        "options": [
+          "A. A garden",
+          "B. A painting room",
+          "C. A café",
+          "D. A gift shop"
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Đoàn sẽ đến đâu đầu tiên? — Khu vườn.",
+        "explanation_vi": "Starts in đánh dấu điểm đầu tiên. Then mới chuyển sang khu trưng bày tranh.",
+        "options_vi": [
+          "A. Khu vườn — đúng điểm đầu.",
+          "B. Phòng tranh — điểm đến sau.",
+          "C. Quán cà phê — không nhắc đến.",
+          "D. Cửa hàng quà tặng — không có trong lịch."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "start in",
+          "meaning": "bắt đầu ở"
+        }
+      },
+      {
+        "num": 8,
+        "part": "part4",
+        "band": 450,
+        "tag": "part3_4_gist_detail",
+        "prompt": "What is prohibited in the painting rooms?",
+        "options": [
+          "A. Talking",
+          "B. Sitting down",
+          "C. Taking notes",
+          "D. Taking photos"
+        ],
+        "answer": "D",
+        "full_sentence_vi": "Điều gì bị cấm trong phòng tranh? — Chụp ảnh.",
+        "explanation_vi": "Prohibited tương ứng với not allowed. Phải phân biệt quy định ở khu vườn với quy định trong phòng tranh.",
+        "options_vi": [
+          "A. Nói chuyện — không có lệnh cấm này.",
+          "B. Ngồi xuống — không nhắc tới.",
+          "C. Ghi chép — không có quy định.",
+          "D. Chụp ảnh — bị cấm trong phòng tranh."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "prohibited",
+          "meaning": "bị cấm"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "L550",
+    "title": "Listening 550 — Đổi phòng họp và sửa thang máy",
+    "initial_tab": "exam",
+    "instructions": "Nghe riêng câu 1 và 2. Đọc trước từng nhóm câu hỏi, rồi phát hội thoại tại câu 3 cho câu 3–5 và bài nói tại câu 6 cho câu 6–8. Đánh dấu Phân vân nếu chưa chắc.",
+    "time_limit_sec": 300,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part2",
+        "band": 550,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Who is leading the sales workshop?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. Sales rose last year.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. In the workshop downstairs.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. Ms. Park from marketing.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. Sales rose last year.",
+          "B. In the workshop downstairs.",
+          "C. Ms. Park from marketing."
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Ai sẽ phụ trách buổi tập huấn bán hàng? — Cô Park ở bộ phận tiếp thị.",
+        "explanation_vi": "Who cần tên người. Sales dễ khiến bạn chọn câu nói về con số bán hàng.",
+        "options_vi": [
+          "A. Doanh số tăng năm ngoái — không chỉ người.",
+          "B. Ở xưởng tầng dưới — chỉ nơi chốn.",
+          "C. Cô Park bên tiếp thị — đúng người phụ trách."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "lead a workshop",
+          "meaning": "chủ trì buổi tập huấn"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part2",
+        "band": 550,
+        "tag": "part2_wh_questions",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "How did you send the samples?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. They were simple to make.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. By express mail.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. Three samples in all.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. They were simple to make.",
+          "B. By express mail.",
+          "C. Three samples in all."
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Bạn đã gửi hàng mẫu bằng cách nào? — Qua dịch vụ chuyển phát nhanh.",
+        "explanation_vi": "How đi với send để hỏi phương thức gửi. Đừng nhầm samples với simple có âm gần giống.",
+        "options_vi": [
+          "A. Chúng dễ làm — nói về sản xuất.",
+          "B. Bằng chuyển phát nhanh — đúng phương thức.",
+          "C. Tổng cộng ba mẫu — chỉ số lượng."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "express mail",
+          "meaning": "chuyển phát nhanh"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part3",
+        "band": 550,
+        "tag": "part3_4_gist_detail",
+        "prompt": "What are the speakers preparing for?",
+        "audio_lines": [
+          {
+            "text": "Have you set up the small conference room for tomorrow's training session?",
+            "speaker": "F",
+            "pause_ms": 500
+          },
+          {
+            "text": "I was about to, but ten more people just signed up. There aren't enough seats in there now.",
+            "speaker": "M",
+            "pause_ms": 500
+          },
+          {
+            "text": "The cafeteria is available after lunch, and it has a projector. Why don't we use that space instead?",
+            "speaker": "F",
+            "pause_ms": 500
+          },
+          {
+            "text": "Good idea. I'll email everyone the new location right away. Could you put a sign on the conference room door?",
+            "speaker": "M",
+            "pause_ms": 500
+          }
+        ],
+        "options": [
+          "A. A lunch order",
+          "B. A job interview",
+          "C. A product launch",
+          "D. A training event"
+        ],
+        "answer": "D",
+        "full_sentence_vi": "Hai người đang chuẩn bị cho việc gì? — Một buổi đào tạo.",
+        "explanation_vi": "Cụm tomorrow's training session cho biết sự kiện. Cafeteria được nhắc đến vì có thể dùng làm địa điểm.",
+        "options_vi": [
+          "A. Đơn đặt bữa trưa — after lunch chỉ thời gian.",
+          "B. Phỏng vấn — không có ứng viên.",
+          "C. Ra mắt sản phẩm — không đề cập sản phẩm.",
+          "D. Buổi đào tạo — cùng nghĩa với training session."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "training session",
+          "meaning": "buổi đào tạo"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part3",
+        "band": 550,
+        "tag": "part3_4_gist_detail",
+        "prompt": "Why is a different space needed?",
+        "options": [
+          "A. More people have registered.",
+          "B. A projector is broken.",
+          "C. Lunch has been delayed.",
+          "D. A door is locked."
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Vì sao cần đổi địa điểm? — Có thêm người đăng ký.",
+        "explanation_vi": "Ten more people just signed up khiến số chỗ ngồi không đủ. Signed up đồng nghĩa với registered.",
+        "options_vi": [
+          "A. Thêm người đăng ký — nguyên nhân thiếu chỗ.",
+          "B. Máy chiếu hỏng — chỉ biết nơi mới có máy.",
+          "C. Bữa trưa bị hoãn — không có thay đổi giờ ăn.",
+          "D. Cửa bị khóa — chỉ định dán thông báo."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "sign up",
+          "meaning": "đăng ký tham gia"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part3",
+        "band": 550,
+        "tag": "part3_4_gist_detail",
+        "prompt": "What does the man ask the woman to do?",
+        "options": [
+          "A. Send a group email",
+          "B. Order more chairs",
+          "C. Post a notice",
+          "D. Reserve a projector"
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Người đàn ông nhờ người phụ nữ làm gì? — Dán thông báo trên cửa.",
+        "explanation_vi": "Phân biệt I'll email là việc anh tự làm với Could you là lời nhờ cô ấy.",
+        "options_vi": [
+          "A. Gửi thư chung — việc của người đàn ông.",
+          "B. Đặt thêm ghế — họ chọn đổi phòng.",
+          "C. Dán thông báo — tương ứng put a sign on the door.",
+          "D. Đặt máy chiếu — nơi mới đã có."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "post a notice",
+          "meaning": "dán thông báo"
+        }
+      },
+      {
+        "num": 6,
+        "part": "part4",
+        "band": 550,
+        "tag": "part3_4_gist_detail",
+        "prompt": "Who is the message intended for?",
+        "audio_lines": [
+          {
+            "text": "Good afternoon, residents of Birch Court. This is a message from your building manager. A technician will be here on Friday to replace a part in the east elevator. The work was originally scheduled for Thursday, but the part won't arrive until Thursday evening. While the repairs are in progress, please use the elevator near the laundry room. If you need help moving heavy items that day, call the front desk in advance so we can arrange assistance.",
+            "speaker": "F",
+            "pause_ms": 500
+          }
+        ],
+        "options": [
+          "A. People living in a building",
+          "B. Elevator technicians",
+          "C. New managers",
+          "D. Delivery drivers"
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Lời nhắn dành cho ai? — Cư dân của tòa nhà.",
+        "explanation_vi": "Lời chào residents of Birch Court xác định người nghe. Building manager là người nói.",
+        "options_vi": [
+          "A. Người sống trong tòa nhà — đúng nghĩa residents.",
+          "B. Thợ thang máy — đến sửa chữa.",
+          "C. Quản lý mới — quản lý là người nói.",
+          "D. Tài xế giao hàng — chỉ nhắc linh kiện sẽ đến."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "resident",
+          "meaning": "cư dân"
+        }
+      },
+      {
+        "num": 7,
+        "part": "part4",
+        "band": 550,
+        "tag": "part3_4_gist_detail",
+        "prompt": "Why was the work postponed?",
+        "options": [
+          "A. The manager is away.",
+          "B. A required part will arrive late.",
+          "C. The laundry room is closed.",
+          "D. A technician is ill."
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Vì sao việc sửa chữa bị hoãn? — Linh kiện cần thiết sẽ đến muộn.",
+        "explanation_vi": "Won't arrive until Thursday evening nghĩa là đến tối thứ Năm mới có linh kiện, nên phải sửa vào thứ Sáu.",
+        "options_vi": [
+          "A. Quản lý đi vắng — không nêu.",
+          "B. Linh kiện đến muộn — đúng nguyên nhân.",
+          "C. Phòng giặt đóng cửa — chỉ dùng làm mốc.",
+          "D. Thợ bị ốm — không có thông tin."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "postpone",
+          "meaning": "hoãn lại"
+        }
+      },
+      {
+        "num": 8,
+        "part": "part4",
+        "band": 550,
+        "tag": "part3_4_gist_detail",
+        "prompt": "What should listeners do if they need help with heavy items?",
+        "options": [
+          "A. Wait by the east elevator",
+          "B. Visit the laundry room",
+          "C. Contact a supplier",
+          "D. Phone the front desk beforehand"
+        ],
+        "answer": "D",
+        "full_sentence_vi": "Nếu cần giúp chuyển đồ nặng, người nghe nên làm gì? — Gọi trước cho lễ tân.",
+        "explanation_vi": "Sau If you need help là chỉ dẫn call the front desk in advance. In advance có nghĩa là báo trước.",
+        "options_vi": [
+          "A. Chờ ở thang phía đông — thang đang sửa.",
+          "B. Đến phòng giặt — chỉ là mốc tìm thang khác.",
+          "C. Liên hệ nhà cung cấp — không được yêu cầu.",
+          "D. Gọi trước cho lễ tân — đúng hướng dẫn."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "in advance",
+          "meaning": "trước khi việc diễn ra"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "L650",
+    "title": "Listening 650 — In ấn và thay đổi lịch hội thảo",
+    "initial_tab": "exam",
+    "instructions": "Nghe riêng câu 1 và 2. Đọc trước từng nhóm câu hỏi, rồi phát hội thoại tại câu 3 cho câu 3–5 và bài nói tại câu 6 cho câu 6–8. Đánh dấu Phân vân nếu chưa chắc.",
+    "time_limit_sec": 300,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part2",
+        "band": 650,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Would you like me to forward the invoice?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. Accounting already sent me a copy.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. Straight ahead on the left.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. Our voices sound alike.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. Accounting already sent me a copy.",
+          "B. Straight ahead on the left.",
+          "C. Our voices sound alike."
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Bạn có muốn tôi chuyển tiếp hóa đơn không? — Tôi đã nhận được một bản từ bộ phận kế toán rồi.",
+        "explanation_vi": "Người đáp đã có bản sao, tức là gián tiếp từ chối đề nghị chuyển thư.",
+        "options_vi": [
+          "A. Kế toán đã gửi tôi một bản — không cần gửi nữa.",
+          "B. Đi thẳng bên trái — hiểu nhầm forward là hướng đi.",
+          "C. Giọng chúng tôi giống nhau — voices gần âm invoice."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "forward an invoice",
+          "meaning": "chuyển tiếp hóa đơn"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part2",
+        "band": 650,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Should we take a taxi or walk to the venue?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. A tax form, I think.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. She gave a great talk.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. It's only a block away.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. A tax form, I think.",
+          "B. She gave a great talk.",
+          "C. It's only a block away."
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Ta nên đi taxi hay đi bộ đến địa điểm tổ chức? — Chỉ cách đây một dãy nhà thôi.",
+        "explanation_vi": "Khoảng cách rất ngắn ngầm gợi ý đi bộ. Câu trả lời không cần lặp lại một trong hai phương án.",
+        "options_vi": [
+          "A. Tôi nghĩ là mẫu đơn thuế — tax gần âm taxi.",
+          "B. Cô ấy diễn thuyết rất hay — talk gần âm walk.",
+          "C. Chỉ cách một dãy nhà — lý do đi bộ."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "a block away",
+          "meaning": "cách một dãy nhà"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part3",
+        "band": 650,
+        "tag": "part3_4_gist_detail",
+        "prompt": "Why does Mira call?",
+        "audio_lines": [
+          {
+            "text": "Hi, this is Mira from Oak Dental. The brochures you printed look great, but I just noticed we gave you our old phone number.",
+            "speaker": "F",
+            "pause_ms": 500
+          },
+          {
+            "text": "We could print another batch, but with the rush fee that would take you over budget. How about covering the number with small printed labels?",
+            "speaker": "M",
+            "pause_ms": 500
+          },
+          {
+            "text": "That would work, provided they match the background. We're handing these out at a health fair on Saturday.",
+            "speaker": "F",
+            "pause_ms": 500
+          },
+          {
+            "text": "I'll send you a digital preview in the next ten minutes. If you approve it by noon, I can have the labels ready tomorrow.",
+            "speaker": "M",
+            "pause_ms": 500
+          }
+        ],
+        "options": [
+          "A. To request a refund",
+          "B. To correct contact information",
+          "C. To book a dental visit",
+          "D. To change a delivery address"
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Vì sao Mira gọi điện? — Để sửa thông tin liên hệ trên tờ gấp.",
+        "explanation_vi": "Sau but mới là vấn đề. Mira đã cung cấp số điện thoại cũ cho nhà in.",
+        "options_vi": [
+          "A. Yêu cầu hoàn tiền — không yêu cầu.",
+          "B. Sửa thông tin liên hệ — thay số điện thoại cũ.",
+          "C. Đặt lịch khám — tên phòng khám là nơi cô làm việc.",
+          "D. Đổi địa chỉ giao hàng — sai thông tin cần sửa."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "brochure",
+          "meaning": "tờ gấp giới thiệu"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part3",
+        "band": 650,
+        "tag": "part3_4_gist_detail",
+        "prompt": "Why does the man suggest using labels?",
+        "options": [
+          "A. To make the text larger",
+          "B. To advertise a new service",
+          "C. To use leftover supplies",
+          "D. To keep costs within budget"
+        ],
+        "answer": "D",
+        "full_sentence_vi": "Vì sao người đàn ông đề xuất dùng nhãn dán? — Để chi phí không vượt ngân sách.",
+        "explanation_vi": "In lại kèm rush fee sẽ take you over budget. Nhãn dán là cách tránh khoản vượt chi đó.",
+        "options_vi": [
+          "A. Phóng to chữ — không nêu kích cỡ.",
+          "B. Quảng bá dịch vụ mới — chỉ cần sửa số.",
+          "C. Tận dụng vật tư thừa — chưa nói còn nhãn.",
+          "D. Giữ chi phí trong ngân sách — tránh phí in gấp."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "rush fee",
+          "meaning": "phụ phí làm gấp"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part3",
+        "band": 650,
+        "tag": "part3_4_gist_detail",
+        "prompt": "What will the man most likely do next?",
+        "options": [
+          "A. Attend a health fair",
+          "B. Reprint all the brochures",
+          "C. Send a design for review",
+          "D. Confirm a phone appointment"
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Người đàn ông có khả năng làm gì tiếp theo? — Gửi bản xem trước để Mira kiểm tra.",
+        "explanation_vi": "In the next ten minutes đi với send a digital preview. In nhãn còn phụ thuộc vào việc Mira duyệt trước trưa.",
+        "options_vi": [
+          "A. Dự hội chợ sức khỏe — sự kiện của khách hàng.",
+          "B. In lại toàn bộ — đã chọn nhãn dán.",
+          "C. Gửi mẫu để xem xét — đúng lời hứa.",
+          "D. Xác nhận lịch hẹn qua điện thoại — không nhắc tới."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "digital preview",
+          "meaning": "bản xem trước trên thiết bị điện tử"
+        }
+      },
+      {
+        "num": 6,
+        "part": "part4",
+        "band": 650,
+        "tag": "part3_4_gist_detail",
+        "prompt": "What prompted the program change?",
+        "audio_lines": [
+          {
+            "text": "Before we break for lunch, there's a change to this afternoon's program. Our guest speaker on urban farming is still on the train, so we're swapping her talk with the composting demonstration. The times printed in your program will stay the same, and both sessions will still be in the courtyard. If you've signed up to help with the demonstration, please meet me by the tool shed fifteen minutes before it starts. We'll need to set out the containers together.",
+            "speaker": "F",
+            "pause_ms": 500
+          }
+        ],
+        "options": [
+          "A. A shortage of tools",
+          "B. A speaker's delayed arrival",
+          "C. A change of venue",
+          "D. A longer lunch break"
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Điều gì dẫn đến thay đổi chương trình? — Diễn giả đến muộn.",
+        "explanation_vi": "Still on the train cho biết diễn giả chưa đến kịp. Vì vậy ban tổ chức đảo thứ tự hai buổi.",
+        "options_vi": [
+          "A. Thiếu dụng cụ — chỉ nhắc nhà kho.",
+          "B. Diễn giả đến muộn — vẫn ở trên tàu.",
+          "C. Đổi địa điểm — cả hai vẫn ở sân.",
+          "D. Nghỉ trưa lâu hơn — giờ in sẵn giữ nguyên."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "swap",
+          "meaning": "hoán đổi"
+        }
+      },
+      {
+        "num": 7,
+        "part": "part4",
+        "band": 650,
+        "tag": "part3_4_gist_detail",
+        "prompt": "Printed program — 1:00 Urban farming · 2:30 Composting · 3:30 Tea · 4:00 Closing remarks. When will the urban farming talk now begin?",
+        "options": [
+          "A. At 2:30 P.M.",
+          "B. At 1:00 P.M.",
+          "C. At 3:30 P.M.",
+          "D. At 4:00 P.M."
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Theo lịch đã điều chỉnh, bài nói về canh tác đô thị bắt đầu lúc nào? — 2 giờ 30 chiều.",
+        "explanation_vi": "Swapping her talk with the composting demonstration nghĩa là hai buổi đổi chỗ cho nhau. Lấy giờ ban đầu của buổi ủ phân trong lịch.",
+        "options_vi": [
+          "A. 2 giờ 30 — giờ cũ của buổi ủ phân.",
+          "B. 1 giờ — giờ cũ của bài nói.",
+          "C. 3 giờ 30 — giờ uống trà.",
+          "D. 4 giờ — giờ bế mạc."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "composting",
+          "meaning": "ủ phân hữu cơ"
+        }
+      },
+      {
+        "num": 8,
+        "part": "part4",
+        "band": 650,
+        "tag": "part3_4_gist_detail",
+        "prompt": "What are volunteers asked to do before the demonstration?",
+        "options": [
+          "A. Collect train tickets",
+          "B. Print new schedules",
+          "C. Welcome a guest at the station",
+          "D. Gather beside a storage shed"
+        ],
+        "answer": "D",
+        "full_sentence_vi": "Tình nguyện viên được yêu cầu làm gì trước buổi trình diễn? — Đến gặp người nói cạnh kho dụng cụ.",
+        "explanation_vi": "If you've signed up to help xác định nhóm tình nguyện viên. Meet me by the tool shed nêu điểm tập trung.",
+        "options_vi": [
+          "A. Thu vé tàu — tàu chỉ liên quan diễn giả.",
+          "B. In lịch mới — không được yêu cầu.",
+          "C. Đón khách ở ga — không ai được giao việc này.",
+          "D. Tập trung cạnh nhà kho — đúng điểm hẹn."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "tool shed",
+          "meaning": "kho dụng cụ"
+        }
+      }
+    ]
+  },
+  {
+    "exam_id": "L750",
+    "title": "Listening 750 — Điều khoản hợp đồng và phân bổ ngân sách",
+    "initial_tab": "exam",
+    "instructions": "Nghe riêng câu 1 và 2. Đọc trước từng nhóm câu hỏi, rồi phát hội thoại tại câu 3 cho câu 3–5 và bài nói tại câu 6 cho câu 6–8. Đánh dấu Phân vân nếu chưa chắc.",
+    "time_limit_sec": 300,
+    "questions": [
+      {
+        "num": 1,
+        "part": "part2",
+        "band": 750,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Didn't the supplier promise us a discount on bulk orders?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. I ordered the soup.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. We're ten units short of the minimum.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. The counter is over there.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. I ordered the soup.",
+          "B. We're ten units short of the minimum.",
+          "C. The counter is over there."
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Chẳng phải nhà cung cấp đã hứa giảm giá cho đơn hàng lớn sao? — Chúng ta còn thiếu mười đơn vị mới đạt mức tối thiểu.",
+        "explanation_vi": "Lời đáp giải thích vì sao chưa được giảm giá dù có thỏa thuận. Short of nói về phần còn thiếu để đạt ngưỡng.",
+        "options_vi": [
+          "A. Tôi đã gọi súp — nhầm nghĩa order.",
+          "B. Thiếu mười đơn vị mới đủ mức tối thiểu — giải thích điều kiện chưa đạt.",
+          "C. Quầy ở đằng kia — counter không liên quan discount."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "short of",
+          "meaning": "thiếu so với mức cần thiết"
+        }
+      },
+      {
+        "num": 2,
+        "part": "part2",
+        "band": 750,
+        "tag": "part2_indirect_responses",
+        "prompt": "Mark the best response to what you hear.",
+        "hide_option_text_until_submit": true,
+        "audio_lines": [
+          {
+            "text": "Why don't we release the figures this afternoon?",
+            "speaker": "F",
+            "pause_ms": 850
+          },
+          {
+            "text": "A. They still need the director's sign-off.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "B. I figured out the route.",
+            "speaker": "M",
+            "pause_ms": 850
+          },
+          {
+            "text": "C. No, the lease is up in May.",
+            "speaker": "M",
+            "pause_ms": 850
+          }
+        ],
+        "options": [
+          "A. They still need the director's sign-off.",
+          "B. I figured out the route.",
+          "C. No, the lease is up in May."
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Hay là ta công bố số liệu chiều nay? — Chúng vẫn cần được giám đốc phê duyệt.",
+        "explanation_vi": "Why don't we đưa ra đề xuất. Việc còn thiếu phê duyệt là trở ngại, hàm ý chưa thể công bố ngay.",
+        "options_vi": [
+          "A. Số liệu còn cần giám đốc duyệt — nêu điều kiện còn thiếu.",
+          "B. Tôi đã tìm được đường — figured out khác figures.",
+          "C. Không, hợp đồng thuê hết hạn tháng Năm — lease gần âm release."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "sign-off",
+          "meaning": "sự phê duyệt chính thức"
+        }
+      },
+      {
+        "num": 3,
+        "part": "part3",
+        "band": 750,
+        "tag": "part3_4_gist_detail",
+        "prompt": "What are the speakers weighing?",
+        "audio_lines": [
+          {
+            "text": "The landlord's agreed to waive the first month's rent on the riverside unit, but we'd have to sign for three years.",
+            "speaker": "F",
+            "pause_ms": 500
+          },
+          {
+            "text": "Three years? Our biggest client's contract comes up for renewal in just six months.",
+            "speaker": "M",
+            "pause_ms": 500
+          },
+          {
+            "text": "I see your point. The unit by the station is available on a monthly basis, though we'd have to pay to install shelving.",
+            "speaker": "F",
+            "pause_ms": 500
+          },
+          {
+            "text": "Actually, the outgoing tenant offered to leave the shelves in place for a nominal sum. I'll find out whether that offer still stands before we get back to either landlord.",
+            "speaker": "M",
+            "pause_ms": 500
+          }
+        ],
+        "options": [
+          "A. Whether to acquire a competitor",
+          "B. How to retain a client",
+          "C. Which premises to rent",
+          "D. When to replace a supplier"
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Hai người đang cân nhắc điều gì? — Nên thuê mặt bằng nào.",
+        "explanation_vi": "Landlord, rent và tenant đều chỉ việc thuê nhà. Hai người so sánh thời hạn thuê và chi phí ở hai địa điểm.",
+        "options_vi": [
+          "A. Có mua lại đối thủ không — không nói đến mua bán doanh nghiệp.",
+          "B. Cách giữ khách — hợp đồng khách chỉ là yếu tố rủi ro.",
+          "C. Thuê mặt bằng nào — đúng quyết định cần cân nhắc.",
+          "D. Khi nào đổi nhà cung cấp — không đề cập."
+        ],
+        "key_vocab": {
+          "type": "vocab",
+          "term": "premises",
+          "meaning": "mặt bằng kinh doanh"
+        }
+      },
+      {
+        "num": 4,
+        "part": "part3",
+        "band": 750,
+        "tag": "part3_4_gist_detail",
+        "prompt": "Why does the man mention a client's contract?",
+        "options": [
+          "A. To highlight the risk of a long commitment",
+          "B. To announce a lost account",
+          "C. To justify increasing rent",
+          "D. To recommend a six-month lease"
+        ],
+        "answer": "A",
+        "full_sentence_vi": "Vì sao người đàn ông nhắc đến hợp đồng với khách hàng? — Để nêu rủi ro khi cam kết thuê dài hạn.",
+        "explanation_vi": "Hợp đồng lớn sắp đến kỳ gia hạn sau sáu tháng, còn hợp đồng thuê kéo dài ba năm. Doanh thu tương lai chưa chắc chắn.",
+        "options_vi": [
+          "A. Nêu rủi ro cam kết dài hạn — đúng hàm ý.",
+          "B. Thông báo mất khách — chưa có kết quả gia hạn.",
+          "C. Biện minh tăng tiền thuê — họ là bên thuê.",
+          "D. Đề nghị thuê sáu tháng — sáu tháng là thời gian đến kỳ gia hạn hợp đồng khách."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "come up for renewal",
+          "meaning": "đến kỳ gia hạn"
+        }
+      },
+      {
+        "num": 5,
+        "part": "part3",
+        "band": 750,
+        "tag": "part3_4_gist_detail",
+        "prompt": "What will the man most likely verify?",
+        "options": [
+          "A. Whether the first month is free",
+          "B. Whether a train route will reopen",
+          "C. Whether the client has moved",
+          "D. Whether existing shelves can be kept cheaply"
+        ],
+        "answer": "D",
+        "full_sentence_vi": "Người đàn ông có khả năng sẽ xác minh việc gì? — Liệu có thể giữ lại kệ hiện có với chi phí thấp không.",
+        "explanation_vi": "That offer chỉ đề nghị của người sắp chuyển đi. A nominal sum là khoản tiền nhỏ mang tính tượng trưng.",
+        "options_vi": [
+          "A. Tháng đầu miễn phí không — chủ nhà đã đồng ý.",
+          "B. Tuyến tàu có mở lại không — nhà ga chỉ là mốc vị trí.",
+          "C. Khách đã chuyển đi chưa — nhầm khách hàng với bên thuê cũ.",
+          "D. Có thể giữ kệ với giá thấp không — đúng đề nghị cần kiểm tra."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "a nominal sum",
+          "meaning": "một khoản tiền tượng trưng"
+        }
+      },
+      {
+        "num": 6,
+        "part": "part4",
+        "band": 750,
+        "tag": "part3_4_gist_detail",
+        "prompt": "How will the revised funding plan differ from the original one?",
+        "audio_lines": [
+          {
+            "text": "An update for branch supervisors regarding the equipment fund. We had planned to divide the remaining funds equally among all branches. However, since our insurer now requires certified locks on storage cabinets, requests related to compliance will take precedence. That doesn't rule out other purchases. Just hold off on placing those orders until we've covered the mandatory upgrades. To avoid paying twice, check whether your maintenance agreement includes replacement locks before submitting a request. You'll find the agreements in the shared drive under Facilities.",
+            "speaker": "F",
+            "pause_ms": 500
+          }
+        ],
+        "options": [
+          "A. Funds will be divided equally.",
+          "B. Insurers will reimburse all costs.",
+          "C. Larger branches will receive more.",
+          "D. Required improvements will be prioritized."
+        ],
+        "answer": "D",
+        "full_sentence_vi": "Kế hoạch cấp vốn mới khác kế hoạch ban đầu thế nào? — Các hạng mục bắt buộc sẽ được ưu tiên.",
+        "explanation_vi": "However đánh dấu thay đổi từ chia đều sang ưu tiên yêu cầu đáp ứng quy định bảo hiểm. Take precedence nghĩa là được xét trước.",
+        "options_vi": [
+          "A. Chia đều — kế hoạch cũ.",
+          "B. Bảo hiểm hoàn toàn bộ chi phí — họ chỉ đặt yêu cầu.",
+          "C. Chi nhánh lớn nhận nhiều hơn — không xét quy mô.",
+          "D. Ưu tiên cải tiến bắt buộc — đúng nguyên tắc mới."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "take precedence",
+          "meaning": "được ưu tiên"
+        }
+      },
+      {
+        "num": 7,
+        "part": "part4",
+        "band": 750,
+        "tag": "part3_4_gist_detail",
+        "prompt": "What does the speaker imply about other equipment purchases?",
+        "options": [
+          "A. They must be canceled.",
+          "B. They have already been approved.",
+          "C. They may proceed after mandatory costs are covered.",
+          "D. They require a new insurance policy."
+        ],
+        "answer": "C",
+        "full_sentence_vi": "Người nói ngụ ý gì về việc mua thiết bị khác? — Vẫn có thể mua sau khi đã lo đủ chi phí nâng cấp bắt buộc.",
+        "explanation_vi": "Doesn't rule out giữ khả năng mua, còn hold off yêu cầu hoãn. Không có cam kết chắc chắn rằng mọi đơn đều được duyệt.",
+        "options_vi": [
+          "A. Phải hủy — chỉ hoãn.",
+          "B. Đã được duyệt — chưa bảo đảm kinh phí.",
+          "C. Có thể tiến hành sau khi chi đủ cho hạng mục bắt buộc — đúng cả hai điều kiện.",
+          "D. Cần hợp đồng bảo hiểm mới — không nêu."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "hold off on",
+          "meaning": "trì hoãn việc gì"
+        }
+      },
+      {
+        "num": 8,
+        "part": "part4",
+        "band": 750,
+        "tag": "part3_4_gist_detail",
+        "prompt": "What should supervisors establish before requesting money for locks?",
+        "options": [
+          "A. How much each branch earned",
+          "B. Whether replacement is already covered",
+          "C. Where spare keys are kept",
+          "D. When the insurer will visit"
+        ],
+        "answer": "B",
+        "full_sentence_vi": "Trước khi xin tiền mua khóa, các quản lý cần xác định điều gì? — Việc thay khóa đã nằm trong hợp đồng bảo trì hay chưa.",
+        "explanation_vi": "To avoid paying twice nêu mục đích. Đọc hợp đồng hiện tại để kiểm tra dịch vụ đã bao gồm thay khóa chưa.",
+        "options_vi": [
+          "A. Doanh thu từng chi nhánh — không phải tiêu chí.",
+          "B. Việc thay khóa đã được bao trả chưa — tránh trả hai lần.",
+          "C. Chìa dự phòng cất ở đâu — không phải vấn đề.",
+          "D. Khi nào bảo hiểm đến — không có lịch kiểm tra."
+        ],
+        "key_vocab": {
+          "type": "collocation",
+          "term": "maintenance agreement",
+          "meaning": "hợp đồng bảo trì"
+        }
+      }
+    ]
+  }
+]

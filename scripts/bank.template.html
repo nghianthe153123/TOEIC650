@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ngân hàng đề · TOEIC 650</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f9;color:#142846;font:16px/1.55 system-ui,sans-serif}
+main{width:min(1060px,92%);margin:36px auto}header{padding:26px 30px;background:#112d49;color:white;border-radius:18px}
+small,strong,summary{font-weight:700}header small{color:#84e5cd;letter-spacing:2px}
+h1,h2,h3,p{margin:6px 0 12px}h1{font-size:clamp(26px,4vw,38px)}h2{margin-top:26px}
+button,select,a{font:inherit;cursor:pointer;color:#06665c;font-weight:600}
+button,select{border:1px solid #c7d6df;background:white;padding:9px 15px;border-radius:10px}
+button:hover,select:hover{border-color:#06796d;background:#e9f7f4}
+.primary{background:#087268;color:white;border-color:transparent}.primary:hover{background:#005349}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:14px}
+article,details,aside{padding:19px;background:white;border:1px solid #dce4ea;border-radius:14px;margin:12px 0}
+.grid article{display:flex;flex-direction:column;align-items:start;margin:0}.grid button{margin-top:auto}
+small,.muted{color:#50667b}summary,label{cursor:pointer}img{width:100%;max-width:580px;display:block}
+.choice{display:block;padding:9px;border-radius:8px;margin:5px 0;background:#f3f6fa}
+.choice:has(:checked){background:#deebff}.choice.good,.solution{background:#e4f6ee}.choice.bad{background:#ffe8e6}
+.solution{padding:15px;border-radius:10px;margin-top:12px}.pre{white-space:pre-wrap}
+.reading{display:grid;grid-template-columns:1fr 1fr;gap:16px}aside{position:sticky;top:10px;align-self:start;max-height:92vh;overflow:auto}
+@media(max-width:780px){.reading{display:block}aside{position:static;max-height:none}main{margin-top:14px}header{padding:20px}}
+#study4 a{border:1px solid #c7d6df;padding:7px 12px;text-decoration:none;border-radius:8px}
+#study4 a:hover,#study4 a:focus{background:#e4f6ee}
+</style>
+<main>
+<section id="home">
+<header><small>TOEIC 650　 /　 LISTENING + READING</small><h1>Ngân hàng đề luyện tập</h1><div id="stats"></div></header>
+<p><a href="#study4">Đến 57 đề STUDY4 ↓</a></p>
+<div class="row"><select id="band" aria-label="Mức luyện tập"><option value="">Tất cả mức</option><option>450</option><option>550</option><option>650</option><option>750</option></select>
+<select id="part" aria-label="Phần thi"><option value="">Tất cả Part</option></select>
+<button id="reset">Xóa bộ lọc</button></div>
+<p class="muted" id="guide"></p>
+<h2>Đề tự biên soạn</h2><p>Lọc theo Part để tìm đề có phần đó. Nộp bài để xem bản dịch và cách loại đáp án. Kết quả chỉ hiện trong lần làm này, không ghi vào hồ sơ học tập.</p>
+<div class="grid" id="list"></div>
+<h2>Đề mẫu ETS · ST-05</h2>
+<p><a id="pdf" target="_blank" rel="noopener">Mở đề gốc và kịch bản nghe ↗</a> · <a href="https://www.iibc-global.org/english/toeic/test/lr/about/format.html" target="_blank" rel="noopener">Nghe mẫu theo Part tại IIBC ↗</a></p>
+<p>Tra theo số câu trong PDF. Đáp án lấy từ bảng cuối đề, lời giải tiếng Việt do nhóm biên soạn. Bộ mẫu chỉ gồm một số câu trong mỗi Part.</p>
+<div id="solutions"></div>
+<section id="study4">
+<h2>57 đề đủ 200 câu trên STUDY4</h2>
+<p>120 phút · 7 Part · Mức hỗn hợp, chưa đánh giá từng câu. Các liên kết này nằm ngoài bộ lọc và có thể yêu cầu đăng nhập.</p>
+<p>Ưu tiên 50 đề trong 5 bộ đầu để luyện theo cấu trúc hiện hành. 7 đề định dạng cũ nằm ở cuối danh sách.</p>
+<article><h3>TOEIC LR Collection 1</h3><div class="row">
+<a href="https://study4.com/tests/6852/toeic-lr-collection-1-test-1/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 1 Test 1">Đề 1 ↗</a>
+<a href="https://study4.com/tests/6853/toeic-lr-collection-1-test-2/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 1 Test 2">Đề 2 ↗</a>
+<a href="https://study4.com/tests/6854/toeic-lr-collection-1-test-3/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 1 Test 3">Đề 3 ↗</a>
+<a href="https://study4.com/tests/6855/toeic-lr-collection-1-test-4/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 1 Test 4">Đề 4 ↗</a>
+<a href="https://study4.com/tests/6856/toeic-lr-collection-1-test-5/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 1 Test 5">Đề 5 ↗</a>
+<a href="https://study4.com/tests/6857/toeic-lr-collection-1-test-6/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 1 Test 6">Đề 6 ↗</a>
+<a href="https://study4.com/tests/6858/toeic-lr-collection-1-test-7/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 1 Test 7">Đề 7 ↗</a>
+<a href="https://study4.com/tests/6859/toeic-lr-collection-1-test-8/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 1 Test 8">Đề 8 ↗</a>
+<a href="https://study4.com/tests/6860/toeic-lr-collection-1-test-9/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 1 Test 9">Đề 9 ↗</a>
+<a href="https://study4.com/tests/6861/toeic-lr-collection-1-test-10/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 1 Test 10">Đề 10 ↗</a>
+</div></article>
+<article><h3>TOEIC LR Collection 2</h3><div class="row">
+<a href="https://study4.com/tests/7000/toeic-lr-collection-2-test-1/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 2 Test 1">Đề 1 ↗</a>
+<a href="https://study4.com/tests/7001/toeic-lr-collection-2-test-2/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 2 Test 2">Đề 2 ↗</a>
+<a href="https://study4.com/tests/7002/toeic-lr-collection-2-test-3/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 2 Test 3">Đề 3 ↗</a>
+<a href="https://study4.com/tests/7003/toeic-lr-collection-2-test-4/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 2 Test 4">Đề 4 ↗</a>
+<a href="https://study4.com/tests/7004/toeic-lr-collection-2-test-5/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 2 Test 5">Đề 5 ↗</a>
+<a href="https://study4.com/tests/7005/toeic-lr-collection-2-test-6/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 2 Test 6">Đề 6 ↗</a>
+<a href="https://study4.com/tests/7006/toeic-lr-collection-2-test-7/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 2 Test 7">Đề 7 ↗</a>
+<a href="https://study4.com/tests/7007/toeic-lr-collection-2-test-8/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 2 Test 8">Đề 8 ↗</a>
+<a href="https://study4.com/tests/7008/toeic-lr-collection-2-test-9/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 2 Test 9">Đề 9 ↗</a>
+<a href="https://study4.com/tests/7009/toeic-lr-collection-2-test-10/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 2 Test 10">Đề 10 ↗</a>
+</div></article>
+<article><h3>TOEIC LR Collection 3</h3><div class="row">
+<a href="https://study4.com/tests/7050/toeic-lr-collection-3-test-1/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 3 Test 1">Đề 1 ↗</a>
+<a href="https://study4.com/tests/7051/toeic-lr-collection-3-test-2/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 3 Test 2">Đề 2 ↗</a>
+<a href="https://study4.com/tests/7052/toeic-lr-collection-3-test-3/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 3 Test 3">Đề 3 ↗</a>
+<a href="https://study4.com/tests/7053/toeic-lr-collection-3-test-4/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 3 Test 4">Đề 4 ↗</a>
+<a href="https://study4.com/tests/7054/toeic-lr-collection-3-test-5/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 3 Test 5">Đề 5 ↗</a>
+<a href="https://study4.com/tests/7055/toeic-lr-collection-3-test-6/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 3 Test 6">Đề 6 ↗</a>
+<a href="https://study4.com/tests/7056/toeic-lr-collection-3-test-7/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 3 Test 7">Đề 7 ↗</a>
+<a href="https://study4.com/tests/7057/toeic-lr-collection-3-test-8/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 3 Test 8">Đề 8 ↗</a>
+<a href="https://study4.com/tests/7058/toeic-lr-collection-3-test-9/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 3 Test 9">Đề 9 ↗</a>
+<a href="https://study4.com/tests/7059/toeic-lr-collection-3-test-10/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 3 Test 10">Đề 10 ↗</a>
+</div></article>
+<article><h3>TOEIC LR Collection 4</h3><div class="row">
+<a href="https://study4.com/tests/7060/toeic-lr-collection-4-test-1/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 4 Test 1">Đề 1 ↗</a>
+<a href="https://study4.com/tests/7061/toeic-lr-collection-4-test-2/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 4 Test 2">Đề 2 ↗</a>
+<a href="https://study4.com/tests/7062/toeic-lr-collection-4-test-3/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 4 Test 3">Đề 3 ↗</a>
+<a href="https://study4.com/tests/7063/toeic-lr-collection-4-test-4/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 4 Test 4">Đề 4 ↗</a>
+<a href="https://study4.com/tests/7064/toeic-lr-collection-4-test-5/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 4 Test 5">Đề 5 ↗</a>
+<a href="https://study4.com/tests/7065/toeic-lr-collection-4-test-6/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 4 Test 6">Đề 6 ↗</a>
+<a href="https://study4.com/tests/7066/toeic-lr-collection-4-test-7/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 4 Test 7">Đề 7 ↗</a>
+<a href="https://study4.com/tests/7067/toeic-lr-collection-4-test-8/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 4 Test 8">Đề 8 ↗</a>
+<a href="https://study4.com/tests/7068/toeic-lr-collection-4-test-9/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 4 Test 9">Đề 9 ↗</a>
+<a href="https://study4.com/tests/7069/toeic-lr-collection-4-test-10/" target="_blank" rel="noopener" aria-label="TOEIC LR Collection 4 Test 10">Đề 10 ↗</a>
+</div></article>
+<article><h3>Sample TOEIC</h3><div class="row">
+<a href="https://study4.com/tests/227/sample-toeic-test-1/" target="_blank" rel="noopener" aria-label="Sample TOEIC Test 1">Đề 1 ↗</a>
+<a href="https://study4.com/tests/228/sample-toeic-test-2/" target="_blank" rel="noopener" aria-label="Sample TOEIC Test 2">Đề 2 ↗</a>
+<a href="https://study4.com/tests/1209/sample-toeic-test-3/" target="_blank" rel="noopener" aria-label="Sample TOEIC Test 3">Đề 3 ↗</a>
+<a href="https://study4.com/tests/1214/sample-toeic-test-4/" target="_blank" rel="noopener" aria-label="Sample TOEIC Test 4">Đề 4 ↗</a>
+<a href="https://study4.com/tests/1211/sample-toeic-test-5/" target="_blank" rel="noopener" aria-label="Sample TOEIC Test 5">Đề 5 ↗</a>
+<a href="https://study4.com/tests/1212/sample-toeic-test-6/" target="_blank" rel="noopener" aria-label="Sample TOEIC Test 6">Đề 6 ↗</a>
+<a href="https://study4.com/tests/1213/sample-toeic-test-7/" target="_blank" rel="noopener" aria-label="Sample TOEIC Test 7">Đề 7 ↗</a>
+<a href="https://study4.com/tests/224/sample-toeic-test-8/" target="_blank" rel="noopener" aria-label="Sample TOEIC Test 8">Đề 8 ↗</a>
+<a href="https://study4.com/tests/225/sample-toeic-test-9/" target="_blank" rel="noopener" aria-label="Sample TOEIC Test 9">Đề 9 ↗</a>
+<a href="https://study4.com/tests/226/sample-toeic-test-10/" target="_blank" rel="noopener" aria-label="Sample TOEIC Test 10">Đề 10 ↗</a>
+</div></article>
+<article><h3>Sample TOEIC · Định dạng cũ</h3><div class="row">
+<a href="https://study4.com/tests/229/old-format-sample-toeic-test-1/" target="_blank" rel="noopener" aria-label="Sample TOEIC · Định dạng cũ Test 1">Đề 1 ↗</a>
+<a href="https://study4.com/tests/230/old-format-sample-toeic-test-2/" target="_blank" rel="noopener" aria-label="Sample TOEIC · Định dạng cũ Test 2">Đề 2 ↗</a>
+<a href="https://study4.com/tests/231/old-format-sample-toeic-test-3/" target="_blank" rel="noopener" aria-label="Sample TOEIC · Định dạng cũ Test 3">Đề 3 ↗</a>
+<a href="https://study4.com/tests/232/old-format-sample-toeic-test-4/" target="_blank" rel="noopener" aria-label="Sample TOEIC · Định dạng cũ Test 4">Đề 4 ↗</a>
+<a href="https://study4.com/tests/265/old-format-sample-toeic-test-5/" target="_blank" rel="noopener" aria-label="Sample TOEIC · Định dạng cũ Test 5">Đề 5 ↗</a>
+<a href="https://study4.com/tests/266/old-format-sample-toeic-test-6/" target="_blank" rel="noopener" aria-label="Sample TOEIC · Định dạng cũ Test 6">Đề 6 ↗</a>
+<a href="https://study4.com/tests/267/old-format-sample-toeic-test-7/" target="_blank" rel="noopener" aria-label="Sample TOEIC · Định dạng cũ Test 7">Đề 7 ↗</a>
+</div></article>
+</section>
+</section>
+<section id="work" hidden></section>
+</main>
+<script>
+const {exams,sample}=/*BANK*/
+const $=id=>document.getElementById(id)
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const levels={450:'Nhận biết thông tin trực tiếp và từ loại cơ bản',550:'Phân biệt ngữ cảnh và cách diễn đạt tương đương',650:'Suy luận, kết hợp dữ kiện và nhận diện bẫy',750:'Đối chiếu nhiều nguồn, hiểu hàm ý và cấu trúc phức tạp'}
+$('stats').textContent=exams.length+' đề ngắn · '+exams.flatMap(e=>e.questions).length+' câu tự luyện · '+sample.questions.length+' lời giải ETS'
+$('pdf').href=sample.url
+for(let i=1;i<=7;i++) $('part').add(new Option('Part '+i,'part'+i))
+function catalog(){
+ const b=$('band').value,p=$('part').value
+ const match=q=>(!b||q.band===Number(b))&&(!p||q.part===p)
+ const empty='Không có kết quả. Hãy thử mức khác hoặc xóa bộ lọc.'
+ $('guide').textContent=(levels[b]||'450 và 550 để củng cố nền tảng · 550 và 650 để phát triển · 650 và 750 để nâng cao')+'. Mức do nhóm ước lượng, không phải điểm ETS.'
+ $('list').innerHTML=exams.map((e,i)=>({e,i})).filter(({e})=>e.questions.some(match)).sort((a,b)=>a.e.questions[0].band-b.e.questions[0].band).map(({e,i})=>
+ '<article><small>'+esc(e.exam_id)+'　·　'+e.questions.length+' câu　·　'+Math.ceil(e.time_limit_sec/60)+' phút</small><h3>'+esc(e.title)+'</h3><button class="primary" data-index="'+i+'">Làm bài →</button></article>').join('')||empty
+ $('solutions').innerHTML=Array.from({length:7},(_,i)=>{
+   const qs=sample.questions.filter(q=>match(q)&&q.part==='part'+(i+1))
+   return qs.length?'<details><summary>Part '+(i+1)+' · '+qs.length+' câu</summary>'+qs.map(q=>'<details><summary>Câu '+q.num+' · Mức '+q.band+'</summary><p><strong>'+q.answer+'</strong> — '+esc(q.explanation_vi)+'</p></details>').join('')+'</details>':''
+ }).join('')||empty
+}
+$('band').onchange=$('part').onchange=catalog
+$('reset').onclick=()=>{$('band').value=$('part').value='';catalog()}
+catalog()
+let generation=0
+function stop(){generation++;window.speechSynthesis?.cancel()}
+function play(lines){
+ stop()
+ const id=generation
+ const status=$('status')
+ if(!window.speechSynthesis){status.textContent='Trình duyệt chưa hỗ trợ đọc tiếng Anh.';return}
+ const voices=speechSynthesis.getVoices().filter(v=>v.lang.startsWith('en'))
+ function next(i){
+  if(id!==generation)return
+  if(i===lines.length){status.textContent='Đã nghe xong';return}
+  const l=lines[i],u=new SpeechSynthesisUtterance(l.text)
+  u.lang='en-US'
+  u.voice=voices[l.speaker==='F'?1:0]||voices[0]||null
+  u.onend=()=>setTimeout(()=>next(i+1),l.pause_ms??550)
+  u.onerror=()=>{if(id===generation)status.textContent='Không phát được. Kiểm tra giọng tiếng Anh của trình duyệt.'}
+  status.textContent='Đang phát '+(i+1)+'/'+lines.length
+  speechSynthesis.speak(u)
+ }
+ next(0)
+}
+function start(e){
+ const work=$('work')
+ $('home').hidden=true;work.hidden=false
+ const qs=e.questions
+ const answers={},flags=new Set()
+ function render(done){
+  const right=qs.filter(q=>answers[q.num]===q.answer).length
+  const blank=qs.length-Object.keys(answers).length
+  work.innerHTML='<button id="back">← Ngân hàng đề</button><h2>'+esc(e.title)+'</h2>'+
+  (done?'<header><h2>Đúng '+right+'/'+qs.length+' · Sai '+(qs.length-right-blank)+' · Bỏ trống '+blank+'</h2>Phân vân '+flags.size+' câu</header>':'<p>'+esc(e.instructions)+'</p>')+
+  (qs.some(q=>q.audio_lines)?'<div class="row"><button id="stop">Dừng nghe</button><span id="status" role="status">Giọng đọc tiếng Anh của trình duyệt</span></div>':'')+
+  '<div class="'+(e.passage?'reading':'')+'">'+(e.passage?'<aside class="pre">'+esc(e.passage.content)+'</aside>':'')+'<div>'+
+  qs.map((q,i)=>'<article><small>PART '+q.part.at(-1)+'　/　Câu '+q.num+'</small><h3>'+esc(q.prompt)+'</h3>'+
+  (q.image_path?'<img alt="Ảnh câu hỏi" src="'+esc(q.image_path)+'">':'')+
+  (q.audio_lines?'<button data-play="'+i+'">▶ Nghe câu '+q.num+'</button>':'')+
+  q.options.map((s,j)=>{
+    const a='ABCD'[j],checked=answers[q.num]===a
+    return '<label class="choice '+(done?(a===q.answer?'good':checked?'bad':''):'')+'"><input type="radio" name="'+q.num+'" value="'+a+'" '+(checked?'checked ':'')+(done?'disabled':'')+'> '+(q.hide_option_text_until_submit&&!done?a:esc(s))+'</label>'
+  }).join('')+(done?(flags.has(q.num)?'⚑ Phân vân':'')+'<div class="solution"><strong>'+(answers[q.num]?'Bạn chọn '+answers[q.num]:'Bỏ trống')+' · Đáp án '+q.answer+'</strong><p>'+esc(q.explanation_vi)+'</p><p>'+esc(q.full_sentence_vi)+'</p>'+q.options_vi.map(s=>'<div>'+esc(s)+'</div>').join('')+(q.audio_lines?'<hr>'+q.audio_lines.map(l=>esc(l.text)).join('<br>'):'')+'</div>':'<label><input type="checkbox" name="'+q.num+'"> Phân vân</label>')+'</article>').join('')+
+  '<button class="primary" id="finish">'+(done?'Về ngân hàng đề':'Nộp bài và xem lời giải')+'</button></div></div>'
+  work.onchange=({target:t})=>{
+   if(t.type==='radio')answers[t.name]=t.value
+   else if(t.checked)flags.add(+t.name);else flags.delete(+t.name)
+  }
+  $('back').onclick=()=>{stop();work.hidden=true;work.innerHTML='';$('home').hidden=false;scrollTo(0,0)}
+  $('finish').onclick=done?$('back').onclick:()=>{stop();render(true)}
+  if($('stop'))$('stop').onclick=()=>{stop();$('status').textContent='Đã dừng'}
+  work.querySelectorAll('[data-play]').forEach(btn=>btn.onclick=()=>play(qs[btn.dataset.play].audio_lines))
+  scrollTo(0,0)
+ }
+ render(false)
+}
+$('list').onclick=({target})=>{if(target.dataset.index)start(exams[target.dataset.index])}
+window.onpagehide=stop
+</script></html>
