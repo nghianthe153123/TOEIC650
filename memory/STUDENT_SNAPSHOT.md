@@ -4,8 +4,8 @@
 - **Mục tiêu**: **TOEIC 650+** (Listening ~345 | Reading ~305) — Giao diện Phòng Thi Tương Tác Trực Tiếp (CBT)
 - **Giai đoạn hiện tại**: `ADAPTIVE_TRAINING`
 - **Đánh giá theo mô hình V2** (ba chỉ số riêng, chưa quy đổi sang thang 990):
-  - **Kiểm tra độc lập**: Chưa có dữ liệu kiểm tra độc lập. Không tính: 200 câu lượt cũ, không rõ điều kiện làm bài; 46 câu bài học hoặc củng cố.
-  - **Mức thành thạo**: Nghe: đúng 67,5% (Part 1 còn ít câu). Đọc: đúng 78,3%. Tính cả bài có gợi ý và bài làm lại, không phải điểm thi.
+  - **Kiểm tra độc lập**: Chưa có dữ liệu kiểm tra độc lập. Không tính: 200 câu lượt cũ, không rõ điều kiện làm bài; 49 câu bài học hoặc củng cố.
+  - **Mức thành thạo**: Nghe: đúng 68,2% (Part 1 còn ít câu). Đọc: đúng 78,3%. Tính cả bài có gợi ý và bài làm lại, không phải điểm thi.
   - **Khả năng ghi nhớ**: Sau 1 ngày: nhớ 16/29 lượt. 29 lượt cũ không rõ là đọc, nghe hay vận dụng.
   - **Thi thử đủ 200 câu**: Chưa có đề nào.
   - **Mức bằng chứng**: Thấp, vì chủ yếu là bài luyện có hỗ trợ; 7/7 Part chưa đủ 10 câu kiểm tra độc lập, chưa có đề 200 câu nào. Chưa đối chiếu dự đoán với đề nào. Chưa dự đoán điểm TOEIC: mới có 0/5 đề vừa đối chiếu được vừa có bảng quy đổi riêng.
@@ -34,6 +34,7 @@
 - Part 1: Tả hành động người & Trạng thái vật (4/4 câu gần nhất)
 - Part 2: Câu hỏi Wh- (Who/When/Where/Why/How) (4/4 câu gần nhất)
 - Part 2: Câu trả lời gián tiếp & Bẫy đồng âm (9/10 câu gần nhất)
+- Part 3-4: Bắt ý chính & Chi tiết Paraphrase (8/10 câu gần nhất)
 - Part 6: Điền câu & Liên kết mạch văn (3/4 câu gần nhất)
 - Part 7: Đọc quét tìm thông tin chi tiết/NOT true (6/7 câu gần nhất)
 - Part 7: Suy luận & Đồng nghĩa trong ngữ cảnh (5/6 câu gần nhất)

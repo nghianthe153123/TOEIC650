@@ -26,7 +26,7 @@
         {
           "reason": "practice",
           "label": "bài học hoặc củng cố",
-          "questions": 46
+          "questions": 49
         }
       ],
       "toeic_estimate": null,
@@ -147,7 +147,7 @@
     },
     "mastery": {
       "listening": {
-        "weighted_accuracy": 67.5,
+        "weighted_accuracy": 68.2,
         "missing_parts": [],
         "few_answers": [
           "part1"
@@ -184,13 +184,13 @@
             "label": "Part 3 (hội thoại)",
             "window": 60,
             "weight": 39,
-            "correct": 37,
+            "correct": 38,
             "total": 60,
             "uncertain": 0,
-            "accuracy": 61.7,
-            "adjusted_accuracy": 61.7,
-            "stimuli": 2,
-            "unknown_stimuli": 37
+            "accuracy": 63.3,
+            "adjusted_accuracy": 63.3,
+            "stimuli": 3,
+            "unknown_stimuli": 34
           },
           {
             "part": "part4",
@@ -256,10 +256,10 @@
     },
     "recent_form": {
       "listening": {
-        "correct": 8,
+        "correct": 10,
         "total": 12,
-        "accuracy": 66.7,
-        "expected": 61.7,
+        "accuracy": 83.3,
+        "expected": 60,
         "shortfall": 0,
         "warning": false
       },
@@ -3189,6 +3189,57 @@
       "uncertain": false,
       "confidence": null,
       "time_sec": 14
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "X3-450-2",
+      "attempt_id": "63416533-f722-4da8-8838-181f7ff0afa3",
+      "num": 1,
+      "question_id": "Q-0b72e3190cff",
+      "stimulus_id": "S-f88d48791c32",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 450,
+      "choice": "A",
+      "answer": "A",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 22
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "X3-450-2",
+      "attempt_id": "63416533-f722-4da8-8838-181f7ff0afa3",
+      "num": 2,
+      "question_id": "Q-67771a00cc58",
+      "stimulus_id": "S-f88d48791c32",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 450,
+      "choice": "C",
+      "answer": "C",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 5
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "X3-450-2",
+      "attempt_id": "63416533-f722-4da8-8838-181f7ff0afa3",
+      "num": 3,
+      "question_id": "Q-e6a3f70efd32",
+      "stimulus_id": "S-f88d48791c32",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 450,
+      "choice": "D",
+      "answer": "D",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 17
     }
   ],
   "history_snapshots": [
@@ -4402,6 +4453,39 @@
         "plays": {
           "q3": 1,
           "q4": 1
+        },
+        "hints": 0,
+        "transcript_views": 0
+      },
+      "mock": null,
+      "audio_incidents": [],
+      "void_questions": [],
+      "rules_version": "v2",
+      "blank_questions": []
+    },
+    {
+      "attempt_id": "63416533-f722-4da8-8838-181f7ff0afa3",
+      "exam_id": "X3-450-2",
+      "date": "2026-12-30",
+      "title": "Part 3 · Bữa trưa văn phòng · 450",
+      "mode": "learn",
+      "channel": "mcp",
+      "graded_by": "stored_exam",
+      "question_source": "assets/exams/talks_extra.json",
+      "started_at": "2026-12-30T12:46:10.192Z",
+      "submitted_at": "2026-12-30T12:48:00.837Z",
+      "recorded_at": "2026-12-30T12:48:00.840Z",
+      "conditions": null,
+      "timing": {
+        "total_sec": 110,
+        "active_sec": 110,
+        "stimulus_sec": 66,
+        "limit_sec": 145,
+        "timed_out": false
+      },
+      "assistance": {
+        "plays": {
+          "shared": 3
         },
         "hints": 0,
         "transcript_views": 0

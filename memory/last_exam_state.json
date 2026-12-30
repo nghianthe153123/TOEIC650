@@ -1,76 +1,89 @@
 {
-  "exam_id": "P3-3012-B",
-  "attempt_id": "93630dcb-c59e-4227-bc9b-75ac3050de55",
-  "opened_at": "2026-12-30T12:43:16.309Z",
-  "mode": "drill",
-  "source": "ai_generated",
-  "title": "Từ câu ngắn lên hội thoại 3 lượt · 450",
+  "exam_id": "X3-450-2",
+  "attempt_id": "63416533-f722-4da8-8838-181f7ff0afa3",
+  "opened_at": "2026-12-30T12:46:10.192Z",
+  "mode": "learn",
+  "source": "assets/exams/talks_extra.json",
+  "title": "Part 3 · Bữa trưa văn phòng · 450",
   "initial_tab": "exam",
-  "instructions": "Câu 1–2 là câu đọc, không có âm thanh. Câu 3–4 nghe, mỗi câu một đoạn 3 lượt nói. Từ khóa • cafeteria – nhà ăn • noisy – ồn ào • upstairs – ở tầng trên • sales report – báo cáo bán hàng • reserve – đặt chỗ. Nghe hết cả đoạn rồi mới chọn. Chưa chắc thì nghe lại lần nữa.",
-  "time_limit_sec": 200,
-  "audio_script": [],
+  "instructions": "Từ khóa trước khi nghe • order – đặt món • lunch – bữa trưa • fork – nĩa • salad – rau trộn • kitchen – bếp. Đọc trước 3 câu rồi nghe một đoạn chung.",
+  "time_limit_sec": 145,
+  "audio_script": [
+    {
+      "speaker": "F",
+      "text": "Tom, the sandwiches for lunch are here. Did you order any salads?",
+      "pause_ms": 500
+    },
+    {
+      "speaker": "M",
+      "text": "Yes, but the driver left them at the shop. He's coming back at twelve fifteen. Could you get some forks from the kitchen?",
+      "pause_ms": 500
+    },
+    {
+      "speaker": "F",
+      "text": "Sure. Can you put the sandwiches on the long table?",
+      "pause_ms": 500
+    },
+    {
+      "speaker": "M",
+      "text": "I'll do that now.",
+      "pause_ms": 500
+    }
+  ],
   "passage": null,
   "questions": [
     {
       "num": 1,
-      "part": "part5",
-      "tag": "vocab_business_collocation",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
       "band": 450,
-      "srs_id": "VOC-079",
-      "srs_skill": "read",
-      "prompt": "\"Ms. Kim will go to Busan by train.\" Where will Ms. Kim start her trip?",
+      "prompt": "What did the driver forget?",
       "options": [
-        "A. At an airport",
-        "B. At a bus stop",
-        "C. At a railway station",
-        "D. At a parking area"
+        "A. Salads",
+        "B. Sandwiches",
+        "C. Drinks",
+        "D. Cakes"
       ],
-      "answer": "C",
-      "explanation_vi": "By train là đi bằng tàu hỏa, nên cô sẽ lên tàu ở railway station (ga tàu).",
-      "full_sentence_vi": "\"Cô Kim sẽ đi Busan bằng tàu hỏa.\" Cô Kim sẽ bắt đầu chuyến đi ở đâu? — Ở ga tàu.",
+      "answer": "A",
+      "explanation_vi": "Đại từ them chỉ rau trộn vừa được hỏi. Bánh mì đã đến.",
+      "full_sentence_vi": "Tài xế quên món nào? — Rau trộn.",
       "options_vi": [
-        "A. Ở sân bay: dùng cho by plane",
-        "B. Ở trạm xe buýt: dùng cho by bus",
-        "C. Ở ga tàu (Đúng)",
-        "D. Ở bãi đỗ xe: dùng cho by car"
+        "A. Rau trộn",
+        "B. Bánh mì kẹp",
+        "C. Đồ uống",
+        "D. Bánh ngọt"
       ],
       "key_vocab": {
         "type": "vocab",
-        "term": "by train",
-        "meaning": "đi bằng tàu hỏa",
-        "example": "Ms. Kim will go to Busan by train.",
-        "trap": "By + phương tiện là cách đi lại, không có a hoặc the."
+        "term": "leave something behind",
+        "meaning": "để quên thứ gì"
       }
     },
     {
       "num": 2,
-      "part": "part5",
-      "tag": "vocab_business_collocation",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
       "band": 450,
-      "srs_id": "VOC-080",
-      "srs_skill": "read",
-      "prompt": "\"Could you make a sign for the front door?\" What does the speaker want?",
+      "prompt": "When will the driver return?",
       "options": [
-        "A. A new key",
-        "B. A board with words on it",
-        "C. A name written on a contract",
-        "D. A stronger lock"
+        "A. At noon",
+        "B. At 12:50",
+        "C. At 12:15",
+        "D. At 1:15"
       ],
-      "answer": "B",
-      "explanation_vi": "Make a sign là làm biển, tức một tấm bảng có chữ. Sign là danh từ ở đây, không phải ký tên.",
-      "full_sentence_vi": "\"Anh làm một tấm biển cho cửa trước được không?\" Người nói muốn gì? — Một tấm bảng có chữ.",
+      "answer": "C",
+      "explanation_vi": "Twelve fifteen là 12 giờ 15. Phân biệt fifteen với fifty.",
+      "full_sentence_vi": "Tài xế quay lại lúc nào? — Lúc 12 giờ 15.",
       "options_vi": [
-        "A. Chìa khóa mới: bẫy từ front door",
-        "B. Một tấm bảng có chữ (Đúng)",
-        "C. Tên viết trên hợp đồng: nhầm sign là ký tên",
-        "D. Ổ khóa chắc hơn: bẫy từ front door"
+        "A. Đúng trưa",
+        "B. Lúc 12 giờ 50",
+        "C. Lúc 12 giờ 15",
+        "D. Lúc 1 giờ 15"
       ],
       "key_vocab": {
         "type": "vocab",
-        "term": "make a sign",
-        "meaning": "làm biển hiệu",
-        "example": "Could you make a sign for the front door?",
-        "trap": "A sign là tấm biển. Sign a contract mới là ký hợp đồng."
+        "term": "come back",
+        "meaning": "quay lại"
       }
     },
     {
@@ -78,91 +91,26 @@
       "part": "part3",
       "tag": "part3_4_gist_detail",
       "band": 450,
-      "audio_lines": [
-        {
-          "speaker": "F",
-          "text": "Are we meeting in the cafeteria, Sam?",
-          "pause_ms": 600
-        },
-        {
-          "speaker": "M",
-          "text": "No, it's too noisy. Let's use the small office upstairs.",
-          "pause_ms": 600
-        },
-        {
-          "speaker": "F",
-          "text": "Good idea. I'll bring my laptop.",
-          "pause_ms": 500
-        }
-      ],
-      "prompt": "Where will the speakers meet?",
+      "prompt": "What will the woman do?",
       "options": [
-        "A. In a cafeteria",
-        "B. In a library",
-        "C. In a lobby",
-        "D. In an office"
+        "A. Move the table",
+        "B. Arrange the sandwiches",
+        "C. Drive to the shop",
+        "D. Get some forks"
       ],
       "answer": "D",
-      "explanation_vi": "Cafeteria chỉ nằm trong câu hỏi và bị bác bỏ bằng No. Ý đúng nằm ngay sau No: let's use the small office.",
-      "full_sentence_vi": "Hai người sẽ gặp nhau ở đâu? — Trong một văn phòng. Câu chốt: \"Không, chỗ đó ồn quá. Mình dùng văn phòng nhỏ trên lầu nhé.\"",
+      "explanation_vi": "Cô đồng ý lấy nĩa trong bếp rồi nhờ Tom xếp bánh lên bàn.",
+      "full_sentence_vi": "Người nữ sẽ làm gì? — Lấy nĩa.",
       "options_vi": [
-        "A. Trong nhà ăn: được hỏi nhưng đã bị bác bỏ",
-        "B. Trong thư viện: không được nhắc tới",
-        "C. Ở sảnh: không được nhắc tới",
-        "D. Trong một văn phòng (Đúng)"
-      ],
-      "key_vocab": {
-        "type": "collocation",
-        "term": "No, let's use ...",
-        "meaning": "không, mình dùng ... đi (bác bỏ rồi đề xuất cái khác)",
-        "example": "No, it's too noisy. Let's use the small office.",
-        "trap": "Điều nằm trong câu hỏi đầu tiên hay bị bác bỏ. Chờ phần sau No."
-      }
-    },
-    {
-      "num": 4,
-      "part": "part3",
-      "tag": "part3_4_gist_detail",
-      "band": 450,
-      "audio_lines": [
-        {
-          "speaker": "M",
-          "text": "Is the sales report ready?",
-          "pause_ms": 600
-        },
-        {
-          "speaker": "F",
-          "text": "Almost. I'll print it at two. Could you reserve a room for the meeting?",
-          "pause_ms": 600
-        },
-        {
-          "speaker": "M",
-          "text": "Sure. I'll do that right now.",
-          "pause_ms": 500
-        }
-      ],
-      "prompt": "What does the woman ask the man to do?",
-      "options": [
-        "A. Book a room",
-        "B. Print a report",
-        "C. Attend a sale",
-        "D. Check the time"
-      ],
-      "answer": "A",
-      "explanation_vi": "Việc được nhờ nằm sau Could you: reserve a room, được đổi thành book a room. In báo cáo là việc cô tự làm (I'll print).",
-      "full_sentence_vi": "Người nữ nhờ người nam làm gì? — Đặt một phòng. Câu chốt: \"Tôi sẽ in lúc hai giờ. Anh đặt phòng cho cuộc họp được không?\"",
-      "options_vi": [
-        "A. Đặt một phòng (Đúng, reserve = book)",
-        "B. In báo cáo: việc người nữ tự làm",
-        "C. Đến đợt giảm giá: bẫy từ sales",
-        "D. Xem giờ: bẫy từ at two"
+        "A. Di chuyển bàn",
+        "B. Xếp bánh mì",
+        "C. Lái xe đến cửa hàng",
+        "D. Lấy nĩa"
       ],
       "key_vocab": {
         "type": "vocab",
-        "term": "reserve ≈ book",
-        "meaning": "đặt chỗ, đặt phòng",
-        "example": "Could you reserve a room for the meeting?",
-        "trap": "Book ở đây là động từ đặt chỗ, không phải quyển sách."
+        "term": "fork",
+        "meaning": "nĩa"
       }
     }
   ]
