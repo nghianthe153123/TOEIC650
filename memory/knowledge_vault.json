@@ -1508,6 +1508,34 @@
       "created_at": "2026-12-30",
       "review_history": [],
       "updated_at": "2026-12-30"
+    },
+    {
+      "id": "VOC-074",
+      "type": "vocab",
+      "term": "inspect",
+      "meaning_vi": "Từ/cấu trúc lưu trực tiếp từ Phòng Thi CBT (kiểm tra vào ngày mai)",
+      "example_toeic": "The technician will inspect the lights.",
+      "trap_note": "Đáp án hay đổi check thành inspect.",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": [],
+      "updated_at": "2026-12-30"
+    },
+    {
+      "id": "VOC-075",
+      "type": "collocation",
+      "term": "do it myself",
+      "meaning_vi": "tự tôi làm",
+      "example_toeic": "I'll do it myself after my break.",
+      "trap_note": "Nghe myself là biết người nói tự làm, không nhờ ai.",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": [],
+      "updated_at": "2026-12-30"
     }
   ]
 }

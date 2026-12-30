@@ -26,7 +26,7 @@
         {
           "reason": "practice",
           "label": "bài học hoặc củng cố",
-          "questions": 22
+          "questions": 26
         }
       ],
       "toeic_estimate": null,
@@ -147,7 +147,7 @@
     },
     "mastery": {
       "listening": {
-        "weighted_accuracy": 68.1,
+        "weighted_accuracy": 67.5,
         "missing_parts": [],
         "few_answers": [
           "part1"
@@ -184,13 +184,13 @@
             "label": "Part 3 (hội thoại)",
             "window": 60,
             "weight": 39,
-            "correct": 36,
-            "total": 57,
+            "correct": 37,
+            "total": 60,
             "uncertain": 0,
-            "accuracy": 63.2,
-            "adjusted_accuracy": 63.2,
+            "accuracy": 61.7,
+            "adjusted_accuracy": 61.7,
             "stimuli": 1,
-            "unknown_stimuli": 50
+            "unknown_stimuli": 49
           },
           {
             "part": "part4",
@@ -259,8 +259,8 @@
         "correct": 5,
         "total": 12,
         "accuracy": 41.7,
-        "expected": 68.9,
-        "shortfall": 27.2,
+        "expected": 67.3,
+        "shortfall": 25.6,
         "warning": true
       },
       "reading": {
@@ -2757,6 +2757,80 @@
       "uncertain": false,
       "confidence": null,
       "time_sec": 16
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P3-3012-S2",
+      "attempt_id": "60ecdd08-a979-483f-b7a0-41c510fc14e0",
+      "num": 1,
+      "question_id": "Q-f99bc5d26b78",
+      "stimulus_id": null,
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "choice": "C",
+      "answer": "A",
+      "correct": false,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 47,
+      "term": "inspect",
+      "suggested_cause": null,
+      "confirmed_cause": null
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P3-3012-S2",
+      "attempt_id": "60ecdd08-a979-483f-b7a0-41c510fc14e0",
+      "num": 2,
+      "question_id": "Q-b5a790790735",
+      "stimulus_id": null,
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "choice": "D",
+      "answer": "D",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 30
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P3-3012-S2",
+      "attempt_id": "60ecdd08-a979-483f-b7a0-41c510fc14e0",
+      "num": 3,
+      "question_id": "Q-c7a9ab41f990",
+      "stimulus_id": null,
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "choice": "C",
+      "answer": "C",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 15
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P3-3012-S2",
+      "attempt_id": "60ecdd08-a979-483f-b7a0-41c510fc14e0",
+      "num": 4,
+      "question_id": "Q-83415ec4848f",
+      "stimulus_id": null,
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "choice": "D",
+      "answer": "B",
+      "correct": false,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 16,
+      "term": "do it myself",
+      "suggested_cause": null,
+      "confirmed_cause": "sound"
     }
   ],
   "history_snapshots": [
@@ -3773,6 +3847,42 @@
         "timed_out": false
       },
       "assistance": null,
+      "mock": null,
+      "audio_incidents": [],
+      "void_questions": [],
+      "rules_version": "v2",
+      "blank_questions": []
+    },
+    {
+      "attempt_id": "60ecdd08-a979-483f-b7a0-41c510fc14e0",
+      "exam_id": "P3-3012-S2",
+      "date": "2026-12-30",
+      "title": "Nghe câu ngắn · Ai làm việc gì (2) · 550",
+      "mode": "drill",
+      "channel": "mcp",
+      "graded_by": "stored_exam",
+      "question_source": "ai_generated",
+      "started_at": "2026-12-30T12:24:12.147Z",
+      "submitted_at": "2026-12-30T12:26:01.165Z",
+      "recorded_at": "2026-12-30T12:26:01.167Z",
+      "conditions": null,
+      "timing": {
+        "total_sec": 108,
+        "active_sec": 108,
+        "stimulus_sec": 0,
+        "limit_sec": 180,
+        "timed_out": false
+      },
+      "assistance": {
+        "plays": {
+          "q1": 1,
+          "q2": 1,
+          "q3": 1,
+          "q4": 1
+        },
+        "hints": 0,
+        "transcript_views": 0
+      },
       "mock": null,
       "audio_incidents": [],
       "void_questions": [],
