@@ -1047,6 +1047,19 @@
       "next_review_date": "2026-12-31",
       "created_at": "2026-12-30",
       "review_history": []
+    },
+    {
+      "id": "VOC-053",
+      "type": "collocation",
+      "term": "additional charge ≈ extra charge",
+      "meaning_vi": "phụ phí, tiền phải trả thêm",
+      "example_toeic": "There is no additional charge for this service.",
+      "trap_note": "Câu hỏi về tiền trong bài hai văn bản: lấy yêu cầu ở email rồi tra giá ở bảng thông tin. Đừng chọn ngay con số nhìn thấy.",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
     }
   ]
 }
