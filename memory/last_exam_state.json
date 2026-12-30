@@ -1,133 +1,133 @@
 {
-  "exam_id": "R650-P6",
-  "title": "Đọc Part 6 — Email về thùng tái sử dụng",
+  "exam_id": "CLONE-R6-01",
+  "title": "Đọc Part 6 — Email về sửa bãi đỗ xe",
   "initial_tab": "exam",
-  "instructions": "4 câu điền vào email. Chưa chắc thì bấm Phân vân (?).",
-  "time_limit_sec": 240,
+  "instructions": "4 câu điền vào email. Đọc cả câu ngay sau chỗ trống rồi mới chọn. Chưa chắc thì bấm Phân vân (?).",
+  "time_limit_sec": 300,
   "audio_script": [],
   "passage": {
     "label": "Questions 1-4 refer to the following e-mail.",
-    "content": "To: Retail partners\nFrom: Green Row Farms\nSubject: Reusable produce crates\n\nSince we switched to reusable crates in March, the number of cardboard boxes we purchase each month (1) _____ by nearly half. We appreciate the part your stores have played in reducing waste. To keep the program running smoothly, please (2) _____ a pickup through our website as soon as you have ten empty crates. Our drivers cannot accept unscheduled returns.\n\nSeveral stores have reported that the printed codes on older crates are difficult to read. (3) _____, we have added a manual entry option to the pickup form. (4) _____ You will find this number just below the handle, stamped directly into the plastic.\n\nGreen Row Farms"
+    "content": "To: All employees\nFrom: Building Office\nSubject: Parking lot repairs\n\nThe parking lot behind our building will close on Monday for repairs. During the work, employees can use the garage on Pine Street. If you need a space there, please (1) _____ one by Friday. Spaces that are not reserved will be given to visitors.\n\nSome employees told us that the garage is too far from the office. (2) _____, we will run a free shuttle bus every morning and evening. (3) _____ You can download it from the company website.\n\nThe repairs should be finished by May 15. (4) _____, bad weather may cause a delay. We will send an update if the date changes.\n\nBuilding Office"
   },
   "questions": [
     {
       "num": 1,
       "part": "part6",
-      "tag": "verb_tense_voice",
-      "band": 650,
+      "tag": "vocab_business_collocation",
+      "band": 550,
       "prompt": "Which word or phrase best fits blank (1)?",
       "options": [
-        "A. have fallen",
-        "B. is falling",
-        "C. fall",
-        "D. has fallen"
+        "A. attend",
+        "B. deliver",
+        "C. reserve",
+        "D. repair"
       ],
-      "answer": "D",
-      "explanation_vi": "'Since ... in March' là khoảng thời gian kéo dài từ tháng Ba đến nay, nên dùng hiện tại hoàn thành. Chủ ngữ chính là 'the number' (số ít), không phải 'boxes', nên chọn 'has fallen'.",
-      "full_sentence_vi": "Kể từ khi chúng tôi chuyển sang thùng tái sử dụng vào tháng Ba, số hộp bìa cứng chúng tôi mua mỗi tháng đã giảm gần một nửa.",
+      "answer": "C",
+      "explanation_vi": "'one' ở đây là 'a space' (một chỗ đỗ xe). Câu ngay sau nói những chỗ 'not reserved' (chưa được đặt trước) sẽ dành cho khách. Vậy nhân viên cần 'reserve' (đặt trước) một chỗ.",
+      "full_sentence_vi": "Nếu bạn cần một chỗ đỗ ở đó, vui lòng đặt trước trước thứ Sáu.",
       "options_vi": [
-        "A. have fallen: đã giảm. Sai: 'have' dùng cho số nhiều, còn 'the number' là số ít.",
-        "B. is falling: đang giảm. Sai: không đi với mốc 'Since ... in March'.",
-        "C. fall: giảm (hiện tại đơn, số nhiều). Sai cả thì lẫn chủ ngữ.",
-        "D. has fallen: đã giảm. Đúng thì và đúng chủ ngữ số ít.",
-        "Từ khác: reusable = tái sử dụng được, crate = thùng, cardboard box = hộp bìa cứng, nearly half = gần một nửa."
+        "A. attend: tham dự (cuộc họp, sự kiện). Sai: không đi với chỗ đỗ xe.",
+        "B. deliver: giao hàng. Sai nghĩa.",
+        "C. reserve: đặt trước. Đúng: khớp với 'not reserved' ở câu sau.",
+        "D. repair: sửa chữa. Sai: đây là bẫy lặp từ 'repairs' ở câu đầu; nhân viên không sửa chỗ đỗ xe.",
+        "Từ khác: parking lot = bãi đỗ xe, garage = nhà để xe, space = chỗ trống, visitor = khách."
       ],
       "key_vocab": {
-        "type": "grammar",
-        "term": "the number of + N số nhiều + động từ số ít",
-        "meaning": "số lượng của cái gì; động từ chia số ít theo 'the number'",
-        "example": "The number of cardboard boxes has fallen by nearly half.",
-        "trap": "Đừng chia động từ theo danh từ số nhiều đứng gần chỗ trống. 'The number of' đi với số ít, 'a number of' đi với số nhiều."
+        "type": "collocation",
+        "term": "reserve a space",
+        "meaning": "đặt trước một chỗ",
+        "example": "Please reserve a parking space by Friday.",
+        "trap": "Manh mối nằm ở câu ngay sau: 'not reserved'. Đừng chọn từ chỉ vì nó đã xuất hiện trong bài."
       }
     },
     {
       "num": 2,
       "part": "part6",
-      "tag": "vocab_business_collocation",
-      "band": 650,
+      "tag": "prepositions_conjunctions",
+      "band": 550,
       "prompt": "Which word or phrase best fits blank (2)?",
       "options": [
-        "A. attend",
-        "B. schedule",
-        "C. operate",
-        "D. extend"
+        "A. For example",
+        "B. As a result",
+        "C. By contrast",
+        "D. Otherwise"
       ],
       "answer": "B",
-      "explanation_vi": "Câu sau nói tài xế không nhận các lượt trả 'unscheduled' (chưa hẹn trước). Vậy cửa hàng phải đặt lịch lấy hàng: 'schedule a pickup'.",
-      "full_sentence_vi": "Để chương trình vận hành suôn sẻ, vui lòng đặt lịch lấy thùng qua trang web của chúng tôi ngay khi có mười thùng rỗng.",
+      "explanation_vi": "Câu trước nêu vấn đề: nhà để xe quá xa. Câu sau nêu việc công ty làm vì vấn đề đó: chạy xe buýt miễn phí. Nguyên nhân rồi đến kết quả thì dùng 'As a result' (vì vậy).",
+      "full_sentence_vi": "Một số nhân viên nói rằng nhà để xe quá xa văn phòng. Vì vậy, chúng tôi sẽ chạy xe buýt đưa đón miễn phí mỗi sáng và tối.",
       "options_vi": [
-        "A. attend: tham dự (cuộc họp, sự kiện). Sai: không đi với 'pickup'.",
-        "B. schedule: đặt lịch. Đúng.",
-        "C. operate: vận hành (máy móc). Sai nghĩa.",
-        "D. extend: gia hạn, kéo dài. Sai: chưa có lịch nào để gia hạn.",
-        "Từ khác: pickup = lượt đến lấy hàng, smoothly = suôn sẻ, empty = rỗng, unscheduled = chưa hẹn trước."
+        "A. For example: ví dụ. Sai: xe buýt không phải ví dụ về việc nhà để xe ở xa.",
+        "B. As a result: vì vậy, kết quả là. Đúng.",
+        "C. By contrast: trái lại. Sai: chỉ dùng khi so sánh hai thứ trái ngược nhau.",
+        "D. Otherwise: nếu không thì. Sai: câu trước không nêu yêu cầu hay điều kiện.",
+        "Từ khác: far from = xa, free = miễn phí, shuttle bus = xe buýt đưa đón."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "schedule a pickup",
-        "meaning": "đặt lịch đến lấy hàng",
-        "example": "Please schedule a pickup through our website.",
-        "trap": "Part 6 hay để manh mối ở câu ngay sau. Thấy 'unscheduled' thì nghĩ ngay đến 'schedule'."
+        "term": "as a result",
+        "meaning": "vì vậy, kết quả là",
+        "example": "The garage is far away. As a result, we will run a shuttle bus.",
+        "trap": "Tự hỏi: câu sau là kết quả, trái ngược hay ví dụ của câu trước? Kết quả hoặc cách xử lý thì chọn as a result, in response, therefore."
       }
     },
     {
       "num": 3,
       "part": "part6",
-      "tag": "prepositions_conjunctions",
-      "band": 650,
-      "prompt": "Which word or phrase best fits blank (3)?",
+      "tag": "part6_context_insertion",
+      "band": 550,
+      "prompt": "Which sentence best fits blank (3)?",
       "options": [
-        "A. In response",
-        "B. By contrast",
-        "C. For instance",
-        "D. Otherwise"
+        "A. The garage is open every day.",
+        "B. Please drive slowly near the building.",
+        "C. The office will close early on Friday.",
+        "D. We have also made a timetable for the bus."
       ],
-      "answer": "A",
-      "explanation_vi": "Câu trước nêu vấn đề: mã in khó đọc. Câu sau nêu cách xử lý: thêm mục nhập tay. Vấn đề rồi đến cách xử lý thì dùng 'In response' (để đáp lại).",
-      "full_sentence_vi": "Để đáp lại phản ánh này, chúng tôi đã thêm mục nhập tay vào biểu mẫu đặt lịch lấy thùng.",
+      "answer": "D",
+      "explanation_vi": "Câu ngay sau là 'You can download it' (bạn có thể tải nó về). 'it' phải là thứ tải về được. Chỉ đáp án D có thứ đó: 'a timetable' (lịch chạy xe).",
+      "full_sentence_vi": "Chúng tôi cũng đã lập lịch chạy xe buýt. Bạn có thể tải lịch này từ trang web của công ty.",
       "options_vi": [
-        "A. In response: để đáp lại. Đúng: nối vấn đề với cách xử lý.",
-        "B. By contrast: trái lại. Sai: hai câu không trái ngược nhau.",
-        "C. For instance: chẳng hạn. Sai: mục nhập tay không phải ví dụ về mã khó đọc.",
-        "D. Otherwise: nếu không thì. Sai: câu trước không nêu điều kiện hay yêu cầu.",
-        "Từ khác: several = vài, report = phản ánh, manual entry = nhập bằng tay, form = biểu mẫu."
+        "A. Nhà để xe mở cửa mỗi ngày. Sai: không thể tải nhà để xe về.",
+        "B. Vui lòng lái xe chậm gần tòa nhà. Sai: không có thứ gì để tải về.",
+        "C. Văn phòng sẽ đóng cửa sớm vào thứ Sáu. Sai: không liên quan đến xe buýt và không có thứ gì để tải về.",
+        "D. Chúng tôi cũng đã lập lịch chạy xe buýt. Đúng: 'it' là 'timetable'.",
+        "Từ khác: timetable = lịch chạy xe, download = tải về."
       ],
       "key_vocab": {
-        "type": "collocation",
-        "term": "in response (to)",
-        "meaning": "để đáp lại, để phản hồi",
-        "example": "In response to your comments, we have changed the form.",
-        "trap": "Từ nối trong Part 6: đọc câu trước và câu sau, xác định quan hệ (vấn đề và cách xử lý, trái ngược, ví dụ) rồi mới nhìn đáp án."
+        "type": "vocab",
+        "term": "timetable",
+        "meaning": "(n) lịch chạy xe, thời gian biểu (gần nghĩa với schedule)",
+        "example": "You can download the bus timetable from our website.",
+        "trap": "Câu điền cả câu: hỏi 'it / this / these' ở câu ngay sau là cái gì, rồi chọn đáp án có đúng thứ đó."
       }
     },
     {
       "num": 4,
       "part": "part6",
-      "tag": "part6_context_insertion",
-      "band": 650,
-      "prompt": "Which sentence best fits blank (4)?",
+      "tag": "prepositions_conjunctions",
+      "band": 550,
+      "prompt": "Which word or phrase best fits blank (4)?",
       "options": [
-        "A. Our drivers will call before arriving.",
-        "B. All damaged crates must be returned.",
-        "C. Type in the serial number of each crate instead of scanning its code.",
-        "D. This option is available only on weekends."
+        "A. However",
+        "B. Therefore",
+        "C. For example",
+        "D. Similarly"
       ],
-      "answer": "C",
-      "explanation_vi": "Câu ngay sau có 'this number' (con số này), nên câu cần điền phải vừa nhắc đến một con số. Chỉ đáp án C có 'serial number' (số sê-ri), và cũng khớp với việc nhập tay ở câu trước.",
-      "full_sentence_vi": "Hãy nhập số sê-ri của từng thùng thay vì quét mã. Bạn sẽ thấy số này ngay dưới tay cầm, dập thẳng vào nhựa.",
+      "answer": "A",
+      "explanation_vi": "Câu trước nói việc sửa sẽ xong trước ngày 15 tháng Năm. Câu sau nói thời tiết xấu có thể làm chậm. Hai ý ngược nhau nên dùng 'However' (tuy nhiên).",
+      "full_sentence_vi": "Việc sửa chữa dự kiến xong trước ngày 15 tháng Năm. Tuy nhiên, thời tiết xấu có thể gây chậm trễ.",
       "options_vi": [
-        "A. Tài xế sẽ gọi trước khi đến. Sai: không nhắc đến con số nào.",
-        "B. Mọi thùng hỏng phải được trả lại. Sai: không liên quan đến việc nhập số.",
-        "C. Nhập số sê-ri của từng thùng thay vì quét mã. Đúng: 'serial number' khớp với 'this number'.",
-        "D. Mục này chỉ dùng được vào cuối tuần. Sai: không nhắc đến con số nào.",
-        "Từ khác: serial number = số sê-ri, scan = quét, handle = tay cầm, stamp = dập, đóng dấu."
+        "A. However: tuy nhiên. Đúng: hai ý ngược nhau.",
+        "B. Therefore: vì vậy. Sai: thời tiết xấu không phải kết quả của việc sửa xong.",
+        "C. For example: ví dụ. Sai: câu sau không phải ví dụ của câu trước.",
+        "D. Similarly: tương tự. Sai: hai ý không giống nhau.",
+        "Từ khác: finish = hoàn thành, weather = thời tiết, delay = sự chậm trễ, update = tin cập nhật."
       ],
       "key_vocab": {
-        "type": "collocation",
-        "term": "serial number",
-        "meaning": "số sê-ri",
-        "example": "Type in the serial number of each crate.",
-        "trap": "Câu điền cả câu: tìm từ chỉ định như this, these, it ở câu ngay sau, rồi chọn đáp án có danh từ khớp với nó."
+        "type": "vocab",
+        "term": "however",
+        "meaning": "tuy nhiên (nối hai câu có ý ngược nhau)",
+        "example": "The work should end in May. However, bad weather may cause a delay.",
+        "trap": "Câu trước là tin tốt, câu sau là tin xấu (hoặc ngược lại) thì chọn however. Câu sau là kết quả thì chọn therefore, as a result."
       }
     }
   ]

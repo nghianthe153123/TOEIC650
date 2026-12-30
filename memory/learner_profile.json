@@ -22,7 +22,7 @@
     "completed": true,
     "listening_completed": 58,
     "listening_required": 12,
-    "reading_completed": 66,
+    "reading_completed": 70,
     "reading_required": 16,
     "parts_covered": {
       "part1": 3,
@@ -30,7 +30,7 @@
       "part3": 17,
       "part4": 14,
       "part5": 52,
-      "part6": 8,
+      "part6": 12,
       "part7": 6
     }
   },
@@ -78,10 +78,10 @@
     "part6": {
       "name": "Text Completion",
       "weight_in_section": 0.16,
-      "attempts": 8,
-      "correct": 4,
+      "attempts": 12,
+      "correct": 7,
       "uncertain": 0,
-      "mastery": "weak"
+      "mastery": "developing"
     },
     "part7": {
       "name": "Reading Comprehension",
@@ -132,8 +132,8 @@
     "prepositions_conjunctions": {
       "label": "Giới từ & Liên từ (Although/Despite...)",
       "category": "grammar",
-      "attempts": 8,
-      "correct": 5,
+      "attempts": 10,
+      "correct": 7,
       "uncertain": 0,
       "status": "developing",
       "last_practiced": "2026-12-30"
@@ -159,10 +159,10 @@
     "vocab_business_collocation": {
       "label": "Từ vựng & Cụm từ thương mại cốt lõi",
       "category": "vocab",
-      "attempts": 25,
+      "attempts": 26,
       "correct": 15,
       "uncertain": 2,
-      "status": "developing",
+      "status": "weak",
       "last_practiced": "2026-12-30"
     },
     "part1_action_state": {
@@ -204,10 +204,10 @@
     "part6_context_insertion": {
       "label": "Part 6: Điền câu & Liên kết mạch văn",
       "category": "reading",
-      "attempts": 2,
-      "correct": 1,
+      "attempts": 3,
+      "correct": 2,
       "uncertain": 0,
-      "status": "weak",
+      "status": "developing",
       "last_practiced": "2026-12-30"
     },
     "part7_scanning_detail": {
@@ -237,13 +237,11 @@
     "Part 7: Suy luận & Đồng nghĩa trong ngữ cảnh (2/2)"
   ],
   "weaknesses": [
-    "Part 6: Điền câu & Liên kết mạch văn (Đúng 1/2, Phân vân 0)"
+    "Từ vựng & Cụm từ thương mại cốt lõi (Đúng 15/26, Phân vân 2)"
   ],
   "next_session_plan": {
-    "focus": "Vừa hoàn thành \"Đọc Part 6 — Email về thùng tái sử dụng\" (1/4). Lượt tới cần giao bài tương tự củng cố: part6_context_insertion, prepositions_conjunctions, vocab_business_collocation.",
+    "focus": "Vừa hoàn thành \"Đọc Part 6 — Email về sửa bãi đỗ xe\" (3/4). Lượt tới cần giao bài tương tự củng cố: vocab_business_collocation.",
     "pending_drill_tags": [
-      "part6_context_insertion",
-      "prepositions_conjunctions",
       "vocab_business_collocation"
     ]
   }
