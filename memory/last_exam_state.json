@@ -1,6 +1,6 @@
 {
-  "exam_id": "G650-1",
-  "title": "Đọc Part 5 — Ngữ pháp và từ vựng (Band 650)",
+  "exam_id": "CLONE-R5-07",
+  "title": "Đọc Part 5 — Luyện lại lỗi đề trước",
   "initial_tab": "exam",
   "instructions": "6 câu điền từ. Chưa chắc thì bấm Phân vân (?).",
   "time_limit_sec": 240,
@@ -11,29 +11,29 @@
       "num": 1,
       "part": "part5",
       "tag": "relative_clauses_participles",
-      "band": 650,
-      "prompt": "The estimates _______ by three local contractors differ by less than two percent.",
+      "band": 550,
+      "prompt": "The training sessions _______ by the new manager start at nine o'clock.",
       "options": [
-        "A. submitting",
-        "B. submit",
-        "C. submission",
-        "D. submitted"
+        "A. organize",
+        "B. organized",
+        "C. organizing",
+        "D. organization"
       ],
-      "answer": "D",
-      "explanation_vi": "Câu đã có động từ chính là 'differ', nên chỗ trống chỉ bổ nghĩa cho 'estimates'. Báo giá được nhà thầu nộp (bị động, có 'by'), nên rút gọn 'estimates that were submitted by' thành 'estimates submitted by'.",
-      "full_sentence_vi": "Các bản báo giá do ba nhà thầu địa phương nộp chênh nhau chưa tới hai phần trăm.",
+      "answer": "B",
+      "explanation_vi": "Câu đã có động từ chính là 'start', nên chỗ trống chỉ bổ nghĩa cho 'training sessions'. Buổi đào tạo được quản lý tổ chức (bị động, có 'by'), nên dùng V-ed: 'sessions that are organized by' rút gọn thành 'sessions organized by'.",
+      "full_sentence_vi": "Các buổi đào tạo do quản lý mới tổ chức bắt đầu lúc chín giờ.",
       "options_vi": [
-        "A. submitting: đang nộp (chủ động). Sai: báo giá không tự nộp, nó được nộp.",
-        "B. submit: nộp (động từ chính). Sai: câu đã có động từ chính 'differ'.",
-        "C. submission: sự nộp, bài nộp (danh từ). Sai: không đứng giữa danh từ và 'by' như vậy.",
-        "D. submitted: được nộp (bị động). Đúng.",
-        "Từ khác: estimate = bản báo giá, contractor = nhà thầu, differ = khác nhau."
+        "A. organize: tổ chức (động từ chính). Sai: câu đã có động từ chính 'start'.",
+        "B. organized: được tổ chức (bị động). Đúng.",
+        "C. organizing: đang tổ chức (chủ động). Sai: buổi đào tạo không tự tổ chức, và sau chỗ trống có 'by'.",
+        "D. organization: tổ chức, công ty (danh từ). Sai từ loại.",
+        "Từ khác: training session = buổi đào tạo, manager = quản lý."
       ],
       "key_vocab": {
         "type": "grammar",
         "term": "N + V-ed + by (rút gọn mệnh đề bị động)",
         "meaning": "danh từ + phân từ quá khứ + by: cái gì được ai làm",
-        "example": "The estimates submitted by local contractors are similar.",
+        "example": "The training sessions organized by the new manager start at nine.",
         "trap": "Tìm động từ chính trước. Nếu câu đã có động từ chính và sau chỗ trống có 'by' thì chọn V-ed."
       }
     },
@@ -41,119 +41,119 @@
       "num": 2,
       "part": "part5",
       "tag": "vocab_business_collocation",
-      "band": 650,
-      "prompt": "The supplier agreed to _______ the delivery deadline by ten days to allow for additional testing.",
+      "band": 550,
+      "prompt": "Because the project was delayed, the company _______ Mr. Park's contract by three months.",
       "options": [
-        "A. expand",
-        "B. extend",
-        "C. enlarge",
-        "D. stretching"
+        "A. extended",
+        "B. expanded",
+        "C. enlarged",
+        "D. widened"
       ],
-      "answer": "B",
-      "explanation_vi": "'extend a deadline' là cụm cố định, nghĩa là lùi hạn chót. 'by ten days' cho biết lùi thêm bao nhiêu ngày. Sau 'agreed to' cần động từ nguyên mẫu nên loại 'stretching'.",
-      "full_sentence_vi": "Nhà cung cấp đồng ý lùi hạn giao hàng thêm mười ngày để có thời gian kiểm tra thêm.",
+      "answer": "A",
+      "explanation_vi": "'contract' (hợp đồng) gắn với thời gian, và 'by three months' cho biết thêm bao lâu. Kéo dài về thời gian thì dùng 'extend'.",
+      "full_sentence_vi": "Vì dự án bị chậm, công ty đã gia hạn hợp đồng của ông Park thêm ba tháng.",
       "options_vi": [
-        "A. expand: mở rộng (quy mô, thị trường, cửa hàng). Sai: không đi với hạn chót.",
-        "B. extend: kéo dài thêm (thời hạn, hợp đồng). Đúng.",
-        "C. enlarge: phóng to (ảnh, kích thước). Sai: không dùng cho thời gian.",
-        "D. stretching: kéo giãn. Sai: sau 'agreed to' phải là động từ nguyên mẫu.",
-        "Từ khác: supplier = nhà cung cấp, allow for = chừa chỗ cho, tính đến."
+        "A. extended: gia hạn, kéo dài (thời gian). Đúng.",
+        "B. expanded: mở rộng (quy mô, thị trường). Sai: không đi với thời hạn hợp đồng.",
+        "C. enlarged: phóng to (ảnh, kích thước). Sai.",
+        "D. widened: nới rộng (đường, cửa). Sai: chỉ bề ngang.",
+        "Từ khác: delay = làm chậm, contract = hợp đồng."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "extend a deadline",
-        "meaning": "lùi hạn chót, gia hạn thêm thời gian",
-        "example": "The client agreed to extend the deadline by one week.",
-        "trap": "extend đi với thời gian, expand đi với quy mô, enlarge đi với kích thước."
+        "term": "extend a contract",
+        "meaning": "gia hạn hợp đồng",
+        "example": "The company extended his contract by three months.",
+        "trap": "Có mốc thời gian như 'by three months' thì chọn extend. expand đi với quy mô, enlarge đi với kích thước."
       }
     },
     {
       "num": 3,
       "part": "part5",
       "tag": "prepositions_conjunctions",
-      "band": 650,
-      "prompt": "Employees may work remotely _______ they remain available by phone during business hours.",
+      "band": 550,
+      "prompt": "Visitors may take photos in the museum _______ they do not use a flash.",
       "options": [
-        "A. in case of",
-        "B. regardless of",
-        "C. provided that",
-        "D. even so"
+        "A. because of",
+        "B. as long as",
+        "C. instead of",
+        "D. in spite of"
       ],
-      "answer": "C",
-      "explanation_vi": "Sau chỗ trống là một mệnh đề đủ chủ ngữ và động từ (they remain), nên cần liên từ. 'provided that' nghĩa là 'miễn là', nêu điều kiện để được làm từ xa.",
-      "full_sentence_vi": "Nhân viên có thể làm việc từ xa miễn là họ vẫn liên lạc được qua điện thoại trong giờ làm việc.",
+      "answer": "B",
+      "explanation_vi": "Sau chỗ trống là mệnh đề có chủ ngữ và động từ (they do not use), nên cần liên từ. Ba đáp án có đuôi 'of' chỉ đi với danh từ hoặc V-ing. 'as long as' nghĩa là 'miễn là', giống 'provided that'.",
+      "full_sentence_vi": "Khách tham quan được chụp ảnh trong bảo tàng miễn là họ không dùng đèn flash.",
       "options_vi": [
-        "A. in case of: trong trường hợp có. Sai: đi với danh từ, không đi với mệnh đề.",
-        "B. regardless of: bất kể. Sai: đi với danh từ, không đi với mệnh đề.",
-        "C. provided that: miễn là. Đúng: đi với mệnh đề và hợp nghĩa.",
-        "D. even so: dù vậy. Sai: là trạng từ, không nối được hai mệnh đề.",
-        "Từ khác: remotely = từ xa, remain available = vẫn sẵn sàng, liên lạc được."
+        "A. because of: bởi vì. Sai: đi với danh từ, không đi với mệnh đề.",
+        "B. as long as: miễn là. Đúng: đi với mệnh đề và hợp nghĩa.",
+        "C. instead of: thay vì. Sai: đi với danh từ hoặc V-ing.",
+        "D. in spite of: mặc dù. Sai: đi với danh từ hoặc V-ing.",
+        "Từ khác: visitor = khách tham quan, museum = bảo tàng."
       ],
       "key_vocab": {
         "type": "grammar",
-        "term": "provided that + mệnh đề",
-        "meaning": "miễn là, với điều kiện là (gần nghĩa với 'if')",
-        "example": "You may leave early provided that your work is finished.",
-        "trap": "Đáp án có đuôi 'of' (in case of, regardless of) chỉ đi với danh từ. Thấy chủ ngữ + động từ phía sau thì loại ngay."
+        "term": "as long as + mệnh đề",
+        "meaning": "miễn là, với điều kiện là (giống 'provided that')",
+        "example": "You may use this room as long as you clean it afterward.",
+        "trap": "Nhìn sau chỗ trống: có chủ ngữ + động từ thì loại mọi đáp án có đuôi 'of'."
       }
     },
     {
       "num": 4,
       "part": "part5",
-      "tag": "pos_word_family",
-      "band": 650,
-      "prompt": "The change in fuel costs had a _______ greater impact on rural routes than on urban ones.",
+      "tag": "relative_clauses_participles",
+      "band": 550,
+      "prompt": "Passengers _______ to Osaka should go to Gate 12 immediately.",
       "options": [
-        "A. consider",
-        "B. considerable",
-        "C. considerably",
-        "D. consideration"
+        "A. travel",
+        "B. traveled",
+        "C. traveling",
+        "D. travels"
       ],
       "answer": "C",
-      "explanation_vi": "'greater' là tính từ so sánh hơn. Muốn nói lớn hơn bao nhiêu thì phải dùng trạng từ đứng trước nó: 'considerably greater' là lớn hơn đáng kể.",
-      "full_sentence_vi": "Sự thay đổi giá nhiên liệu tác động đến các tuyến nông thôn lớn hơn đáng kể so với các tuyến thành thị.",
+      "explanation_vi": "Câu đã có động từ chính là 'should go'. Hành khách tự đi (chủ động), nên rút gọn 'passengers who are traveling' thành 'passengers traveling'. Không có 'by' và chủ thể tự làm thì dùng V-ing.",
+      "full_sentence_vi": "Hành khách đi Osaka cần đến Cổng 12 ngay.",
       "options_vi": [
-        "A. consider: cân nhắc (động từ). Sai từ loại.",
-        "B. considerable: đáng kể (tính từ). Sai: tính từ không bổ nghĩa cho tính từ 'greater'.",
-        "C. considerably: một cách đáng kể (trạng từ). Đúng.",
-        "D. consideration: sự cân nhắc (danh từ). Sai từ loại.",
-        "Từ khác: fuel = nhiên liệu, impact = tác động, rural = nông thôn, urban = thành thị."
+        "A. travel: đi lại (động từ chính). Sai: câu đã có động từ chính 'should go'.",
+        "B. traveled: đã đi. Sai: V-ed ở đây mang nghĩa bị động, mà hành khách tự đi.",
+        "C. traveling: đang đi (chủ động). Đúng.",
+        "D. travels: đi lại (động từ chia ngôi ba số ít). Sai: câu đã có động từ chính.",
+        "Từ khác: passenger = hành khách, gate = cổng, immediately = ngay lập tức."
       ],
       "key_vocab": {
         "type": "grammar",
-        "term": "trạng từ + so sánh hơn (considerably greater)",
-        "meaning": "lớn hơn đáng kể; trước tính từ so sánh hơn dùng trạng từ chỉ mức độ",
-        "example": "The new office is considerably larger than the old one.",
-        "trap": "Thấy 'a ___' dễ chọn tính từ. Hãy nhìn từ ngay sau chỗ trống: nếu là 'greater, larger, more' thì chọn đuôi -ly."
+        "term": "N + V-ing (rút gọn mệnh đề chủ động)",
+        "meaning": "danh từ + V-ing: người hoặc vật tự làm hành động đó",
+        "example": "Passengers traveling to Osaka should go to Gate 12.",
+        "trap": "Hỏi: danh từ tự làm hay được làm? Tự làm thì V-ing, được làm (thường có 'by') thì V-ed."
       }
     },
     {
       "num": 5,
       "part": "part5",
       "tag": "relative_clauses_participles",
-      "band": 650,
-      "prompt": "Applicants _______ portfolios include examples of packaging design will be interviewed first.",
+      "band": 550,
+      "prompt": "Customers _______ packages arrive late will receive a gift card.",
       "options": [
         "A. who",
-        "B. whose",
+        "B. which",
         "C. whom",
-        "D. which"
+        "D. whose"
       ],
-      "answer": "B",
-      "explanation_vi": "Ngay sau chỗ trống là danh từ 'portfolios', và đây là hồ sơ của các ứng viên. Quan hệ sở hữu thì dùng 'whose' + danh từ.",
-      "full_sentence_vi": "Những ứng viên có hồ sơ năng lực gồm các mẫu thiết kế bao bì sẽ được phỏng vấn trước.",
+      "answer": "D",
+      "explanation_vi": "Ngay sau chỗ trống là danh từ 'packages', và đó là gói hàng của khách. Quan hệ sở hữu thì dùng 'whose' + danh từ.",
+      "full_sentence_vi": "Những khách hàng có gói hàng đến trễ sẽ nhận được một thẻ quà tặng.",
       "options_vi": [
         "A. who: người mà (làm chủ ngữ). Sai: sau 'who' phải là động từ, ở đây là danh từ.",
-        "B. whose: của người đó. Đúng: whose + danh từ 'portfolios'.",
-        "C. whom: người mà (làm tân ngữ). Sai: động từ 'include' đã có chủ ngữ và tân ngữ riêng.",
-        "D. which: cái mà. Sai: 'applicants' là người.",
-        "Từ khác: applicant = ứng viên, portfolio = hồ sơ năng lực, packaging = bao bì."
+        "B. which: cái mà. Sai: 'customers' là người.",
+        "C. whom: người mà (làm tân ngữ). Sai: 'packages arrive' đã đủ, không thiếu tân ngữ.",
+        "D. whose: của người đó. Đúng: whose + danh từ 'packages'.",
+        "Từ khác: package = gói hàng, receive = nhận, gift card = thẻ quà tặng."
       ],
       "key_vocab": {
         "type": "grammar",
         "term": "whose + danh từ",
         "meaning": "của người đó / của cái đó (chỉ sở hữu)",
-        "example": "Employees whose contracts end in May should contact HR.",
+        "example": "Customers whose packages arrive late will receive a gift card.",
         "trap": "Nhìn từ ngay sau chỗ trống: động từ thì chọn who, danh từ không có mạo từ thì chọn whose."
       }
     },
@@ -162,29 +162,29 @@
       "part": "part5",
       "tag": "verb_tense_voice",
       "band": 650,
-      "prompt": "By the time the auditors arrived last Tuesday, the finance team _______ all the discrepancies.",
+      "prompt": "By the time the new store opens next month, the workers _______ all the shelves.",
       "options": [
-        "A. resolves",
-        "B. will resolve",
-        "C. has resolved",
-        "D. had resolved"
+        "A. will have installed",
+        "B. installed",
+        "C. had installed",
+        "D. have installed"
       ],
-      "answer": "D",
-      "explanation_vi": "'By the time' + quá khứ đơn (arrived last Tuesday) là một mốc trong quá khứ. Việc xử lý đã xong trước mốc đó nên dùng quá khứ hoàn thành: had + V3.",
-      "full_sentence_vi": "Khi các kiểm toán viên đến vào thứ Ba tuần trước, đội tài chính đã xử lý xong mọi sai lệch số liệu.",
+      "answer": "A",
+      "explanation_vi": "'By the time' + hiện tại đơn (opens next month) là một mốc ở tương lai. Việc lắp kệ sẽ xong trước mốc đó nên dùng tương lai hoàn thành: will have + V3.",
+      "full_sentence_vi": "Khi cửa hàng mới mở cửa vào tháng sau, các công nhân sẽ lắp xong tất cả các kệ.",
       "options_vi": [
-        "A. resolves: hiện tại đơn. Sai: sự việc ở quá khứ.",
-        "B. will resolve: tương lai đơn. Sai: sự việc ở quá khứ.",
-        "C. has resolved: hiện tại hoàn thành. Sai: không dùng với mốc quá khứ 'last Tuesday'.",
-        "D. had resolved: quá khứ hoàn thành. Đúng: xong trước lúc kiểm toán viên đến.",
-        "Từ khác: auditor = kiểm toán viên, resolve = giải quyết, discrepancy = chỗ sai lệch."
+        "A. will have installed: tương lai hoàn thành. Đúng: xong trước lúc cửa hàng mở.",
+        "B. installed: quá khứ đơn. Sai: mốc là 'next month', chưa xảy ra.",
+        "C. had installed: quá khứ hoàn thành. Sai: chỉ dùng khi sau 'By the time' là quá khứ (opened).",
+        "D. have installed: hiện tại hoàn thành. Sai: không dùng cho mốc tương lai.",
+        "Từ khác: install = lắp đặt, shelf / shelves = kệ, giá để hàng."
       ],
       "key_vocab": {
         "type": "grammar",
-        "term": "By the time + quá khứ đơn, had + V3",
-        "meaning": "lúc việc A xảy ra thì việc B đã xong từ trước",
-        "example": "By the time we arrived, the meeting had ended.",
-        "trap": "Sau 'By the time' là quá khứ (arrived) thì chọn 'had + V3'. Nếu là hiện tại (arrive) thì chọn 'will have + V3'."
+        "term": "By the time + hiện tại đơn, will have + V3",
+        "meaning": "đến lúc việc A xảy ra thì việc B sẽ đã xong",
+        "example": "By the time the store opens, we will have installed the shelves.",
+        "trap": "Nhìn động từ sau 'By the time': opens thì 'will have + V3', opened thì 'had + V3'."
       }
     }
   ]
