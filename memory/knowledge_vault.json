@@ -1643,7 +1643,18 @@
       "srs_stage": 1,
       "next_review_date": "2026-12-31",
       "created_at": "2026-12-30",
-      "review_history": []
+      "review_history": [
+        {
+          "date": "2026-12-30",
+          "result": "pass_confident",
+          "new_stage": 1,
+          "due": false,
+          "confidence": null,
+          "skill": "read",
+          "helped": false,
+          "new_context": true
+        }
+      ]
     },
     {
       "id": "VOC-080",
@@ -1651,12 +1662,23 @@
       "term": "make a sign",
       "meaning_vi": "làm biển hiệu",
       "example_toeic": "What does Leo ask the woman to do?",
-      "trap_note": "",
+      "trap_note": "A sign là tấm biển. Sign a contract mới là ký hợp đồng.",
       "source": "mistake_auto",
       "srs_stage": 1,
       "next_review_date": "2026-12-31",
       "created_at": "2026-12-30",
-      "review_history": []
+      "review_history": [
+        {
+          "date": "2026-12-30",
+          "result": "fail",
+          "new_stage": 1,
+          "due": false,
+          "confidence": null,
+          "skill": "read",
+          "helped": false,
+          "new_context": true
+        }
+      ]
     }
   ]
 }

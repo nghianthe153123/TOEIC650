@@ -4,8 +4,8 @@
 - **Mục tiêu**: **TOEIC 650+** (Listening ~345 | Reading ~305) — Giao diện Phòng Thi Tương Tác Trực Tiếp (CBT)
 - **Giai đoạn hiện tại**: `ADAPTIVE_TRAINING`
 - **Đánh giá theo mô hình V2** (ba chỉ số riêng, chưa quy đổi sang thang 990):
-  - **Kiểm tra độc lập**: Chưa có dữ liệu kiểm tra độc lập. Không tính: 200 câu lượt cũ, không rõ điều kiện làm bài; 42 câu bài học hoặc củng cố.
-  - **Mức thành thạo**: Nghe: đúng 67,5% (Part 1 còn ít câu). Đọc: đúng 77,7%. Tính cả bài có gợi ý và bài làm lại, không phải điểm thi.
+  - **Kiểm tra độc lập**: Chưa có dữ liệu kiểm tra độc lập. Không tính: 200 câu lượt cũ, không rõ điều kiện làm bài; 46 câu bài học hoặc củng cố.
+  - **Mức thành thạo**: Nghe: đúng 67,5% (Part 1 còn ít câu). Đọc: đúng 78,3%. Tính cả bài có gợi ý và bài làm lại, không phải điểm thi.
   - **Khả năng ghi nhớ**: Sau 1 ngày: nhớ 16/29 lượt. 29 lượt cũ không rõ là đọc, nghe hay vận dụng.
   - **Thi thử đủ 200 câu**: Chưa có đề nào.
   - **Mức bằng chứng**: Thấp, vì chủ yếu là bài luyện có hỗ trợ; 7/7 Part chưa đủ 10 câu kiểm tra độc lập, chưa có đề 200 câu nào. Chưa đối chiếu dự đoán với đề nào. Chưa dự đoán điểm TOEIC: mới có 0/5 đề vừa đối chiếu được vừa có bảng quy đổi riêng.
@@ -23,16 +23,14 @@
 2. **Trọng tâm bàn giao từ phiên trước**: Tiếp tục P3-3012-R1 chưa nộp, mức 550, 1 hội thoại về máy photocopy và tài liệu tập huấn, 6 từ khóa, VOC-069 GRM-010 VOC-070. Sau đó Part 5 gồm VOC-050 VOC-048 VOC-039 VOC-058 VOC-049, luyện thêm provided that và as long as, rồi R550-P7 không gợi ý. 49 mục đến hạn 31/12/2026, chia nhỏ. Part 1 mới 4 câu, cần ảnh mới. 5 mục ngữ pháp đã ôn hẹn 02/01/2027.
 
 ## 🔧 Lỗi cần sửa trước
-- Sai 4 trong 10 câu gần nhất: Part 3-4: Bắt ý chính & Chi tiết Paraphrase, "make a sign". Cách sửa: chưa rõ nguyên nhân, kiểm tra đọc cụm này bằng một câu ngắn (VOC-080)
-- Sai 4 trong 10 câu gần nhất: Part 3-4: Bắt ý chính & Chi tiết Paraphrase, "by train". Cách sửa: chưa rõ nguyên nhân, kiểm tra đọc cụm này bằng một câu ngắn (VOC-079)
-- Sai: Từ vựng & Cụm từ thương mại cốt lõi, "mail the contract ≈ send a document". Cách sửa: dính bẫy (học viên xác nhận), so đáp án nhiễu với câu chốt, làm 1–2 câu cùng kiểu bẫy
+- Sai 2 trong 10 câu gần nhất: Từ vựng & Cụm từ thương mại cốt lõi, "make a sign". Cách sửa: từ vựng (học viên xác nhận), học lại nghĩa, rồi gặp từ trong câu đọc mới
 
 ## 💪 Điểm mạnh đã xác nhận
 - Từ loại (N/V/Adj/Adv) (2/2 câu gần nhất)
 - Thì & Chủ động/Bị động (4/5 câu gần nhất)
 - Mệnh đề quan hệ & Rút gọn phân từ (8/10 câu gần nhất)
 - Danh động từ (V-ing) & To-V (8/10 câu gần nhất)
-- Từ vựng & Cụm từ thương mại cốt lõi (9/10 câu gần nhất)
+- Từ vựng & Cụm từ thương mại cốt lõi (8/10 câu gần nhất)
 - Part 1: Tả hành động người & Trạng thái vật (4/4 câu gần nhất)
 - Part 2: Câu hỏi Wh- (Who/When/Where/Why/How) (4/4 câu gần nhất)
 - Part 2: Câu trả lời gián tiếp & Bẫy đồng âm (9/10 câu gần nhất)

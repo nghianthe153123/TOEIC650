@@ -1,84 +1,76 @@
 {
-  "exam_id": "X3-450-1",
-  "attempt_id": "84304978-c146-433e-9d1e-ca79eb0ad7d2",
-  "opened_at": "2026-12-30T12:40:14.452Z",
-  "mode": "learn",
-  "source": "assets/exams/talks_extra.json",
-  "title": "Part 3 · Đón khách · 450",
+  "exam_id": "P3-3012-B",
+  "attempt_id": "93630dcb-c59e-4227-bc9b-75ac3050de55",
+  "opened_at": "2026-12-30T12:43:16.309Z",
+  "mode": "drill",
+  "source": "ai_generated",
+  "title": "Từ câu ngắn lên hội thoại 3 lượt · 450",
   "initial_tab": "exam",
-  "instructions": "Từ khóa trước khi nghe • guest – khách • platform – sân ga • sign – biển hiệu • train – tàu hỏa • entrance – lối vào. Đọc trước 3 câu rồi nghe một đoạn chung.",
-  "time_limit_sec": 145,
-  "audio_script": [
-    {
-      "speaker": "F",
-      "text": "Is our guest coming by bus, Leo?",
-      "pause_ms": 500
-    },
-    {
-      "speaker": "M",
-      "text": "No, her train arrives at ten. I'll wait on platform six. Could you make a sign with her name on it?",
-      "pause_ms": 500
-    },
-    {
-      "speaker": "F",
-      "text": "Of course. I'll bring it to you at the station entrance at nine forty.",
-      "pause_ms": 500
-    }
-  ],
+  "instructions": "Câu 1–2 là câu đọc, không có âm thanh. Câu 3–4 nghe, mỗi câu một đoạn 3 lượt nói. Từ khóa • cafeteria – nhà ăn • noisy – ồn ào • upstairs – ở tầng trên • sales report – báo cáo bán hàng • reserve – đặt chỗ. Nghe hết cả đoạn rồi mới chọn. Chưa chắc thì nghe lại lần nữa.",
+  "time_limit_sec": 200,
+  "audio_script": [],
   "passage": null,
   "questions": [
     {
       "num": 1,
-      "part": "part3",
-      "tag": "part3_4_gist_detail",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
       "band": 450,
-      "prompt": "How will the guest travel?",
+      "srs_id": "VOC-079",
+      "srs_skill": "read",
+      "prompt": "\"Ms. Kim will go to Busan by train.\" Where will Ms. Kim start her trip?",
       "options": [
-        "A. By bus",
-        "B. By taxi",
-        "C. By train",
-        "D. By boat"
+        "A. At an airport",
+        "B. At a bus stop",
+        "C. At a railway station",
+        "D. At a parking area"
       ],
       "answer": "C",
-      "explanation_vi": "Người nam bác bỏ xe buýt và nói tàu của khách đến lúc 10 giờ.",
-      "full_sentence_vi": "Khách đi bằng gì? — Tàu hỏa.",
+      "explanation_vi": "By train là đi bằng tàu hỏa, nên cô sẽ lên tàu ở railway station (ga tàu).",
+      "full_sentence_vi": "\"Cô Kim sẽ đi Busan bằng tàu hỏa.\" Cô Kim sẽ bắt đầu chuyến đi ở đâu? — Ở ga tàu.",
       "options_vi": [
-        "A. Xe buýt",
-        "B. Taxi",
-        "C. Tàu hỏa",
-        "D. Thuyền"
+        "A. Ở sân bay: dùng cho by plane",
+        "B. Ở trạm xe buýt: dùng cho by bus",
+        "C. Ở ga tàu (Đúng)",
+        "D. Ở bãi đỗ xe: dùng cho by car"
       ],
       "key_vocab": {
         "type": "vocab",
         "term": "by train",
-        "meaning": "đi bằng tàu hỏa"
+        "meaning": "đi bằng tàu hỏa",
+        "example": "Ms. Kim will go to Busan by train.",
+        "trap": "By + phương tiện là cách đi lại, không có a hoặc the."
       }
     },
     {
       "num": 2,
-      "part": "part3",
-      "tag": "part3_4_gist_detail",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
       "band": 450,
-      "prompt": "Where will Leo wait for the guest?",
+      "srs_id": "VOC-080",
+      "srs_skill": "read",
+      "prompt": "\"Could you make a sign for the front door?\" What does the speaker want?",
       "options": [
-        "A. At a hotel",
-        "B. On a platform",
-        "C. At a bus stop",
-        "D. In a shop"
+        "A. A new key",
+        "B. A board with words on it",
+        "C. A name written on a contract",
+        "D. A stronger lock"
       ],
       "answer": "B",
-      "explanation_vi": "Leo sẽ chờ trên sân ga số 6. Cổng ga là chỗ nhận biển từ đồng nghiệp.",
-      "full_sentence_vi": "Leo sẽ đợi khách ở đâu? — Trên sân ga.",
+      "explanation_vi": "Make a sign là làm biển, tức một tấm bảng có chữ. Sign là danh từ ở đây, không phải ký tên.",
+      "full_sentence_vi": "\"Anh làm một tấm biển cho cửa trước được không?\" Người nói muốn gì? — Một tấm bảng có chữ.",
       "options_vi": [
-        "A. Tại khách sạn",
-        "B. Trên sân ga",
-        "C. Ở trạm xe buýt",
-        "D. Trong cửa hàng"
+        "A. Chìa khóa mới: bẫy từ front door",
+        "B. Một tấm bảng có chữ (Đúng)",
+        "C. Tên viết trên hợp đồng: nhầm sign là ký tên",
+        "D. Ổ khóa chắc hơn: bẫy từ front door"
       ],
       "key_vocab": {
         "type": "vocab",
-        "term": "platform",
-        "meaning": "sân ga"
+        "term": "make a sign",
+        "meaning": "làm biển hiệu",
+        "example": "Could you make a sign for the front door?",
+        "trap": "A sign là tấm biển. Sign a contract mới là ký hợp đồng."
       }
     },
     {
@@ -86,26 +78,91 @@
       "part": "part3",
       "tag": "part3_4_gist_detail",
       "band": 450,
-      "prompt": "What does Leo ask the woman to do?",
+      "audio_lines": [
+        {
+          "speaker": "F",
+          "text": "Are we meeting in the cafeteria, Sam?",
+          "pause_ms": 600
+        },
+        {
+          "speaker": "M",
+          "text": "No, it's too noisy. Let's use the small office upstairs.",
+          "pause_ms": 600
+        },
+        {
+          "speaker": "F",
+          "text": "Good idea. I'll bring my laptop.",
+          "pause_ms": 500
+        }
+      ],
+      "prompt": "Where will the speakers meet?",
       "options": [
-        "A. Make a sign",
-        "B. Buy a ticket",
-        "C. Call the guest",
-        "D. Check the timetable"
+        "A. In a cafeteria",
+        "B. In a library",
+        "C. In a lobby",
+        "D. In an office"
+      ],
+      "answer": "D",
+      "explanation_vi": "Cafeteria chỉ nằm trong câu hỏi và bị bác bỏ bằng No. Ý đúng nằm ngay sau No: let's use the small office.",
+      "full_sentence_vi": "Hai người sẽ gặp nhau ở đâu? — Trong một văn phòng. Câu chốt: \"Không, chỗ đó ồn quá. Mình dùng văn phòng nhỏ trên lầu nhé.\"",
+      "options_vi": [
+        "A. Trong nhà ăn: được hỏi nhưng đã bị bác bỏ",
+        "B. Trong thư viện: không được nhắc tới",
+        "C. Ở sảnh: không được nhắc tới",
+        "D. Trong một văn phòng (Đúng)"
+      ],
+      "key_vocab": {
+        "type": "collocation",
+        "term": "No, let's use ...",
+        "meaning": "không, mình dùng ... đi (bác bỏ rồi đề xuất cái khác)",
+        "example": "No, it's too noisy. Let's use the small office.",
+        "trap": "Điều nằm trong câu hỏi đầu tiên hay bị bác bỏ. Chờ phần sau No."
+      }
+    },
+    {
+      "num": 4,
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 450,
+      "audio_lines": [
+        {
+          "speaker": "M",
+          "text": "Is the sales report ready?",
+          "pause_ms": 600
+        },
+        {
+          "speaker": "F",
+          "text": "Almost. I'll print it at two. Could you reserve a room for the meeting?",
+          "pause_ms": 600
+        },
+        {
+          "speaker": "M",
+          "text": "Sure. I'll do that right now.",
+          "pause_ms": 500
+        }
+      ],
+      "prompt": "What does the woman ask the man to do?",
+      "options": [
+        "A. Book a room",
+        "B. Print a report",
+        "C. Attend a sale",
+        "D. Check the time"
       ],
       "answer": "A",
-      "explanation_vi": "Sau Could you là việc làm biển ghi tên khách. Đón khách là phần Leo nhận làm.",
-      "full_sentence_vi": "Leo nhờ người nữ làm gì? — Làm biển tên.",
+      "explanation_vi": "Việc được nhờ nằm sau Could you: reserve a room, được đổi thành book a room. In báo cáo là việc cô tự làm (I'll print).",
+      "full_sentence_vi": "Người nữ nhờ người nam làm gì? — Đặt một phòng. Câu chốt: \"Tôi sẽ in lúc hai giờ. Anh đặt phòng cho cuộc họp được không?\"",
       "options_vi": [
-        "A. Làm biển tên",
-        "B. Mua vé",
-        "C. Gọi khách",
-        "D. Xem lịch tàu"
+        "A. Đặt một phòng (Đúng, reserve = book)",
+        "B. In báo cáo: việc người nữ tự làm",
+        "C. Đến đợt giảm giá: bẫy từ sales",
+        "D. Xem giờ: bẫy từ at two"
       ],
       "key_vocab": {
         "type": "vocab",
-        "term": "make a sign",
-        "meaning": "làm biển hiệu"
+        "term": "reserve ≈ book",
+        "meaning": "đặt chỗ, đặt phòng",
+        "example": "Could you reserve a room for the meeting?",
+        "trap": "Book ở đây là động từ đặt chỗ, không phải quyển sách."
       }
     }
   ]

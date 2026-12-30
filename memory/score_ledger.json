@@ -26,7 +26,7 @@
         {
           "reason": "practice",
           "label": "bài học hoặc củng cố",
-          "questions": 42
+          "questions": 46
         }
       ],
       "toeic_estimate": null,
@@ -190,7 +190,7 @@
             "accuracy": 61.7,
             "adjusted_accuracy": 61.7,
             "stimuli": 2,
-            "unknown_stimuli": 39
+            "unknown_stimuli": 37
           },
           {
             "part": "part4",
@@ -208,7 +208,7 @@
         ]
       },
       "reading": {
-        "weighted_accuracy": 77.7,
+        "weighted_accuracy": 78.3,
         "missing_parts": [],
         "few_answers": [],
         "parts": [
@@ -217,13 +217,13 @@
             "label": "Part 5 (điền câu)",
             "window": 50,
             "weight": 30,
-            "correct": 35,
+            "correct": 36,
             "total": 50,
             "uncertain": 0,
-            "accuracy": 70,
-            "adjusted_accuracy": 70,
+            "accuracy": 72,
+            "adjusted_accuracy": 72,
             "stimuli": 0,
-            "unknown_stimuli": 29
+            "unknown_stimuli": 27
           },
           {
             "part": "part6",
@@ -256,18 +256,18 @@
     },
     "recent_form": {
       "listening": {
-        "correct": 7,
+        "correct": 8,
         "total": 12,
-        "accuracy": 58.3,
-        "expected": 62.7,
-        "shortfall": 4.4,
+        "accuracy": 66.7,
+        "expected": 61.7,
+        "shortfall": 0,
         "warning": false
       },
       "reading": {
-        "correct": 11,
+        "correct": 10,
         "total": 12,
-        "accuracy": 91.7,
-        "expected": 64,
+        "accuracy": 83.3,
+        "expected": 66,
         "shortfall": 0,
         "warning": false
       }
@@ -321,7 +321,7 @@
       },
       "unknown_skill": 29,
       "assisted_reviews": 0,
-      "early_reviews": 33
+      "early_reviews": 35
     },
     "mock": {
       "results": [],
@@ -3118,6 +3118,77 @@
       "term": "make a sign",
       "suggested_cause": null,
       "confirmed_cause": null
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P3-3012-B",
+      "attempt_id": "93630dcb-c59e-4227-bc9b-75ac3050de55",
+      "num": 1,
+      "question_id": "Q-77c33f1390bb",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 450,
+      "choice": "C",
+      "answer": "C",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 48
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P3-3012-B",
+      "attempt_id": "93630dcb-c59e-4227-bc9b-75ac3050de55",
+      "num": 2,
+      "question_id": "Q-1cb272d2b79a",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 450,
+      "choice": "A",
+      "answer": "B",
+      "correct": false,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 35,
+      "term": "make a sign",
+      "suggested_cause": "vocab",
+      "confirmed_cause": "vocab"
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P3-3012-B",
+      "attempt_id": "93630dcb-c59e-4227-bc9b-75ac3050de55",
+      "num": 3,
+      "question_id": "Q-d0b54af4c88a",
+      "stimulus_id": null,
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 450,
+      "choice": "D",
+      "answer": "D",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 23
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P3-3012-B",
+      "attempt_id": "93630dcb-c59e-4227-bc9b-75ac3050de55",
+      "num": 4,
+      "question_id": "Q-a6ee4c1cfebb",
+      "stimulus_id": null,
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 450,
+      "choice": "A",
+      "answer": "A",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 14
     }
   ],
   "history_snapshots": [
@@ -4297,6 +4368,40 @@
       "assistance": {
         "plays": {
           "shared": 3
+        },
+        "hints": 0,
+        "transcript_views": 0
+      },
+      "mock": null,
+      "audio_incidents": [],
+      "void_questions": [],
+      "rules_version": "v2",
+      "blank_questions": []
+    },
+    {
+      "attempt_id": "93630dcb-c59e-4227-bc9b-75ac3050de55",
+      "exam_id": "P3-3012-B",
+      "date": "2026-12-30",
+      "title": "Từ câu ngắn lên hội thoại 3 lượt · 450",
+      "mode": "drill",
+      "channel": "mcp",
+      "graded_by": "stored_exam",
+      "question_source": "ai_generated",
+      "started_at": "2026-12-30T12:43:16.309Z",
+      "submitted_at": "2026-12-30T12:45:16.808Z",
+      "recorded_at": "2026-12-30T12:45:16.811Z",
+      "conditions": null,
+      "timing": {
+        "total_sec": 120,
+        "active_sec": 120,
+        "stimulus_sec": 0,
+        "limit_sec": 200,
+        "timed_out": false
+      },
+      "assistance": {
+        "plays": {
+          "q3": 1,
+          "q4": 1
         },
         "hints": 0,
         "transcript_views": 0
