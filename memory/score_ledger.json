@@ -22,11 +22,15 @@
     "listening_parts_covered": 4,
     "reading_parts_covered": 3,
     "listening_estimate": 330,
-    "reading_estimate": 340,
-    "total_estimate": 670,
-    "confidence_band": "650 - 690 (±20)",
+    "reading_estimate": 325,
+    "total_estimate": 655,
+    "confidence_band": "635 - 675 (±20)",
     "gap_to_650": 0,
-    "reason": "Điểm ước tính chính thức theo trọng số ETS, đã hiệu chỉnh độ khó câu hỏi và khấu trừ câu phân vân/đoán (?)."
+    "recent_form_penalty": {
+      "listening": 0,
+      "reading": 15
+    },
+    "reason": "Điểm ước tính chính thức theo trọng số ETS, đã hiệu chỉnh độ khó câu hỏi và khấu trừ câu phân vân/đoán (?). Đã trừ 15 điểm phần Đọc vì 12 câu gần nhất kém hơn mức năng lực ước tính."
   },
   "attempts": [
     {
