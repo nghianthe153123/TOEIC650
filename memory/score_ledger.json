@@ -26,7 +26,7 @@
         {
           "reason": "practice",
           "label": "bài học hoặc củng cố",
-          "questions": 52
+          "questions": 57
         }
       ],
       "toeic_estimate": null,
@@ -147,7 +147,7 @@
     },
     "mastery": {
       "listening": {
-        "weighted_accuracy": 67.5,
+        "weighted_accuracy": 68.2,
         "missing_parts": [],
         "few_answers": [
           "part1"
@@ -184,13 +184,13 @@
             "label": "Part 3 (hội thoại)",
             "window": 60,
             "weight": 39,
-            "correct": 37,
+            "correct": 38,
             "total": 60,
             "uncertain": 0,
-            "accuracy": 61.7,
-            "adjusted_accuracy": 61.7,
+            "accuracy": 63.3,
+            "adjusted_accuracy": 63.3,
             "stimuli": 4,
-            "unknown_stimuli": 31
+            "unknown_stimuli": 29
           },
           {
             "part": "part4",
@@ -208,7 +208,7 @@
         ]
       },
       "reading": {
-        "weighted_accuracy": 78.3,
+        "weighted_accuracy": 79.5,
         "missing_parts": [],
         "few_answers": [],
         "parts": [
@@ -217,13 +217,13 @@
             "label": "Part 5 (điền câu)",
             "window": 50,
             "weight": 30,
-            "correct": 36,
+            "correct": 38,
             "total": 50,
             "uncertain": 0,
-            "accuracy": 72,
-            "adjusted_accuracy": 72,
+            "accuracy": 76,
+            "adjusted_accuracy": 76,
             "stimuli": 0,
-            "unknown_stimuli": 27
+            "unknown_stimuli": 24
           },
           {
             "part": "part6",
@@ -256,10 +256,10 @@
     },
     "recent_form": {
       "listening": {
-        "correct": 8,
+        "correct": 9,
         "total": 12,
-        "accuracy": 66.7,
-        "expected": 61.7,
+        "accuracy": 75,
+        "expected": 60,
         "shortfall": 0,
         "warning": false
       },
@@ -267,7 +267,7 @@
         "correct": 10,
         "total": 12,
         "accuracy": 83.3,
-        "expected": 66,
+        "expected": 68,
         "shortfall": 0,
         "warning": false
       }
@@ -321,7 +321,7 @@
       },
       "unknown_skill": 29,
       "assisted_reviews": 0,
-      "early_reviews": 35
+      "early_reviews": 38
     },
     "mock": {
       "results": [],
@@ -3297,6 +3297,91 @@
       "term": "notify",
       "suggested_cause": null,
       "confirmed_cause": null
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P3-3012-C",
+      "attempt_id": "b9bca703-358e-488d-a1c4-7a7a350255f3",
+      "num": 1,
+      "question_id": "Q-64de4d340dc4",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 500,
+      "choice": "D",
+      "answer": "D",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 28
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P3-3012-C",
+      "attempt_id": "b9bca703-358e-488d-a1c4-7a7a350255f3",
+      "num": 2,
+      "question_id": "Q-e8bdd73d0ae2",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 500,
+      "choice": "B",
+      "answer": "B",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 20
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P3-3012-C",
+      "attempt_id": "b9bca703-358e-488d-a1c4-7a7a350255f3",
+      "num": 3,
+      "question_id": "Q-41c92ff4e83d",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 450,
+      "choice": "A",
+      "answer": "A",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 20
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P3-3012-C",
+      "attempt_id": "b9bca703-358e-488d-a1c4-7a7a350255f3",
+      "num": 4,
+      "question_id": "Q-e5da35b272cd",
+      "stimulus_id": null,
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 500,
+      "choice": "C",
+      "answer": "C",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 42
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P3-3012-C",
+      "attempt_id": "b9bca703-358e-488d-a1c4-7a7a350255f3",
+      "num": 5,
+      "question_id": "Q-93f2ac4d3dbd",
+      "stimulus_id": null,
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 500,
+      "choice": "D",
+      "answer": "D",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 6
     }
   ],
   "history_snapshots": [
@@ -4576,6 +4661,39 @@
       "assistance": {
         "plays": {
           "shared": 2
+        },
+        "hints": 0,
+        "transcript_views": 0
+      },
+      "mock": null,
+      "audio_incidents": [],
+      "void_questions": [],
+      "rules_version": "v2",
+      "blank_questions": []
+    },
+    {
+      "attempt_id": "b9bca703-358e-488d-a1c4-7a7a350255f3",
+      "exam_id": "P3-3012-C",
+      "date": "2026-12-30",
+      "title": "Từ khó và việc tự làm · 500",
+      "mode": "drill",
+      "channel": "mcp",
+      "graded_by": "stored_exam",
+      "question_source": "ai_generated",
+      "started_at": "2026-12-30T12:53:13.663Z",
+      "submitted_at": "2026-12-30T12:55:10.699Z",
+      "recorded_at": "2026-12-30T12:55:10.702Z",
+      "conditions": null,
+      "timing": {
+        "total_sec": 116,
+        "active_sec": 116,
+        "stimulus_sec": 0,
+        "limit_sec": 240,
+        "timed_out": false
+      },
+      "assistance": {
+        "plays": {
+          "q4": 2
         },
         "hints": 0,
         "transcript_views": 0
