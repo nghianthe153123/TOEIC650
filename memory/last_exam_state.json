@@ -1,6 +1,6 @@
 {
-  "exam_id": "LIS-P3-CLONE-04",
-  "title": "Nghe Part 3 — Gọi điện đến phòng khám",
+  "exam_id": "LIS-P3-CLONE-05",
+  "title": "Nghe Part 3 — Máy in mới ở văn phòng",
   "initial_tab": "exam",
   "instructions": "Đọc trước 3 câu hỏi rồi bấm phát audio. Chưa chắc thì bấm Phân vân (?).",
   "time_limit_sec": 180,
@@ -11,34 +11,34 @@
       "pause_ms": 900
     },
     {
-      "speaker": "F",
-      "text": "Good morning, Green Dental Clinic. How can I help you?",
-      "pause_ms": 500
-    },
-    {
       "speaker": "M",
-      "text": "Hi, this is Daniel Park. I'd like to schedule an appointment for a teeth cleaning. Are you open this Thursday?",
-      "pause_ms": 500
+      "text": "Hi, Anna. Is the new printer here yet?",
+      "pause_ms": 600
     },
     {
       "speaker": "F",
-      "text": "We are, but we're fully booked that day. Dr. Moore can see you on Friday at ten o'clock or at three o'clock.",
-      "pause_ms": 500
+      "text": "Not yet. The store called this morning. Their truck broke down, so the printer will come tomorrow.",
+      "pause_ms": 600
     },
     {
       "speaker": "M",
-      "text": "I have a meeting on Friday morning, so three o'clock is better for me.",
-      "pause_ms": 500
+      "text": "Oh no. I need to print fifty reports for the sales meeting this afternoon.",
+      "pause_ms": 600
     },
     {
       "speaker": "F",
-      "text": "Great. This is your first visit, so please come fifteen minutes before your appointment to fill out a form.",
-      "pause_ms": 500
+      "text": "You can use the printer on the second floor. It's working fine.",
+      "pause_ms": 600
     },
     {
       "speaker": "M",
-      "text": "No problem. See you on Friday.",
-      "pause_ms": 500
+      "text": "Good idea, but I don't have a key to that office.",
+      "pause_ms": 600
+    },
+    {
+      "speaker": "F",
+      "text": "You can use mine. Please give it back to me before five o'clock.",
+      "pause_ms": 600
     }
   ],
   "passage": null,
@@ -49,29 +49,29 @@
       "tag": "part3_4_gist_detail",
       "band": 550,
       "hide_option_text_until_submit": false,
-      "prompt": "Why is the man calling?",
+      "prompt": "Why will the new printer arrive late?",
       "options": [
-        "A. To reserve a table",
-        "B. To attend a training session",
-        "C. To schedule an appointment",
-        "D. To repair a machine"
+        "A. The store is closed.",
+        "B. The order was wrong.",
+        "C. A vehicle has a problem.",
+        "D. The weather is bad."
       ],
       "answer": "C",
-      "explanation_vi": "Lý do gọi thường nằm ở câu đầu tiên của người gọi, sau 'I'd like to'. Người đàn ông nói 'I'd like to schedule an appointment', tức là muốn đặt lịch hẹn.",
-      "full_sentence_vi": "Vì sao người đàn ông gọi điện? Để đặt lịch hẹn. Câu chốt: 'I'd like to schedule an appointment for a teeth cleaning' (Tôi muốn đặt lịch hẹn làm sạch răng).",
+      "explanation_vi": "Câu hỏi Why thì nghe phần ngay trước 'so': 'Their truck broke down, so the printer will come tomorrow'. 'truck' (xe tải) được nói lại thành 'a vehicle' (xe cộ), 'broke down' (bị hỏng) thành 'has a problem'.",
+      "full_sentence_vi": "Vì sao máy in mới đến trễ? Vì một chiếc xe gặp sự cố. Câu chốt: 'Their truck broke down, so the printer will come tomorrow' (Xe tải của họ bị hỏng, nên ngày mai máy in mới đến).",
       "options_vi": [
-        "A. Để đặt bàn. Sai: anh ấy gọi phòng khám, không phải nhà hàng.",
-        "B. Để tham dự buổi đào tạo. Sai: bài không nhắc đến đào tạo.",
-        "C. Để đặt lịch hẹn. Đúng.",
-        "D. Để sửa máy. Sai: bài không nhắc đến máy móc.",
-        "Từ khác: dental clinic = phòng khám răng, teeth cleaning = làm sạch răng."
+        "A. Cửa hàng đóng cửa. Sai: cửa hàng vẫn gọi điện sáng nay.",
+        "B. Đơn hàng bị nhầm. Sai: bài không nhắc đến.",
+        "C. Một chiếc xe gặp sự cố. Đúng: xe tải bị hỏng.",
+        "D. Thời tiết xấu. Sai: bài không nhắc đến thời tiết.",
+        "Từ khác: printer = máy in, store = cửa hàng, late = trễ."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "schedule + an appointment / a meeting / a pickup",
-        "meaning": "đặt lịch hẹn, lịch họp, lịch lấy hàng",
-        "example": "I'd like to schedule an appointment for Friday.",
-        "trap": "schedule vừa là danh từ (lịch trình) vừa là động từ (đặt lịch). Gặp appointment, meeting thì nghĩ ngay đến schedule."
+        "term": "break down ≈ have a problem",
+        "meaning": "bị hỏng, ngừng chạy (xe cộ, máy móc)",
+        "example": "Their truck broke down on the way to our office.",
+        "trap": "Quá khứ của break là broke. Đáp án hay đổi từ cụ thể (truck) thành từ chung (vehicle)."
       }
     },
     {
@@ -80,29 +80,29 @@
       "tag": "part3_4_gist_detail",
       "band": 550,
       "hide_option_text_until_submit": false,
-      "prompt": "Why does the man choose three o'clock?",
+      "prompt": "What does the man need to do this afternoon?",
       "options": [
-        "A. The clinic opens in the afternoon.",
-        "B. He is busy in the morning.",
-        "C. He lives far from the clinic.",
-        "D. The doctor is away in the morning."
+        "A. Prepare some documents",
+        "B. Call the store",
+        "C. Clean the second floor",
+        "D. Repair a printer"
       ],
-      "answer": "B",
-      "explanation_vi": "Anh ấy nói 'I have a meeting on Friday morning, so three o'clock is better'. Lý do đứng trước 'so'. 'Đang có cuộc họp' được nói lại thành 'busy' (bận) trong đáp án.",
-      "full_sentence_vi": "Vì sao người đàn ông chọn ba giờ? Vì buổi sáng anh ấy bận. Câu chốt: 'I have a meeting on Friday morning, so three o'clock is better for me' (Sáng thứ Sáu tôi có cuộc họp, nên ba giờ hợp với tôi hơn).",
+      "answer": "A",
+      "explanation_vi": "Câu hỏi về người đàn ông thì nghe lời của người đàn ông, sau 'I need to': 'I need to print fifty reports for the sales meeting this afternoon'. In báo cáo cho cuộc họp được nói lại thành 'prepare some documents' (chuẩn bị tài liệu).",
+      "full_sentence_vi": "Chiều nay người đàn ông cần làm gì? Chuẩn bị một số tài liệu. Câu chốt: 'I need to print fifty reports for the sales meeting this afternoon' (Tôi cần in năm mươi bản báo cáo cho cuộc họp kinh doanh chiều nay).",
       "options_vi": [
-        "A. Phòng khám mở cửa vào buổi chiều. Sai: phòng khám có cả lịch mười giờ sáng.",
-        "B. Buổi sáng anh ấy bận. Đúng: anh ấy có cuộc họp.",
-        "C. Anh ấy sống xa phòng khám. Sai: bài không nhắc đến.",
-        "D. Bác sĩ vắng mặt buổi sáng. Sai: bác sĩ khám được lúc mười giờ.",
-        "Từ khác: fully booked = đã kín lịch, busy = bận, away = vắng mặt."
+        "A. Chuẩn bị một số tài liệu. Đúng: in báo cáo cho cuộc họp.",
+        "B. Gọi cho cửa hàng. Sai: cửa hàng đã gọi đến từ sáng.",
+        "C. Dọn dẹp tầng hai. Sai: tầng hai là nơi có máy in dùng được.",
+        "D. Sửa máy in. Sai: bẫy lặp từ 'printer'; không ai sửa máy in.",
+        "Từ khác: report = báo cáo, sales meeting = cuộc họp kinh doanh, document = tài liệu."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "have a meeting ≈ be busy",
-        "meaning": "có cuộc họp, tức là bận (cách nói lại hay gặp trong đáp án)",
-        "example": "I have a meeting in the morning, so I'm busy until noon.",
-        "trap": "Câu hỏi Why: lý do thường đứng ngay trước 'so' hoặc ngay sau 'because'."
+        "term": "print reports ≈ prepare documents",
+        "meaning": "in báo cáo, tức là chuẩn bị tài liệu",
+        "example": "I need to prepare some documents for the meeting.",
+        "trap": "Đáp án lặp lại đúng từ nghe được (printer) thường là bẫy. Hãy kiểm tra cả động từ đi kèm."
       }
     },
     {
@@ -113,27 +113,27 @@
       "hide_option_text_until_submit": false,
       "prompt": "What does the woman ask the man to do?",
       "options": [
-        "A. Arrive early",
-        "B. Bring a receipt",
-        "C. Call again on Thursday",
-        "D. Pay online"
+        "A. Close the office",
+        "B. Buy more paper",
+        "C. Come to a meeting",
+        "D. Return a key"
       ],
-      "answer": "A",
-      "explanation_vi": "Câu hỏi về lời yêu cầu thì nghe sau 'please' của người phụ nữ: 'please come fifteen minutes before your appointment'. Đến trước 15 phút chính là 'arrive early' (đến sớm).",
-      "full_sentence_vi": "Người phụ nữ yêu cầu người đàn ông làm gì? Đến sớm. Câu chốt: 'please come fifteen minutes before your appointment to fill out a form' (vui lòng đến trước giờ hẹn mười lăm phút để điền biểu mẫu).",
+      "answer": "D",
+      "explanation_vi": "Câu hỏi về lời yêu cầu thì nghe sau 'please' của người phụ nữ: 'Please give it back to me before five o'clock'. 'it' là chiếc chìa khóa vừa nhắc ở câu trước, 'give back' chính là 'return' (trả lại).",
+      "full_sentence_vi": "Người phụ nữ yêu cầu người đàn ông làm gì? Trả lại chìa khóa. Câu chốt: 'You can use mine. Please give it back to me before five o'clock' (Anh dùng chìa của tôi đi. Nhớ trả lại tôi trước năm giờ nhé).",
       "options_vi": [
-        "A. Đến sớm. Đúng.",
-        "B. Mang theo hóa đơn. Sai: bài không nhắc đến hóa đơn.",
-        "C. Gọi lại vào thứ Năm. Sai: thứ Năm là ngày đã kín lịch, không phải ngày cần gọi.",
-        "D. Trả tiền qua mạng. Sai: bài không nhắc đến thanh toán.",
-        "Từ khác: fill out a form = điền biểu mẫu, first visit = lần đến đầu tiên."
+        "A. Đóng cửa văn phòng. Sai: bài chỉ nói đến chìa khóa văn phòng.",
+        "B. Mua thêm giấy. Sai: bài không nhắc đến giấy.",
+        "C. Đến một cuộc họp. Sai: cuộc họp là việc của người đàn ông, không phải lời yêu cầu.",
+        "D. Trả lại chìa khóa. Đúng.",
+        "Từ khác: key = chìa khóa, mine = cái của tôi, before = trước."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "fill out a form",
-        "meaning": "điền vào biểu mẫu",
-        "example": "Please come early to fill out a form.",
-        "trap": "'come fifteen minutes before' được nói lại thành 'arrive early'. Đáp án Part 3 hay đổi từ nhưng giữ nghĩa."
+        "term": "give back ≈ return",
+        "meaning": "trả lại",
+        "example": "Please return the key before five o'clock.",
+        "trap": "Nghe 'it' trong lời yêu cầu thì nhớ lại danh từ vừa nói ở câu trước để biết 'it' là gì."
       }
     }
   ]
