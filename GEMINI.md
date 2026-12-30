@@ -55,6 +55,11 @@ Mọi phiên chat mở trong workspace `c:\TOEIC650` là **một dòng chảy h�
    - **Điểm TOEIC Ước tính Chính thức**: Cần tối thiểu **15 câu Listening** VÀ **20 câu Reading**.
    - Khi chưa đủ ngưỡng trên, luôn giữ thông báo minh bạch: **"⏳ Tạm thời chưa chấm điểm TOEIC vì dữ liệu chưa đủ độ tin cậy công tâm"**.
 
+3. **Trừ điểm khi kết quả gần đây kém**:
+   - Hệ thống so 12 câu gần nhất của từng phần (Nghe, Đọc) với mức năng lực ước tính của chính học viên. Thấp hơn quá 15 điểm phần trăm thì bị trừ, mỗi 1 điểm phần trăm vượt ngưỡng trừ 1 điểm (làm tròn theo bậc 5), tối đa 25 điểm mỗi phần. Làm tốt trở lại thì tự hết trừ.
+   - Mức trừ do `memory_core.mjs` tính và nằm trong `recent_form_penalty` của `score_ledger.json`. Agent KHÔNG tự trừ thêm hay tự bỏ qua.
+   - Khi có trừ điểm, BẮT BUỘC nói rõ đã trừ bao nhiêu, ở phần nào và vì sao. Không nói giảm nói tránh.
+
 ---
 
 ## 5. Điều hướng Bộ Skills Chuyên biệt (`.agents/skills/`)
@@ -73,3 +78,18 @@ Mọi phiên chat mở trong workspace `c:\TOEIC650` là **một dòng chảy h�
    - Commit với thông điệp gọn, rõ ràng kèm mã đề và kết quả, ví dụ: `chore(progress): complete <EXAM_ID> (<đúng>/<tổng>)`.
    - Push trực tiếp bằng `git push origin main` (không cần hỏi lại xác nhận trước khi push vì học viên đã ủy quyền tự động trong quy tắc này).
 3. **Báo cáo ngắn gọn**: Chèn 1 dòng xác nhận (`☁️ Đã tự động push tiến độ lên GitHub`) cùng phần nhận xét; nếu `git push` gặp lỗi mạng/xác thực/xung đột, báo rõ nguyên nhân cho học viên biết.
+
+---
+
+## 7. Đánh giá Cuối Phiên (BẮT BUỘC)
+
+1. **Khi nào chạy**: khi học viên nói nghỉ, dừng, kết thúc hoặc hết giờ, và luôn trước khi chạy `save-session`. Nếu ngày làm bài gần nhất chưa có mục trong `memory/sessions_log.json`, chạy bù ngay đầu phiên sau với `--date <ngày đó>`.
+2. **Lấy số liệu trước, nhận xét sau**: chạy `node scripts/toeic_memory.mjs session-review`. Mọi nhận định phải dựa vào kết quả lệnh này, không đánh giá theo cảm giác.
+3. **Báo cáo cho học viên**, ngắn gọn, đủ 5 phần theo thứ tự:
+   - **Kết quả**: số câu đúng trong phiên, điểm trước và sau (`score`), số điểm bị trừ nếu có.
+   - **Điểm yếu**: 2–3 kỹ năng thấp nhất trong `weak_skills`, kèm số câu đúng/tổng và kiểu lỗi cụ thể đã mắc. Kỹ năng có dưới 5 câu gần đây phải ghi "mới có ít câu, chưa chắc chắn".
+   - **Cần học**: với mỗi điểm yếu, nêu đúng quy tắc hoặc nhóm từ phải học, kèm 1 câu ví dụ có dịch nghĩa.
+   - **Cần xem lại**: các mục trong `mistakes_to_review` và `words_to_learn`, ưu tiên mục thuộc điểm yếu ở trên, nhiều nhất 8 mục, kèm nghĩa.
+   - **Phiên sau**: đề cụ thể sẽ làm (mã đề hoặc Part + chủ điểm), số mục đến hạn ngày mai (`due_tomorrow`), và phần nào còn thiếu dữ liệu (`parts_needing_more_data`).
+4. **Thẳng thắn**: kết quả kém thì nói kém, chỉ ra nguyên nhân và cách sửa. Không khen chung chung, không giấu điểm giảm.
+5. **Lưu lại**: ghi tóm tắt điểm yếu và kế hoạch bằng `node scripts/toeic_memory.mjs save-session --summary "..." --handover "..."`, rồi commit và push theo mục 6.

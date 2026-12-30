@@ -20,7 +20,8 @@ import {
   saveVocabToVault,
   gradeSrsReview,
   recordExamSubmission,
-  getFullDashboardState
+  getFullDashboardState,
+  buildSessionReview
 } from '../mcp-app/memory_core.mjs';
 
 const PEDAGOGY = {
@@ -58,6 +59,15 @@ function isTruthyFlag(value) {
   return ['true', '1', 'yes'].includes(String(value).toLowerCase());
 }
 
+function refreshScore(curDate) {
+  const profile = loadJson(PROFILE_PATH);
+  const ledger = loadJson(LEDGER_PATH);
+  const evaluation = recalculateScore(profile, ledger, curDate);
+  saveJson(LEDGER_PATH, ledger);
+  writeSnapshot(profile, loadJson(VAULT_PATH), ledger, loadJson(SESSIONS_PATH), curDate);
+  return evaluation;
+}
+
 const commands = {
   status(opts, curDate) {
     const dash = getFullDashboardState(curDate);
@@ -76,12 +86,12 @@ const commands = {
   },
 
   score(opts, curDate) {
-    const profile = loadJson(PROFILE_PATH);
-    const ledger = loadJson(LEDGER_PATH);
-    const evaluation = recalculateScore(profile, ledger, curDate);
-    saveJson(LEDGER_PATH, ledger);
-    writeSnapshot(profile, loadJson(VAULT_PATH), ledger, loadJson(SESSIONS_PATH), curDate);
-    print(evaluation);
+    print(refreshScore(curDate));
+  },
+
+  'session-review'(opts, curDate) {
+    refreshScore(curDate);
+    print(buildSessionReview(curDate));
   },
 
   'add-vocab'(opts, curDate) {

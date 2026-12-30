@@ -87,5 +87,7 @@ Hệ thống chấm điểm tự động chạy trong `memory_core.mjs` / `scrip
 - **Ngưỡng mở khóa Chẩn đoán sơ bộ**: `>= 12` câu Listening (ít nhất 3 Part nghe) VÀ `>= 16` câu Reading (đủ 3 Part đọc). Dưới ngưỡng này trả về `INSUFFICIENT_DATA` (**Tạm thời chưa chấm điểm**).
 - **Ngưỡng mở khóa Điểm Chính thức**: `>= 15` câu Listening VÀ `>= 20` câu Reading.
 - **Công bằng & Chống ảo tưởng điểm**: Tính theo mô hình IRT 1 tham số có sàn đoán mò 20%, nhân đúng trọng số từng Part của ETS, khấu trừ câu đúng nhưng bấm `🚩 Phân vân (?)` xuống còn `55%` giá trị, và có điều chuẩn Bayes để làm đúng toàn câu dễ `Band 450` không bao giờ bị vọt điểm ảo.
+- **Trừ điểm phong độ**: 12 câu gần nhất của mỗi phần thấp hơn mức năng lực ước tính quá 15 điểm phần trăm thì trừ tối đa 25 điểm phần đó (`recent_form_penalty`), hết trừ khi làm tốt trở lại. Luôn báo rõ số điểm bị trừ.
+- **Đánh giá cuối phiên**: chạy `node scripts/toeic_memory.mjs session-review` rồi báo cáo theo `GEMINI.md` mục 7.
 
 *(Phương án dự phòng: Nếu trong trường hợp hiếm gặp MCP Server bị tắt trong cài đặt của người dùng, sử dụng HTML Artifact nhúng inline `<agent-embed>` theo mẫu trong [html_widget_templates.md](./references/html_widget_templates.md)).*

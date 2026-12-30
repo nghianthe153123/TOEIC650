@@ -93,3 +93,114 @@ test('CLI và phòng thi tạo ra cùng một snapshot',async t=>{
   ws.core.getFullDashboardState(DAY)
   assert.equal(fromCli,ws.snapshot())
 })
+
+// Khung đề có thể bị app tải lại sau khi nộp, rồi được nộp thêm lần nữa: chỉ lần đầu được tính.
+const SUBMISSION = {
+  examId:'L650-P4',examTitle:'Nghe Part 4',curDate:DAY,
+  records:[
+    {part:'part4',tag:'part3_4_gist_detail',band:650,correct:false,uncertain:false},
+    {part:'part4',tag:'part3_4_gist_detail',band:650,correct:true,uncertain:false}
+  ],
+  autoVocabItems:[{term:'swap',meaning:'hoán đổi'}],
+  srsOutcomes:[{srs_id:'VOC-001',result:'pass_confident'}]
+}
+function readMemory(core){
+  const read = p => JSON.parse(fs.readFileSync(p,'utf8'))
+  return {ledger:read(core.LEDGER_PATH),profile:read(core.PROFILE_PATH),vault:read(core.VAULT_PATH)}
+}
+
+test('nộp lại cùng một lần mở đề không đổi điểm, hồ sơ hay lịch SRS',async t=>{
+  const {core} = await setup(t)
+  core.recordExamSubmission({...SUBMISSION,attemptId:'open-1'})
+  const before = readMemory(core)
+  assert.equal(before.ledger.attempts.length,2)
+
+  const retake = SUBMISSION.records.map(r=>({...r,correct:true}))
+  const summary = core.recordExamSubmission({...SUBMISSION,attemptId:'open-1',records:retake})
+  assert.equal(summary.duplicate,true)
+  assert.deepEqual(readMemory(core),before)
+})
+
+test('mở đề mới trùng mã đề vẫn được tính điểm',async t=>{
+  const {core} = await setup(t)
+  core.recordExamSubmission({...SUBMISSION,attemptId:'open-1'})
+  const summary = core.recordExamSubmission({...SUBMISSION,attemptId:'open-2'})
+  assert.equal(summary.duplicate,false)
+  assert.equal(readMemory(core).ledger.attempts.length,4)
+})
+
+test('khung đề cũ không có mã lần mở thì chặn trùng theo mã đề',async t=>{
+  const {core} = await setup(t)
+  core.recordExamSubmission(SUBMISSION)
+  assert.equal(core.recordExamSubmission(SUBMISSION).duplicate,true)
+  assert.equal(readMemory(core).ledger.attempts.length,2)
+})
+
+test('log-attempt không có mã đề thì ghi được nhiều lần',async t=>{
+  const ws = await setup(t)
+  assert.equal(ws.run('log-attempt',...WRITERS['log-attempt']).status,0)
+  assert.equal(ws.run('log-attempt',...WRITERS['log-attempt']).status,0)
+  assert.equal(readMemory(ws.core).ledger.attempts.length,2)
+})
+
+test('kho bài đang làm chỉ giữ các lần mở đề gần nhất',async t=>{
+  const {core} = await setup(t)
+  for(let i=0;i<=core.MAX_SAVED_PROGRESS;i++) core.saveExamProgress(`open-${i}`,{currentIndex:i})
+  assert.equal(core.loadExamProgress('open-0'),null)
+  assert.deepEqual(core.loadExamProgress(`open-${core.MAX_SAVED_PROGRESS}`),{currentIndex:core.MAX_SAVED_PROGRESS})
+})
+
+// Phong độ gần đây kém hơn năng lực ước tính thì bị trừ điểm.
+const TAG_OF = {part1:'part1_action_state',part2:'part2_wh_questions',part3:'part3_4_gist_detail',part4:'part3_4_gist_detail',
+  part5:'pos_word_family',part6:'part6_context_insertion',part7:'part7_scanning_detail'}
+const attempt = (part,correct,date=DAY,tag=TAG_OF[part]) => ({date,exam_id:'X',part,tag,band:600,correct,uncertain:false})
+const LISTENING = Array.from({length:40},(_,i)=>attempt(`part${i%4+1}`,i%4!==1||i%8===1))
+const reading = results => results.map((ok,i)=>attempt(`part${i%3+5}`,ok))
+function score(core,attempts){
+  const {profile,ledger} = readMemory(core)
+  return core.recalculateScore(profile,{...ledger,attempts},DAY)
+}
+// Cùng 48 câu với 12 câu sai, chỉ khác chỗ các câu sai nằm rải đều hay dồn vào cuối (giữ nguyên số sai mỗi Part).
+const SPREAD = Array.from({length:48},(_,i)=>i%12<9)
+const SLUMP = Array.from({length:48},(_,i)=>i<36)
+
+test('kết quả gần đây kém thì trừ điểm đúng phần đó và nói rõ lý do',async t=>{
+  const {core} = await setup(t)
+  const steady = score(core,[...LISTENING,...reading(SPREAD)])
+  const slump = score(core,[...LISTENING,...reading(SLUMP)])
+  assert.deepEqual(steady.recent_form_penalty,{listening:0,reading:0})
+  assert.equal(slump.recent_form_penalty.listening,0)
+  assert.equal(slump.recent_form_penalty.reading,core.RECENT_FORM.maxPenalty)
+  assert.equal(slump.reading_estimate,steady.reading_estimate-core.RECENT_FORM.maxPenalty)
+  assert.equal(slump.total_estimate,slump.listening_estimate+slump.reading_estimate)
+  assert.match(slump.reason,/trừ 25 điểm phần Đọc/)
+})
+
+test('làm tốt trở lại thì hết bị trừ',async t=>{
+  const {core} = await setup(t)
+  const recovered = score(core,[...LISTENING,...reading([...SLUMP,...Array(12).fill(true)])])
+  assert.equal(recovered.recent_form_penalty.reading,0)
+})
+
+test('session-review chỉ ra điểm yếu, câu cần xem lại và thay đổi điểm trong ngày',async t=>{
+  const ws = await setup(t)
+  const {ledger,vault} = readMemory(ws.core)
+  ledger.attempts = [...LISTENING,...reading(SPREAD)].map(a=>({...a,date:'2030-01-09'}))
+  ledger.attempts.push(...[false,false,true].map(ok=>attempt('part5',ok,DAY,'relative_clauses_participles')))
+  vault.items.push(
+    {id:'GRM-001',type:'grammar',term:'whose + danh từ',meaning_vi:'của người đó',trap_note:'nhìn từ ngay sau',source:'mistake_auto',srs_stage:1,next_review_date:'2030-01-11',created_at:DAY,review_history:[]},
+    {id:'VOC-002',type:'vocab',term:'portfolios',meaning_vi:'hồ sơ',trap_note:'',source:'user_saved',srs_stage:1,next_review_date:'2030-01-11',created_at:DAY,review_history:[]})
+  fs.writeFileSync(ws.core.LEDGER_PATH,JSON.stringify(ledger))
+  fs.writeFileSync(ws.core.VAULT_PATH,JSON.stringify(vault))
+
+  const res = ws.run('session-review')
+  assert.equal(res.status,0,res.stderr)
+  const review = JSON.parse(res.stdout)
+  assert.deepEqual(review.session,{correct:1,total:3,exams:[{exam_id:'X',correct:1,total:3}]})
+  assert.equal(review.score.change,review.score.after-review.score.before)
+  assert.equal(review.weak_skills[0].tag,'relative_clauses_participles')
+  assert.deepEqual(review.weak_skills[0].session,{correct:1,total:3})
+  assert.deepEqual(review.mistakes_to_review.map(i=>i.term),['whose + danh từ'])
+  assert.deepEqual(review.words_to_learn.map(i=>i.term),['portfolios'])
+  assert.equal(readMemory(ws.core).ledger.current_evaluation.total_estimate,review.score.after)
+})

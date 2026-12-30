@@ -15,9 +15,19 @@ export const LEDGER_PATH = path.join(MEMORY_DIR, 'score_ledger.json');
 export const SESSIONS_PATH = path.join(MEMORY_DIR, 'sessions_log.json');
 export const SNAPSHOT_PATH = path.join(MEMORY_DIR, 'STUDENT_SNAPSHOT.md');
 export const ACTIVE_EXAM_PATH = path.join(MEMORY_DIR, 'last_exam_state.json');
+export const PROGRESS_PATH = path.join(MEMORY_DIR, 'exam_progress.json');
+export const MAX_SAVED_PROGRESS = 30;
 
 export const LISTENING_PARTS = ['part1', 'part2', 'part3', 'part4'];
 export const READING_PARTS = ['part5', 'part6', 'part7'];
+
+// Deduction when the latest answers fall short of the learner's own estimated level. It only ever
+// lowers the score, and disappears once recent results are back at that level.
+export const RECENT_FORM = {
+  window: 12, // latest answers per section
+  tolerance: 0.15, // shortfall that is still normal variation in 12 answers
+  maxPenalty: 25 // points per section
+};
 
 export function localTodayStr(overrideDate) {
   if (overrideDate) return overrideDate;
@@ -62,6 +72,21 @@ function irtProb(theta, band) {
   return g + (1.0 - g) / (1.0 + Math.exp(-z));
 }
 
+function answerValue(attempt) {
+  if (!attempt.correct) return 0;
+  return attempt.uncertain ? 0.55 : 1;
+}
+
+/** One point per percentage point of shortfall beyond the tolerance, in steps of 5. */
+function recentFormPenalty(attempts, theta) {
+  const recent = attempts.slice(-RECENT_FORM.window);
+  if (recent.length < RECENT_FORM.window) return 0;
+  const mean = valueOf => recent.reduce((sum, a) => sum + valueOf(a), 0) / recent.length;
+  const shortfall = mean(a => irtProb(theta, a.band || 550)) - mean(answerValue) - RECENT_FORM.tolerance;
+  const points = Math.round((shortfall * 100) / 5) * 5;
+  return Math.min(RECENT_FORM.maxPenalty, Math.max(0, points));
+}
+
 function estimateSectionTheta(attemptsList, partWeights) {
   const byPart = {};
   for (const a of attemptsList) {
@@ -83,9 +108,7 @@ function estimateSectionTheta(attemptsList, partWeights) {
     const w = (partWeights[p] || 0) / activeWeightSum;
     let sumScore = 0;
     for (const it of items) {
-      if (!it.correct) sumScore += 0.0;
-      else if (it.uncertain) sumScore += 0.55;
-      else sumScore += 1.0;
+      sumScore += answerValue(it);
       meanBand += it.band || 550;
       totalN += 1;
     }
@@ -168,8 +191,18 @@ export function recalculateScore(profile, ledger, currentDate) {
   const rWeights = {};
   for (const p of READING_PARTS) rWeights[p] = profile.part_stats[p].weight_in_section;
 
-  const lScore = estimateSectionTheta(lRecent, lWeights);
-  const rScore = estimateSectionTheta(rRecent, rWeights);
+  const lTheta = estimateSectionTheta(lRecent, lWeights);
+  const rTheta = estimateSectionTheta(rRecent, rWeights);
+  const penalty = { listening: recentFormPenalty(lRecent, lTheta), reading: recentFormPenalty(rRecent, rTheta) };
+  const penaltyNote = [
+    ['Nghe', penalty.listening],
+    ['Đọc', penalty.reading]
+  ]
+    .filter(([, points]) => points > 0)
+    .map(([name, points]) => ` Đã trừ ${points} điểm phần ${name} vì ${RECENT_FORM.window} câu gần nhất kém hơn mức năng lực ước tính.`)
+    .join('');
+  const lScore = Math.max(5, lTheta - penalty.listening);
+  const rScore = Math.max(5, rTheta - penalty.reading);
   const totalScore = lScore + rScore;
 
   const isOfficial = lRecent.length >= offMinL && rRecent.length >= offMinR;
@@ -192,9 +225,11 @@ export function recalculateScore(profile, ledger, currentDate) {
     total_estimate: totalScore,
     confidence_band: `${Math.max(10, totalScore - margin)} - ${Math.min(990, totalScore + margin)} (±${margin})`,
     gap_to_650: Math.max(0, 650 - totalScore),
-    reason: isOfficial
-      ? 'Điểm ước tính chính thức theo trọng số ETS, đã hiệu chỉnh độ khó câu hỏi và khấu trừ câu phân vân/đoán (?).'
-      : 'Khoảng điểm Chẩn đoán Sơ bộ. Làm thêm để đạt 15 câu Nghe + 20 câu Đọc cho Điểm Chính thức.'
+    recent_form_penalty: penalty,
+    reason:
+      (isOfficial
+        ? 'Điểm ước tính chính thức theo trọng số ETS, đã hiệu chỉnh độ khó câu hỏi và khấu trừ câu phân vân/đoán (?).'
+        : 'Khoảng điểm Chẩn đoán Sơ bộ. Làm thêm để đạt 15 câu Nghe + 20 câu Đọc cho Điểm Chính thức.') + penaltyNote
   };
   ledger.updated_at = currentDate;
   return ledger.current_evaluation;
@@ -250,11 +285,14 @@ export function writeSnapshot(profile, vault, ledger, sessions, currentDate) {
       `  - Tiến độ dữ liệu Listening: \`${ev.listening_count ?? 0} / 15\` câu (Chẩn đoán sơ bộ cần \`12\` câu qua ít nhất 3 Part nghe)\n` +
       `  - Tiến độ dữ liệu Reading: \`${ev.reading_count ?? 0} / 20\` câu (Chẩn đoán sơ bộ cần \`16\` câu qua đủ 3 Part đọc)`;
   } else {
+    const form = ev.recent_form_penalty;
+    const penalized = form && form.listening + form.reading > 0 ? form : null;
     const badge = ev.status === 'OFFICIAL_ESTIMATE' ? '🎯 ĐIỂM ƯỚC TÍNH CÔNG TÂM' : '🧭 KHOẢNG ĐIỂM CHẨN ĐOÁN SƠ BỘ';
     scoreBlock =
       `**${badge}: ${ev.total_estimate} / 990** (Khoảng tin cậy: \`${ev.confidence_band}\`)\n` +
       `  - Listening: \`${ev.listening_estimate} / 495\` (${ev.listening_count} câu) | Reading: \`${ev.reading_estimate} / 495\` (${ev.reading_count} câu)\n` +
-      `  - Khoảng cách tới mục tiêu 650: \`${ev.gap_to_650}\` điểm`;
+      `  - Khoảng cách tới mục tiêu 650: \`${ev.gap_to_650}\` điểm` +
+      (penalized ? `\n  - Đã trừ vì phong độ gần đây kém: Nghe \`-${penalized.listening}\` | Đọc \`-${penalized.reading}\` (hết trừ khi làm tốt trở lại)` : '');
   }
 
   const strengthsMd = profile.strengths.length
@@ -382,12 +420,25 @@ export function gradeSrsReview({ id, result, curDate }) {
   return { id: target.id, term: target.term, result, new_stage: newStage, next_review_date: nextRev };
 }
 
-export function recordExamSubmission({ examId, examTitle, records, autoVocabItems = [], srsOutcomes = [], curDate }) {
+/**
+ * One opening of an exam counts once. `attemptId` identifies the opening; exams opened before it
+ * existed fall back to the exam id. CLI records carry neither and are always logged.
+ */
+function isAlreadySubmitted(attempts, { attemptId, examId }) {
+  if (attemptId) return attempts.some(a => a.attempt_id === attemptId);
+  return Boolean(examId) && attempts.some(a => a.exam_id === examId);
+}
+
+export function recordExamSubmission({ examId, attemptId, examTitle, records, autoVocabItems = [], srsOutcomes = [], curDate }) {
   const date = localTodayStr(curDate);
   const profile = loadJson(PROFILE_PATH);
   const vault = loadJson(VAULT_PATH);
   const ledger = loadJson(LEDGER_PATH);
   const sessions = loadJson(SESSIONS_PATH);
+
+  if (isAlreadySubmitted(ledger.attempts, { attemptId, examId })) {
+    return { duplicate: true, evaluation: ledger.current_evaluation, totalVaultItems: vault.items.length };
+  }
 
   const needCloneTags = new Set();
   let correctCount = 0;
@@ -403,7 +454,16 @@ export function recordExamSubmission({ examId, examTitle, records, autoVocabItem
     if (correct) correctCount += 1;
     if (uncertain) uncertainCount += 1;
 
-    ledger.attempts.push({ date, exam_id: examId || null, part, tag, band, correct, uncertain });
+    ledger.attempts.push({
+      date,
+      exam_id: examId || null,
+      ...(attemptId && { attempt_id: attemptId }),
+      part,
+      tag,
+      band,
+      correct,
+      uncertain
+    });
 
     if (profile.part_stats[part]) {
       profile.part_stats[part].attempts += 1;
@@ -513,6 +573,7 @@ export function recordExamSubmission({ examId, examTitle, records, autoVocabItem
   writeSnapshot(profile, vault, ledger, sessions, date);
 
   return {
+    duplicate: false,
     correctCount,
     totalCount: records.length,
     uncertainCount,
@@ -523,6 +584,84 @@ export function recordExamSubmission({ examId, examTitle, records, autoVocabItem
     evaluation: ev,
     totalVaultItems: vault.items.length
   };
+}
+
+/** Answers and results of recently opened exams, oldest first, so a rebuilt exam view can restore them. */
+export function saveExamProgress(key, progress) {
+  const others = loadJson(PROGRESS_PATH, []).filter(e => e.key !== key);
+  saveJson(PROGRESS_PATH, [...others, { key, progress }].slice(-MAX_SAVED_PROGRESS));
+}
+
+export function loadExamProgress(key) {
+  return loadJson(PROGRESS_PATH, []).find(e => e.key === key)?.progress ?? null;
+}
+
+const REVIEW_RECENT = 10; // latest answers per skill that decide whether it is weak now
+const REVIEW_TARGET = 0.75;
+const REVIEW_MIN_PART = 10; // fewer answers than this says little about a part
+
+function tally(attempts) {
+  return { correct: attempts.filter(a => a.correct).length, total: attempts.length };
+}
+
+/** Evidence for the end-of-session review: what went wrong today, where the learner is weak, what to reread. */
+export function buildSessionReview(curDate) {
+  const date = localTodayStr(curDate);
+  const profile = loadJson(PROFILE_PATH);
+  const vault = loadJson(VAULT_PATH);
+  const ledger = loadJson(LEDGER_PATH);
+  const today = ledger.attempts.filter(a => a.date === date);
+
+  const earlier = ledger.attempts.filter(a => a.date < date);
+  const before = recalculateScore(profile, { ...ledger, attempts: earlier }, date).total_estimate;
+  const evaluation = recalculateScore(profile, ledger, date);
+  const after = evaluation.total_estimate;
+
+  const weakSkills = [...new Set(ledger.attempts.map(a => a.tag))]
+    .map(tag => {
+      const recent = ledger.attempts.filter(a => a.tag === tag).slice(-REVIEW_RECENT);
+      return {
+        tag,
+        label: profile.skill_tags[tag]?.label || tag,
+        session: tally(today.filter(a => a.tag === tag)),
+        recent: tally(recent),
+        accuracy: Math.round((recent.reduce((sum, a) => sum + answerValue(a), 0) / recent.length) * 100)
+      };
+    })
+    .filter(s => s.accuracy < REVIEW_TARGET * 100)
+    .sort((a, b) => a.accuracy - b.accuracy);
+
+  const learnedToday = vault.items
+    .filter(
+      it =>
+        it.srs_stage === 1 &&
+        (it.created_at === date || (it.review_history || []).some(h => h.date === date && h.result !== 'pass_confident'))
+    )
+    .map(({ id, term, meaning_vi, trap_note, source }) => ({ id, term, meaning_vi, trap_note, source }));
+  const isMistake = it => String(it.source).endsWith('_auto');
+
+  return {
+    date,
+    session: {
+      ...tally(today),
+      exams: [...new Set(today.map(a => a.exam_id))].map(id => ({ exam_id: id, ...tally(today.filter(a => a.exam_id === id)) }))
+    },
+    score: { before, after, change: before === null || after === null ? null : after - before },
+    evaluation,
+    weak_skills: weakSkills,
+    mistakes_to_review: learnedToday.filter(isMistake),
+    words_to_learn: learnedToday.filter(it => !isMistake(it)),
+    due_tomorrow: getDueSrs(vault, addDays(date, 1)).length,
+    parts_needing_more_data: Object.entries(profile.part_stats)
+      .filter(([, p]) => p.attempts < REVIEW_MIN_PART)
+      .map(([part, p]) => ({ part, attempts: p.attempts }))
+  };
+}
+
+export function setUiTheme(theme) {
+  const profile = loadJson(PROFILE_PATH);
+  profile.student.ui_theme = theme;
+  saveJson(PROFILE_PATH, profile);
 }
 
 export function getFullDashboardState(curDate) {

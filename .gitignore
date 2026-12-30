@@ -12,3 +12,6 @@ desktop.ini
 npm-debug.log*
 .env
 .env.local
+
+# Exam in progress on this machine (restored when the exam view is rebuilt)
+memory/exam_progress.json

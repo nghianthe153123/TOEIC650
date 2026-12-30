@@ -7,6 +7,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { randomUUID } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
@@ -18,6 +19,9 @@ import {
   saveVocabToVault,
   gradeSrsReview,
   recordExamSubmission,
+  saveExamProgress,
+  loadExamProgress,
+  setUiTheme,
   getFullDashboardState
 } from './memory_core.mjs';
 
@@ -172,6 +176,7 @@ server.registerTool(
     const dash = getFullDashboardState();
     const examPayload = {
       exam_id: args.exam_id || `EXAM-${Date.now()}`,
+      attempt_id: randomUUID(),
       title: args.title,
       initial_tab: args.initial_tab || 'exam',
       instructions: args.instructions || '',
@@ -262,6 +267,7 @@ server.registerTool(
     description: 'Lưu kết quả nộp bài từ giao diện Phòng Thi Tương Tác xuống bộ nhớ liên phiên',
     inputSchema: {
       exam_id: z.string(),
+      attempt_id: z.string().optional(),
       exam_title: z.string(),
       records: z.array(
         z.object({
@@ -303,6 +309,7 @@ server.registerTool(
   async args => {
     const summary = recordExamSubmission({
       examId: args.exam_id,
+      attemptId: args.attempt_id,
       examTitle: args.exam_title,
       records: args.records,
       autoVocabItems: args.auto_vocab_items || [],
@@ -391,6 +398,68 @@ server.registerTool(
       content: [{ type: 'text', text: 'OK' }],
       structuredContent: { dashboard: dash }
     };
+  }
+);
+
+// 8. App-only tools: keep the exam in progress on disk, because the host rebuilds the view from scratch
+const ProgressSchema = z.object({
+  answers: z.record(
+    z.string(),
+    z.object({
+      choice: z.enum(['', 'A', 'B', 'C', 'D']),
+      uncertain: z.boolean(),
+      struck: z.record(z.string(), z.boolean()).optional()
+    })
+  ),
+  currentIndex: z.number().int().min(0),
+  viewAllQuestions: z.boolean(),
+  showTranscript: z.boolean(),
+  submitted: z.boolean(),
+  submitSummary: z.record(z.string(), z.unknown()).nullable(),
+  elapsedSec: z.number().min(0),
+  audioPlays: z.number().int().min(0)
+});
+
+server.registerTool(
+  'app_save_progress',
+  {
+    title: 'Save Exam Progress',
+    description: 'Tự lưu bài đang làm để khôi phục khi học viên quay lại',
+    inputSchema: { key: z.string().min(1), progress: ProgressSchema },
+    _meta: { ui: { visibility: ['app'] } }
+  },
+  async ({ key, progress }) => {
+    saveExamProgress(key, progress);
+    return { content: [{ type: 'text', text: 'OK' }], structuredContent: { saved: true } };
+  }
+);
+
+server.registerTool(
+  'app_get_progress',
+  {
+    title: 'Restore Exam Progress',
+    description: 'Đọc lại bài đang làm và bảng điểm mới nhất khi giao diện được dựng lại',
+    inputSchema: { key: z.string().min(1) },
+    _meta: { ui: { visibility: ['app'] } }
+  },
+  async ({ key }) => ({
+    content: [{ type: 'text', text: 'OK' }],
+    structuredContent: { progress: loadExamProgress(key), dashboard: getFullDashboardState() }
+  })
+);
+
+// 9. App-only tool: remember the light/dark choice for every exam opened later
+server.registerTool(
+  'app_set_theme',
+  {
+    title: 'Set Exam Theme',
+    description: 'Nhớ lựa chọn nền sáng hoặc tối của học viên',
+    inputSchema: { theme: z.enum(['light', 'dark']) },
+    _meta: { ui: { visibility: ['app'] } }
+  },
+  async ({ theme }) => {
+    setUiTheme(theme);
+    return { content: [{ type: 'text', text: 'OK' }], structuredContent: { theme } };
   }
 );
 
