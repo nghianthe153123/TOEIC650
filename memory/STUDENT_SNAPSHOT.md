@@ -30,4 +30,4 @@
 - *(Chưa phát hiện lỗ hổng lớn — tiếp tục làm đề tương tác để phân hóa)*
 
 ## 📌 Kho Từ vựng & Ngữ pháp cần ôn (SRS Vault)
-- Tổng số mục đã lưu: `72` | Đến hạn ôn hôm nay: `0` | Đã thành thạo: `0`
+- Tổng số mục đã lưu: `74` | Đến hạn ôn hôm nay: `0` | Đã thành thạo: `0`

@@ -1197,6 +1197,32 @@
       "next_review_date": "2026-12-31",
       "created_at": "2026-12-30",
       "review_history": []
+    },
+    {
+      "id": "VOC-064",
+      "type": "vocab",
+      "term": "advertise",
+      "meaning_vi": "Từ/cấu trúc lưu trực tiếp từ Phòng Thi CBT (kiểm tra vào ngày mai)",
+      "example_toeic": "",
+      "trap_note": "",
+      "source": "user_saved",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
+    },
+    {
+      "id": "VOC-065",
+      "type": "collocation",
+      "term": "send an e-mail to confirm ≈ confirm in writing",
+      "meaning_vi": "gửi email xác nhận, xác nhận bằng văn bản",
+      "example_toeic": "Could you confirm the new color in writing?",
+      "trap_note": "Ngay trước câu nhờ thường có 'I'll ...' để gài bẫy. Chỉ lấy phần sau 'Could you'.",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
     }
   ]
 }

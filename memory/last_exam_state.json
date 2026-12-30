@@ -1,133 +1,144 @@
 {
-  "exam_id": "R550-P6",
-  "title": "Đọc Part 6 — Email đổi phòng buổi tập huấn",
+  "exam_id": "LIS-P3-UP-08",
+  "title": "Nghe Part 3 — Đơn đặt ghế văn phòng",
   "initial_tab": "exam",
-  "instructions": "4 câu điền vào email. Đọc cả câu ngay sau chỗ trống rồi mới chọn. Chưa chắc thì bấm Phân vân (?).",
-  "time_limit_sec": 300,
-  "audio_script": [],
-  "passage": {
-    "label": "Questions 1-4 refer to the following e-mail.",
-    "content": "From: Dana Li, Staff Development\nSubject: Thursday’s design workshop\n\nThank you for signing up for Thursday’s workshop. We had planned (1) _____ the session in the training center, but the heating system there needs repairs. We have moved the workshop to Room 22 in the main building. Please (2) _____ your attendance by replying to this message before Tuesday at noon. We will use your replies to decide how many lunches to order.\n\nThe new room is larger than the old one. (3) _____, it has only six computers. (4) _____ If you do not own one, contact me today to reserve a computer in the room.\n\nDana"
-  },
+  "instructions": "Từ cần biết: sold out = hết hàng; expect = chờ, mong đợi; advertise = quảng cáo; confirm = xác nhận; in writing = bằng văn bản; discount = giảm giá. Đọc trước 3 câu hỏi rồi bấm phát audio.",
+  "time_limit_sec": 240,
+  "audio_script": [
+    {
+      "speaker": "N",
+      "text": "Questions 1 through 3 refer to the following conversation.",
+      "pause_ms": 900
+    },
+    {
+      "speaker": "M",
+      "text": "Good afternoon. This is Kevin from Bright Office Supplies. I'm calling about the twelve chairs you ordered last week.",
+      "pause_ms": 500
+    },
+    {
+      "speaker": "F",
+      "text": "Oh, yes. We were expecting them this morning. Is something wrong?",
+      "pause_ms": 500
+    },
+    {
+      "speaker": "M",
+      "text": "I'm afraid so. The blue ones are sold out, and we won't get any more until next month. We do have the same chair in gray, though.",
+      "pause_ms": 500
+    },
+    {
+      "speaker": "F",
+      "text": "Hmm. Our new office opens on Monday, so we can't wait that long. Gray will be fine.",
+      "pause_ms": 500
+    },
+    {
+      "speaker": "M",
+      "text": "Great. I'll change the order right away, and the chairs will arrive on Friday. Could you send me an e-mail to confirm the new color?",
+      "pause_ms": 500
+    },
+    {
+      "speaker": "F",
+      "text": "Of course. And since this isn't the color we ordered, could we get a discount?",
+      "pause_ms": 500
+    },
+    {
+      "speaker": "M",
+      "text": "Yes. I'll take ten percent off the total price.",
+      "pause_ms": 500
+    }
+  ],
+  "passage": null,
   "questions": [
     {
       "num": 1,
-      "part": "part6",
-      "tag": "gerunds_infinitives",
-      "band": 550,
-      "prompt": "Which word or phrase best fits blank (1)?",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 650,
+      "hide_option_text_until_submit": false,
+      "prompt": "Why is the man calling?",
       "options": [
-        "A. holding",
-        "B. held",
-        "C. to hold",
-        "D. hold"
+        "A. To advertise a sale",
+        "B. To report a problem with an order",
+        "C. To ask for directions",
+        "D. To cancel a meeting"
       ],
-      "answer": "C",
-      "explanation_vi": "Sau 'plan' dùng 'to' + động từ nguyên mẫu: 'plan to do' (dự định làm gì). 'hold a session' nghĩa là tổ chức một buổi học.",
-      "full_sentence_vi": "Chúng tôi đã dự định tổ chức buổi này ở trung tâm đào tạo, nhưng hệ thống sưởi ở đó cần sửa chữa.",
+      "answer": "B",
+      "explanation_vi": "Người đàn ông nói 'I'm calling about the twelve chairs you ordered'. Khi được hỏi có chuyện gì không, anh ấy đáp 'I'm afraid so. The blue ones are sold out'. Ghế đã đặt bị hết hàng, tức là đơn hàng gặp vấn đề.",
+      "full_sentence_vi": "Vì sao người đàn ông gọi điện? Để báo đơn hàng gặp vấn đề. Câu chốt: 'I'm calling about the twelve chairs you ordered last week... The blue ones are sold out' (Tôi gọi về mười hai chiếc ghế chị đặt tuần trước... Ghế màu xanh đã hết hàng).",
       "options_vi": [
-        "A. holding: tổ chức (V-ing). Sai: 'plan' không đi trực tiếp với V-ing.",
-        "B. held: đã tổ chức. Sai: không đứng ngay sau 'planned'.",
-        "C. to hold: để tổ chức. Đúng: plan + to + động từ.",
-        "D. hold: tổ chức. Sai: thiếu 'to'.",
-        "Từ khác: session = buổi học, heating system = hệ thống sưởi, repair = sửa chữa."
+        "A. Để quảng cáo đợt giảm giá. Sai: giảm giá là do người phụ nữ hỏi ở cuối bài.",
+        "B. Để báo đơn hàng gặp vấn đề. Đúng.",
+        "C. Để hỏi đường. Sai: bài không nhắc đến.",
+        "D. Để hủy cuộc họp. Sai: bài không nhắc đến.",
+        "Từ khác: office supplies = văn phòng phẩm, I'm afraid so = tôi e là vậy, directions = chỉ đường."
       ],
       "key_vocab": {
-        "type": "grammar",
-        "term": "plan + to + động từ",
-        "meaning": "dự định làm gì",
-        "example": "We plan to hold the meeting on Monday.",
-        "trap": "Nhóm đi với to + động từ: plan, want, decide, hope, need. Khác với nhóm V-ing: suggest, enjoy, finish, look forward to."
+        "type": "collocation",
+        "term": "sold out",
+        "meaning": "hết hàng",
+        "example": "The blue chairs are sold out.",
+        "trap": "'I'm afraid so' là cách báo tin không vui. Nghe câu này thì vấn đề nằm ngay phía sau."
       }
     },
     {
       "num": 2,
-      "part": "part6",
-      "tag": "vocab_business_collocation",
-      "band": 550,
-      "prompt": "Which word or phrase best fits blank (2)?",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 650,
+      "hide_option_text_until_submit": false,
+      "prompt": "Why does the woman agree to take the gray chairs?",
       "options": [
-        "A. confirm",
-        "B. deliver",
-        "C. repair",
-        "D. print"
+        "A. They are larger.",
+        "B. She prefers the color.",
+        "C. They are made of better material.",
+        "D. She needs the chairs soon."
       ],
-      "answer": "A",
-      "explanation_vi": "Danh từ sau chỗ trống là 'your attendance' (việc tham dự của bạn). Câu sau nói ban tổ chức dùng thư trả lời để đếm số bữa trưa. Vậy người nhận cần 'confirm' (xác nhận) sẽ tham dự.",
-      "full_sentence_vi": "Vui lòng xác nhận việc tham dự bằng cách trả lời thư này trước 12 giờ trưa thứ Ba.",
+      "answer": "D",
+      "explanation_vi": "Lý do đứng trước 'so': 'Our new office opens on Monday, so we can't wait that long. Gray will be fine'. Văn phòng mở cửa thứ Hai, không đợi được, tức là cần ghế sớm.",
+      "full_sentence_vi": "Vì sao người phụ nữ đồng ý lấy ghế màu xám? Vì cần ghế sớm. Câu chốt: 'Our new office opens on Monday, so we can't wait that long' (Văn phòng mới của chúng tôi mở cửa vào thứ Hai, nên không thể đợi lâu như vậy).",
       "options_vi": [
-        "A. confirm: xác nhận. Đúng.",
-        "B. deliver: giao hàng. Sai: không đi với 'attendance'.",
-        "C. repair: sửa chữa. Sai: bẫy lặp từ 'repairs' ở đoạn trên.",
-        "D. print: in ra. Sai: trả lời thư không phải là in.",
-        "Từ khác: attendance = việc tham dự, reply = trả lời, noon = 12 giờ trưa."
+        "A. Ghế to hơn. Sai: bài nói cùng loại ghế, chỉ khác màu.",
+        "B. Người phụ nữ thích màu này hơn. Sai: màu đặt ban đầu là xanh.",
+        "C. Ghế làm bằng chất liệu tốt hơn. Sai: bài không nhắc đến.",
+        "D. Người phụ nữ cần ghế sớm. Đúng.",
+        "Từ khác: gray = màu xám, prefer = thích hơn, material = chất liệu, wait = đợi."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "confirm your attendance",
-        "meaning": "xác nhận sẽ tham dự",
-        "example": "Please confirm your attendance by Friday.",
-        "trap": "Cách nhớ: attendance là danh từ của attend (tham dự). confirm có 'firm' = chắc chắn, nói cho chắc là mình sẽ đến."
+        "term": "can't wait that long ≈ need something soon",
+        "meaning": "không đợi lâu như vậy được, tức là cần sớm",
+        "example": "We can't wait that long. We need the chairs by Friday.",
+        "trap": "Câu hỏi Why: lấy phần ngay trước 'so'. Đừng chọn lý do nghe hợp lý mà bài không nói."
       }
     },
     {
       "num": 3,
-      "part": "part6",
-      "tag": "prepositions_conjunctions",
-      "band": 550,
-      "prompt": "Which word or phrase best fits blank (3)?",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 650,
+      "hide_option_text_until_submit": false,
+      "prompt": "What does the man ask the woman to do?",
       "options": [
-        "A. As a result",
-        "B. For example",
-        "C. Similarly",
-        "D. However"
+        "A. Change the order",
+        "B. Visit the store",
+        "C. Confirm a choice in writing",
+        "D. Pay a delivery fee"
       ],
-      "answer": "D",
-      "explanation_vi": "Câu trước nêu điểm tốt: phòng mới rộng hơn. Câu sau nêu điểm chưa tốt: chỉ có sáu máy tính. Hai ý ngược nhau nên dùng 'However' (tuy nhiên).",
-      "full_sentence_vi": "Phòng mới rộng hơn phòng cũ. Tuy nhiên, phòng chỉ có sáu máy tính.",
+      "answer": "C",
+      "explanation_vi": "Người đàn ông nhờ, nên nghe giọng nam sau 'Could you': 'Could you send me an e-mail to confirm the new color?'. Gửi email là làm bằng văn bản ('in writing'), màu mới là lựa chọn ('a choice'). Còn đổi đơn hàng là việc anh ấy tự làm: 'I'll change the order'.",
+      "full_sentence_vi": "Người đàn ông nhờ người phụ nữ làm gì? Xác nhận lựa chọn bằng văn bản. Câu chốt: 'Could you send me an e-mail to confirm the new color?' (Chị gửi email xác nhận màu mới giúp tôi được không?).",
       "options_vi": [
-        "A. As a result: vì vậy. Sai: phòng rộng không phải lý do có ít máy.",
-        "B. For example: ví dụ. Sai: sáu máy tính không phải ví dụ về phòng rộng.",
-        "C. Similarly: tương tự. Sai: hai ý không giống nhau.",
-        "D. However: tuy nhiên. Đúng.",
-        "Từ khác: larger = rộng hơn, only = chỉ."
-      ],
-      "key_vocab": {
-        "type": "vocab",
-        "term": "however",
-        "meaning": "tuy nhiên (nối hai câu có ý ngược nhau)",
-        "example": "The room is large. However, it has only six computers.",
-        "trap": "Điểm tốt rồi đến điểm chưa tốt thì chọn however. Thấy 'only' (chỉ có) ở câu sau là một dấu hiệu."
-      }
-    },
-    {
-      "num": 4,
-      "part": "part6",
-      "tag": "part6_context_insertion",
-      "band": 550,
-      "prompt": "Which sentence best fits blank (4)?",
-      "options": [
-        "A. Lunch will be served outside.",
-        "B. Please bring a laptop if possible.",
-        "C. The workshop has been canceled.",
-        "D. We have a new heating system."
-      ],
-      "answer": "B",
-      "explanation_vi": "Câu ngay sau là 'If you do not own one' (Nếu bạn không có cái nào). 'one' phải là một đồ vật vừa nhắc đến và người ta có thể sở hữu. Chỉ đáp án B có vật đó: 'a laptop'. Câu này cũng hợp với việc phòng có ít máy tính.",
-      "full_sentence_vi": "Nếu có thể, vui lòng mang theo máy tính xách tay. Nếu bạn không có, hãy liên hệ với tôi hôm nay để đặt trước một máy tính trong phòng.",
-      "options_vi": [
-        "A. Bữa trưa sẽ được phục vụ ngoài trời. Sai: không có vật nào khớp với 'one'.",
-        "B. Nếu có thể, vui lòng mang máy tính xách tay. Đúng: 'one' là 'a laptop'.",
-        "C. Buổi tập huấn đã bị hủy. Sai: buổi này chỉ đổi phòng.",
-        "D. Chúng tôi có hệ thống sưởi mới. Sai: không liên quan đến máy tính.",
-        "Từ khác: laptop = máy tính xách tay, own = sở hữu, reserve = đặt trước, serve = phục vụ."
+        "A. Đổi đơn hàng. Sai: người đàn ông tự làm, 'I'll change the order'.",
+        "B. Đến cửa hàng. Sai: bài không nhắc đến.",
+        "C. Xác nhận lựa chọn bằng văn bản. Đúng.",
+        "D. Trả phí giao hàng. Sai: bài chỉ nói giảm mười phần trăm.",
+        "Từ khác: choice = lựa chọn, delivery fee = phí giao hàng, take ten percent off = giảm mười phần trăm."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "if possible",
-        "meaning": "nếu có thể",
-        "example": "Please bring a laptop if possible.",
-        "trap": "Câu điền cả câu: hỏi 'one, it, this' ở câu ngay sau là cái gì, rồi chọn đáp án có đúng vật đó."
+        "term": "send an e-mail to confirm ≈ confirm in writing",
+        "meaning": "gửi email xác nhận, xác nhận bằng văn bản",
+        "example": "Could you confirm the new color in writing?",
+        "trap": "Ngay trước câu nhờ thường có 'I'll ...' để gài bẫy. Chỉ lấy phần sau 'Could you'."
       }
     }
   ]
