@@ -1,134 +1,134 @@
 {
-  "exam_id": "LIS-P3-CLONE-11",
-  "title": "Nghe Part 3 — Bữa tiệc ở văn phòng",
+  "exam_id": "LIS-P4-UP-04",
+  "title": "Nghe Part 4 — Thông báo ở cửa hàng",
   "initial_tab": "exam",
-  "instructions": "Từ cần biết: retire = nghỉ hưu; coworker = đồng nghiệp; bakery = tiệm bánh; dessert = món tráng miệng; collect = thu (tiền, đồ); gather = gom lại. Đọc trước 3 câu hỏi rồi bấm phát audio.",
+  "instructions": "Từ cần biết: escalator = thang cuốn; equipment = thiết bị; out of service = ngừng hoạt động; membership = tư cách thành viên; present = xuất trình; register = quầy tính tiền. Đọc trước 3 câu hỏi rồi bấm phát audio.",
   "time_limit_sec": 240,
   "audio_script": [
     {
       "speaker": "N",
-      "text": "Questions 1 through 3 refer to the following conversation.",
+      "text": "Questions 1 through 3 refer to the following announcement.",
       "pause_ms": 900
     },
     {
       "speaker": "F",
-      "text": "Ben, Ms. Wilson will retire next week. Let's have a small party for her on Friday.",
-      "pause_ms": 700
-    },
-    {
-      "speaker": "M",
-      "text": "Good idea. I'll order a cake from the bakery on Main Street.",
-      "pause_ms": 700
+      "text": "Attention, shoppers. Thank you for visiting Hilltop Department Store.",
+      "pause_ms": 500
     },
     {
       "speaker": "F",
-      "text": "Great. The break room is free at four o'clock, so we can use it.",
-      "pause_ms": 700
-    },
-    {
-      "speaker": "M",
-      "text": "OK. Could you collect some money from the team for a gift?",
-      "pause_ms": 700
+      "text": "The escalator near the main entrance is being repaired, so please use the elevators at the back of the store to reach the second floor. We are sorry for the trouble.",
+      "pause_ms": 600
     },
     {
       "speaker": "F",
-      "text": "Sure. I'll ask everyone this afternoon.",
-      "pause_ms": 700
+      "text": "Today only, all winter coats are thirty percent off. To get this discount, just show your membership card at the register.",
+      "pause_ms": 600
+    },
+    {
+      "speaker": "F",
+      "text": "If you are not a member yet, please visit the customer service desk on the first floor. Signing up takes only five minutes, and it's free.",
+      "pause_ms": 600
+    },
+    {
+      "speaker": "F",
+      "text": "The store will close at nine o'clock tonight. Enjoy your shopping.",
+      "pause_ms": 500
     }
   ],
   "passage": null,
   "questions": [
     {
       "num": 1,
-      "part": "part3",
+      "part": "part4",
       "tag": "part3_4_gist_detail",
-      "band": 550,
+      "band": 650,
       "hide_option_text_until_submit": false,
-      "prompt": "Why are the speakers planning a party?",
+      "prompt": "What problem does the speaker mention?",
       "options": [
-        "A. A new store is opening.",
-        "B. A project was successful.",
-        "C. It is a holiday.",
-        "D. A coworker is leaving her job."
+        "A. An item is sold out.",
+        "B. Some equipment is out of service.",
+        "C. A parking area is full.",
+        "D. The store will close early."
       ],
-      "answer": "D",
-      "explanation_vi": "Lý do nằm ở câu đầu: 'Ms. Wilson will retire next week. Let's have a small party for her'. Nghỉ hưu ('retire') là thôi làm việc, nên đáp án nói lại thành 'leaving her job'.",
-      "full_sentence_vi": "Vì sao hai người lên kế hoạch mở tiệc? Vì một đồng nghiệp sắp nghỉ làm. Câu chốt: 'Ms. Wilson will retire next week. Let's have a small party for her on Friday' (Cô Wilson sẽ nghỉ hưu vào tuần sau. Thứ Sáu mình mở một bữa tiệc nhỏ cho cô ấy nhé).",
+      "answer": "B",
+      "explanation_vi": "Vấn đề được nêu ở đầu bài: 'The escalator near the main entrance is being repaired'. Thang cuốn đang sửa thì chưa dùng được, nên đáp án nói lại thành 'some equipment is out of service'.",
+      "full_sentence_vi": "Người nói nhắc đến vấn đề gì? Một thiết bị đang ngừng hoạt động. Câu chốt: 'The escalator near the main entrance is being repaired' (Thang cuốn gần lối vào chính đang được sửa chữa).",
       "options_vi": [
-        "A. Một cửa hàng mới sắp mở. Sai: bài chỉ nhắc tiệm bánh để đặt bánh.",
-        "B. Một dự án thành công. Sai: bài không nhắc đến.",
-        "C. Hôm đó là ngày lễ. Sai: bài không nhắc đến.",
-        "D. Một đồng nghiệp sắp nghỉ làm. Đúng.",
-        "Từ khác: plan = lên kế hoạch, successful = thành công, holiday = ngày lễ."
+        "A. Một món hàng đã hết. Sai: bài chỉ nói áo khoác đang giảm giá.",
+        "B. Một thiết bị đang ngừng hoạt động. Đúng: thang cuốn đang sửa.",
+        "C. Bãi đỗ xe đã đầy. Sai: bài không nhắc đến.",
+        "D. Cửa hàng đóng cửa sớm. Sai: bài chỉ báo giờ đóng cửa là chín giờ, không nói là sớm hơn.",
+        "Từ khác: main entrance = lối vào chính, repair = sửa chữa, reach = đến được."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "retire ≈ leave one's job",
-        "meaning": "nghỉ hưu, tức là thôi làm việc",
-        "example": "Ms. Wilson will retire next week.",
-        "trap": "Cách nhớ: retire có 'tire' (mệt). Làm lâu năm, mệt rồi thì nghỉ hưu."
+        "term": "be being repaired ≈ out of service",
+        "meaning": "đang được sửa, tức là đang ngừng hoạt động",
+        "example": "The escalator is out of service today.",
+        "trap": "Đáp án hay đổi từ cụ thể (escalator) thành từ chung (equipment). Câu hỏi 'What problem': tìm câu có 'sorry' hoặc 'repaired'."
       }
     },
     {
       "num": 2,
-      "part": "part3",
+      "part": "part4",
       "tag": "part3_4_gist_detail",
       "band": 550,
       "hide_option_text_until_submit": false,
-      "prompt": "What does the man say he will do?",
+      "prompt": "What must customers do to get a discount?",
       "options": [
-        "A. Buy a dessert",
-        "B. Reserve a room",
-        "C. Invite a client",
-        "D. Choose a gift"
+        "A. Spend thirty dollars",
+        "B. Pay in cash",
+        "C. Fill out a survey",
+        "D. Present a card"
       ],
-      "answer": "A",
-      "explanation_vi": "Hỏi việc người đàn ông TỰ làm, nên nghe giọng nam sau 'I'll': 'I'll order a cake from the bakery'. Bánh kem ('cake') là một món tráng miệng ('dessert').",
-      "full_sentence_vi": "Người đàn ông nói mình sẽ làm gì? Mua món tráng miệng. Câu chốt: 'I'll order a cake from the bakery on Main Street' (Tôi sẽ đặt một cái bánh ở tiệm bánh trên đường Main).",
+      "answer": "D",
+      "explanation_vi": "Nghe ngay sau 'To get this discount': 'just show your membership card at the register'. 'show' (đưa ra) được nói lại thành 'present' (xuất trình).",
+      "full_sentence_vi": "Khách phải làm gì để được giảm giá? Xuất trình thẻ. Câu chốt: 'To get this discount, just show your membership card at the register' (Để được giảm giá, chỉ cần đưa thẻ thành viên ở quầy tính tiền).",
       "options_vi": [
-        "A. Mua món tráng miệng. Đúng.",
-        "B. Đặt phòng. Sai: phòng nghỉ đang trống, và người phụ nữ nói về phòng.",
-        "C. Mời khách hàng. Sai: bài không nhắc đến.",
-        "D. Chọn quà. Sai: quà liên quan đến việc anh ấy nhờ người phụ nữ.",
-        "Từ khác: cake = bánh kem, invite = mời, gift = quà."
+        "A. Chi ba mươi đô la. Sai: 'thirty' trong bài là giảm ba mươi phần trăm.",
+        "B. Trả bằng tiền mặt. Sai: bài không nhắc đến.",
+        "C. Điền phiếu khảo sát. Sai: bài không nhắc đến.",
+        "D. Xuất trình thẻ. Đúng.",
+        "Từ khác: discount = giảm giá, cash = tiền mặt, survey = phiếu khảo sát, coat = áo khoác."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "order a cake ≈ buy a dessert",
-        "meaning": "đặt bánh, tức là mua món tráng miệng",
-        "example": "I'll order a cake from the bakery.",
-        "trap": "Đáp án hay đổi từ cụ thể (cake) thành từ chung (dessert). Câu hỏi 'will do' thì nghe sau 'I'll'."
+        "term": "show a card ≈ present a card",
+        "meaning": "đưa thẻ ra, xuất trình thẻ",
+        "example": "Please present your membership card at the register.",
+        "trap": "Số nghe được trong bài (thirty) hay bị dùng làm bẫy. Kiểm tra đơn vị đi kèm: phần trăm hay đô la."
       }
     },
     {
       "num": 3,
-      "part": "part3",
+      "part": "part4",
       "tag": "part3_4_gist_detail",
       "band": 550,
       "hide_option_text_until_submit": false,
-      "prompt": "What does the man ask the woman to do?",
+      "prompt": "Why should some listeners visit the customer service desk?",
       "options": [
-        "A. Order a cake",
-        "B. Gather some money",
-        "C. Clean the break room",
-        "D. Call a bakery"
+        "A. To become a member",
+        "B. To return an item",
+        "C. To ask for directions",
+        "D. To report a problem"
       ],
-      "answer": "B",
-      "explanation_vi": "Hỏi việc NHỜ người kia, nên nghe giọng nam sau 'Could you': 'Could you collect some money from the team for a gift?'. 'collect' (thu) được nói lại thành 'gather' (gom). Đặt bánh là việc anh ấy tự làm.",
-      "full_sentence_vi": "Người đàn ông nhờ người phụ nữ làm gì? Gom một ít tiền. Câu chốt: 'Could you collect some money from the team for a gift?' (Chị thu tiền của cả nhóm để mua quà giúp tôi được không?).",
+      "answer": "A",
+      "explanation_vi": "Nghe câu có 'customer service desk': 'If you are not a member yet, please visit the customer service desk'. Câu sau là 'Signing up takes only five minutes' (đăng ký chỉ mất năm phút). Đăng ký thành viên chính là 'become a member'.",
+      "full_sentence_vi": "Vì sao một số người nghe nên đến quầy chăm sóc khách hàng? Để trở thành thành viên. Câu chốt: 'If you are not a member yet, please visit the customer service desk on the first floor' (Nếu chưa là thành viên, vui lòng đến quầy chăm sóc khách hàng ở tầng một).",
       "options_vi": [
-        "A. Đặt bánh. Sai: người đàn ông tự làm, 'I'll order a cake'.",
-        "B. Gom một ít tiền. Đúng.",
-        "C. Dọn phòng nghỉ. Sai: bài chỉ nói phòng nghỉ đang trống.",
-        "D. Gọi cho tiệm bánh. Sai: việc với tiệm bánh là của người đàn ông.",
-        "Từ khác: team = nhóm, break room = phòng nghỉ, everyone = mọi người."
+        "A. Để trở thành thành viên. Đúng.",
+        "B. Để trả lại hàng. Sai: bài không nhắc đến.",
+        "C. Để hỏi đường. Sai: bài đã chỉ chỗ thang máy rồi.",
+        "D. Để báo sự cố. Sai: thang cuốn đang được sửa, không cần ai báo.",
+        "Từ khác: customer service desk = quầy chăm sóc khách hàng, sign up = đăng ký, free = miễn phí."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "collect money ≈ gather money",
-        "meaning": "thu tiền, gom tiền",
-        "example": "Could you collect some money for a gift?",
-        "trap": "Câu hỏi 'ask ... to do' chỉ lấy phần sau 'Could you'. Việc sau 'I'll' là bẫy."
+        "term": "sign up for membership ≈ become a member",
+        "meaning": "đăng ký thành viên, trở thành thành viên",
+        "example": "Visit the customer service desk to become a member.",
+        "trap": "Trong bài nghe, 'If you ...' cho biết lời dặn dành cho ai, 'please ...' cho biết phải làm gì."
       }
     }
   ]

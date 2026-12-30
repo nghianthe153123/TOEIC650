@@ -1263,6 +1263,19 @@
       "next_review_date": "2026-12-31",
       "created_at": "2026-12-30",
       "review_history": []
+    },
+    {
+      "id": "VOC-069",
+      "type": "collocation",
+      "term": "be being repaired ≈ out of service",
+      "meaning_vi": "đang được sửa, tức là đang ngừng hoạt động",
+      "example_toeic": "The escalator is out of service today.",
+      "trap_note": "Đáp án hay đổi từ cụ thể (escalator) thành từ chung (equipment). Câu hỏi 'What problem': tìm câu có 'sorry' hoặc 'repaired'.",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
     }
   ]
 }

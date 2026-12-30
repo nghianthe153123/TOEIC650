@@ -1679,6 +1679,33 @@
       "band": 550,
       "correct": true,
       "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P4-UP-04",
+      "part": "part4",
+      "tag": "part3_4_gist_detail",
+      "band": 650,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P4-UP-04",
+      "part": "part4",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P4-UP-04",
+      "part": "part4",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
     }
   ],
   "history_snapshots": []

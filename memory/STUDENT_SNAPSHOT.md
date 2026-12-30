@@ -23,6 +23,7 @@
 - Part 1: Tả hành động người & Trạng thái vật (4/4 câu gần nhất)
 - Part 2: Câu hỏi Wh- (Who/When/Where/Why/How) (4/4 câu gần nhất)
 - Part 2: Câu trả lời gián tiếp & Bẫy đồng âm (9/10 câu gần nhất)
+- Part 3-4: Bắt ý chính & Chi tiết Paraphrase (8/10 câu gần nhất)
 - Part 6: Điền câu & Liên kết mạch văn (3/4 câu gần nhất)
 - Part 7: Đọc quét tìm thông tin chi tiết/NOT true (6/7 câu gần nhất)
 - Part 7: Suy luận & Đồng nghĩa trong ngữ cảnh (5/6 câu gần nhất)
@@ -31,4 +32,4 @@
 - *(Chưa phát hiện lỗ hổng lớn — tiếp tục làm đề tương tác để phân hóa)*
 
 ## 📌 Kho Từ vựng & Ngữ pháp cần ôn (SRS Vault)
-- Tổng số mục đã lưu: `77` | Đến hạn ôn hôm nay: `0` | Đã thành thạo: `0`
+- Tổng số mục đã lưu: `78` | Đến hạn ôn hôm nay: `0` | Đã thành thạo: `0`
