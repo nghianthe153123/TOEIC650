@@ -1,44 +1,34 @@
 {
-  "exam_id": "LIS-P3-CLONE-09",
-  "title": "Nghe Part 3 — Đón khách từ Nhật Bản",
+  "exam_id": "LIS-P3-CLONE-10",
+  "title": "Nghe Part 3 — Trước giờ họp (rất ngắn)",
   "initial_tab": "exam",
-  "instructions": "Từ cần biết: client = khách hàng; pick up = đón; van = xe chở khách cỡ nhỏ; book = đặt trước; check in = nhận phòng; delay = sự chậm trễ. Câu 2 hỏi việc người đàn ông tự làm, câu 3 hỏi việc anh ấy nhờ người khác.",
-  "time_limit_sec": 240,
+  "instructions": "Từ cần biết: laptop = máy tính xách tay; prepare = chuẩn bị; drink = đồ uống; begin = bắt đầu. Hội thoại chỉ có 4 câu nói. Đọc trước 3 câu hỏi rồi bấm phát audio.",
+  "time_limit_sec": 180,
   "audio_script": [
     {
       "speaker": "N",
       "text": "Questions 1 through 3 refer to the following conversation.",
-      "pause_ms": 900
+      "pause_ms": 1000
     },
     {
       "speaker": "F",
-      "text": "David, our clients from Japan will arrive at the airport at four o'clock tomorrow.",
-      "pause_ms": 600
+      "text": "Mark, the meeting starts in ten minutes.",
+      "pause_ms": 1100
     },
     {
       "speaker": "M",
-      "text": "Right. I'll pick them up with the company van.",
-      "pause_ms": 600
+      "text": "OK. I'll bring my laptop. Could you make some coffee?",
+      "pause_ms": 1100
     },
     {
       "speaker": "F",
-      "text": "Thanks. What about their hotel?",
-      "pause_ms": 600
+      "text": "Sure. How many cups do we need?",
+      "pause_ms": 1100
     },
     {
       "speaker": "M",
-      "text": "I booked three rooms yesterday. But we should have dinner together after they check in. Could you find a restaurant near the hotel?",
-      "pause_ms": 600
-    },
-    {
-      "speaker": "F",
-      "text": "Sure. How many people will there be?",
-      "pause_ms": 600
-    },
-    {
-      "speaker": "M",
-      "text": "Eight, including you and me.",
-      "pause_ms": 600
+      "text": "Six, please.",
+      "pause_ms": 700
     }
   ],
   "passage": null,
@@ -47,93 +37,93 @@
       "num": 1,
       "part": "part3",
       "tag": "part3_4_gist_detail",
-      "band": 550,
+      "band": 450,
       "hide_option_text_until_submit": false,
-      "prompt": "What are the speakers discussing?",
+      "prompt": "What will happen in ten minutes?",
       "options": [
-        "A. A visit by some clients",
-        "B. A company trip",
-        "C. The price of a hotel",
-        "D. A flight delay"
+        "A. A store will open.",
+        "B. A meeting will begin.",
+        "C. A train will leave.",
+        "D. A class will end."
       ],
-      "answer": "A",
-      "explanation_vi": "Câu hỏi về chủ đề thì nghe câu đầu: 'our clients from Japan will arrive at the airport at four o'clock tomorrow'. Cả bài nói về việc đón khách, khách sạn và bữa tối cho khách.",
-      "full_sentence_vi": "Hai người đang nói về chuyện gì? Về chuyến thăm của một số khách hàng. Câu chốt: 'our clients from Japan will arrive at the airport at four o'clock tomorrow' (khách hàng từ Nhật Bản sẽ đến sân bay lúc bốn giờ ngày mai).",
+      "answer": "B",
+      "explanation_vi": "Nghe cụm 'in ten minutes' ở câu đầu: 'the meeting starts in ten minutes'. 'starts' và 'begin' cùng nghĩa là bắt đầu.",
+      "full_sentence_vi": "Mười phút nữa sẽ có chuyện gì? Một cuộc họp bắt đầu. Câu chốt: 'the meeting starts in ten minutes' (cuộc họp bắt đầu sau mười phút nữa).",
       "options_vi": [
-        "A. Chuyến thăm của một số khách hàng. Đúng.",
-        "B. Chuyến đi chơi của công ty. Sai: khách đến thăm, không phải công ty đi chơi.",
-        "C. Giá phòng khách sạn. Sai: có nhắc khách sạn nhưng không nói giá.",
-        "D. Chuyến bay bị trễ. Sai: bài không nói chuyến bay trễ.",
-        "Từ khác: discuss = bàn về, visit = chuyến thăm, arrive = đến nơi."
+        "A. Cửa hàng mở cửa. Sai: bài không nhắc đến.",
+        "B. Một cuộc họp bắt đầu. Đúng.",
+        "C. Chuyến tàu rời đi. Sai: bài không nhắc đến.",
+        "D. Lớp học kết thúc. Sai: bài không nhắc đến.",
+        "Từ khác: meeting = cuộc họp, leave = rời đi, end = kết thúc."
       ],
       "key_vocab": {
-        "type": "vocab",
-        "term": "client",
-        "meaning": "(n) khách hàng (của công ty, dịch vụ)",
-        "example": "Our clients will arrive tomorrow.",
-        "trap": "Câu hỏi 'What are the speakers discussing?': nghe câu đầu tiên và xem cả bài xoay quanh chuyện gì."
+        "type": "collocation",
+        "term": "start ≈ begin",
+        "meaning": "bắt đầu",
+        "example": "The meeting starts in ten minutes.",
+        "trap": "'in ten minutes' là sau mười phút nữa, không phải trong vòng mười phút."
       }
     },
     {
       "num": 2,
       "part": "part3",
       "tag": "part3_4_gist_detail",
-      "band": 550,
+      "band": 450,
       "hide_option_text_until_submit": false,
       "prompt": "What does the man say he will do?",
       "options": [
-        "A. Find a restaurant",
-        "B. Cook dinner",
-        "C. Drive to the airport",
-        "D. Rent a van"
+        "A. Make coffee",
+        "B. Clean the room",
+        "C. Bring a computer",
+        "D. Call a client"
       ],
       "answer": "C",
-      "explanation_vi": "Câu này hỏi việc người đàn ông TỰ làm, nên nghe sau 'I'll': 'I'll pick them up with the company van'. Lái xe công ty đi đón khách ở sân bay chính là 'drive to the airport'.",
-      "full_sentence_vi": "Người đàn ông nói mình sẽ làm gì? Lái xe đến sân bay. Câu chốt: 'I'll pick them up with the company van' (Tôi sẽ đón họ bằng xe của công ty).",
+      "explanation_vi": "Hỏi việc người đàn ông TỰ làm, nên nghe sau 'I'll': 'I'll bring my laptop'. 'laptop' (máy tính xách tay) được nói lại thành 'a computer'.",
+      "full_sentence_vi": "Người đàn ông nói mình sẽ làm gì? Mang máy tính. Câu chốt: 'I'll bring my laptop' (Tôi sẽ mang máy tính xách tay).",
       "options_vi": [
-        "A. Tìm nhà hàng. Sai: đây là việc anh ấy nhờ người phụ nữ.",
-        "B. Nấu bữa tối. Sai: họ ăn ở nhà hàng.",
-        "C. Lái xe đến sân bay. Đúng.",
-        "D. Thuê xe. Sai: anh ấy dùng xe của công ty, không thuê.",
-        "Từ khác: rent = thuê, drive = lái xe."
+        "A. Pha cà phê. Sai: đây là việc anh ấy nhờ người phụ nữ.",
+        "B. Dọn phòng. Sai: bài không nhắc đến.",
+        "C. Mang máy tính. Đúng.",
+        "D. Gọi cho khách. Sai: bài không nhắc đến.",
+        "Từ khác: bring = mang theo, client = khách hàng."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "pick someone up at the airport ≈ drive to the airport",
-        "meaning": "đón ai ở sân bay",
-        "example": "I'll pick them up at the airport.",
-        "trap": "Câu hỏi 'say he will do' hỏi việc TỰ làm: nghe sau 'I'll'."
+        "term": "I'll ... (việc tự làm)",
+        "meaning": "tôi sẽ ...; trả lời cho câu hỏi 'What does the man say he will do?'",
+        "example": "I'll bring my laptop.",
+        "trap": "Câu hỏi có 'will do' thì lấy phần sau 'I'll'. Đừng lấy phần sau 'Could you'."
       }
     },
     {
       "num": 3,
       "part": "part3",
       "tag": "part3_4_gist_detail",
-      "band": 550,
+      "band": 450,
       "hide_option_text_until_submit": false,
       "prompt": "What does the man ask the woman to do?",
       "options": [
-        "A. Pick up the clients",
-        "B. Book hotel rooms",
-        "C. Call the airport",
-        "D. Choose a place to eat"
+        "A. Prepare some drinks",
+        "B. Bring a laptop",
+        "C. Print a report",
+        "D. Wash some cups"
       ],
-      "answer": "D",
-      "explanation_vi": "Câu này hỏi việc NHỜ người kia làm, nên nghe sau 'Could you': 'Could you find a restaurant near the hotel?'. Tìm nhà hàng được nói lại thành 'choose a place to eat'. Đón khách là việc anh ấy tự làm, còn khách sạn thì anh ấy đã đặt hôm qua.",
-      "full_sentence_vi": "Người đàn ông nhờ người phụ nữ làm gì? Chọn chỗ ăn. Câu chốt: 'Could you find a restaurant near the hotel?' (Chị tìm một nhà hàng gần khách sạn giúp tôi được không?).",
+      "answer": "A",
+      "explanation_vi": "Hỏi việc NHỜ người kia, nên nghe sau 'Could you': 'Could you make some coffee?'. Pha cà phê được nói lại thành 'prepare some drinks' (chuẩn bị đồ uống).",
+      "full_sentence_vi": "Người đàn ông nhờ người phụ nữ làm gì? Chuẩn bị đồ uống. Câu chốt: 'Could you make some coffee?' (Chị pha cà phê giúp tôi được không?).",
       "options_vi": [
-        "A. Đón khách. Sai: người đàn ông tự làm, 'I'll pick them up'.",
-        "B. Đặt phòng khách sạn. Sai: anh ấy đã đặt hôm qua, 'I booked three rooms yesterday'.",
-        "C. Gọi cho sân bay. Sai: bài không nhắc đến.",
-        "D. Chọn chỗ ăn. Đúng.",
-        "Từ khác: near = gần, including = bao gồm, choose = chọn."
+        "A. Chuẩn bị đồ uống. Đúng.",
+        "B. Mang máy tính xách tay. Sai: người đàn ông tự mang, 'I'll bring my laptop'.",
+        "C. In báo cáo. Sai: bài không nhắc đến.",
+        "D. Rửa cốc. Sai: có nghe từ 'cups', nhưng chỉ để hỏi số lượng.",
+        "Từ khác: cup = cốc, wash = rửa, print = in."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "find a restaurant ≈ choose a place to eat",
-        "meaning": "tìm nhà hàng, chọn chỗ ăn",
-        "example": "Could you find a restaurant near the hotel?",
-        "trap": "Ba loại việc trong một bài: 'I'll ...' là sẽ tự làm, 'I booked ...' là đã làm xong, 'Could you ...?' là nhờ người kia. Câu hỏi 'ask' chỉ lấy loại cuối."
+        "term": "make coffee ≈ prepare drinks",
+        "meaning": "pha cà phê, chuẩn bị đồ uống",
+        "example": "Could you make some coffee?",
+        "trap": "Câu hỏi có 'ask ... to do' thì lấy phần sau 'Could you'."
       }
     }
   ]

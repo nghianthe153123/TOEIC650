@@ -44,6 +44,13 @@
       "type": "study_session",
       "summary": "Ngày 2026-12-30: 54/79 câu đúng, điểm 675 -> 660 (Nghe 325 | Đọc 335), không bị trừ phong độ. Riêng 9 đề cuối ngày 29/39, điểm 655 -> 660. Sửa được: rút gọn V-ing/V-ed, liên từ với giới từ, đổi từ trong Part 3, ghép hai văn bản Part 7 (4/4). Còn yếu: từ vựng và cụm từ (6/10 câu gần nhất, nhầm schedule với operate 2 lần), Part 6 (7/12), câu mức 650 (5/9 trong 9 đề cuối).",
       "handover_for_next_session": "36 mục SRS đến hạn ngày 2026-12-31. Mở đầu bằng đề Part 5 gồm 5 câu có srs_id: GRM-002, GRM-003, VOC-050, VOC-048, VOC-039. Sau đó L550-P4 (3 câu nghe), rồi Part 6 mức 550-650 luyện từ nối và điền câu. Thêm 1-2 câu Part 1 vì mới có 3 câu."
+    },
+    {
+      "session_id": "SESS-2026-12-30-07",
+      "date": "2026-12-30",
+      "type": "study_session",
+      "summary": "Tổng kết ngày 2026-12-30: 77/112 câu đúng, điểm 675 -> 655 (Nghe 310 | Đọc 345), không bị trừ phong độ. Theo mức: 450 đúng 10/10, 550 đúng 48/66, 650 đúng 14/27. Tiến bộ: Part 6 từ 7/12 lên 11/16, Part 2 hôm nay 9/9, Part 7 hôm nay 6/7. Yếu nhất: Part 3-4 (6/10 câu gần nhất), đặc biệt câu 'ask ... to do' (5/11), hay nhầm 'I'll' với 'Could you'. V-ing/to-V 5/8, rút gọn mệnh đề 6/9. Đuối dần khi làm quá nhiều câu trong một ngày.",
+      "handover_for_next_session": "51 mục SRS đến hạn ngày 2026-12-31, chia nhỏ, không ôn hết trong một lượt. Thứ tự: (1) đề Part 5 gồm 5 câu có srs_id GRM-002, GRM-003, GRM-004, GRM-009, GRM-006; (2) 1 hội thoại Part 3 mức 550 luyện 'I'll' với 'Could you', cho 6 từ khóa trước, gắn srs_id VOC-061, VOC-063; (3) đề Part 5 từ vựng 5 câu VOC-050, VOC-048, VOC-039, VOC-058, VOC-049; (4) nếu còn sức: R550-P7 không gợi ý. Giữ khoảng 40-50 câu mỗi ngày. Kho ảnh Part 1 đã hết ảnh chưa dùng, cần thêm ảnh mới."
     }
   ]
 }
