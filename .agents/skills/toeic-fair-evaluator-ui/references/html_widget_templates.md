@@ -1,7 +1,7 @@
 # Mẫu Phòng Thi TOEIC CBT Tương Tác Toàn Diện (`<agent-embed>`)
 
 Mẫu dưới đây dùng cho **MỌI đề thi Reading (Part 5, 6, 7) và Listening (Part 1, 2, 3, 4)** khi nhúng trực tiếp bằng `<agent-embed>`. Chỉ cần thay đối tượng `EXAM_DATA` (và đồng bộ dữ liệu thật cho `STUDENT_DASHBOARD` + `VAULT_ITEMS`) trong thẻ `<script>`:
-- **BẮT BUỘC đủ 3 Tab trên thanh Header**: `📝 Phòng Thi CBT` · `📊 Tiến Độ & Điểm` (hiển thị điểm công tâm IRT, tiến độ Listening/Reading so với mục tiêu 345/305, thống kê Part 1–7 và bản đồ Skill Tags) · `🗂️ Kho SRS` (danh sách thẻ Flashcard lật nghĩa + lọc + tìm kiếm).
+- **BẮT BUỘC đủ 3 Tab trên thanh Header**: `📝 Phòng Thi CBT` · `📊 Tiến Độ & Điểm` (hiển thị ba chỉ số trong `report` của lệnh `status`: kiểm tra độc lập, mức thành thạo theo Part 1–7, khả năng ghi nhớ; không ghi điểm thang 990 và bản đồ Skill Tags) · `🗂️ Kho SRS` (danh sách thẻ Flashcard lật nghĩa + lọc + tìm kiếm).
 - **Quy tắc tách bài nghe Part 3 & Part 4 (BẮT BUỘC)**: Mỗi đề Part 3 hoặc Part 4 chỉ chứa **đúng 1 đoạn hội thoại / 1 bài nói duy nhất (3 câu hỏi)** — tuyệt đối KHÔNG gộp 2 bài nghe khác nhau vào chung 1 đề!
 - **Quy tắc Transcript rõ ràng (BẮT BUỘC)**: Thanh Audio luôn phải có nút **`📜 Xem Transcript`** (hỗ trợ song ngữ Anh – Việt từng câu thoại + nút `🔊` bấm nghe lại từng câu, và **tự động mở sẵn Transcript** ngay khi học viên bấm Nộp bài).
 - Hỗ trợ chuyển câu `[1] [2] [3]...` hoặc bật `📜 Xem toàn bộ câu hỏi cùng lúc`, nút `✕` gạch loại trừ đáp án nhiễu, nút `🚩 Phân vân (?)`.

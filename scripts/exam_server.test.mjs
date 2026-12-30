@@ -4,9 +4,9 @@ import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
 import {createRequire} from 'node:module'
-import {fileURLToPath,pathToFileURL} from 'node:url'
+import {pathToFileURL} from 'node:url'
+import {ROOT,copyCode} from './test_workspace.mjs'
 
-const ROOT = fileURLToPath(new URL('../',import.meta.url))
 const require = createRequire(path.join(ROOT,'mcp-app/package.json'))
 const load = id => import(pathToFileURL(require.resolve(id)).href)
 
@@ -16,9 +16,7 @@ async function startServer(t){
   const {StdioClientTransport} = await load('@modelcontextprotocol/sdk/client/stdio.js')
   const dir = fs.realpathSync.native(fs.mkdtempSync(path.join(os.tmpdir(),'toeic-server-')))
   const modules = path.join(dir,'mcp-app/node_modules')
-  fs.mkdirSync(path.join(dir,'mcp-app/src'),{recursive:true})
-  for(const file of ['server.mjs','memory_core.mjs','attempt_log.mjs','src/submission.js','package.json'])
-    fs.copyFileSync(path.join(ROOT,'mcp-app',file),path.join(dir,'mcp-app',file))
+  copyCode(dir)
   fs.cpSync(path.join(ROOT,'memory'),path.join(dir,'memory'),{recursive:true})
   fs.symlinkSync(path.join(ROOT,'mcp-app/node_modules'),modules,'junction')
   const client = new Client({name:'test',version:'1.0.0'})
@@ -87,10 +85,10 @@ test('server giữ bài đang làm theo từng lần mở đề và trả kèm b
   await server.call('app_submit_exam',submit(exam))
   const back = await server.call('app_get_progress',{key})
   assert.deepEqual(back.progress,PROGRESS)
-  assert.equal(back.dashboard.evaluation.reading_count,readingCount(server)) // điểm sau khi nộp, không phải lúc mở đề
+  assert.equal(back.dashboard.report.mastery.reading.parts.find(p=>p.part==='part5').total,part5Count(server)) // điểm sau khi nộp, không phải lúc mở đề
   assert.equal((await server.call('app_get_progress',{key:'lan-mo-khac'})).progress,null)
 })
-function readingCount(server){ return server.ledger().attempts.filter(a=>/^part[567]$/.test(a.part)).slice(-80).length }
+function part5Count(server){ return server.ledger().attempts.filter(a=>a.part==='part5').slice(-50).length }
 
 test('lựa chọn nền sáng/tối được nhớ cho các đề mở sau',{timeout:30000},async t=>{
   const server = await startServer(t)

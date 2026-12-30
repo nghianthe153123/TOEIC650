@@ -2,14 +2,14 @@
 name: toeic-fair-evaluator-ui
 description: >-
   Operates the TOEIC 650 Interactive CBT Exam MCP App (`toeic650-cbt_exam`) and the
-  evidence-gated psychometric IRT scoring engine. Use whenever launching interactive
+  evidence-gated V2 reporting (independent, mastery, retention). Use whenever launching interactive
   Reading or Listening exams, opening the full-pane TOEIC Studio dashboard, or
   reporting objective TOEIC scores.
 ---
 
 # TOEIC Fair Evaluator & Interactive CBT Exam UI Skill
 
-Hướng dẫn gọi **MCP App Phòng Thi Tương Tác (`toeic650-cbt_exam`)** và vận hành hệ thống **Chấm điểm Công tâm IRT**.
+Hướng dẫn gọi **MCP App Phòng Thi Tương Tác (`toeic650-cbt_exam`)** và vận hành hệ thống **Báo cáo Năng lực V2**.
 
 ## 1. Hai Cơ chế Mở Đề Thi Tương Tác Trực Tiếp trên Khung Chat (Luôn đạt 100% CBT UI)
 
@@ -83,11 +83,12 @@ Khi học viên muốn mở bảng điều khiển lớn bên cạnh khung chat 
 
 ## 3. Quy tắc Chấm Điểm Công Tâm Tuyệt Đối
 
-Hệ thống chấm điểm tự động chạy trong `memory_core.mjs` / `scripts/toeic_memory.mjs`:
-- **Ngưỡng mở khóa Chẩn đoán sơ bộ**: `>= 12` câu Listening (ít nhất 3 Part nghe) VÀ `>= 16` câu Reading (đủ 3 Part đọc). Dưới ngưỡng này trả về `INSUFFICIENT_DATA` (**Tạm thời chưa chấm điểm**).
-- **Ngưỡng mở khóa Điểm Chính thức**: `>= 15` câu Listening VÀ `>= 20` câu Reading.
-- **Công bằng & Chống ảo tưởng điểm**: Tính theo mô hình IRT 1 tham số có sàn đoán mò 20%, nhân đúng trọng số từng Part của ETS, khấu trừ câu đúng nhưng bấm `🚩 Phân vân (?)` xuống còn `55%` giá trị, và có điều chuẩn Bayes để làm đúng toàn câu dễ `Band 450` không bao giờ bị vọt điểm ảo.
-- **Trừ điểm phong độ**: 12 câu gần nhất của mỗi phần thấp hơn mức năng lực ước tính quá 15 điểm phần trăm thì trừ tối đa 25 điểm phần đó (`recent_form_penalty`), hết trừ khi làm tốt trở lại. Luôn báo rõ số điểm bị trừ.
+Quy tắc báo cáo nằm ở `GEMINI.md` mục 4. Cách tính trong `mcp-app/report_v2.mjs`:
+- **Cửa sổ riêng từng Part**: chỉ tính 20 / 50 / 60 / 45 / 50 / 32 / 60 câu gần nhất của Part 1 đến 7. Câu mới ở Part này không làm đổi kết quả Part khác.
+- **Tỷ lệ phần Nghe, Đọc**: cộng theo trọng số 6/25/39/30 và 30/16/54. Thiếu một Part thì không có tỷ lệ chung, không dồn trọng số.
+- **Câu đúng nhưng phân vân**: tính trọn trong kiểm tra độc lập. Báo cáo học tập có thêm cột đã trừ phân vân (tính 55%).
+- **Kiểm tra độc lập**: cần `mode` là `check` hoặc `mock`, câu chưa từng gặp và điều kiện làm bài đã xác minh. Phòng thi chưa ghi được điều kiện (chờ bản V2.1), nên mục này còn trống.
+- **Mô hình cũ V1**: `score --model v1` tính lại để đối chiếu, không ghi gì.
 - **Đánh giá cuối phiên**: chạy `node scripts/toeic_memory.mjs session-review` rồi báo cáo theo `GEMINI.md` mục 7.
 
 *(Phương án dự phòng: Nếu trong trường hợp hiếm gặp MCP Server bị tắt trong cài đặt của người dùng, sử dụng HTML Artifact nhúng inline `<agent-embed>` theo mẫu trong [html_widget_templates.md](./references/html_widget_templates.md)).*

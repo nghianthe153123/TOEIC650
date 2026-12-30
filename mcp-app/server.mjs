@@ -227,7 +227,7 @@ server.registerTool(
   {
     title: 'Phòng Thi & Bảng Điểm TOEIC 650',
     description:
-      'Mở giao diện toàn màn hình / khung bên (Side Pane) gồm Phòng thi TOEIC CBT, Bảng điểm công tâm IRT và Kho thẻ Flashcard SRS.',
+      'Mở giao diện toàn màn hình / khung bên (Side Pane) gồm Phòng thi TOEIC CBT, Bảng năng lực ba chỉ số và Kho thẻ Flashcard SRS.',
     inputSchema: {
       tab: z.enum(['exam', 'dashboard', 'vault']).optional().describe('Tab mặc định cần mở')
     },
@@ -261,7 +261,7 @@ server.registerTool(
       content: [
         {
           type: 'text',
-          text: `Đã mở TOEIC 650 Studio ở tab "${view}". Điểm hiện tại: ${dash.evaluation.status} (${dash.evaluation.total_estimate ?? 'Chưa đủ dữ liệu'}). Số mục SRS đến hạn hôm nay: ${dash.due_srs.length}.`
+          text: `Đã mở TOEIC 650 Studio ở tab "${view}". Kiểm tra độc lập: ${dash.report.independent.message}. Số mục SRS đến hạn hôm nay: ${dash.due_srs.length}.`
         }
       ],
       structuredContent: {

@@ -5,6 +5,7 @@ import {
 } from '@modelcontextprotocol/ext-apps';
 import { progressKey, takeProgress, applyProgress } from './progress.js';
 import { gradeExam, formatPacket } from './submission.js';
+import { describeForm, describeIndependent, describeMastery, describeRetention, describeV1, partsTable } from '../report_v2.mjs';
 
 const app = new App({ name: 'TOEIC 650 Interactive CBT', version: '1.0.0' }, {});
 
@@ -51,8 +52,8 @@ let audioCancelled = false;
 const STATUS_VI = {
   weak: 'Yếu',
   developing: 'Đang lên',
-  solid: 'Vững',
-  mastered: 'Thành thạo',
+  solid: 'Khá',
+  mastered: 'Vững',
   untested: 'Chưa kiểm tra'
 };
 
@@ -654,11 +655,8 @@ function renderExamTab() {
   if (state.submitted) {
     const rightCnt = qs.filter(q => state.answers[q.num]?.choice === q.answer).length;
     const uncCnt = qs.filter(q => state.answers[q.num]?.uncertain).length;
-    const ev = state.dashboard?.evaluation;
-    const scoreNote =
-      ev?.status === 'INSUFFICIENT_DATA'
-        ? `Điểm TOEIC: chưa chấm (${ev.listening_count}/12 câu Nghe, ${ev.reading_count}/16 câu Đọc)`
-        : `Điểm ước tính: ${ev?.total_estimate}/990 (${ev?.confidence_band})`;
+    const report = state.dashboard?.report;
+    const scoreNote = report ? `Kết quả này chỉ cập nhật mức thành thạo. ${report.independent.message}.` : 'Kết quả này chỉ cập nhật mức thành thạo.';
 
     reviewBanner = `
       <div class="result-banner">
@@ -759,55 +757,32 @@ function renderExamTab() {
   `;
 }
 
+function renderReport(report, v1) {
+  const block = (title, text) => `<div class="report-block"><b>${title}</b><div>${escapeHtml(text)}</div></div>`;
+  const rows = [...partsTable(report.mastery.listening), ...partsTable(report.mastery.reading)]
+    .map(([label, correct, accuracy]) => `<div class="tag-row"><span>${escapeHtml(label)}</span><span>${escapeHtml(correct)} · ${escapeHtml(accuracy)}</span></div>`)
+    .join('');
+  return `
+    <div class="dash-card">
+      ${block('Kiểm tra độc lập', describeIndependent(report))}
+      ${block('Mức thành thạo', describeMastery(report))}
+      <div class="report-parts">${rows}</div>
+      ${block('Khả năng ghi nhớ', describeRetention(report))}
+      ${block('Phong độ gần đây', describeForm(report))}
+      ${v1 ? `<div class="muted">${escapeHtml(describeV1(v1))}</div>` : ''}
+    </div>
+  `;
+}
+
 function renderDashboardTab() {
   const dash = state.dashboard;
   if (!dash) return `<div class="empty-box">Đang tải hồ sơ năng lực...</div>`;
-  const ev = dash.evaluation || {};
+  const { report } = dash;
 
-  let scoreCard = '';
-  if (ev.status === 'INSUFFICIENT_DATA') {
-    const lPct = Math.min(100, Math.round(((ev.listening_count || 0) / (ev.listening_required_prelim || 12)) * 100));
-    const rPct = Math.min(100, Math.round(((ev.reading_count || 0) / (ev.reading_required_prelim || 16)) * 100));
-    scoreCard = `
-      <div class="dash-card">
-        <div style="font-weight:700;font-size:14px;margin-bottom:4px;">Tạm thời chưa chấm điểm</div>
-        <div style="font-size:12px;opacity:0.85;margin-bottom:10px;">${escapeHtml(ev.reason)}</div>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
-          <div>
-            <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:3px;">
-              <span>Listening (cần ít nhất 12 câu)</span><b>${ev.listening_count || 0}/12</b>
-            </div>
-            <div class="prog-track"><div class="prog-fill" style="width:${lPct}%"></div></div>
-          </div>
-          <div>
-            <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:3px;">
-              <span>Reading (cần ít nhất 16 câu)</span><b>${ev.reading_count || 0}/16</b>
-            </div>
-            <div class="prog-track"><div class="prog-fill" style="width:${rPct}%"></div></div>
-          </div>
-        </div>
-      </div>
-    `;
-  } else {
-    const pct650 = Math.min(100, Math.round(((ev.total_estimate || 0) / 650) * 100));
-    scoreCard = `
-      <div class="dash-card">
-        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
-          <div>
-            <div class="muted">
-              ${ev.status === 'OFFICIAL_ESTIMATE' ? 'Điểm TOEIC ước tính' : 'Khoảng điểm chẩn đoán sơ bộ'}
-            </div>
-            <div style="font-size:26px;font-weight:600;">${ev.total_estimate} <span style="font-size:13px;font-weight:500;opacity:0.75;">/ 990 (Mục tiêu: 650)</span></div>
-          </div>
-          <div style="text-align:right;font-size:12px;">
-            <div>Khoảng tin cậy: <b>${escapeHtml(ev.confidence_band)}</b></div>
-            <div>Nghe: <b>${ev.listening_estimate}</b> · Đọc: <b>${ev.reading_estimate}</b></div>
-          </div>
-        </div>
-        <div class="prog-track"><div class="prog-fill" style="width:${pct650}%"></div></div>
-      </div>
-    `;
-  }
+  // A server started before this model existed sends no report.
+  const reportCard = report
+    ? renderReport(report, dash.history_v1)
+    : `<div class="dash-card"><div class="muted">Khởi động lại ứng dụng để xem báo cáo năng lực mới. Bài nộp vẫn được lưu.</div></div>`;
 
   const tags = Object.entries(dash.skill_tags || {}).filter(([, v]) => v.attempts > 0);
   const tagsHtml = tags.length
@@ -828,7 +803,7 @@ function renderDashboardTab() {
 
   return `
     <div style="display:flex;flex-direction:column;gap:10px;">
-      ${scoreCard}
+      ${reportCard}
       <div class="dash-card">
         <div style="font-weight:700;font-size:13px;margin-bottom:6px;">Năng lực theo kỹ năng (10 câu gần nhất)</div>
         <div style="display:flex;flex-direction:column;gap:5px;max-height:220px;overflow-y:auto;">${tagsHtml}</div>
@@ -917,7 +892,7 @@ function render() {
             Phòng thi
           </button>
           <button class="tab-btn ${state.activeTab === 'dashboard' ? 'tab-active' : ''}" data-action="switch-tab" data-tab="dashboard">
-            Điểm
+            Năng lực
           </button>
           <button class="tab-btn ${state.activeTab === 'vault' ? 'tab-active' : ''}" data-action="switch-tab" data-tab="vault">
             Kho SRS${dueCount > 0 ? ` (${dueCount})` : ''}

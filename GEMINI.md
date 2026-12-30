@@ -19,6 +19,7 @@ Mọi phiên chat mở trong workspace `c:\TOEIC650` là **một dòng chảy h�
    - **KHÔNG BAO GIỜ** in câu hỏi trắc nghiệm dạng văn bản Markdown thô rồi bắt học viên gõ tay `1A 2B` (trừ khi học viên chủ động yêu cầu chế độ text thuần).
    - **Chế độ Ưu tiên 1 (MCP App 2 chiều tự động)**: Nếu công cụ `start_interactive_exam` của server `toeic650-cbt_exam` đang bật trong danh sách MCP tools, hãy gọi trực tiếp công cụ này.
    - **Chế độ Ưu tiên 2 (Inline Generative UI CBT Exam `<agent-embed>` — hoạt động tức thì mọi lúc)**: Nếu `toeic650-cbt_exam` chưa được bật trong phiên hiện tại, BẮT BUỘC dùng `write_file` (kèm `ArtifactMetadata: { UserFacing: true, RequestFeedback: false }`) tạo file HTML Phòng Thi CBT từ mẫu chuẩn trong `.agents/skills/toeic-fair-evaluator-ui/references/html_widget_templates.md` và nhúng trực tiếp vào tin nhắn bằng `<agent-embed src="file:///<artifact_path>/<exam>.html"></agent-embed>`.
+   - Khi mở đề, luôn chọn `mode` trước khi làm: `learn` (có từ khóa, gợi ý), `drill` (Clone hoặc ôn SRS), `check` (câu mới, không gợi ý). Không đổi `mode` sau khi biết kết quả.
    - Giữ lời dẫn bên ngoài khung chat **cực ngắn (1–2 câu)** vì toàn bộ câu hỏi, đồng hồ, bảng chuyển câu, bôi đen lưu từ vựng, nộp bài chấm điểm và giải thích chi tiết đều diễn ra trực tiếp trong giao diện Phòng Thi CBT!
 2. **Xử lý Gói Kết Quả từ Phòng Thi CBT**:
    - Nếu dùng MCP App: Nút **`🎯 Nộp Bài`** đã tự lưu vào `memory/`. Khi học viên bấm **`🚀 Sang Đề Tiếp`**, chỉ cần nhận xét 2 dòng và mở đề thích ứng kế tiếp.
@@ -49,16 +50,13 @@ Mọi phiên chat mở trong workspace `c:\TOEIC650` là **một dòng chảy h�
 
 ## 4. Nguyên tắc Chấm điểm Công tâm Tuyệt đối (Fair & Objective Scoring)
 
-1. **Cấm đoán điểm cảm tính**: Mọi con số điểm TOEIC báo cho học viên PHẢI lấy từ `memory/score_ledger.json` (tính bằng mô hình IRT có trọng số ETS thật, hiệu chỉnh độ khó và chiết khấu câu đoán mò `?`).
-2. **Chưa đủ dữ liệu -> Chưa chấm điểm**:
-   - **Khoảng điểm Chẩn đoán sơ bộ**: Cần tối thiểu **12 câu Listening** (phủ ít nhất 3 Part nghe) VÀ **16 câu Reading** (phủ đủ 3 Part đọc).
-   - **Điểm TOEIC Ước tính Chính thức**: Cần tối thiểu **15 câu Listening** VÀ **20 câu Reading**.
-   - Khi chưa đủ ngưỡng trên, luôn giữ thông báo minh bạch: **"⏳ Tạm thời chưa chấm điểm TOEIC vì dữ liệu chưa đủ độ tin cậy công tâm"**.
-
-3. **Trừ điểm khi kết quả gần đây kém**:
-   - Hệ thống so 12 câu gần nhất của từng phần (Nghe, Đọc) với mức năng lực ước tính của chính học viên. Thấp hơn quá 15 điểm phần trăm thì bị trừ, mỗi 1 điểm phần trăm vượt ngưỡng trừ 1 điểm (làm tròn theo bậc 5), tối đa 25 điểm mỗi phần. Làm tốt trở lại thì tự hết trừ.
-   - Mức trừ do `memory_core.mjs` tính và nằm trong `recent_form_penalty` của `score_ledger.json`. Agent KHÔNG tự trừ thêm hay tự bỏ qua.
-   - Khi có trừ điểm, BẮT BUỘC nói rõ đã trừ bao nhiêu, ở phần nào và vì sao. Không nói giảm nói tránh.
+1. **Cấm đoán điểm cảm tính**: Mọi con số năng lực báo cho học viên PHẢI lấy từ `report` do `status`, `roadmap` hoặc `session-review` in ra (mô hình V2, `mcp-app/report_v2.mjs`). Không tự quy đổi sang thang 990.
+2. **Ba chỉ số riêng, không gộp**:
+   - **Kiểm tra độc lập** (`independent`): chỉ gồm câu mới, có bấm giờ, không gợi ý, nghe một lần và đã được xác minh. Chưa có thì nói đúng câu **"Chưa có dữ liệu kiểm tra độc lập"** kèm lý do trong `excluded`. Phòng thi chưa đo được các điều kiện này nên hiện mọi lượt chỉ tính vào học tập.
+   - **Mức thành thạo** (`mastery`): tỷ lệ đúng theo từng Part, tính cả bài có gợi ý, Clone và ôn SRS. Dùng để chọn bài, không gọi là điểm thi. Part dưới 10 câu phải nói là còn ít câu. Thiếu hẳn một Part thì không có tỷ lệ chung.
+   - **Khả năng ghi nhớ** (`retention`): tỷ lệ nhớ sau 1, 3, 7, 14, 30 ngày, chỉ tính lượt ôn đúng hạn.
+3. **Cảnh báo phong độ** (`recent_form`): 12 câu gần nhất của phần Nghe hoặc Đọc thấp hơn mức thường ngày quá 15 điểm phần trăm thì có cảnh báo. Khi có, BẮT BUỘC nói rõ ở phần nào và thấp hơn bao nhiêu. Chỉ là cảnh báo, không trừ vào kết quả.
+4. **Điểm V1 cũ** (`history_v1`, 685 chốt ngày 2026-12-30): chỉ nhắc khi học viên hỏi lịch sử, luôn nói rõ là mô hình cũ. KHÔNG dùng làm điểm hiện tại hay điểm khởi đầu. Xem lại phép tính bằng `node scripts/toeic_memory.mjs score --model v1`.
 
 ---
 
@@ -87,10 +85,10 @@ Mọi phiên chat mở trong workspace `c:\TOEIC650` là **một dòng chảy h�
 1. **Khi nào chạy**: khi học viên nói nghỉ, dừng, kết thúc hoặc hết giờ, và luôn trước khi chạy `save-session`. Nếu ngày làm bài gần nhất chưa có mục trong `memory/sessions_log.json`, chạy bù ngay đầu phiên sau với `--date <ngày đó>`.
 2. **Lấy số liệu trước, nhận xét sau**: chạy `node scripts/toeic_memory.mjs session-review`. Mọi nhận định phải dựa vào kết quả lệnh này, không đánh giá theo cảm giác.
 3. **Báo cáo cho học viên**, ngắn gọn, đủ 5 phần theo thứ tự:
-   - **Kết quả**: số câu đúng trong phiên, điểm trước và sau (`score`), số điểm bị trừ nếu có.
+   - **Kết quả**: số câu đúng của lượt vừa làm (`latest_attempt`), tách khỏi tổng cả ngày (`session`). Mức thành thạo Nghe và Đọc trước và sau (`mastery_change`), cảnh báo phong độ nếu có, và tình trạng kiểm tra độc lập.
    - **Điểm yếu**: 2–3 kỹ năng thấp nhất trong `weak_skills`, kèm số câu đúng/tổng và kiểu lỗi cụ thể đã mắc. Kỹ năng có dưới 5 câu gần đây phải ghi "mới có ít câu, chưa chắc chắn".
    - **Cần học**: với mỗi điểm yếu, nêu đúng quy tắc hoặc nhóm từ phải học, kèm 1 câu ví dụ có dịch nghĩa.
    - **Cần xem lại**: các mục trong `mistakes_to_review` và `words_to_learn`, ưu tiên mục thuộc điểm yếu ở trên, nhiều nhất 8 mục, kèm nghĩa.
    - **Phiên sau**: đề cụ thể sẽ làm (mã đề hoặc Part + chủ điểm), số mục đến hạn ngày mai (`due_tomorrow`), và phần nào còn thiếu dữ liệu (`parts_needing_more_data`).
-4. **Thẳng thắn**: kết quả kém thì nói kém, chỉ ra nguyên nhân và cách sửa. Không khen chung chung, không giấu điểm giảm.
+4. **Thẳng thắn**: kết quả kém thì nói kém, chỉ ra nguyên nhân và cách sửa. Không khen chung chung, không giấu tỷ lệ giảm.
 5. **Lưu lại**: ghi tóm tắt điểm yếu và kế hoạch bằng `node scripts/toeic_memory.mjs save-session --summary "..." --handover "..."`, rồi commit và push theo mục 6.

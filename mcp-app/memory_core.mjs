@@ -1,5 +1,6 @@
 /**
- * Shared Core Engine for TOEIC 650 Persistent Memory, SRS Vault & Fair IRT Scoring.
+ * Shared core: persistent memory, SRS vault, exam records, roadmap and the old V1 score.
+ * The current scoring model is in `report_v2.mjs`.
  * Used by both CLI (`scripts/toeic_memory.mjs`) and the Interactive CBT Exam MCP App (`mcp-app/server.mjs`).
  */
 
@@ -7,7 +8,21 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { randomUUID } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { attemptEntry, contentIds, findPreviousAttempt, sameAnswers } from './attempt_log.mjs';
+import { attemptEntry, contentIds, findPreviousAttempt, sameAnswers, withV1Score } from './attempt_log.mjs';
+import {
+  FEW_ANSWERS,
+  LISTENING_PARTS,
+  PART_RULES,
+  READING_PARTS,
+  buildReport,
+  describeForm,
+  describeIndependent,
+  describeMastery,
+  describeRetention,
+  describeV1,
+  masteryRows,
+  partsTable
+} from './report_v2.mjs';
 import { gradeExam } from './src/submission.js';
 
 export const WORKSPACE_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -22,10 +37,7 @@ export const PROGRESS_PATH = path.join(MEMORY_DIR, 'exam_progress.json');
 export const OPENED_EXAMS_PATH = path.join(MEMORY_DIR, 'opened_exams.json');
 export const MAX_SAVED_PROGRESS = 30;
 
-export const LISTENING_PARTS = ['part1', 'part2', 'part3', 'part4'];
-export const READING_PARTS = ['part5', 'part6', 'part7'];
-
-// Deduction when the latest answers fall short of the learner's own estimated level. It only ever
+// V1 only. Deduction when the latest answers fall short of the learner's own estimated level. It only ever
 // lowers the score, and disappears once recent results are back at that level.
 export const RECENT_FORM = {
   window: 12, // latest answers per section
@@ -166,6 +178,7 @@ function estimateSectionTheta(attemptsList, partWeights) {
   return bestTheta;
 }
 
+/** The old V1 score, kept so its history can be reviewed. Nothing shows it as the learner's current level. */
 export function recalculateScore(profile, ledger, currentDate) {
   const policy = ledger.scoring_policy;
   const windowSize = policy.recent_window_size || 80;
@@ -301,28 +314,26 @@ export function refreshProfileAggregates(profile, ledger, currentDate) {
   profile.updated_at = currentDate;
 }
 
+/** Recomputes the V2 report from the answers and stores it, keeping the last V1 score as history. */
+export function refreshReport(ledger, vault, currentDate) {
+  ledger.history_snapshots = withV1Score(ledger);
+  ledger.current_evaluation = buildReport({ ledger, vault, date: currentDate });
+  ledger.updated_at = currentDate;
+  return ledger.current_evaluation;
+}
+
+export function v1History(ledger) {
+  return withV1Score(ledger).find(h => h.model === 'v1') ?? null;
+}
+
 export function writeSnapshot(profile, vault, ledger, sessions, currentDate) {
-  const ev = ledger.current_evaluation;
+  const report = buildReport({ ledger, vault, date: currentDate });
   const due = getDueSrs(vault, currentDate);
   const masteredCnt = vault.items.filter(x => (x.srs_stage ?? 0) >= 5).length;
   const lastSess = sessions.sessions.length ? sessions.sessions[sessions.sessions.length - 1] : {};
 
-  let scoreBlock = '';
-  if (ev.status === 'INSUFFICIENT_DATA') {
-    scoreBlock =
-      `⏳ **CHƯA ĐỦ DỮ LIỆU CHẤM ĐIỂM** (\`INSUFFICIENT_DATA\`)\n` +
-      `  - Tiến độ dữ liệu Listening: \`${ev.listening_count ?? 0} / 15\` câu (Chẩn đoán sơ bộ cần \`12\` câu qua ít nhất 3 Part nghe)\n` +
-      `  - Tiến độ dữ liệu Reading: \`${ev.reading_count ?? 0} / 20\` câu (Chẩn đoán sơ bộ cần \`16\` câu qua đủ 3 Part đọc)`;
-  } else {
-    const form = ev.recent_form_penalty;
-    const penalized = form && form.listening + form.reading > 0 ? form : null;
-    const badge = ev.status === 'OFFICIAL_ESTIMATE' ? '🎯 ĐIỂM ƯỚC TÍNH CÔNG TÂM' : '🧭 KHOẢNG ĐIỂM CHẨN ĐOÁN SƠ BỘ';
-    scoreBlock =
-      `**${badge}: ${ev.total_estimate} / 990** (Khoảng tin cậy: \`${ev.confidence_band}\`)\n` +
-      `  - Listening: \`${ev.listening_estimate} / 495\` (${ev.listening_count} câu) | Reading: \`${ev.reading_estimate} / 495\` (${ev.reading_count} câu)\n` +
-      `  - Khoảng cách tới mục tiêu 650: \`${ev.gap_to_650}\` điểm` +
-      (penalized ? `\n  - Đã trừ vì phong độ gần đây kém: Nghe \`-${penalized.listening}\` | Đọc \`-${penalized.reading}\` (hết trừ khi làm tốt trở lại)` : '');
-  }
+  const v1 = v1History(ledger);
+  const v1Line = v1 ? `\n  - ${describeV1(v1)}` : '';
 
   const strengthsMd = profile.strengths.length
     ? profile.strengths.map(s => `- ${s}`).join('\n')
@@ -347,7 +358,11 @@ export function writeSnapshot(profile, vault, ledger, sessions, currentDate) {
 - **Cập nhật lần cuối**: \`${currentDate}\`
 - **Mục tiêu**: **TOEIC 650+** (Listening ~345 | Reading ~305) — Giao diện Phòng Thi Tương Tác Trực Tiếp (CBT)
 - **Giai đoạn hiện tại**: \`${profile.student.current_phase}\`
-- **Đánh giá điểm hiện tại**: ${scoreBlock}
+- **Đánh giá theo mô hình V2** (ba chỉ số riêng, chưa quy đổi sang thang 990):
+  - **Kiểm tra độc lập**: ${describeIndependent(report)}
+  - **Mức thành thạo**: ${describeMastery(report)}
+  - **Khả năng ghi nhớ**: ${describeRetention(report)}
+  - **Phong độ gần đây**: ${describeForm(report)}${v1Line}
 ${notesMd}
 ## 🎯 Kế hoạch & Bàn giao cho Phiên học Tiếp theo
 1. **Ôn tập SRS đến hạn hôm nay**: \`${due.length}\` mục cần đưa vào đề thi kiểm tra độ thuần thục.${duePreview}
@@ -413,6 +428,16 @@ export function saveVocabToVault({ type = 'vocab', term, meaning, example = '', 
   return { action, item: targetItem, totalVaultItems: vault.items.length };
 }
 
+function applyReview(vault, item, result, date) {
+  const stage = Number(item.srs_stage || 1);
+  const newStage = result === 'pass_confident' ? Math.min(5, stage + 1) : result === 'pass_hesitant' ? stage : 1;
+  const days = result === 'pass_confident' ? Number(vault.srs_intervals_days[String(newStage)] || 30) : 1;
+  const due = (item.next_review_date || date) <= date;
+  item.srs_stage = newStage;
+  item.next_review_date = addDays(date, days);
+  item.review_history = [...(item.review_history || []), { date, result, new_stage: newStage, due }];
+}
+
 export function gradeSrsReview({ id, result, curDate }) {
   const date = localTodayStr(curDate);
   const vault = loadJson(VAULT_PATH);
@@ -423,30 +448,12 @@ export function gradeSrsReview({ id, result, curDate }) {
   const target = vault.items.find(x => x.id.toUpperCase() === String(id || '').toUpperCase());
   if (!target) throw new Error(`SRS item ${id} not found`);
 
-  const curStage = Number(target.srs_stage || 1);
-  let newStage = curStage;
-  let daysAdd = 1;
-  if (result === 'pass_confident') {
-    newStage = Math.min(5, curStage + 1);
-    daysAdd = Number(vault.srs_intervals_days[String(newStage)] || 30);
-  } else if (result === 'pass_hesitant') {
-    newStage = curStage;
-    daysAdd = 1;
-  } else {
-    newStage = 1;
-    daysAdd = 1;
-  }
-
-  const nextRev = addDays(date, daysAdd);
-  target.srs_stage = newStage;
-  target.next_review_date = nextRev;
-  target.review_history = target.review_history || [];
-  target.review_history.push({ date, result, new_stage: newStage });
+  applyReview(vault, target, result, date);
 
   vault.updated_at = date;
   saveJson(VAULT_PATH, vault);
   writeSnapshot(profile, vault, ledger, sessions, date);
-  return { id: target.id, term: target.term, result, new_stage: newStage, next_review_date: nextRev };
+  return { id: target.id, term: target.term, result, new_stage: target.srs_stage, next_review_date: target.next_review_date };
 }
 
 /**
@@ -475,7 +482,7 @@ export function recordExamSubmission({
     return {
       duplicate: true,
       conflict: !sameAnswers(previous, records),
-      evaluation: ledger.current_evaluation,
+      report: buildReport({ ledger, vault, date }),
       totalVaultItems: vault.items.length
     };
   }
@@ -591,27 +598,11 @@ export function recordExamSubmission({
     if (!so || !so.srs_id) continue;
     const target = vault.items.find(x => x.id.toUpperCase() === String(so.srs_id).toUpperCase());
     if (!target) continue;
-    const curStage = Number(target.srs_stage || 1);
-    let newStage = curStage;
-    let daysAdd = 1;
-    if (so.result === 'pass_confident') {
-      newStage = Math.min(5, curStage + 1);
-      daysAdd = Number(vault.srs_intervals_days[String(newStage)] || 30);
-    } else if (so.result === 'pass_hesitant') {
-      newStage = curStage;
-      daysAdd = 1;
-    } else {
-      newStage = 1;
-      daysAdd = 1;
-    }
-    target.srs_stage = newStage;
-    target.next_review_date = addDays(date, daysAdd);
-    target.review_history = target.review_history || [];
-    target.review_history.push({ date, result: so.result, new_stage: newStage });
+    applyReview(vault, target, so.result, date);
   }
 
   refreshProfileAggregates(profile, ledger, date);
-  const ev = recalculateScore(profile, ledger, date);
+  const report = refreshReport(ledger, vault, date);
   const cloneList = Array.from(needCloneTags).sort();
   profile.next_session_plan.pending_drill_tags = cloneList;
 
@@ -637,7 +628,7 @@ export function recordExamSubmission({
     diagnostic: profile.diagnostic,
     needCloneTags: cloneList,
     autoSavedTerms,
-    evaluation: ev,
+    report,
     totalVaultItems: vault.items.length
   };
 }
@@ -700,7 +691,6 @@ export function loadExamProgress(key) {
 }
 
 const REVIEW_TARGET = 0.75;
-const REVIEW_MIN_PART = 10; // fewer answers than this says little about a part
 
 function tally(attempts) {
   return { correct: attempts.filter(a => a.correct).length, total: attempts.length };
@@ -715,9 +705,22 @@ export function buildSessionReview(curDate) {
   const today = ledger.attempts.filter(a => a.date === date);
 
   const earlier = ledger.attempts.filter(a => a.date < date);
-  const before = recalculateScore(profile, { ...ledger, attempts: earlier }, date).total_estimate;
-  const evaluation = recalculateScore(profile, ledger, date);
-  const after = evaluation.total_estimate;
+  const report = buildReport({ ledger, vault, date });
+  const reportBefore = buildReport({ ledger: { ...ledger, attempts: earlier }, vault, date });
+  const change = section => ({
+    before: reportBefore.mastery[section].weighted_accuracy,
+    after: report.mastery[section].weighted_accuracy
+  });
+
+  const sittings = new Map((ledger.exam_attempts || []).map(e => [e.attempt_id, e]));
+  // Rows from before attempts had an id fall back to the exam id.
+  const exams = [...Map.groupBy(today, a => a.attempt_id ?? a.exam_id).values()].map(rows => ({
+    attempt_id: rows[0].attempt_id ?? null,
+    exam_id: rows[0].exam_id,
+    ...tally(rows)
+  }));
+  const last = exams.at(-1);
+  const lastSitting = sittings.get(last?.attempt_id);
 
   const weakSkills = [...new Set(ledger.attempts.map(a => a.tag))]
     .map(tag => {
@@ -746,31 +749,31 @@ export function buildSessionReview(curDate) {
     date,
     session: {
       ...tally(today),
-      exams: [...new Set(today.map(a => a.exam_id))].map(id => ({ exam_id: id, ...tally(today.filter(a => a.exam_id === id)) }))
+      exams
     },
-    score: { before, after, change: before === null || after === null ? null : after - before },
-    evaluation,
+    latest_attempt: last
+      ? {
+          ...last,
+          title: lastSitting?.title ?? null,
+          mode: lastSitting?.mode ?? 'unknown',
+          blank: lastSitting?.blank_questions?.length ?? null
+        }
+      : null,
+    mastery_change: { listening: change('listening'), reading: change('reading') },
+    report,
     weak_skills: weakSkills,
     mistakes_to_review: learnedToday.filter(isMistake),
     words_to_learn: learnedToday.filter(it => !isMistake(it)),
     due_tomorrow: getDueSrs(vault, addDays(date, 1)).length,
     parts_needing_more_data: Object.entries(profile.part_stats)
-      .filter(([, p]) => p.attempts < REVIEW_MIN_PART)
+      .filter(([, p]) => p.attempts < FEW_ANSWERS)
       .map(([part, p]) => ({ part, attempts: p.attempts }))
   };
 }
 
-const DEFAULT_TARGET = { total: 650, listening: 345, reading: 305 };
+const DEFAULT_TARGET = 650;
 const FEW_ATTEMPTS = 5; // fewer answers than this and a skill level is only a guess
-const PART_LABELS = {
-  part1: 'Part 1 (tả ảnh)',
-  part2: 'Part 2 (hỏi đáp)',
-  part3: 'Part 3 (hội thoại)',
-  part4: 'Part 4 (bài nói)',
-  part5: 'Part 5 (điền câu)',
-  part6: 'Part 6 (điền đoạn văn)',
-  part7: 'Part 7 (đọc hiểu)'
-};
+const sectionName = part => (LISTENING_PARTS.includes(part) ? 'Nghe' : 'Đọc');
 
 /** Correct answers in a row that lift a skill to its next level; null when it is already at the top. */
 function correctToLevelUp(latest) {
@@ -786,54 +789,40 @@ function correctToLevelUp(latest) {
   return extra;
 }
 
-function againstTarget(name, score, target) {
-  return `${name} ${score}/${target}, ${score >= target ? 'đạt' : `thiếu ${target - score}`}`;
-}
-
-function buildMilestones({ diagnostic, policy, evaluation, target }) {
-  const answered = `${diagnostic.listening_completed} câu Nghe, ${diagnostic.reading_completed} câu Đọc`;
-  const { total_estimate: total, listening_estimate: listening, reading_estimate: reading } = evaluation;
-  const scored = total !== null;
-  const lowest = scored ? Number.parseInt(evaluation.confidence_band, 10) : null; // "635 - 675 (±20)"
-  const whenScored = text => (scored ? text : 'chưa chấm điểm');
+function buildMilestones({ diagnostic, report, target }) {
+  const { mastery, independent } = report;
+  const thin = [...mastery.listening.parts, ...mastery.reading.parts].filter(p => p.total < FEW_ANSWERS);
+  const checked = [...independent.listening.parts, ...independent.reading.parts].filter(p => p.total > 0);
+  const partCount = Object.keys(PART_RULES).length;
 
   const steps = [
     {
       key: 'diagnostic',
       name: 'Chẩn đoán đầu vào',
       goal: `${diagnostic.listening_required} câu Nghe, ${diagnostic.reading_required} câu Đọc`,
-      now: answered,
+      now: `${diagnostic.listening_completed} câu Nghe, ${diagnostic.reading_completed} câu Đọc`,
       met: diagnostic.completed
     },
     {
-      key: 'official_score',
-      name: 'Có điểm chính thức',
-      goal: `${policy.min_listening_items} câu Nghe, ${policy.min_reading_items} câu Đọc`,
-      now: answered,
-      met: evaluation.status === 'OFFICIAL_ESTIMATE'
+      key: 'coverage',
+      name: 'Luyện đủ cả 7 Part',
+      goal: `mỗi Part từ ${FEW_ANSWERS} câu`,
+      now: thin.length ? `còn thiếu ${thin.map(p => `${p.label}: ${p.total} câu`).join('; ')}` : 'đủ',
+      met: thin.length === 0
     },
     {
-      key: 'total',
-      name: `Chạm mốc ${target.total}`,
-      goal: `tổng điểm từ ${target.total}`,
-      now: whenScored(againstTarget('Tổng', total, target.total)),
-      met: scored && total >= target.total
+      key: 'independent',
+      name: 'Kiểm tra độc lập đủ 7 Part',
+      goal: 'câu mới, bấm giờ, không gợi ý, nghe một lần',
+      now: `${checked.length}/${partCount} Part. Phòng thi chưa đo được điều kiện này, sẽ có ở bản V2.1`,
+      met: checked.length === partCount
     },
     {
-      key: 'sections',
-      name: 'Đủ điểm cả hai phần',
-      goal: `Nghe ${target.listening}, Đọc ${target.reading}`,
-      now: whenScored(
-        `${againstTarget('Nghe', listening, target.listening)}; ${againstTarget('Đọc', reading, target.reading)}`
-      ),
-      met: scored && listening >= target.listening && reading >= target.reading
-    },
-    {
-      key: 'secure',
-      name: `Giữ chắc ${target.total}`,
-      goal: `mức thấp nhất của khoảng tin cậy từ ${target.total}`,
-      now: whenScored(againstTarget('Mức thấp nhất', lowest, target.total)),
-      met: scored && lowest >= target.total
+      key: 'mock',
+      name: `Sẵn sàng cho ${target}`,
+      goal: `3 đề thi thử đủ 200 câu gần nhất, mỗi đề từ ${target}, trung bình từ ${target + 30}`,
+      now: 'chưa có đề nào. Chức năng thi thử sẽ có ở bản V2.2',
+      met: false
     }
   ];
   const current = steps.find(s => !s.met);
@@ -841,7 +830,7 @@ function buildMilestones({ diagnostic, policy, evaluation, target }) {
 }
 
 /** What to practise next, in the order the coaching rules set: due reviews, latest mistakes, weak skills, score gap. */
-function buildNextSteps({ due, profile, review, skills, target }) {
+function buildNextSteps({ due, profile, review, skills }) {
   const skillOf = tag => skills.find(s => s.tag === tag);
   const next = [];
   if (due.length) next.push({ kind: 'srs', what: `Ôn ${due.length} mục đến hạn hôm nay, chia 4–6 câu mỗi đề` });
@@ -858,16 +847,17 @@ function buildNextSteps({ due, profile, review, skills, target }) {
     });
   }
 
-  const { listening_estimate: listening, reading_estimate: reading } = review.evaluation;
-  const [gap] = [
-    { name: 'Nghe', missing: target.listening - listening },
-    { name: 'Đọc', missing: target.reading - reading }
-  ].sort((a, b) => b.missing - a.missing);
-  if (listening !== null && gap.missing > 0) {
-    next.push({ kind: 'section', what: `Ưu tiên phần ${gap.name}, còn thiếu ${gap.missing} điểm so với mục tiêu` });
+  const lost = p => p.weight * (1 - p.correct / p.total); // share of the section lost to wrong answers
+  const { listening, reading } = review.report.mastery;
+  const [costliest] = [...listening.parts, ...reading.parts].filter(p => p.total >= FEW_ANSWERS).sort((a, b) => lost(b) - lost(a));
+  if (costliest && lost(costliest) > 0) {
+    next.push({
+      kind: 'section',
+      what: `Ưu tiên ${costliest.label}: đúng ${costliest.correct}/${costliest.total}, chiếm ${costliest.weight}% phần ${sectionName(costliest.part)}`
+    });
   }
   if (review.parts_needing_more_data.length) {
-    const parts = review.parts_needing_more_data.map(p => `${PART_LABELS[p.part]}: ${p.attempts} câu`).join('; ');
+    const parts = review.parts_needing_more_data.map(p => `${PART_RULES[p.part].label}: ${p.attempts} câu`).join('; ');
     next.push({ kind: 'data', what: `Làm thêm phần còn ít dữ liệu (${parts})` });
   }
   return next;
@@ -882,12 +872,8 @@ export function buildRoadmap(curDate) {
   const due = getDueSrs(loadJson(VAULT_PATH), date);
   const lastSession = loadJson(SESSIONS_PATH).sessions.at(-1);
   refreshProfileAggregates(profile, ledger, date); // in memory only
-  const { evaluation } = review;
-  const target = {
-    total: profile.student.target_score ?? DEFAULT_TARGET.total,
-    listening: profile.student.target_listening ?? DEFAULT_TARGET.listening,
-    reading: profile.student.target_reading ?? DEFAULT_TARGET.reading
-  };
+  const { report } = review;
+  const target = profile.student.target_score ?? DEFAULT_TARGET;
   const skills = Object.entries(profile.skill_tags)
     .filter(([, s]) => s.recent.total > 0)
     .map(([tag, s]) => {
@@ -906,10 +892,7 @@ export function buildRoadmap(curDate) {
     })
     .sort((a, b) => a.recent.correct / a.recent.total - b.recent.correct / b.recent.total);
 
-  const windowSize = ledger.scoring_policy.recent_window_size || 80;
-  const scoredAttempts = [LISTENING_PARTS, READING_PARTS].flatMap(parts =>
-    ledger.attempts.filter(a => parts.includes(a.part)).slice(-windowSize)
-  );
+  const scoredAttempts = masteryRows(ledger);
   const byDifficulty = [...new Set(scoredAttempts.map(a => a.band))]
     .sort((a, b) => a - b)
     .map(band => ({ band, ...tally(scoredAttempts.filter(a => a.band === band)) }));
@@ -917,19 +900,12 @@ export function buildRoadmap(curDate) {
   return {
     date,
     target,
-    milestones: buildMilestones({ diagnostic: profile.diagnostic, policy: ledger.scoring_policy, evaluation, target }),
-    evaluation,
-    parts: Object.entries(profile.part_stats).map(([part, p]) => ({
-      part,
-      label: PART_LABELS[part],
-      weight: p.weight_in_section,
-      correct: p.correct,
-      attempts: p.attempts,
-      recent: tally(ledger.attempts.filter(a => a.part === part).slice(-REVIEW_RECENT))
-    })),
+    milestones: buildMilestones({ diagnostic: profile.diagnostic, report, target }),
+    report,
+    history_v1: v1History(ledger),
     by_difficulty: byDifficulty,
     skills,
-    next: buildNextSteps({ due, profile, review, skills, target }),
+    next: buildNextSteps({ due, profile, review, skills }),
     due_today: due.length,
     due_tomorrow: review.due_tomorrow,
     saved_plan: lastSession?.handover_for_next_session || null
@@ -939,23 +915,13 @@ export function buildRoadmap(curDate) {
 const MILESTONE_STATE = { done: 'Xong', current: '**Đang ở đây**', todo: 'Chưa' };
 
 export function renderRoadmap(roadmap) {
-  const { evaluation: ev, target } = roadmap;
+  const { report } = roadmap;
   const table = (head, rows) => [head, head.map(() => '---'), ...rows].map(cells => `| ${cells.join(' | ')} |`).join('\n');
   const ratio = t => `${t.correct}/${t.total ?? t.attempts}`;
   const percent = level => `${Math.round(level.min * 100)}%`;
 
-  const penalty = ev.recent_form_penalty;
-  const ability =
-    ev.total_estimate === null
-      ? ev.reason
-      : `**${ev.total_estimate} điểm**, khoảng tin cậy ${ev.confidence_band}. ` +
-        `${againstTarget('Nghe', ev.listening_estimate, target.listening)}; ${againstTarget('Đọc', ev.reading_estimate, target.reading)}. ` +
-        (penalty.listening + penalty.reading > 0
-          ? `Đã trừ phong độ: Nghe ${penalty.listening}, Đọc ${penalty.reading}.`
-          : 'Không bị trừ phong độ.');
-
   const difficulty = roadmap.by_difficulty.length
-    ? `\nTheo độ khó, các câu đang tính điểm: ${roadmap.by_difficulty.map(b => `mức ${b.band} đúng ${ratio(b)}`).join('; ')}.\n`
+    ? `\nTheo độ khó, các câu đang tính ở trên: ${roadmap.by_difficulty.map(b => `mức ${b.band} đúng ${ratio(b)}`).join('; ')}.\n`
     : '';
   const skills = roadmap.skills.length
     ? `${table(
@@ -975,7 +941,7 @@ Mức chỉ tính trên ${REVIEW_RECENT} câu gần nhất của kỹ năng đó
     ? roadmap.next.map((n, i) => `${i + 1}. ${n.what}.`).join('\n')
     : 'Chưa có gợi ý, hãy làm một đề mới.';
 
-  return `# Lộ trình TOEIC ${target.total} (${roadmap.date})
+  return `# Lộ trình TOEIC ${roadmap.target} (${roadmap.date})
 
 ## Các chặng
 
@@ -986,16 +952,18 @@ ${table(
 
 ## Năng lực hiện tại
 
-${ability}
+Mô hình V2, ba chỉ số riêng, chưa quy đổi sang thang 990.
+
+- **Kiểm tra độc lập**: ${describeIndependent(report)}
+- **Mức thành thạo**: ${describeMastery(report)}
+- **Khả năng ghi nhớ**: ${describeRetention(report)}
+- **Phong độ gần đây**: ${describeForm(report)}
+${roadmap.history_v1 ? `- ${describeV1(roadmap.history_v1)}\n` : ''}
+Mức thành thạo theo từng Part, mỗi Part có cửa sổ câu gần nhất riêng:
 
 ${table(
-    ['Phần thi', 'Đúng', '10 câu gần nhất', 'Tỉ trọng'],
-    roadmap.parts.map(p => [
-      p.label,
-      ratio(p),
-      ratio(p.recent),
-      `${Math.round(p.weight * 100)}% điểm ${LISTENING_PARTS.includes(p.part) ? 'Nghe' : 'Đọc'}`
-    ])
+    ['Phần thi', 'Đúng', 'Tỷ lệ', 'Sau khi trừ phân vân', 'Số đoạn', 'Tỉ trọng trong phần'],
+    [...partsTable(report.mastery.listening), ...partsTable(report.mastery.reading)]
   )}
 ${difficulty}
 ## Kỹ năng và cách lên mức
@@ -1023,7 +991,6 @@ export function getFullDashboardState(curDate) {
   const ledger = loadJson(LEDGER_PATH);
   const sessions = loadJson(SESSIONS_PATH);
   refreshProfileAggregates(profile, ledger, date);
-  const ev = recalculateScore(profile, ledger, date);
   writeSnapshot(profile, vault, ledger, sessions, date);
   const due = getDueSrs(vault, date);
 
@@ -1036,7 +1003,8 @@ export function getFullDashboardState(curDate) {
     skill_tags: profile.skill_tags,
     strengths: profile.strengths,
     weaknesses: profile.weaknesses,
-    evaluation: ev,
+    report: buildReport({ ledger, vault, date }),
+    history_v1: v1History(ledger),
     due_srs: due,
     vault_items: vault.items,
     next_session_plan: profile.next_session_plan

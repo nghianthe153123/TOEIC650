@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "updated_at": "2026-12-30",
   "scoring_policy": {
     "min_listening_items": 15,
@@ -12,25 +12,289 @@
     "recent_window_size": 80
   },
   "current_evaluation": {
-    "status": "OFFICIAL_ESTIMATE",
-    "listening_count": 80,
-    "reading_count": 80,
-    "listening_required_prelim": 12,
-    "reading_required_prelim": 16,
-    "listening_required_official": 15,
-    "reading_required_official": 20,
-    "listening_parts_covered": 4,
-    "reading_parts_covered": 3,
-    "listening_estimate": 335,
-    "reading_estimate": 350,
-    "total_estimate": 685,
-    "confidence_band": "665 - 705 (±20)",
-    "gap_to_650": 0,
-    "recent_form_penalty": {
-      "listening": 0,
-      "reading": 0
+    "model": "v2",
+    "date": "2026-12-30",
+    "independent": {
+      "status": "no_data",
+      "message": "Chưa có dữ liệu kiểm tra độc lập",
+      "excluded": [
+        {
+          "reason": "mode_unknown",
+          "label": "lượt cũ, không rõ điều kiện làm bài",
+          "questions": 200
+        }
+      ],
+      "toeic_estimate": null,
+      "listening": {
+        "weighted_accuracy": null,
+        "missing_parts": [
+          "part1",
+          "part2",
+          "part3",
+          "part4"
+        ],
+        "few_answers": [],
+        "parts": [
+          {
+            "part": "part1",
+            "label": "Part 1 (tả ảnh)",
+            "window": 20,
+            "weight": 6,
+            "correct": 0,
+            "total": 0,
+            "uncertain": 0,
+            "accuracy": null,
+            "stimuli": 0,
+            "unknown_stimuli": 0
+          },
+          {
+            "part": "part2",
+            "label": "Part 2 (hỏi đáp)",
+            "window": 50,
+            "weight": 25,
+            "correct": 0,
+            "total": 0,
+            "uncertain": 0,
+            "accuracy": null,
+            "stimuli": 0,
+            "unknown_stimuli": 0
+          },
+          {
+            "part": "part3",
+            "label": "Part 3 (hội thoại)",
+            "window": 60,
+            "weight": 39,
+            "correct": 0,
+            "total": 0,
+            "uncertain": 0,
+            "accuracy": null,
+            "stimuli": 0,
+            "unknown_stimuli": 0
+          },
+          {
+            "part": "part4",
+            "label": "Part 4 (bài nói)",
+            "window": 45,
+            "weight": 30,
+            "correct": 0,
+            "total": 0,
+            "uncertain": 0,
+            "accuracy": null,
+            "stimuli": 0,
+            "unknown_stimuli": 0
+          }
+        ]
+      },
+      "reading": {
+        "weighted_accuracy": null,
+        "missing_parts": [
+          "part5",
+          "part6",
+          "part7"
+        ],
+        "few_answers": [],
+        "parts": [
+          {
+            "part": "part5",
+            "label": "Part 5 (điền câu)",
+            "window": 50,
+            "weight": 30,
+            "correct": 0,
+            "total": 0,
+            "uncertain": 0,
+            "accuracy": null,
+            "stimuli": 0,
+            "unknown_stimuli": 0
+          },
+          {
+            "part": "part6",
+            "label": "Part 6 (điền đoạn văn)",
+            "window": 32,
+            "weight": 16,
+            "correct": 0,
+            "total": 0,
+            "uncertain": 0,
+            "accuracy": null,
+            "stimuli": 0,
+            "unknown_stimuli": 0
+          },
+          {
+            "part": "part7",
+            "label": "Part 7 (đọc hiểu)",
+            "window": 60,
+            "weight": 54,
+            "correct": 0,
+            "total": 0,
+            "uncertain": 0,
+            "accuracy": null,
+            "stimuli": 0,
+            "unknown_stimuli": 0
+          }
+        ]
+      }
     },
-    "reason": "Điểm ước tính chính thức theo trọng số ETS, đã hiệu chỉnh độ khó câu hỏi và khấu trừ câu phân vân/đoán (?)."
+    "mastery": {
+      "listening": {
+        "weighted_accuracy": 69.2,
+        "missing_parts": [],
+        "few_answers": [
+          "part1"
+        ],
+        "parts": [
+          {
+            "part": "part1",
+            "label": "Part 1 (tả ảnh)",
+            "window": 20,
+            "weight": 6,
+            "correct": 4,
+            "total": 4,
+            "uncertain": 0,
+            "accuracy": 100,
+            "adjusted_accuracy": 100,
+            "stimuli": 0,
+            "unknown_stimuli": 4
+          },
+          {
+            "part": "part2",
+            "label": "Part 2 (hỏi đáp)",
+            "window": 50,
+            "weight": 25,
+            "correct": 20,
+            "total": 28,
+            "uncertain": 1,
+            "accuracy": 71.4,
+            "adjusted_accuracy": 69.8,
+            "stimuli": 0,
+            "unknown_stimuli": 28
+          },
+          {
+            "part": "part3",
+            "label": "Part 3 (hội thoại)",
+            "window": 60,
+            "weight": 39,
+            "correct": 33,
+            "total": 50,
+            "uncertain": 0,
+            "accuracy": 66,
+            "adjusted_accuracy": 66,
+            "stimuli": 0,
+            "unknown_stimuli": 50
+          },
+          {
+            "part": "part4",
+            "label": "Part 4 (bài nói)",
+            "window": 45,
+            "weight": 30,
+            "correct": 17,
+            "total": 26,
+            "uncertain": 0,
+            "accuracy": 65.4,
+            "adjusted_accuracy": 65.4,
+            "stimuli": 0,
+            "unknown_stimuli": 26
+          }
+        ]
+      },
+      "reading": {
+        "weighted_accuracy": 77.1,
+        "missing_parts": [],
+        "few_answers": [],
+        "parts": [
+          {
+            "part": "part5",
+            "label": "Part 5 (điền câu)",
+            "window": 50,
+            "weight": 30,
+            "correct": 34,
+            "total": 50,
+            "uncertain": 0,
+            "accuracy": 68,
+            "adjusted_accuracy": 68,
+            "stimuli": 0,
+            "unknown_stimuli": 50
+          },
+          {
+            "part": "part6",
+            "label": "Part 6 (điền đoạn văn)",
+            "window": 32,
+            "weight": 16,
+            "correct": 11,
+            "total": 16,
+            "uncertain": 0,
+            "accuracy": 68.8,
+            "adjusted_accuracy": 68.8,
+            "stimuli": 0,
+            "unknown_stimuli": 16
+          },
+          {
+            "part": "part7",
+            "label": "Part 7 (đọc hiểu)",
+            "window": 60,
+            "weight": 54,
+            "correct": 11,
+            "total": 13,
+            "uncertain": 1,
+            "accuracy": 84.6,
+            "adjusted_accuracy": 84.6,
+            "stimuli": 0,
+            "unknown_stimuli": 13
+          }
+        ]
+      }
+    },
+    "recent_form": {
+      "listening": {
+        "correct": 7,
+        "total": 12,
+        "accuracy": 58.3,
+        "expected": 66.6,
+        "shortfall": 8.3,
+        "warning": false
+      },
+      "reading": {
+        "correct": 12,
+        "total": 12,
+        "accuracy": 100,
+        "expected": 66.9,
+        "shortfall": 0,
+        "warning": false
+      }
+    },
+    "retention": {
+      "milestones": [
+        {
+          "days": 1,
+          "remembered": 16,
+          "hesitant": 0,
+          "total": 29
+        },
+        {
+          "days": 3,
+          "remembered": 0,
+          "hesitant": 0,
+          "total": 0
+        },
+        {
+          "days": 7,
+          "remembered": 0,
+          "hesitant": 0,
+          "total": 0
+        },
+        {
+          "days": 14,
+          "remembered": 0,
+          "hesitant": 0,
+          "total": 0
+        },
+        {
+          "days": 30,
+          "remembered": 0,
+          "hesitant": 0,
+          "total": 0
+        }
+      ],
+      "early_reviews": 19
+    }
   },
   "attempts": [
     {
@@ -2034,7 +2298,31 @@
       "attempt_id": "legacy-2026-12-30-P3-3012-L"
     }
   ],
-  "history_snapshots": [],
+  "history_snapshots": [
+    {
+      "model": "v1",
+      "date": "2026-12-30",
+      "status": "OFFICIAL_ESTIMATE",
+      "listening_count": 80,
+      "reading_count": 80,
+      "listening_required_prelim": 12,
+      "reading_required_prelim": 16,
+      "listening_required_official": 15,
+      "reading_required_official": 20,
+      "listening_parts_covered": 4,
+      "reading_parts_covered": 3,
+      "listening_estimate": 335,
+      "reading_estimate": 350,
+      "total_estimate": 685,
+      "confidence_band": "665 - 705 (±20)",
+      "gap_to_650": 0,
+      "recent_form_penalty": {
+        "listening": 0,
+        "reading": 0
+      },
+      "reason": "Điểm ước tính chính thức theo trọng số ETS, đã hiệu chỉnh độ khó câu hỏi và khấu trừ câu phân vân/đoán (?)."
+    }
+  ],
   "exam_attempts": [
     {
       "attempt_id": "legacy-2026-12-28-DIAG-STAGE-2",

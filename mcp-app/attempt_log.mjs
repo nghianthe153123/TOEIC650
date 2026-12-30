@@ -8,8 +8,8 @@
 
 import { createHash } from 'node:crypto';
 
-export const LEDGER_SCHEMA = '2.0.0';
-export const RULES_VERSION = 'v1'; // scoring rules in force when an attempt is recorded
+export const LEDGER_SCHEMA = '2.1.0';
+const RULES_VERSION = 'v2'; // scoring rules in force when an attempt is recorded
 export const MODES = ['learn', 'drill', 'check', 'mock', 'unknown'];
 
 function digest(prefix, value) {
@@ -46,6 +46,7 @@ export function attemptEntry({ attemptId, examId, date, ...known }) {
     started_at: null,
     submitted_at: null,
     recorded_at: null,
+    conditions: null, // { timed, no_help, audio_once }, once the exam view can prove them
     rules_version: RULES_VERSION,
     blank_questions: null,
     ...known
@@ -76,6 +77,15 @@ export function sameAnswers(previous, records) {
   );
 }
 
+/** Score history, with the last score of the old model kept once: it is never the starting point of V2. */
+export function withV1Score(ledger) {
+  const history = ledger.history_snapshots || [];
+  const score = ledger.current_evaluation;
+  const isV1 = score && !score.model && score.total_estimate != null;
+  if (!isV1 || history.some(h => h.model === 'v1')) return history;
+  return [...history, { model: 'v1', date: ledger.updated_at ?? null, ...score }];
+}
+
 /** Adds what version 2 needs around the existing rows. Running it on its own output changes nothing. */
 export function upgradeLedger(ledger) {
   const entries = [...(ledger.exam_attempts || [])];
@@ -99,9 +109,15 @@ export function upgradeLedger(ledger) {
 
     if (!recorded.has(id)) {
       recorded.add(id);
-      entries.push(attemptEntry({ attemptId: id, examId: row.exam_id, date: row.date }));
+      entries.push(attemptEntry({ attemptId: id, examId: row.exam_id, date: row.date, rules_version: 'v1' }));
     }
     return row.attempt_id ? row : { ...row, attempt_id: id };
   });
-  return { ...ledger, schema_version: LEDGER_SCHEMA, attempts, exam_attempts: entries };
+  return {
+    ...ledger,
+    schema_version: LEDGER_SCHEMA,
+    attempts,
+    exam_attempts: entries,
+    history_snapshots: withV1Score(ledger)
+  };
 }

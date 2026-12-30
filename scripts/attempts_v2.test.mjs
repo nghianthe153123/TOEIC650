@@ -4,21 +4,16 @@ import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
 import {spawnSync} from 'node:child_process'
-import {fileURLToPath,pathToFileURL} from 'node:url'
+import {pathToFileURL} from 'node:url'
+import {ROOT,copyCode} from './test_workspace.mjs'
 
-const ROOT = fileURLToPath(new URL('../',import.meta.url))
 const FIXTURE = path.join(ROOT,'scripts/fixtures/memory-v1') // dữ liệu thật ngày 30/12/2026, trước khi đổi cấu trúc
-const CODE = ['scripts/toeic_memory.mjs','mcp-app/memory_core.mjs','mcp-app/attempt_log.mjs','mcp-app/migrate.mjs','mcp-app/src/submission.js']
 const DAY = '2026-12-31'
 
 async function setup(t){
   const dir = fs.realpathSync.native(fs.mkdtempSync(path.join(os.tmpdir(),'toeic-v2-')))
   t.after(()=>fs.rmSync(dir,{recursive:true,force:true}))
-  for(const file of CODE.filter(f=>fs.existsSync(path.join(ROOT,f)))){
-    fs.mkdirSync(path.join(dir,path.dirname(file)),{recursive:true})
-    fs.copyFileSync(path.join(ROOT,file),path.join(dir,file))
-  }
-  fs.writeFileSync(path.join(dir,'mcp-app/package.json'),'{"type":"module"}')
+  copyCode(dir)
   fs.cpSync(FIXTURE,path.join(dir,'memory'),{recursive:true})
   const core = await import(pathToFileURL(path.join(dir,'mcp-app/memory_core.mjs')).href)
   assert.equal(core.MEMORY_DIR,path.join(dir,'memory'),'dừng lại: test sẽ ghi vào memory/ thật')
@@ -47,12 +42,6 @@ test('đối chứng V1: sai cả 3 câu P3-3012-L mà điểm Nghe tăng từ 3
   assert.deepEqual(read('score_ledger').attempts.slice(-3).map(a=>[a.exam_id,a.correct]),Array(3).fill(['P3-3012-L',false]))
   assert.deepEqual(p3Case(core,read),{before:330,after:335})
 })
-test('sai thêm 3 câu thì điểm Nghe không được tăng',{todo:'PR 2 sửa cách tính theo từng Part'},async t=>{
-  const {core,read} = await setup(t)
-  const {before,after} = p3Case(core,read)
-  assert.ok(after<=before,`${before} -> ${after}`)
-})
-
 // ---------- Ghi nhận lượt làm ----------
 const EXAM = {exam_id:'T-01',attempt_id:'open-1',opened_at:'2026-12-31T01:00:00.000Z',mode:'drill',title:'Đề thử',
   audio_script:[{speaker:'M',text:'The copier is out of service.'}],passage:null,
@@ -206,10 +195,12 @@ test('migrate --apply giữ nguyên câu, điểm, lịch ôn, phiên và bài �
   const after = files(memory), ledger = read('score_ledger')
   assert.deepEqual({...after,'score_ledger.json':''},{...before,'score_ledger.json':''}) // chỉ sổ điểm đổi
   assert.deepEqual(ledger.attempts.map(({attempt_id,...row})=>row),old.attempts)
-  const {schema_version,attempts,exam_attempts,...rest} = ledger
-  const {schema_version:_,attempts:__,...oldRest} = old
+  const {schema_version,attempts,exam_attempts,history_snapshots,...rest} = ledger
+  const {schema_version:_,attempts:__,history_snapshots:___,...oldRest} = old
   assert.deepEqual(rest,oldRest)
-  assert.equal(schema_version,'2.0.0')
+  assert.deepEqual(history_snapshots,[{model:'v1',date:'2026-12-30',...old.current_evaluation}])
+  assert.equal(schema_version,'2.1.0')
+  assert.ok(exam_attempts.every(e=>e.rules_version==='v1'))
   assert.equal(core.recalculateScore(read('learner_profile'),ledger,'2026-12-30').total_estimate,685)
 
   assert.equal(exam_attempts.length,50)

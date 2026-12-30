@@ -4,18 +4,14 @@ import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
 import {spawnSync} from 'node:child_process'
-import {fileURLToPath,pathToFileURL} from 'node:url'
-
-const ROOT = fileURLToPath(new URL('../',import.meta.url))
+import {pathToFileURL} from 'node:url'
+import {copyCode} from './test_workspace.mjs'
 
 // Bản sao riêng của workspace, để test không bao giờ chạm vào memory/ thật.
 function makeWorkspace(t){
   const dir = fs.realpathSync.native(fs.mkdtempSync(path.join(os.tmpdir(),'toeic-memory-')))
   t.after(()=>fs.rmSync(dir,{recursive:true,force:true}))
-  for(const file of ['scripts/toeic_memory.mjs','mcp-app/memory_core.mjs','mcp-app/attempt_log.mjs','mcp-app/migrate.mjs','mcp-app/src/submission.js']){
-    fs.mkdirSync(path.join(dir,path.dirname(file)),{recursive:true})
-    fs.copyFileSync(path.join(ROOT,file),path.join(dir,file))
-  }
+  copyCode(dir)
   return dir
 }
 const loadCore = dir => import(pathToFileURL(path.join(dir,'mcp-app/memory_core.mjs')).href)
@@ -196,13 +192,13 @@ test('session-review chỉ ra điểm yếu, câu cần xem lại và thay đổ
   const res = ws.run('session-review')
   assert.equal(res.status,0,res.stderr)
   const review = JSON.parse(res.stdout)
-  assert.deepEqual(review.session,{correct:1,total:3,exams:[{exam_id:'X',correct:1,total:3}]})
-  assert.equal(review.score.change,review.score.after-review.score.before)
+  assert.deepEqual([review.session.correct,review.session.total,review.session.exams.length],[1,3,1])
+  assert.ok(review.mastery_change.reading.after<review.mastery_change.reading.before)
   assert.equal(review.weak_skills[0].tag,'relative_clauses_participles')
   assert.deepEqual(review.weak_skills[0].session,{correct:1,total:3})
   assert.deepEqual(review.mistakes_to_review.map(i=>i.term),['whose + danh từ'])
   assert.deepEqual(review.words_to_learn.map(i=>i.term),['portfolios'])
-  assert.equal(readMemory(ws.core).ledger.current_evaluation.total_estimate,review.score.after)
+  assert.deepEqual(readMemory(ws.core).ledger.current_evaluation,review.report)
 })
 
 // Lệnh xem lộ trình chỉ đọc dữ liệu học, không được sửa.
@@ -223,22 +219,23 @@ test('roadmap khi chưa đủ dữ liệu thì đứng ở chặng chẩn đoán
   const ws = await setup(t)
   writeMemory(ws.core,{attempts:[],profile:p=>{p.diagnostic.completed=false}})
   const roadmap = ws.core.buildRoadmap(DAY)
-  assert.deepEqual(states(roadmap),{diagnostic:'current',official_score:'todo',total:'todo',sections:'todo',secure:'todo'})
-  assert.equal(roadmap.evaluation.total_estimate,null)
+  assert.deepEqual(states(roadmap),{diagnostic:'current',coverage:'todo',independent:'todo',mock:'todo'})
+  assert.equal(roadmap.report.mastery.listening.weighted_accuracy,null)
   const res = ws.run('roadmap')
   assert.equal(res.status,0,res.stderr)
-  assert.match(res.stdout,/chưa chấm điểm/)
+  assert.match(res.stdout,/Chưa có dữ liệu kiểm tra độc lập/)
   assert.doesNotMatch(res.stdout,/null|undefined|NaN/)
 })
 
-test('roadmap chỉ ra chặng đang đứng và số điểm còn thiếu từng phần',async t=>{
+test('roadmap chỉ ra chặng đang đứng và Part nào còn ít câu',async t=>{
   const {core} = await setup(t)
-  const halfRight = Array.from({length:40},(_,i)=>attempt(`part${i%4+1}`,i%8<4))
-  writeMemory(core,{attempts:[...halfRight,...reading(Array(48).fill(true))]})
-  const {evaluation,milestones} = core.buildRoadmap(DAY)
-  assert.ok(evaluation.total_estimate>=650&&evaluation.listening_estimate<345,'dữ liệu mẫu phải đủ 650 nhưng thiếu phần Nghe')
-  assert.deepEqual(milestones.map(m=>m.state).slice(0,4),['done','done','done','current'])
-  assert.match(milestones[3].now,new RegExp(`Nghe ${evaluation.listening_estimate}/345, thiếu ${345-evaluation.listening_estimate}`))
+  const all = [...LISTENING,...reading(Array(48).fill(true))]
+  writeMemory(core,{attempts:all.filter(a=>a.part!=='part1').concat(attempt('part1',true))})
+  const thin = core.buildRoadmap(DAY).milestones
+  assert.deepEqual(thin.map(m=>m.state),['done','current','todo','todo'])
+  assert.match(thin[1].now,/Part 1.*1 câu/)
+  writeMemory(core,{attempts:all})
+  assert.deepEqual(core.buildRoadmap(DAY).milestones.map(m=>m.state),['done','done','current','todo'])
 })
 
 test('roadmap tính số câu đúng liên tiếp để kỹ năng lên mức kế tiếp',async t=>{
@@ -273,7 +270,7 @@ test('lệnh roadmap không ghi gì vào memory/',async t=>{
   for(const heading of ['## Các chặng','## Năng lực hiện tại','## Kỹ năng','## Bài nên làm tiếp']) assert.ok(res.stdout.includes(heading),heading)
   assert.deepEqual(readMemory(ws.core),before)
   assert.equal(fs.existsSync(ws.core.SNAPSHOT_PATH),false)
-  assert.equal(JSON.parse(ws.run('roadmap','--json').stdout).milestones.length,5)
+  assert.equal(JSON.parse(ws.run('roadmap','--json').stdout).milestones.length,4)
 })
 
 // Mức kỹ năng chỉ tính 10 câu gần nhất: lỗi cũ đã sửa thì không kéo mức xuống nữa.

@@ -15,6 +15,7 @@ import {
   loadJson,
   saveJson,
   recalculateScore,
+  refreshReport,
   refreshProfileAggregates,
   getDueSrs,
   writeSnapshot,
@@ -75,15 +76,16 @@ function readExamFile(file, examId) {
   return exam;
 }
 
-function refreshScore(curDate) {
+function refreshStoredReport(curDate) {
   const profile = loadJson(PROFILE_PATH);
   const ledger = loadJson(LEDGER_PATH);
   refreshProfileAggregates(profile, ledger, curDate);
-  const evaluation = recalculateScore(profile, ledger, curDate);
+  const vault = loadJson(VAULT_PATH);
+  const report = refreshReport(ledger, vault, curDate);
   saveJson(PROFILE_PATH, profile);
   saveJson(LEDGER_PATH, ledger);
-  writeSnapshot(profile, loadJson(VAULT_PATH), ledger, loadJson(SESSIONS_PATH), curDate);
-  return evaluation;
+  writeSnapshot(profile, vault, ledger, loadJson(SESSIONS_PATH), curDate);
+  return report;
 }
 
 const commands = {
@@ -94,7 +96,8 @@ const commands = {
       date: dash.date,
       phase: dash.phase,
       diagnostic: dash.diagnostic,
-      evaluation: dash.evaluation,
+      report: dash.report,
+      history_v1: dash.history_v1,
       due_srs_count: dash.due_srs.length,
       due_srs_items: dash.due_srs.slice(0, 10),
       weaknesses: dash.weaknesses,
@@ -103,12 +106,14 @@ const commands = {
     });
   },
 
+  /** `--model v1` recomputes the old score for review and writes nothing. */
   score(opts, curDate) {
-    print(refreshScore(curDate));
+    if (opts.model === 'v1') print({ model: 'v1', ...recalculateScore(loadJson(PROFILE_PATH), loadJson(LEDGER_PATH), curDate) });
+    else print(refreshStoredReport(curDate));
   },
 
   'session-review'(opts, curDate) {
-    refreshScore(curDate);
+    refreshStoredReport(curDate);
     print(buildSessionReview(curDate));
   },
 
@@ -178,7 +183,7 @@ const commands = {
       logged_count: summary.totalCount,
       phase: summary.phase,
       need_immediate_clone_drill_for_tags: summary.needCloneTags,
-      evaluation: summary.evaluation
+      report: summary.report
     });
   },
 

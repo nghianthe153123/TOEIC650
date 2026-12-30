@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { isDeepStrictEqual } from 'node:util';
 import { LEDGER_PATH, MEMORY_DIR, PROFILE_PATH, WORKSPACE_ROOT, loadJson, recalculateScore } from './memory_core.mjs';
-import { upgradeLedger } from './attempt_log.mjs';
+import { upgradeLedger, withV1Score } from './attempt_log.mjs';
 
 export const BACKUP_ROOT = path.join(WORKSPACE_ROOT, 'backups'); // ignored by Git
 
@@ -19,9 +19,10 @@ function withoutAttemptIds(rows) {
 /** Nothing lost, duplicated, reordered or rescored. */
 function verify(before, after) {
   check(isDeepStrictEqual(withoutAttemptIds(after.attempts), withoutAttemptIds(before.attempts)), 'các câu đã chấm bị thay đổi');
-  const { schema_version: _a, attempts: _b, exam_attempts: _c, ...restBefore } = before;
-  const { schema_version: _d, attempts: _e, exam_attempts: _f, ...restAfter } = after;
+  const { schema_version: _a, attempts: _b, exam_attempts: _c, history_snapshots: _d, ...restBefore } = before;
+  const { schema_version: _e, attempts: _f, exam_attempts: _g, history_snapshots: history, ...restAfter } = after;
   check(isDeepStrictEqual(restAfter, restBefore), 'phần điểm hoặc quy tắc chấm bị thay đổi');
+  check(isDeepStrictEqual(history, withV1Score(before)), 'lịch sử điểm bị thay đổi');
 
   const ids = after.exam_attempts.map(e => e.attempt_id);
   check(new Set(ids).size === ids.length, 'có lượt làm bị nhân đôi');
@@ -53,7 +54,7 @@ export function migrateMemory({ apply = false } = {}) {
     schema: `${before.schema_version ?? 'chưa ghi'} -> ${after.schema_version}`,
     rows: after.attempts.length,
     attempts_added: after.exam_attempts.length - (before.exam_attempts?.length ?? 0),
-    total_estimate: before.current_evaluation?.total_estimate ?? null
+    v1_score: after.history_snapshots.find(h => h.model === 'v1')?.total_estimate ?? null
   };
   if (isDeepStrictEqual(after, before)) return { ...report, status: 'up_to_date' };
   if (!apply) return report;

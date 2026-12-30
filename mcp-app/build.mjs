@@ -261,6 +261,8 @@ const html = `<!DOCTYPE html>
   .cbt-input::placeholder { color: var(--c-muted); opacity: 1; }
   .cbt-input { flex: 1; min-width: 150px; }
 
+  .report-block { font-size: 13px; line-height: 1.5; margin-bottom: 10px; }
+  .report-parts { display: flex; flex-direction: column; gap: 5px; margin: 0 0 12px; }
   .sel-bar, .result-banner, .toast {
     display: flex;
     justify-content: space-between;

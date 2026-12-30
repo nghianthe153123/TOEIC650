@@ -1,6 +1,6 @@
 # Kế hoạch nâng cấp hệ thống đánh giá TOEIC 650
 
-Ngày lập 30/12/2026 · Đã thống nhất định hướng · PR 1 xong ngày 30/12/2026 · Tiếp theo là PR 2
+Ngày lập 30/12/2026 · Đã thống nhất định hướng · PR 1 và PR 2 (V2.0) xong ngày 30/12/2026 · Tiếp theo là PR 3
 
 **Mục tiêu** là trả lời riêng ba câu hỏi của người học. Nếu thi độc lập, tôi làm được đến đâu? Kỹ năng nào đang tiến bộ? Sau một thời gian, tôi còn nhớ gì?
 
@@ -46,24 +46,36 @@ Các lượt cũ hoặc thiếu trường bắt buộc nhận trạng thái `unk
 - Sổ điểm ở cấu trúc 2.0.0, gồm 200 câu và 50 lượt. Điểm 685, 80 mục SRS và 9 phiên giữ nguyên. Lượt cũ mang chế độ `unknown`, không có thời gian. Bản sao trước khi chuyển nằm trong `backups/` (ngoài Git). Phục hồi bằng cách chép đè lên `memory/`, chỉ khi chưa làm thêm bài mới.
 - Lệnh mới là `submit-packet` (ghi gói CBT) và `migrate` (mặc định chạy thử, thêm `--apply` để ghi). Đề đã mở lưu trong `memory/opened_exams.json`, giữ 30 lần gần nhất, ngoài Git.
 - Thời điểm bắt đầu hiện là lúc mở đề. Gói từ chat không có thời điểm nộp. Đo thời gian thật thuộc PR 3.
-- Lỗi P3-3012-L có kiểm thử đối chứng (330 lên 335) và một ca `todo` sẽ phải đạt ở PR 2.
+- Lỗi P3-3012-L có kiểm thử đối chứng V1 (330 lên 335). PR 2 đã sửa ở V2.
 - Nội dung đề P3-3012-R1 đang tạm dừng không có trên máy, chỉ còn mã đề trong phần bàn giao, nên chưa kiểm tra mở lại được chính đề này. Đã kiểm tra với đề đang lưu LIS-P3-CLONE-12. Cần soạn lại P3-3012-R1 khi học tiếp.
 
 ### PR 2 · Tách báo cáo và cách tính theo Part
 
-- [ ] Thay cửa sổ dùng chung bằng các cửa sổ riêng cho từng Part. Giới hạn bên dưới là đề xuất ban đầu có thể điều chỉnh sau kiểm chứng, không phải ngưỡng tối thiểu để học tiếp.
+- [x] Thay cửa sổ dùng chung bằng các cửa sổ riêng cho từng Part. Giới hạn bên dưới là đề xuất ban đầu có thể điều chỉnh sau kiểm chứng, không phải ngưỡng tối thiểu để học tiếp.
 
 | Part | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Số câu hợp lệ gần nhất | 20 | 50 | 60 | 45 | 50 | 32 | 60 |
 | Trọng số trong từng phần (%) | 6 | 25 | 39 | 30 | 30 | 16 | 54 |
 
-- [ ] Tính tỷ lệ đúng riêng từng Part rồi tổng hợp theo trọng số trong phần Nghe hoặc Đọc. Không tự tăng trọng số Part khác khi thiếu dữ liệu. Hiện rõ số câu, số đoạn độc lập và Part còn thiếu. Chưa đủ dữ liệu thì chỉ hiện kết quả quan sát được.
-- [ ] Với kiểm tra độc lập, câu đúng được tính trọn điểm ngay cả khi phân vân. Tỷ lệ đúng có điều chỉnh tự tin chỉ dùng trong báo cáo học tập. Giữ kết quả thô và công thức riêng để giải thích được từng thay đổi.
-- [ ] Đưa cảnh báo phong độ 12 câu gần nhất sang báo cáo riêng V2. Không trừ lần hai vào kết quả thi thử. Giữ nguyên phép tính và mức trừ khi xem lại V1.
-- [ ] Hiển thị riêng ba chỉ số trong CBT, `status`, `roadmap`, `session-review` và snapshot. Tách lượt vừa làm khỏi tổng cả ngày. Khi không có mẫu mới đủ điều kiện, hiện “Chưa có dữ liệu kiểm tra độc lập” cùng lý do.
+- [x] Tính tỷ lệ đúng riêng từng Part rồi tổng hợp theo trọng số trong phần Nghe hoặc Đọc. Không tự tăng trọng số Part khác khi thiếu dữ liệu. Hiện rõ số câu, số đoạn độc lập và Part còn thiếu. Chưa đủ dữ liệu thì chỉ hiện kết quả quan sát được.
+- [x] Với kiểm tra độc lập, câu đúng được tính trọn điểm ngay cả khi phân vân. Tỷ lệ đúng có điều chỉnh tự tin chỉ dùng trong báo cáo học tập. Giữ kết quả thô và công thức riêng để giải thích được từng thay đổi.
+- [x] Đưa cảnh báo phong độ 12 câu gần nhất sang báo cáo riêng V2. Không trừ lần hai vào kết quả thi thử. Giữ nguyên phép tính và mức trừ khi xem lại V1.
+- [x] Hiển thị riêng ba chỉ số trong CBT, `status`, `roadmap`, `session-review` và snapshot. Tách lượt vừa làm khỏi tổng cả ngày. Khi không có mẫu mới đủ điều kiện, hiện “Chưa có dữ liệu kiểm tra độc lập” cùng lý do.
 
 **Nghiệm thu** khi thêm 3 câu Part 3 sai không ảnh hưởng Part 2 và không làm tăng tỷ lệ đúng Part 3 hoặc điểm tổng hợp với cùng trọng số, độ phủ và quy tắc. Đúng 5/5 Clone chỉ cập nhật học tập. Không lấy 685 làm điểm khởi tạo V2.
+
+**Kết quả ngày 30/12/2026**
+
+| Cùng 200 câu | V1 | V2 (mức thành thạo) |
+|---|---|---|
+| Nghe, trước và sau P3-3012-L | 330 lên 335 | 70,8% xuống 69,2% |
+| Đọc | 350 | 77,1% |
+| Kiểm tra độc lập | Không tách | Chưa có dữ liệu, 200 câu cũ không rõ điều kiện |
+
+- V2 đã là mặc định trong CBT, `status`, `roadmap`, `session-review` và snapshot. Điểm 685 được chốt trong `history_snapshots`. Lệnh `score --model v1` tính lại V1 mà không ghi gì.
+- Ghi nhớ hiện có 16/29 lượt nhớ sau 1 ngày. Lượt cũ suy từ khoảng cách ngày. Lượt mới ghi rõ có đúng hạn hay không. Tách đọc, nghe và vận dụng thuộc PR 4.
+- Kiểm tra độc lập đã có luật lọc theo `conditions` (bấm giờ, không trợ giúp, nghe một lần) và loại câu đã gặp. Chưa kênh nào ghi `conditions`, việc này thuộc PR 3.
 
 **Giới hạn phát hành** đến khi V2.1 xác minh được thời gian và hỗ trợ, mọi lượt thiếu bằng chứng chỉ được dùng cho học tập. Được phép hiển thị kết quả thô của từng đề.
 
@@ -112,6 +124,7 @@ Các lượt cũ hoặc thiếu trường bắt buộc nhận trạng thái `unk
 | Thành phần | Điểm bắt đầu trong repo |
 |---|---|
 | Tính điểm, SRS, tổng kết và chống ghi trùng | [memory_core.mjs](mcp-app/memory_core.mjs) |
+| Báo cáo V2, cửa sổ và trọng số từng Part | [report_v2.mjs](mcp-app/report_v2.mjs) |
 | Cấu trúc lượt làm, chấm bài và gói CBT, chuyển dữ liệu | [attempt_log.mjs](mcp-app/attempt_log.mjs), [submission.js](mcp-app/src/submission.js), [migrate.mjs](mcp-app/migrate.mjs) |
 | Cấu trúc đề, khởi tạo và nộp bài MCP | [server.mjs](mcp-app/server.mjs) |
 | Phòng thi, âm thanh, lưu trạng thái | [app.js](mcp-app/src/app.js), [progress.js](mcp-app/src/progress.js) |
@@ -125,7 +138,7 @@ Lệnh kiểm tra dự kiến từ thư mục gốc sau khi cài phụ thuộc c
 
 ```powershell
 rtk npm --prefix mcp-app run build
-rtk node --test scripts/toeic_memory.test.mjs scripts/exam_server.test.mjs scripts/exam_progress.test.mjs scripts/bank.test.mjs scripts/attempts_v2.test.mjs scripts/submission.test.mjs
+rtk node --test scripts/toeic_memory.test.mjs scripts/exam_server.test.mjs scripts/exam_progress.test.mjs scripts/bank.test.mjs scripts/attempts_v2.test.mjs scripts/submission.test.mjs scripts/report_v2.test.mjs
 rtk git status -sb
 ```
 
@@ -139,4 +152,4 @@ Không sửa tay `mcp-app/dist/exam.html`. Khi giao diện thay đổi, build l�
 4. **Sau PR 6** công bố mức kiểm chứng thực tế và các giới hạn còn lại. Nếu thiếu đề hợp lệ, giữ chức năng thi thử và báo cáo thô, để dự đoán ở trạng thái chưa đủ dữ liệu.
 5. **Khi có lỗi** dừng ghi theo phiên bản lỗi, lưu riêng các lượt phát sinh sau chuyển đổi, chuyển về chế độ đọc tương thích và khôi phục trên bản sao. Đối chiếu, nhập lại các lượt mới theo mã duy nhất rồi mới thay dữ liệu chính. Không ghi đè tiến độ mới bằng bản sao cũ.
 
-**Việc tiếp theo** là PR 2, bắt đầu từ ca kiểm thử `todo` của lỗi P3-3012-L trong `scripts/attempts_v2.test.mjs`. PR 1 chưa thay đổi luật chấm đang hoạt động.
+**Việc tiếp theo** là PR 3, ghi thời gian, số lần nghe và lần mở gợi ý vào `conditions` của từng lượt để mục kiểm tra độc lập bắt đầu có dữ liệu.
