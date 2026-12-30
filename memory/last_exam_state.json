@@ -1,13 +1,13 @@
 {
-  "exam_id": "P5-3012-W2",
-  "attempt_id": "8028c656-7ab5-47cb-b7dd-61062ad38deb",
-  "opened_at": "2026-12-30T12:18:44.368Z",
-  "mode": "learn",
+  "exam_id": "P5-3012-W3",
+  "attempt_id": "3528b645-9b7b-43c7-a9b2-de93dd9271e8",
+  "opened_at": "2026-12-30T12:22:07.545Z",
+  "mode": "drill",
   "source": "ai_generated",
-  "title": "Học cấu trúc nhờ người khác làm · 450",
+  "title": "Luyện mẫu câu với have · 450",
   "initial_tab": "exam",
-  "instructions": "Quy tắc: (1) ask / tell + người + to + động từ. (2) have + người + động từ, không có to. (3) Người đứng ngay sau ask, tell, have là người làm việc. Từ mới • intern – thực tập sinh • submit – nộp • supplier – nhà cung cấp • set up – sắp xếp, dựng lên. Cứ xem lại quy tắc khi làm.",
-  "time_limit_sec": 300,
+  "instructions": "Từ mới • designer – nhà thiết kế • receptionist – lễ tân • accountant – kế toán • figures – số liệu • deliver – giao hàng • install – lắp đặt. Câu nào đoán thì bấm Phân vân.",
+  "time_limit_sec": 240,
   "audio_script": [],
   "passage": null,
   "questions": [
@@ -16,28 +16,28 @@
       "part": "part5",
       "tag": "gerunds_infinitives",
       "band": 450,
-      "prompt": "The manager told the interns _______ their reports by Friday.",
+      "prompt": "The director had the designer _______ the company logo last week.",
       "options": [
-        "A. submitted",
-        "B. submit",
-        "C. to submit",
-        "D. submits"
+        "A. changes",
+        "B. to change",
+        "C. change",
+        "D. has changed"
       ],
       "answer": "C",
-      "explanation_vi": "Told + the interns + to submit. Động từ chính told đã chia quá khứ, nên động từ sau không chia nữa mà dùng to + nguyên mẫu.",
-      "full_sentence_vi": "Quản lý bảo các thực tập sinh nộp báo cáo trước thứ Sáu.",
+      "explanation_vi": "Had + the designer + change. Had đã chia quá khứ, nên change giữ nguyên mẫu dù có last week. Nhà thiết kế là người sửa logo.",
+      "full_sentence_vi": "Giám đốc đã nhờ nhà thiết kế đổi logo công ty tuần trước.",
       "options_vi": [
-        "A. submitted: dạng quá khứ, câu đã có told là động từ chính",
-        "B. submit: thiếu to",
-        "C. to submit: nộp (Đúng)",
-        "D. submits: động từ chia, sai cấu trúc"
+        "A. changes: động từ chia, câu đã có had",
+        "B. to change: chỉ dùng sau ask, tell + người",
+        "C. change: đổi (Đúng)",
+        "D. has changed: động từ chia, câu đã có had"
       ],
       "key_vocab": {
         "type": "grammar",
-        "term": "tell someone to do something",
-        "meaning": "bảo hoặc báo ai làm gì",
-        "example": "The manager told the interns to submit their reports.",
-        "trap": "Told ở quá khứ nhưng động từ sau vẫn là to + nguyên mẫu."
+        "term": "have someone do something",
+        "meaning": "nhờ hoặc giao ai làm gì",
+        "example": "The director had the designer change the logo.",
+        "trap": "Had ở quá khứ nhưng động từ sau vẫn nguyên mẫu."
       }
     },
     {
@@ -45,28 +45,28 @@
       "part": "part5",
       "tag": "gerunds_infinitives",
       "band": 450,
-      "prompt": "Mr. Park will have the driver _______ the guests at the airport.",
+      "prompt": "Please have the receptionist _______ a taxi for Mr. Cho.",
       "options": [
-        "A. meet",
-        "B. to meet",
-        "C. meets",
-        "D. has met"
+        "A. calls",
+        "B. call",
+        "C. to call",
+        "D. called"
       ],
-      "answer": "A",
-      "explanation_vi": "Have + the driver + meet. Riêng have đi với nguyên mẫu không to. Tài xế là người đón khách.",
-      "full_sentence_vi": "Ông Park sẽ nhờ tài xế đón khách ở sân bay.",
+      "answer": "B",
+      "explanation_vi": "Have + the receptionist + call. Lễ tân là người gọi taxi, người nghe chỉ nhờ lễ tân.",
+      "full_sentence_vi": "Vui lòng nhờ lễ tân gọi taxi cho ông Cho.",
       "options_vi": [
-        "A. meet: đón (Đúng)",
-        "B. to meet: chỉ dùng sau ask, tell + người",
-        "C. meets: động từ chia, sai cấu trúc",
-        "D. has met: động từ chia, sai cấu trúc"
+        "A. calls: động từ chia, sai cấu trúc",
+        "B. call: gọi (Đúng)",
+        "C. to call: chỉ dùng sau ask, tell + người",
+        "D. called: dạng quá khứ, sai cấu trúc"
       ],
       "key_vocab": {
         "type": "grammar",
         "term": "have someone do something",
         "meaning": "nhờ hoặc giao ai làm gì",
-        "example": "Mr. Park will have the driver meet the guests.",
-        "trap": "Không có to. Have ở đây không có nghĩa là có."
+        "example": "Please have the receptionist call a taxi.",
+        "trap": "Không thêm s dù receptionist là số ít."
       }
     },
     {
@@ -74,28 +74,28 @@
       "part": "part5",
       "tag": "gerunds_infinitives",
       "band": 450,
-      "prompt": "The customer asked us _______ the order to a new address.",
+      "prompt": "Ms. Ortiz asked the accountant _______ the figures again.",
       "options": [
-        "A. sent",
-        "B. sends",
-        "C. sending",
-        "D. to send"
+        "A. check",
+        "B. checks",
+        "C. checked",
+        "D. to check"
       ],
       "answer": "D",
-      "explanation_vi": "Asked + us + to send. Us đứng sau asked nên chúng tôi là người gửi hàng.",
-      "full_sentence_vi": "Khách hàng nhờ chúng tôi gửi đơn hàng đến một địa chỉ mới.",
+      "explanation_vi": "Asked + the accountant + to check. Ask cần to, khác với have.",
+      "full_sentence_vi": "Cô Ortiz đã nhờ kế toán kiểm tra lại số liệu.",
       "options_vi": [
-        "A. sent: dạng quá khứ, câu đã có asked",
-        "B. sends: động từ chia, sai cấu trúc",
-        "C. sending: V-ing, không đi sau ask + người",
-        "D. to send: gửi (Đúng)"
+        "A. check: thiếu to, chỉ dùng sau have + người",
+        "B. checks: động từ chia, sai cấu trúc",
+        "C. checked: dạng quá khứ, câu đã có asked",
+        "D. to check: kiểm tra (Đúng)"
       ],
       "key_vocab": {
         "type": "grammar",
         "term": "ask someone to do something",
         "meaning": "nhờ hoặc yêu cầu ai làm gì",
-        "example": "The customer asked us to send the order.",
-        "trap": "Asked ở quá khứ nhưng động từ sau vẫn là to + nguyên mẫu."
+        "example": "Ms. Ortiz asked the accountant to check the figures.",
+        "trap": "Ask cần to, have thì không."
       }
     },
     {
@@ -103,28 +103,28 @@
       "part": "part5",
       "tag": "gerunds_infinitives",
       "band": 450,
-      "prompt": "\"Could you have Anna call the supplier?\" Who will call the supplier?",
+      "prompt": "\"I'll have Kevin deliver the package.\" Who will deliver the package?",
       "options": [
-        "A. The speaker",
-        "B. Anna",
+        "A. Kevin",
+        "B. The speaker",
         "C. The listener",
-        "D. The driver"
+        "D. The customer"
       ],
-      "answer": "B",
-      "explanation_vi": "Anna đứng ngay sau have nên Anna là người gọi. Người nghe (you) chỉ nói với Anna.",
-      "full_sentence_vi": "\"Anh nhờ Anna gọi cho nhà cung cấp được không?\" Ai sẽ gọi cho nhà cung cấp? — Anna.",
+      "answer": "A",
+      "explanation_vi": "I'll have Kevin deliver = tôi sẽ nhờ Kevin giao. Kevin đứng ngay sau have nên Kevin giao hàng. Khác với I'll deliver = tôi tự giao.",
+      "full_sentence_vi": "\"Tôi sẽ nhờ Kevin giao gói hàng.\" Ai sẽ giao gói hàng? — Kevin.",
       "options_vi": [
-        "A. Người nói: chỉ đưa ra lời nhờ",
-        "B. Anna (Đúng)",
-        "C. Người nghe: chỉ chuyển lời cho Anna",
-        "D. Tài xế: không được nhắc tới"
+        "A. Kevin (Đúng)",
+        "B. Người nói: chỉ đi nhờ, bẫy từ I'll",
+        "C. Người nghe: không được nhờ",
+        "D. Khách hàng: không được nhắc tới"
       ],
       "key_vocab": {
         "type": "grammar",
         "term": "have someone do something",
         "meaning": "nhờ hoặc giao ai làm gì",
-        "example": "Could you have Anna call the supplier?",
-        "trap": "Người đứng ngay sau have là người làm việc."
+        "example": "I'll have Kevin deliver the package.",
+        "trap": "I'll have + người là nhờ người đó, không phải tự làm."
       }
     },
     {
@@ -132,28 +132,28 @@
       "part": "part5",
       "tag": "gerunds_infinitives",
       "band": 450,
-      "prompt": "\"I'll order lunch. Please tell Ben to set up the tables.\" What should the listener do?",
+      "prompt": "\"We had a technician install the new printer.\" Who installed the printer?",
       "options": [
-        "A. Talk to Ben",
-        "B. Set up the tables",
-        "C. Order lunch",
-        "D. Clean the tables"
+        "A. The speaker",
+        "B. The listener",
+        "C. A technician",
+        "D. A customer"
       ],
-      "answer": "A",
-      "explanation_vi": "Có ba người: người nói đặt bữa trưa (I'll), Ben xếp bàn (tell Ben to set up), người nghe chỉ nói với Ben (Please tell).",
-      "full_sentence_vi": "\"Tôi sẽ đặt bữa trưa. Anh bảo Ben xếp bàn nhé.\" Người nghe nên làm gì? — Nói chuyện với Ben.",
+      "answer": "C",
+      "explanation_vi": "Had a technician install = đã nhờ kỹ thuật viên lắp. Kỹ thuật viên đứng ngay sau had nên là người lắp máy in.",
+      "full_sentence_vi": "\"Chúng tôi đã nhờ kỹ thuật viên lắp máy in mới.\" Ai đã lắp máy in? — Một kỹ thuật viên.",
       "options_vi": [
-        "A. Nói chuyện với Ben (Đúng)",
-        "B. Xếp bàn: việc của Ben",
-        "C. Đặt bữa trưa: việc của người nói",
-        "D. Dọn bàn: không được nhắc tới, bẫy từ tables"
+        "A. Người nói: chỉ đi nhờ, bẫy từ We",
+        "B. Người nghe: không được nhắc tới",
+        "C. Một kỹ thuật viên (Đúng)",
+        "D. Khách hàng: không được nhắc tới"
       ],
       "key_vocab": {
         "type": "grammar",
-        "term": "tell someone to do something",
-        "meaning": "bảo hoặc báo ai làm gì",
-        "example": "Please tell Ben to set up the tables.",
-        "trap": "Người nghe chỉ báo lại. Người đứng sau tell mới làm việc."
+        "term": "have someone do something",
+        "meaning": "nhờ hoặc giao ai làm gì",
+        "example": "We had a technician install the new printer.",
+        "trap": "Had ở đây là đã nhờ, không phải đã có."
       }
     }
   ]

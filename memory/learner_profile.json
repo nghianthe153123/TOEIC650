@@ -24,14 +24,14 @@
     "completed": true,
     "listening_completed": 115,
     "listening_required": 12,
-    "reading_completed": 102,
+    "reading_completed": 107,
     "reading_required": 16,
     "parts_covered": {
       "part1": 4,
       "part2": 28,
       "part3": 57,
       "part4": 26,
-      "part5": 73,
+      "part5": 78,
       "part6": 16,
       "part7": 13
     }
@@ -72,8 +72,8 @@
     "part5": {
       "name": "Incomplete Sentences",
       "weight_in_section": 0.3,
-      "attempts": 73,
-      "correct": 49,
+      "attempts": 78,
+      "correct": 54,
       "uncertain": 2,
       "mastery": "developing"
     },
@@ -182,13 +182,13 @@
     "gerunds_infinitives": {
       "label": "Danh động từ (V-ing) & To-V",
       "category": "grammar",
-      "attempts": 20,
-      "correct": 11,
+      "attempts": 25,
+      "correct": 16,
       "uncertain": 0,
-      "status": "weak",
+      "status": "solid",
       "last_practiced": "2026-12-30",
       "recent": {
-        "correct": 4,
+        "correct": 8,
         "total": 10,
         "uncertain": 0
       }
@@ -310,6 +310,7 @@
     "Từ loại (N/V/Adj/Adv) (2/2 câu gần nhất)",
     "Thì & Chủ động/Bị động (4/5 câu gần nhất)",
     "Mệnh đề quan hệ & Rút gọn phân từ (8/10 câu gần nhất)",
+    "Danh động từ (V-ing) & To-V (8/10 câu gần nhất)",
     "Part 1: Tả hành động người & Trạng thái vật (4/4 câu gần nhất)",
     "Part 2: Câu hỏi Wh- (Who/When/Where/Why/How) (4/4 câu gần nhất)",
     "Part 2: Câu trả lời gián tiếp & Bẫy đồng âm (9/10 câu gần nhất)",
@@ -318,13 +319,10 @@
     "Part 7: Suy luận & Đồng nghĩa trong ngữ cảnh (5/6 câu gần nhất)"
   ],
   "weaknesses": [
-    "Danh động từ (V-ing) & To-V (Đúng 4/10 câu gần nhất, Phân vân 0)",
     "Part 3-4: Bắt ý chính & Chi tiết Paraphrase (Đúng 3/10 câu gần nhất, Phân vân 0)"
   ],
   "next_session_plan": {
-    "focus": "Vừa hoàn thành \"Học cấu trúc nhờ người khác làm · 450\" (3/5). Lượt tới cần giao bài tương tự củng cố: gerunds_infinitives.",
-    "pending_drill_tags": [
-      "gerunds_infinitives"
-    ]
+    "focus": "Vừa hoàn thành xuất sắc \"Luyện mẫu câu với have · 450\" (5/5). Lượt tới nâng độ khó hoặc sang chặng tiếp theo.",
+    "pending_drill_tags": []
   }
 }

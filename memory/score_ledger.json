@@ -26,7 +26,7 @@
         {
           "reason": "practice",
           "label": "bài học hoặc củng cố",
-          "questions": 17
+          "questions": 22
         }
       ],
       "toeic_estimate": null,
@@ -208,7 +208,7 @@
         ]
       },
       "reading": {
-        "weighted_accuracy": 76.5,
+        "weighted_accuracy": 77.1,
         "missing_parts": [],
         "few_answers": [],
         "parts": [
@@ -217,13 +217,13 @@
             "label": "Part 5 (điền câu)",
             "window": 50,
             "weight": 30,
-            "correct": 33,
+            "correct": 34,
             "total": 50,
             "uncertain": 0,
-            "accuracy": 66,
-            "adjusted_accuracy": 66,
+            "accuracy": 68,
+            "adjusted_accuracy": 68,
             "stimuli": 0,
-            "unknown_stimuli": 40
+            "unknown_stimuli": 35
           },
           {
             "part": "part6",
@@ -264,12 +264,12 @@
         "warning": true
       },
       "reading": {
-        "correct": 6,
+        "correct": 9,
         "total": 12,
-        "accuracy": 50,
-        "expected": 68,
-        "shortfall": 18,
-        "warning": true
+        "accuracy": 75,
+        "expected": 66,
+        "shortfall": 0,
+        "warning": false
       }
     },
     "retention": {
@@ -2672,6 +2672,91 @@
       "uncertain": false,
       "confidence": null,
       "time_sec": 22
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P5-3012-W3",
+      "attempt_id": "3528b645-9b7b-43c7-a9b2-de93dd9271e8",
+      "num": 1,
+      "question_id": "Q-fc9e0e3afbe6",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 450,
+      "choice": "C",
+      "answer": "C",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 29
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P5-3012-W3",
+      "attempt_id": "3528b645-9b7b-43c7-a9b2-de93dd9271e8",
+      "num": 2,
+      "question_id": "Q-2670c9ab99ba",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 450,
+      "choice": "B",
+      "answer": "B",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 19
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P5-3012-W3",
+      "attempt_id": "3528b645-9b7b-43c7-a9b2-de93dd9271e8",
+      "num": 3,
+      "question_id": "Q-5017157c176b",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 450,
+      "choice": "D",
+      "answer": "D",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 6
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P5-3012-W3",
+      "attempt_id": "3528b645-9b7b-43c7-a9b2-de93dd9271e8",
+      "num": 4,
+      "question_id": "Q-554480872b27",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 450,
+      "choice": "A",
+      "answer": "A",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 7
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P5-3012-W3",
+      "attempt_id": "3528b645-9b7b-43c7-a9b2-de93dd9271e8",
+      "num": 5,
+      "question_id": "Q-e8d8efda1da0",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 450,
+      "choice": "C",
+      "answer": "C",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 16
     }
   ],
   "history_snapshots": [
@@ -3658,6 +3743,33 @@
         "active_sec": 131,
         "stimulus_sec": 0,
         "limit_sec": 300,
+        "timed_out": false
+      },
+      "assistance": null,
+      "mock": null,
+      "audio_incidents": [],
+      "void_questions": [],
+      "rules_version": "v2",
+      "blank_questions": []
+    },
+    {
+      "attempt_id": "3528b645-9b7b-43c7-a9b2-de93dd9271e8",
+      "exam_id": "P5-3012-W3",
+      "date": "2026-12-30",
+      "title": "Luyện mẫu câu với have · 450",
+      "mode": "drill",
+      "channel": "mcp",
+      "graded_by": "stored_exam",
+      "question_source": "ai_generated",
+      "started_at": "2026-12-30T12:22:07.545Z",
+      "submitted_at": "2026-12-30T12:23:25.460Z",
+      "recorded_at": "2026-12-30T12:23:25.462Z",
+      "conditions": null,
+      "timing": {
+        "total_sec": 77,
+        "active_sec": 77,
+        "stimulus_sec": 0,
+        "limit_sec": 240,
         "timed_out": false
       },
       "assistance": null,
