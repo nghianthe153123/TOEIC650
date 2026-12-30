@@ -845,10 +845,12 @@ function renderDashboardTab() {
   const tagsHtml = tags.length
     ? tags
         .map(([, v]) => {
-          const acc = Math.round((v.correct / v.attempts) * 100);
+          // The level comes from the latest answers; a server started before that change sends totals only.
+          const recent = v.recent ?? { correct: v.correct, total: v.attempts, uncertain: v.uncertain };
+          const acc = Math.round((recent.correct / recent.total) * 100);
           return `
             <div class="tag-row">
-              <span>${escapeHtml(v.label)} <small style="opacity:0.7;">(${v.correct}/${v.attempts}${v.uncertain ? `, ?:${v.uncertain}` : ''})</small></span>
+              <span>${escapeHtml(v.label)} <small style="opacity:0.7;">(${recent.correct}/${recent.total}${recent.uncertain ? `, ?:${recent.uncertain}` : ''})</small></span>
               <span style="white-space:nowrap;">${STATUS_VI[v.status] || escapeHtml(v.status)} · ${acc}%</span>
             </div>
           `;
@@ -860,7 +862,7 @@ function renderDashboardTab() {
     <div style="display:flex;flex-direction:column;gap:10px;">
       ${scoreCard}
       <div class="dash-card">
-        <div style="font-weight:700;font-size:13px;margin-bottom:6px;">Năng lực theo kỹ năng</div>
+        <div style="font-weight:700;font-size:13px;margin-bottom:6px;">Năng lực theo kỹ năng (10 câu gần nhất)</div>
         <div style="display:flex;flex-direction:column;gap:5px;max-height:220px;overflow-y:auto;">${tagsHtml}</div>
       </div>
     </div>

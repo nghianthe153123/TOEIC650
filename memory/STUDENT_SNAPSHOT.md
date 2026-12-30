@@ -18,13 +18,14 @@
 2. **Trọng tâm bàn giao từ phiên trước**: 51 mục SRS đến hạn ngày 2026-12-31, chia nhỏ, không ôn hết trong một lượt. Thứ tự: (1) đề Part 5 gồm 5 câu có srs_id GRM-002, GRM-003, GRM-004, GRM-009, GRM-006; (2) 1 hội thoại Part 3 mức 550 luyện 'I'll' với 'Could you', cho 6 từ khóa trước, gắn srs_id VOC-061, VOC-063; (3) đề Part 5 từ vựng 5 câu VOC-050, VOC-048, VOC-039, VOC-058, VOC-049; (4) nếu còn sức: R550-P7 không gợi ý. Giữ khoảng 40-50 câu mỗi ngày. Kho ảnh Part 1 đã hết ảnh chưa dùng, cần thêm ảnh mới.
 
 ## 💪 Điểm mạnh đã xác nhận
-- Từ loại (N/V/Adj/Adv) (2/2)
-- Thì & Chủ động/Bị động (4/5)
-- Part 1: Tả hành động người & Trạng thái vật (4/4)
-- Part 2: Câu hỏi Wh- (Who/When/Where/Why/How) (4/4)
-- Part 6: Điền câu & Liên kết mạch văn (3/4)
-- Part 7: Đọc quét tìm thông tin chi tiết/NOT true (6/7)
-- Part 7: Suy luận & Đồng nghĩa trong ngữ cảnh (5/6)
+- Từ loại (N/V/Adj/Adv) (2/2 câu gần nhất)
+- Thì & Chủ động/Bị động (4/5 câu gần nhất)
+- Part 1: Tả hành động người & Trạng thái vật (4/4 câu gần nhất)
+- Part 2: Câu hỏi Wh- (Who/When/Where/Why/How) (4/4 câu gần nhất)
+- Part 2: Câu trả lời gián tiếp & Bẫy đồng âm (9/10 câu gần nhất)
+- Part 6: Điền câu & Liên kết mạch văn (3/4 câu gần nhất)
+- Part 7: Đọc quét tìm thông tin chi tiết/NOT true (6/7 câu gần nhất)
+- Part 7: Suy luận & Đồng nghĩa trong ngữ cảnh (5/6 câu gần nhất)
 
 ## ⚠️ Điểm yếu & Lỗ hổng ưu tiên rèn luyện
 - *(Chưa phát hiện lỗ hổng lớn — tiếp tục làm đề tương tác để phân hóa)*

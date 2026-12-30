@@ -2,7 +2,7 @@
 /**
  * Command-line interface for the TOEIC 650 memory, SRS vault and scoring engine.
  * All logic lives in `mcp-app/memory_core.mjs`, shared with the CBT Exam MCP App, so both
- * always write the same files. This script only parses arguments and prints JSON.
+ * always write the same files. This script only parses arguments and prints JSON (`roadmap` prints Markdown).
  * Runs natively on Node.js with zero external dependencies.
  */
 
@@ -15,13 +15,16 @@ import {
   loadJson,
   saveJson,
   recalculateScore,
+  refreshProfileAggregates,
   getDueSrs,
   writeSnapshot,
   saveVocabToVault,
   gradeSrsReview,
   recordExamSubmission,
   getFullDashboardState,
-  buildSessionReview
+  buildSessionReview,
+  buildRoadmap,
+  renderRoadmap
 } from '../mcp-app/memory_core.mjs';
 
 const PEDAGOGY = {
@@ -62,7 +65,9 @@ function isTruthyFlag(value) {
 function refreshScore(curDate) {
   const profile = loadJson(PROFILE_PATH);
   const ledger = loadJson(LEDGER_PATH);
+  refreshProfileAggregates(profile, ledger, curDate);
   const evaluation = recalculateScore(profile, ledger, curDate);
+  saveJson(PROFILE_PATH, profile);
   saveJson(LEDGER_PATH, ledger);
   writeSnapshot(profile, loadJson(VAULT_PATH), ledger, loadJson(SESSIONS_PATH), curDate);
   return evaluation;
@@ -92,6 +97,12 @@ const commands = {
   'session-review'(opts, curDate) {
     refreshScore(curDate);
     print(buildSessionReview(curDate));
+  },
+
+  roadmap(opts, curDate) {
+    const roadmap = buildRoadmap(curDate);
+    if (opts.json) print(roadmap);
+    else console.log(renderRoadmap(roadmap));
   },
 
   'add-vocab'(opts, curDate) {

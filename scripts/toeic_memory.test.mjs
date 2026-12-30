@@ -204,3 +204,115 @@ test('session-review chỉ ra điểm yếu, câu cần xem lại và thay đổ
   assert.deepEqual(review.words_to_learn.map(i=>i.term),['portfolios'])
   assert.equal(readMemory(ws.core).ledger.current_evaluation.total_estimate,review.score.after)
 })
+
+// Lệnh xem lộ trình chỉ đọc dữ liệu học, không được sửa.
+function writeMemory(core,{attempts,profile:edit=()=>{}}){
+  const {ledger,profile} = readMemory(core)
+  ledger.attempts = attempts
+  for(const a of attempts){
+    const tag = profile.skill_tags[a.tag] ??= {label:a.tag,attempts:0,correct:0,uncertain:0}
+    for(const stat of [tag,profile.part_stats[a.part]]){stat.attempts++;if(a.correct) stat.correct++}
+  }
+  edit(profile)
+  fs.writeFileSync(core.LEDGER_PATH,JSON.stringify(ledger))
+  fs.writeFileSync(core.PROFILE_PATH,JSON.stringify(profile))
+}
+const states = roadmap => Object.fromEntries(roadmap.milestones.map(m=>[m.key,m.state]))
+
+test('roadmap khi chưa đủ dữ liệu thì đứng ở chặng chẩn đoán, không bịa điểm',async t=>{
+  const ws = await setup(t)
+  writeMemory(ws.core,{attempts:[],profile:p=>{p.diagnostic.completed=false}})
+  const roadmap = ws.core.buildRoadmap(DAY)
+  assert.deepEqual(states(roadmap),{diagnostic:'current',official_score:'todo',total:'todo',sections:'todo',secure:'todo'})
+  assert.equal(roadmap.evaluation.total_estimate,null)
+  const res = ws.run('roadmap')
+  assert.equal(res.status,0,res.stderr)
+  assert.match(res.stdout,/chưa chấm điểm/)
+  assert.doesNotMatch(res.stdout,/null|undefined|NaN/)
+})
+
+test('roadmap chỉ ra chặng đang đứng và số điểm còn thiếu từng phần',async t=>{
+  const {core} = await setup(t)
+  const halfRight = Array.from({length:40},(_,i)=>attempt(`part${i%4+1}`,i%8<4))
+  writeMemory(core,{attempts:[...halfRight,...reading(Array(48).fill(true))]})
+  const {evaluation,milestones} = core.buildRoadmap(DAY)
+  assert.ok(evaluation.total_estimate>=650&&evaluation.listening_estimate<345,'dữ liệu mẫu phải đủ 650 nhưng thiếu phần Nghe')
+  assert.deepEqual(milestones.map(m=>m.state).slice(0,4),['done','done','done','current'])
+  assert.match(milestones[3].now,new RegExp(`Nghe ${evaluation.listening_estimate}/345, thiếu ${345-evaluation.listening_estimate}`))
+})
+
+test('roadmap tính số câu đúng liên tiếp để kỹ năng lên mức kế tiếp',async t=>{
+  const {core} = await setup(t)
+  const skill = (tag,correct,wrong) => [...Array(wrong).fill(false),...Array(correct).fill(true)].map(ok=>attempt('part5',ok,DAY,tag))
+  writeMemory(core,{attempts:[...skill('weak_tag',4,4),...skill('top_tag',10,0)]})
+  const bySkill = Object.fromEntries(core.buildRoadmap(DAY).skills.map(s=>[s.tag,s]))
+  assert.equal(bySkill.weak_tag.level,'weak')
+  assert.deepEqual(bySkill.weak_tag.bands,[450,550])
+  assert.equal(bySkill.weak_tag.correct_to_level_up,1) // 5/9 = 0,556 vượt ngưỡng 0,55
+  assert.equal(bySkill.top_tag.level,'mastered')
+  assert.equal(bySkill.top_tag.correct_to_level_up,null)
+})
+
+test('roadmap xếp bài nên làm: mục đến hạn, rồi lỗi vừa sai, rồi kỹ năng yếu',async t=>{
+  const {core} = await setup(t)
+  writeMemory(core,{
+    attempts:[...LISTENING,...reading(SPREAD),...[false,false,true].map(ok=>attempt('part5',ok,DAY,'relative_clauses_participles'))],
+    profile:p=>{p.next_session_plan.pending_drill_tags=['part2_wh_questions']}
+  })
+  const {next} = core.buildRoadmap(DAY)
+  assert.deepEqual(next.slice(0,2).map(n=>n.kind),['srs','clone'])
+  assert.ok(next.some(n=>n.kind==='weak'&&n.what.includes('relative_clauses_participles')))
+})
+
+test('lệnh roadmap không ghi gì vào memory/',async t=>{
+  const ws = await setup(t)
+  writeMemory(ws.core,{attempts:[...LISTENING,...reading(SPREAD)]})
+  const before = readMemory(ws.core)
+  const res = ws.run('roadmap')
+  assert.equal(res.status,0,res.stderr)
+  for(const heading of ['## Các chặng','## Năng lực hiện tại','## Kỹ năng','## Bài nên làm tiếp']) assert.ok(res.stdout.includes(heading),heading)
+  assert.deepEqual(readMemory(ws.core),before)
+  assert.equal(fs.existsSync(ws.core.SNAPSHOT_PATH),false)
+  assert.equal(JSON.parse(ws.run('roadmap','--json').stdout).milestones.length,5)
+})
+
+// Mức kỹ năng chỉ tính 10 câu gần nhất: lỗi cũ đã sửa thì không kéo mức xuống nữa.
+const answers = (tag,results) => results.map(ok=>attempt('part5',ok,DAY,tag))
+const FIXED = [...Array(12).fill(false),...Array(8).fill(true)] // 10 câu cuối: 2 sai, 8 đúng
+
+test('mức kỹ năng tính trên 10 câu gần nhất, không tính lỗi cũ',async t=>{
+  const {core} = await setup(t)
+  writeMemory(core,{attempts:[...answers('fixed_tag',FIXED),...answers('slipping_tag',[...Array(12).fill(true),...Array(6).fill(false)])]})
+  const bySkill = Object.fromEntries(core.buildRoadmap(DAY).skills.map(s=>[s.tag,s]))
+  assert.equal(bySkill.fixed_tag.level,'solid') // 8/10, dù từ đầu chỉ đúng 8/20
+  assert.deepEqual(bySkill.fixed_tag.recent,{correct:8,total:10,uncertain:0})
+  assert.equal(bySkill.fixed_tag.correct_to_level_up,1) // câu mới đẩy một câu sai cũ ra: 9/10
+  assert.equal(bySkill.slipping_tag.level,'weak') // 4/10, dù từ đầu đúng 12/18
+})
+
+test('nộp bài thì hồ sơ, điểm mạnh và điểm yếu theo mức mới',async t=>{
+  const {core} = await setup(t)
+  writeMemory(core,{attempts:answers('fixed_tag',FIXED)})
+  core.recordExamSubmission({...SUBMISSION,records:[{part:'part5',tag:'fixed_tag',band:550,correct:true,uncertain:false}]})
+  const {profile} = readMemory(core)
+  assert.equal(profile.skill_tags.fixed_tag.status,'mastered')
+  assert.deepEqual(profile.strengths,['fixed_tag (9/10 câu gần nhất)'])
+})
+
+test('lệnh score sửa lại mức cũ còn lưu trong hồ sơ',async t=>{
+  const ws = await setup(t)
+  writeMemory(ws.core,{attempts:answers('fixed_tag',FIXED),profile:p=>{p.skill_tags.fixed_tag.status='weak';p.weaknesses=['cũ']}})
+  assert.equal(ws.run('score').status,0)
+  const {profile} = readMemory(ws.core)
+  assert.equal(profile.skill_tags.fixed_tag.status,'solid')
+  assert.deepEqual(profile.weaknesses,[])
+  assert.match(ws.snapshot(),/fixed_tag \(8\/10 câu gần nhất\)/)
+})
+
+test('bảng điểm trong phòng thi nhận mức mới kể cả khi hồ sơ chưa cập nhật',async t=>{
+  const {core} = await setup(t)
+  writeMemory(core,{attempts:answers('fixed_tag',FIXED),profile:p=>{p.skill_tags.fixed_tag.status='weak'}})
+  const {skill_tags} = core.getFullDashboardState(DAY)
+  assert.equal(skill_tags.fixed_tag.status,'solid')
+  assert.deepEqual(skill_tags.fixed_tag.recent,{correct:8,total:10,uncertain:0})
+})

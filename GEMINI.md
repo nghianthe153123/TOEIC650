@@ -67,6 +67,7 @@ Mọi phiên chat mở trong workspace `c:\TOEIC650` là **một dòng chảy h�
 - **`toeic-adaptive-coach`** (`.agents/skills/toeic-adaptive-coach/SKILL.md`): Cấu trúc bài Chẩn đoán 28 câu / 5 đề tương tác ngắn và thuật toán sinh đề thích ứng.
 - **`toeic-srs-vault`** (`.agents/skills/toeic-srs-vault/SKILL.md`): Cơ chế lưu từ vựng/ngữ pháp vào Kho SRS, gắn `srs_id` vào đề thi ngày hôm sau và quản lý thẻ Flashcard.
 - **`toeic-fair-evaluator-ui`** (`.agents/skills/toeic-fair-evaluator-ui/SKILL.md`): Hướng dẫn chi tiết schema gọi MCP App `start_interactive_exam` & `open_toeic_studio` (kèm phương án HTML Artifact dự phòng).
+- **Xem lộ trình và năng lực** (`/lo-trinh`): khi học viên gõ lệnh này hoặc hỏi về lộ trình, mức hiện tại, cách lên mức, chạy `node scripts/toeic_memory.mjs roadmap` và trình bày đúng số liệu lệnh in ra. Lệnh chỉ đọc; không mở đề kèm theo.
 
 ---
 

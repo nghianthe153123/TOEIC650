@@ -42,7 +42,8 @@ Mỗi đề tương tác (`4–6 câu/lượt`) được lắp ghép thông minh
    - Nếu ở đề vừa nộp học viên làm **Sai** hoặc bấm **`🚩 Phân vân (?)`** ở bất kỳ `tag` nào (xem `pending_drill_tags` trong `learner_profile.json`), BẮT BUỘC đưa ngay 1–2 câu tương tự cùng cấu trúc/bẫy đó vào đề mới!
 3. **Câu Nâng cấp Năng lực (2–3 câu)**:
    - Chọn các `skill_tags` đang `weak` / `developing` hoặc `untested` thuộc Vùng Điểm Vàng 650.
-   - Điều chỉnh độ khó `band`: `weak -> 450/550`, `developing -> 550/650`, `solid -> 650/750`.
+   - Điều chỉnh độ khó `band`: `weak -> 450/550`, `developing -> 550/650`, `solid -> 650/750`, `mastered -> 750`.
+   - Mức của kỹ năng chỉ tính trên **10 câu gần nhất** (dưới 55% `weak`, từ 55% `developing`, từ 75% `solid`, từ 88% và ít nhất 5 câu `mastered`). Lấy mức và độ khó từ `node scripts/toeic_memory.mjs roadmap`, không tự tính.
 
 Luôn điền đầy đủ `explanation_vi` (giải thích rõ vì sao đúng + bẫy của đáp án nhiễu), **`full_sentence_vi`** (dịch nghĩa tiếng Việt trọn vẹn cả câu sau khi ghép đáp án đúng / câu chốt bài nghe-đọc), **`options_vi`** (giải nghĩa từng đáp án A/B/C/D để học viên không bị hoang mang trước từ lạ), và `key_vocab` cho MỌI câu hỏi khi gọi `start_interactive_exam`!
 

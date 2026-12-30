@@ -54,14 +54,36 @@ export function saveJson(filePath, data) {
   fs.writeFileSync(filePath, JSON.stringify(data, null, 2) + '\n', 'utf8');
 }
 
+// Skill levels, lowest first. `min` is the share of effective correct answers; `bands` is how hard the
+// next questions should be (.agents/skills/toeic-adaptive-coach/SKILL.md, section 3).
+const LEVELS = [
+  { key: 'weak', label: 'Yếu', min: 0, bands: [450, 550] },
+  { key: 'developing', label: 'Đang lên', min: 0.55, bands: [550, 650] },
+  { key: 'solid', label: 'Khá', min: 0.75, bands: [650, 750] },
+  { key: 'mastered', label: 'Vững', min: 0.88, bands: [750] }
+];
+const [, DEVELOPING, SOLID, MASTERED] = LEVELS;
+const MASTERED_MIN_ATTEMPTS = 5;
+
 export function computeTagStatus(attempts, correct, uncertain) {
   if (attempts === 0) return 'untested';
   const eff = (correct - 0.45 * uncertain) / Math.max(attempts, 1);
   if (attempts < 2) return eff >= 0.5 ? 'developing' : 'weak';
-  if (eff < 0.55) return 'weak';
-  if (eff < 0.75) return 'developing';
-  if (eff < 0.88 || attempts < 5) return 'solid';
+  if (eff < DEVELOPING.min) return 'weak';
+  if (eff < SOLID.min) return 'developing';
+  if (eff < MASTERED.min || attempts < MASTERED_MIN_ATTEMPTS) return 'solid';
   return 'mastered';
+}
+
+const REVIEW_RECENT = 10; // latest answers per skill that decide its level, and whether it is weak now
+
+function levelOf(answers) {
+  return computeTagStatus(answers.length, answers.filter(a => a.correct).length, answers.filter(a => a.uncertain).length);
+}
+
+/** Only the latest answers set a skill's level, so a mistake stops counting once it has been fixed. */
+function latestAnswers(ledger, tag) {
+  return ledger.attempts.filter(a => a.tag === tag).slice(-REVIEW_RECENT);
 }
 
 function irtProb(theta, band) {
@@ -241,17 +263,20 @@ export function getDueSrs(vault, currentDate) {
   );
 }
 
-export function refreshProfileAggregates(profile, currentDate) {
+export function refreshProfileAggregates(profile, ledger, currentDate) {
   const strengths = [];
   const weaknesses = [];
 
-  for (const info of Object.values(profile.skill_tags)) {
-    const st = computeTagStatus(info.attempts, info.correct, info.uncertain);
+  for (const [tag, info] of Object.entries(profile.skill_tags)) {
+    const latest = latestAnswers(ledger, tag);
+    const recent = { ...tally(latest), uncertain: latest.filter(a => a.uncertain).length };
+    const st = levelOf(latest);
     info.status = st;
+    info.recent = recent;
     if (st === 'solid' || st === 'mastered') {
-      strengths.push(`${info.label} (${info.correct}/${info.attempts})`);
-    } else if (st === 'weak' || (info.attempts >= 2 && info.uncertain / info.attempts >= 0.5)) {
-      weaknesses.push(`${info.label} (Đúng ${info.correct}/${info.attempts}, Phân vân ${info.uncertain})`);
+      strengths.push(`${info.label} (${recent.correct}/${recent.total} câu gần nhất)`);
+    } else if (st === 'weak' || (recent.total >= 2 && recent.uncertain / recent.total >= 0.5)) {
+      weaknesses.push(`${info.label} (Đúng ${recent.correct}/${recent.total} câu gần nhất, Phân vân ${recent.uncertain})`);
     }
   }
 
@@ -555,7 +580,7 @@ export function recordExamSubmission({ examId, attemptId, examTitle, records, au
     target.review_history.push({ date, result: so.result, new_stage: newStage });
   }
 
-  refreshProfileAggregates(profile, date);
+  refreshProfileAggregates(profile, ledger, date);
   const ev = recalculateScore(profile, ledger, date);
   const cloneList = Array.from(needCloneTags).sort();
   profile.next_session_plan.pending_drill_tags = cloneList;
@@ -596,7 +621,6 @@ export function loadExamProgress(key) {
   return loadJson(PROGRESS_PATH, []).find(e => e.key === key)?.progress ?? null;
 }
 
-const REVIEW_RECENT = 10; // latest answers per skill that decide whether it is weak now
 const REVIEW_TARGET = 0.75;
 const REVIEW_MIN_PART = 10; // fewer answers than this says little about a part
 
@@ -619,7 +643,7 @@ export function buildSessionReview(curDate) {
 
   const weakSkills = [...new Set(ledger.attempts.map(a => a.tag))]
     .map(tag => {
-      const recent = ledger.attempts.filter(a => a.tag === tag).slice(-REVIEW_RECENT);
+      const recent = latestAnswers(ledger, tag);
       return {
         tag,
         label: profile.skill_tags[tag]?.label || tag,
@@ -658,6 +682,256 @@ export function buildSessionReview(curDate) {
   };
 }
 
+const DEFAULT_TARGET = { total: 650, listening: 345, reading: 305 };
+const FEW_ATTEMPTS = 5; // fewer answers than this and a skill level is only a guess
+const PART_LABELS = {
+  part1: 'Part 1 (tả ảnh)',
+  part2: 'Part 2 (hỏi đáp)',
+  part3: 'Part 3 (hội thoại)',
+  part4: 'Part 4 (bài nói)',
+  part5: 'Part 5 (điền câu)',
+  part6: 'Part 6 (điền đoạn văn)',
+  part7: 'Part 7 (đọc hiểu)'
+};
+
+/** Correct answers in a row that lift a skill to its next level; null when it is already at the top. */
+function correctToLevelUp(latest) {
+  const right = { correct: true, uncertain: false };
+  const rankAfter = extra => {
+    const level = levelOf([...latest, ...Array(extra).fill(right)].slice(-REVIEW_RECENT));
+    return LEVELS.findIndex(l => l.key === level);
+  };
+  const current = rankAfter(0);
+  if (current === LEVELS.length - 1) return null;
+  let extra = 1;
+  while (rankAfter(extra) <= current) extra += 1;
+  return extra;
+}
+
+function againstTarget(name, score, target) {
+  return `${name} ${score}/${target}, ${score >= target ? 'đạt' : `thiếu ${target - score}`}`;
+}
+
+function buildMilestones({ diagnostic, policy, evaluation, target }) {
+  const answered = `${diagnostic.listening_completed} câu Nghe, ${diagnostic.reading_completed} câu Đọc`;
+  const { total_estimate: total, listening_estimate: listening, reading_estimate: reading } = evaluation;
+  const scored = total !== null;
+  const lowest = scored ? Number.parseInt(evaluation.confidence_band, 10) : null; // "635 - 675 (±20)"
+  const whenScored = text => (scored ? text : 'chưa chấm điểm');
+
+  const steps = [
+    {
+      key: 'diagnostic',
+      name: 'Chẩn đoán đầu vào',
+      goal: `${diagnostic.listening_required} câu Nghe, ${diagnostic.reading_required} câu Đọc`,
+      now: answered,
+      met: diagnostic.completed
+    },
+    {
+      key: 'official_score',
+      name: 'Có điểm chính thức',
+      goal: `${policy.min_listening_items} câu Nghe, ${policy.min_reading_items} câu Đọc`,
+      now: answered,
+      met: evaluation.status === 'OFFICIAL_ESTIMATE'
+    },
+    {
+      key: 'total',
+      name: `Chạm mốc ${target.total}`,
+      goal: `tổng điểm từ ${target.total}`,
+      now: whenScored(againstTarget('Tổng', total, target.total)),
+      met: scored && total >= target.total
+    },
+    {
+      key: 'sections',
+      name: 'Đủ điểm cả hai phần',
+      goal: `Nghe ${target.listening}, Đọc ${target.reading}`,
+      now: whenScored(
+        `${againstTarget('Nghe', listening, target.listening)}; ${againstTarget('Đọc', reading, target.reading)}`
+      ),
+      met: scored && listening >= target.listening && reading >= target.reading
+    },
+    {
+      key: 'secure',
+      name: `Giữ chắc ${target.total}`,
+      goal: `mức thấp nhất của khoảng tin cậy từ ${target.total}`,
+      now: whenScored(againstTarget('Mức thấp nhất', lowest, target.total)),
+      met: scored && lowest >= target.total
+    }
+  ];
+  const current = steps.find(s => !s.met);
+  return steps.map(({ met, ...step }) => ({ ...step, state: met ? 'done' : step.key === current.key ? 'current' : 'todo' }));
+}
+
+/** What to practise next, in the order the coaching rules set: due reviews, latest mistakes, weak skills, score gap. */
+function buildNextSteps({ due, profile, review, skills, target }) {
+  const skillOf = tag => skills.find(s => s.tag === tag);
+  const next = [];
+  if (due.length) next.push({ kind: 'srs', what: `Ôn ${due.length} mục đến hạn hôm nay, chia 4–6 câu mỗi đề` });
+
+  const pending = profile.next_session_plan?.pending_drill_tags || [];
+  if (pending.length) {
+    next.push({ kind: 'clone', what: `Luyện lại dạng vừa sai: ${pending.map(tag => skillOf(tag)?.label || tag).join('; ')}` });
+  }
+  for (const weak of review.weak_skills.filter(s => !pending.includes(s.tag)).slice(0, 3)) {
+    const bands = skillOf(weak.tag)?.bands.join('–');
+    next.push({
+      kind: 'weak',
+      what: `${weak.label}: ${weak.recent.correct}/${weak.recent.total} câu gần nhất${bands ? `, giao mức ${bands}` : ''}`
+    });
+  }
+
+  const { listening_estimate: listening, reading_estimate: reading } = review.evaluation;
+  const [gap] = [
+    { name: 'Nghe', missing: target.listening - listening },
+    { name: 'Đọc', missing: target.reading - reading }
+  ].sort((a, b) => b.missing - a.missing);
+  if (listening !== null && gap.missing > 0) {
+    next.push({ kind: 'section', what: `Ưu tiên phần ${gap.name}, còn thiếu ${gap.missing} điểm so với mục tiêu` });
+  }
+  if (review.parts_needing_more_data.length) {
+    const parts = review.parts_needing_more_data.map(p => `${PART_LABELS[p.part]}: ${p.attempts} câu`).join('; ');
+    next.push({ kind: 'data', what: `Làm thêm phần còn ít dữ liệu (${parts})` });
+  }
+  return next;
+}
+
+/** Where the learner stands on the way to the target, and what moves them forward. Reads memory, never writes it. */
+export function buildRoadmap(curDate) {
+  const date = localTodayStr(curDate);
+  const review = buildSessionReview(date);
+  const profile = loadJson(PROFILE_PATH);
+  const ledger = loadJson(LEDGER_PATH);
+  const due = getDueSrs(loadJson(VAULT_PATH), date);
+  const lastSession = loadJson(SESSIONS_PATH).sessions.at(-1);
+  refreshProfileAggregates(profile, ledger, date); // in memory only
+  const { evaluation } = review;
+  const target = {
+    total: profile.student.target_score ?? DEFAULT_TARGET.total,
+    listening: profile.student.target_listening ?? DEFAULT_TARGET.listening,
+    reading: profile.student.target_reading ?? DEFAULT_TARGET.reading
+  };
+  const skills = Object.entries(profile.skill_tags)
+    .filter(([, s]) => s.recent.total > 0)
+    .map(([tag, s]) => {
+      const level = LEVELS.find(l => l.key === s.status);
+      return {
+        tag,
+        label: s.label || tag,
+        correct: s.correct,
+        attempts: s.attempts,
+        recent: s.recent,
+        level: level.key,
+        level_label: level.label,
+        bands: level.bands,
+        correct_to_level_up: correctToLevelUp(latestAnswers(ledger, tag))
+      };
+    })
+    .sort((a, b) => a.recent.correct / a.recent.total - b.recent.correct / b.recent.total);
+
+  const windowSize = ledger.scoring_policy.recent_window_size || 80;
+  const scoredAttempts = [LISTENING_PARTS, READING_PARTS].flatMap(parts =>
+    ledger.attempts.filter(a => parts.includes(a.part)).slice(-windowSize)
+  );
+  const byDifficulty = [...new Set(scoredAttempts.map(a => a.band))]
+    .sort((a, b) => a - b)
+    .map(band => ({ band, ...tally(scoredAttempts.filter(a => a.band === band)) }));
+
+  return {
+    date,
+    target,
+    milestones: buildMilestones({ diagnostic: profile.diagnostic, policy: ledger.scoring_policy, evaluation, target }),
+    evaluation,
+    parts: Object.entries(profile.part_stats).map(([part, p]) => ({
+      part,
+      label: PART_LABELS[part],
+      weight: p.weight_in_section,
+      correct: p.correct,
+      attempts: p.attempts,
+      recent: tally(ledger.attempts.filter(a => a.part === part).slice(-REVIEW_RECENT))
+    })),
+    by_difficulty: byDifficulty,
+    skills,
+    next: buildNextSteps({ due, profile, review, skills, target }),
+    due_today: due.length,
+    due_tomorrow: review.due_tomorrow,
+    saved_plan: lastSession?.handover_for_next_session || null
+  };
+}
+
+const MILESTONE_STATE = { done: 'Xong', current: '**Đang ở đây**', todo: 'Chưa' };
+
+export function renderRoadmap(roadmap) {
+  const { evaluation: ev, target } = roadmap;
+  const table = (head, rows) => [head, head.map(() => '---'), ...rows].map(cells => `| ${cells.join(' | ')} |`).join('\n');
+  const ratio = t => `${t.correct}/${t.total ?? t.attempts}`;
+  const percent = level => `${Math.round(level.min * 100)}%`;
+
+  const penalty = ev.recent_form_penalty;
+  const ability =
+    ev.total_estimate === null
+      ? ev.reason
+      : `**${ev.total_estimate} điểm**, khoảng tin cậy ${ev.confidence_band}. ` +
+        `${againstTarget('Nghe', ev.listening_estimate, target.listening)}; ${againstTarget('Đọc', ev.reading_estimate, target.reading)}. ` +
+        (penalty.listening + penalty.reading > 0
+          ? `Đã trừ phong độ: Nghe ${penalty.listening}, Đọc ${penalty.reading}.`
+          : 'Không bị trừ phong độ.');
+
+  const difficulty = roadmap.by_difficulty.length
+    ? `\nTheo độ khó, các câu đang tính điểm: ${roadmap.by_difficulty.map(b => `mức ${b.band} đúng ${ratio(b)}`).join('; ')}.\n`
+    : '';
+  const skills = roadmap.skills.length
+    ? `${table(
+        ['Kỹ năng', '10 câu gần nhất', 'Mức', 'Độ khó giao', 'Cần đúng liên tiếp để lên mức'],
+        roadmap.skills.map(s => [
+          s.label,
+          ratio(s.recent),
+          s.attempts < FEW_ATTEMPTS ? `${s.level_label} (ít câu)` : s.level_label,
+          s.bands.join('–'),
+          s.correct_to_level_up === null ? 'đã cao nhất' : `${s.correct_to_level_up} câu`
+        ])
+      )}
+
+Mức chỉ tính trên ${REVIEW_RECENT} câu gần nhất của kỹ năng đó: dưới ${percent(DEVELOPING)} là Yếu, từ ${percent(DEVELOPING)} là Đang lên, từ ${percent(SOLID)} là Khá, từ ${percent(MASTERED)} và ít nhất ${MASTERED_MIN_ATTEMPTS} câu là Vững. Câu đúng mà bấm Phân vân chỉ được tính 55%.`
+    : 'Chưa có câu nào.';
+  const next = roadmap.next.length
+    ? roadmap.next.map((n, i) => `${i + 1}. ${n.what}.`).join('\n')
+    : 'Chưa có gợi ý, hãy làm một đề mới.';
+
+  return `# Lộ trình TOEIC ${target.total} (${roadmap.date})
+
+## Các chặng
+
+${table(
+    ['Trạng thái', 'Chặng', 'Điều kiện', 'Hiện tại'],
+    roadmap.milestones.map(m => [MILESTONE_STATE[m.state], m.name, m.goal, m.now])
+  )}
+
+## Năng lực hiện tại
+
+${ability}
+
+${table(
+    ['Phần thi', 'Đúng', '10 câu gần nhất', 'Tỉ trọng'],
+    roadmap.parts.map(p => [
+      p.label,
+      ratio(p),
+      ratio(p.recent),
+      `${Math.round(p.weight * 100)}% điểm ${LISTENING_PARTS.includes(p.part) ? 'Nghe' : 'Đọc'}`
+    ])
+  )}
+${difficulty}
+## Kỹ năng và cách lên mức
+
+${skills}
+
+## Bài nên làm tiếp
+
+${next}
+
+Mục cần ôn: hôm nay ${roadmap.due_today}, ngày mai ${roadmap.due_tomorrow}.${roadmap.saved_plan ? `\n\nKế hoạch đã lưu: ${roadmap.saved_plan}` : ''}
+`;
+}
+
 export function setUiTheme(theme) {
   const profile = loadJson(PROFILE_PATH);
   profile.student.ui_theme = theme;
@@ -670,6 +944,7 @@ export function getFullDashboardState(curDate) {
   const vault = loadJson(VAULT_PATH);
   const ledger = loadJson(LEDGER_PATH);
   const sessions = loadJson(SESSIONS_PATH);
+  refreshProfileAggregates(profile, ledger, date);
   const ev = recalculateScore(profile, ledger, date);
   writeSnapshot(profile, vault, ledger, sessions, date);
   const due = getDueSrs(vault, date);

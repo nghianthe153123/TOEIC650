@@ -572,16 +572,16 @@ container holding the app. Specify either width or maxWidth, and either height o
         </div>
         <div class="prog-track"><div class="prog-fill" style="width:${s}%"></div></div>
       </div>
-    `}let n=Object.entries(e.skill_tags||{}).filter(([,s])=>s.attempts>0),r=n.length?n.map(([,s])=>{let i=Math.round(s.correct/s.attempts*100);return`
+    `}let n=Object.entries(e.skill_tags||{}).filter(([,s])=>s.attempts>0),r=n.length?n.map(([,s])=>{let i=s.recent??{correct:s.correct,total:s.attempts,uncertain:s.uncertain},c=Math.round(i.correct/i.total*100);return`
             <div class="tag-row">
-              <span>${A(s.label)} <small style="opacity:0.7;">(${s.correct}/${s.attempts}${s.uncertain?`, ?:${s.uncertain}`:""})</small></span>
-              <span style="white-space:nowrap;">${oy[s.status]||A(s.status)} \xB7 ${i}%</span>
+              <span>${A(s.label)} <small style="opacity:0.7;">(${i.correct}/${i.total}${i.uncertain?`, ?:${i.uncertain}`:""})</small></span>
+              <span style="white-space:nowrap;">${oy[s.status]||A(s.status)} \xB7 ${c}%</span>
             </div>
           `}).join(""):'<div style="font-size:12px;opacity:0.75;">Ch\u01B0a c\xF3 d\u1EEF li\u1EC7u. H\xE3y l\xE0m \u0111\u1EC1 \u0111\u1EA7u ti\xEAn \u1EDF tab Ph\xF2ng thi.</div>';return`
     <div style="display:flex;flex-direction:column;gap:10px;">
       ${o}
       <div class="dash-card">
-        <div style="font-weight:700;font-size:13px;margin-bottom:6px;">N\u0103ng l\u1EF1c theo k\u1EF9 n\u0103ng</div>
+        <div style="font-weight:700;font-size:13px;margin-bottom:6px;">N\u0103ng l\u1EF1c theo k\u1EF9 n\u0103ng (10 c\xE2u g\u1EA7n nh\u1EA5t)</div>
         <div style="display:flex;flex-direction:column;gap:5px;max-height:220px;overflow-y:auto;">${r}</div>
       </div>
     </div>
