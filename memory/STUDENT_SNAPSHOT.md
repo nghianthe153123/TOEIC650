@@ -4,7 +4,7 @@
 - **Mục tiêu**: **TOEIC 650+** (Listening ~345 | Reading ~305) — Giao diện Phòng Thi Tương Tác Trực Tiếp (CBT)
 - **Giai đoạn hiện tại**: `ADAPTIVE_TRAINING`
 - **Đánh giá theo mô hình V2** (ba chỉ số riêng, chưa quy đổi sang thang 990):
-  - **Kiểm tra độc lập**: Chưa có dữ liệu kiểm tra độc lập. Không tính: 200 câu lượt cũ, không rõ điều kiện làm bài; 30 câu bài học hoặc củng cố.
+  - **Kiểm tra độc lập**: Chưa có dữ liệu kiểm tra độc lập. Không tính: 200 câu lượt cũ, không rõ điều kiện làm bài; 35 câu bài học hoặc củng cố.
   - **Mức thành thạo**: Nghe: đúng 66,9% (Part 1 còn ít câu). Đọc: đúng 77,7%. Tính cả bài có gợi ý và bài làm lại, không phải điểm thi.
   - **Khả năng ghi nhớ**: Sau 1 ngày: nhớ 16/29 lượt. 29 lượt cũ không rõ là đọc, nghe hay vận dụng.
   - **Thi thử đủ 200 câu**: Chưa có đề nào.
@@ -23,14 +23,16 @@
 2. **Trọng tâm bàn giao từ phiên trước**: Tiếp tục P3-3012-R1 chưa nộp, mức 550, 1 hội thoại về máy photocopy và tài liệu tập huấn, 6 từ khóa, VOC-069 GRM-010 VOC-070. Sau đó Part 5 gồm VOC-050 VOC-048 VOC-039 VOC-058 VOC-049, luyện thêm provided that và as long as, rồi R550-P7 không gợi ý. 49 mục đến hạn 31/12/2026, chia nhỏ. Part 1 mới 4 câu, cần ảnh mới. 5 mục ngữ pháp đã ôn hẹn 02/01/2027.
 
 ## 🔧 Lỗi cần sửa trước
-- Sai 6 trong 10 câu gần nhất: Part 3-4: Bắt ý chính & Chi tiết Paraphrase, "finish ≈ complete". Cách sửa: chưa rõ nguyên nhân, kiểm tra đọc cụm này bằng một câu ngắn (VOC-077)
-- Sai 6 trong 10 câu gần nhất: Part 3-4: Bắt ý chính & Chi tiết Paraphrase, "be out of paper". Cách sửa: chưa rõ nguyên nhân, kiểm tra đọc cụm này bằng một câu ngắn (VOC-076)
+- Sai 6 trong 10 câu gần nhất: Part 3-4: Bắt ý chính & Chi tiết Paraphrase, "finish ≈ complete". Cách sửa: chưa rõ nguyên nhân, kiểm tra nghe cụm này bằng một câu ngắn (VOC-077)
+- Sai 6 trong 10 câu gần nhất: Part 3-4: Bắt ý chính & Chi tiết Paraphrase, "be out of paper". Cách sửa: chưa rõ nguyên nhân, kiểm tra nghe cụm này bằng một câu ngắn (VOC-076)
+- Sai: Từ vựng & Cụm từ thương mại cốt lõi, "mail the contract ≈ send a document". Cách sửa: từ vựng (hệ thống gợi ý), học lại nghĩa, rồi gặp từ trong câu đọc mới
 
 ## 💪 Điểm mạnh đã xác nhận
 - Từ loại (N/V/Adj/Adv) (2/2 câu gần nhất)
 - Thì & Chủ động/Bị động (4/5 câu gần nhất)
 - Mệnh đề quan hệ & Rút gọn phân từ (8/10 câu gần nhất)
 - Danh động từ (V-ing) & To-V (8/10 câu gần nhất)
+- Từ vựng & Cụm từ thương mại cốt lõi (9/10 câu gần nhất)
 - Part 1: Tả hành động người & Trạng thái vật (4/4 câu gần nhất)
 - Part 2: Câu hỏi Wh- (Who/When/Where/Why/How) (4/4 câu gần nhất)
 - Part 2: Câu trả lời gián tiếp & Bẫy đồng âm (9/10 câu gần nhất)
@@ -42,4 +44,4 @@
 - Part 3-4: Bắt ý chính & Chi tiết Paraphrase (Đúng 4/10 câu gần nhất, Phân vân 0)
 
 ## 📌 Kho Từ vựng & Ngữ pháp cần ôn (SRS Vault)
-- Tổng số mục đã lưu: `89` | Đến hạn ôn hôm nay: `0` | Đã thành thạo: `0`
+- Tổng số mục đã lưu: `90` | Đến hạn ôn hôm nay: `0` | Đã thành thạo: `0`

@@ -26,7 +26,7 @@
         {
           "reason": "practice",
           "label": "bài học hoặc củng cố",
-          "questions": 30
+          "questions": 35
         }
       ],
       "toeic_estimate": null,
@@ -223,7 +223,7 @@
             "accuracy": 70,
             "adjusted_accuracy": 70,
             "stimuli": 0,
-            "unknown_stimuli": 34
+            "unknown_stimuli": 29
           },
           {
             "part": "part6",
@@ -264,10 +264,10 @@
         "warning": true
       },
       "reading": {
-        "correct": 9,
+        "correct": 11,
         "total": 12,
-        "accuracy": 75,
-        "expected": 66,
+        "accuracy": 91.7,
+        "expected": 64,
         "shortfall": 0,
         "warning": false
       }
@@ -321,7 +321,7 @@
       },
       "unknown_skill": 29,
       "assisted_reviews": 0,
-      "early_reviews": 29
+      "early_reviews": 31
     },
     "mock": {
       "results": [],
@@ -2905,6 +2905,94 @@
       "term": "finish ≈ complete",
       "suggested_cause": null,
       "confirmed_cause": null
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P5-3012-T",
+      "attempt_id": "2cf5f7f3-cc69-4b42-bdad-5c5b4020a81b",
+      "num": 1,
+      "question_id": "Q-713aef171580",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 450,
+      "choice": "B",
+      "answer": "B",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 23
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P5-3012-T",
+      "attempt_id": "2cf5f7f3-cc69-4b42-bdad-5c5b4020a81b",
+      "num": 2,
+      "question_id": "Q-104ef30cc535",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 450,
+      "choice": "D",
+      "answer": "D",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 29
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P5-3012-T",
+      "attempt_id": "2cf5f7f3-cc69-4b42-bdad-5c5b4020a81b",
+      "num": 3,
+      "question_id": "Q-568809dc1987",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 450,
+      "choice": "A",
+      "answer": "A",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 32
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P5-3012-T",
+      "attempt_id": "2cf5f7f3-cc69-4b42-bdad-5c5b4020a81b",
+      "num": 4,
+      "question_id": "Q-8c91c5a9040e",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 450,
+      "choice": "C",
+      "answer": "C",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 46
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P5-3012-T",
+      "attempt_id": "2cf5f7f3-cc69-4b42-bdad-5c5b4020a81b",
+      "num": 5,
+      "question_id": "Q-eae5dcf42dfc",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 450,
+      "choice": "A",
+      "answer": "B",
+      "correct": false,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 35,
+      "term": "mail the contract ≈ send a document",
+      "suggested_cause": "vocab",
+      "confirmed_cause": "trap"
     }
   ],
   "history_snapshots": [
@@ -3992,6 +4080,33 @@
         "hints": 0,
         "transcript_views": 0
       },
+      "mock": null,
+      "audio_incidents": [],
+      "void_questions": [],
+      "rules_version": "v2",
+      "blank_questions": []
+    },
+    {
+      "attempt_id": "2cf5f7f3-cc69-4b42-bdad-5c5b4020a81b",
+      "exam_id": "P5-3012-T",
+      "date": "2026-12-30",
+      "title": "Đọc lời thoại ngắn · Tìm ý tương đương · 450",
+      "mode": "drill",
+      "channel": "mcp",
+      "graded_by": "stored_exam",
+      "question_source": "ai_generated",
+      "started_at": "2026-12-30T12:32:46.834Z",
+      "submitted_at": "2026-12-30T12:35:32.306Z",
+      "recorded_at": "2026-12-30T12:35:32.309Z",
+      "conditions": null,
+      "timing": {
+        "total_sec": 165,
+        "active_sec": 165,
+        "stimulus_sec": 0,
+        "limit_sec": 240,
+        "timed_out": false
+      },
+      "assistance": null,
       "mock": null,
       "audio_incidents": [],
       "void_questions": [],
