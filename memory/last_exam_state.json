@@ -1,33 +1,28 @@
 {
-  "exam_id": "L650-P4",
-  "title": "Nghe Part 4 + Bảng Lịch — Thay đổi chương trình hội thảo (Band 650)",
+  "exam_id": "L650-P3",
+  "title": "Nghe Part 3 — Tờ giới thiệu của phòng khám",
   "initial_tab": "exam",
-  "instructions": "1 bài nói, 3 câu hỏi. Đọc trước 3 câu hỏi và bảng lịch ở câu 2 rồi mới bấm Phát Audio. Mẹo: với câu có bảng, hãy nghe xem lịch in sẵn có bị thay đổi gì không rồi mới tra bảng. Chưa chắc thì bấm Phân vân (?).",
+  "instructions": "1 hội thoại, 3 câu. Đọc trước cả 3 câu hỏi rồi bấm Phát audio. Với câu hỏi Why, chú ý chỗ người nói nêu vấn đề hoặc lý do.",
   "time_limit_sec": 210,
   "audio_script": [
     {
       "speaker": "F",
-      "text": "Before we break for lunch, there's a change to this afternoon's program.",
+      "text": "Hi, this is Mira from Oak Dental. The brochures you printed look great, but I just noticed we gave you our old phone number.",
+      "pause_ms": 600
+    },
+    {
+      "speaker": "M",
+      "text": "We could print another batch, but with the rush fee that would take you over budget. How about covering the number with small printed labels?",
       "pause_ms": 600
     },
     {
       "speaker": "F",
-      "text": "Our guest speaker on urban farming is still on the train, so we're swapping her talk with the composting demonstration.",
-      "pause_ms": 650
-    },
-    {
-      "speaker": "F",
-      "text": "The times printed in your program will stay the same, and both sessions will still be in the courtyard.",
-      "pause_ms": 650
-    },
-    {
-      "speaker": "F",
-      "text": "If you've signed up to help with the demonstration, please meet me by the tool shed fifteen minutes before it starts.",
+      "text": "That would work, provided they match the background. We're handing these out at a health fair on Saturday.",
       "pause_ms": 600
     },
     {
-      "speaker": "F",
-      "text": "We'll need to set out the containers together.",
+      "speaker": "M",
+      "text": "I'll send you a digital preview in the next ten minutes. If you approve it by noon, I can have the labels ready tomorrow.",
       "pause_ms": 500
     }
   ],
@@ -35,93 +30,92 @@
   "questions": [
     {
       "num": 1,
-      "part": "part4",
+      "part": "part3",
       "tag": "part3_4_gist_detail",
       "band": 650,
       "hide_option_text_until_submit": false,
-      "prompt": "What prompted the program change?",
+      "prompt": "Why does Mira call?",
       "options": [
-        "A. A shortage of tools",
-        "B. A speaker's delayed arrival",
-        "C. A change of venue",
-        "D. A longer lunch break"
+        "A. To request a refund",
+        "B. To correct contact information",
+        "C. To book a dental visit",
+        "D. To change a delivery address"
       ],
       "answer": "B",
-      "explanation_vi": "Câu chốt: 'Our guest speaker on urban farming is still on the train, so we're swapping her talk...'. Diễn giả vẫn còn trên tàu, tức là đến muộn. Chữ 'so' (vì vậy) nối nguyên nhân với thay đổi: nguyên nhân luôn nằm ngay trước 'so'. 'still on the train' được diễn đạt lại thành 'delayed arrival'.",
-      "full_sentence_vi": "Hỏi: Điều gì dẫn đến việc thay đổi chương trình? — Việc diễn giả đến muộn. Câu chốt bài nghe: 'Diễn giả khách mời về canh tác đô thị của chúng ta vẫn đang trên tàu, vì vậy chúng tôi đổi chỗ bài nói của cô ấy với buổi trình diễn ủ phân hữu cơ.'",
+      "explanation_vi": "Mira khen tờ giới thiệu đẹp, rồi nói 'but I just noticed we gave you our old phone number'. Lý do gọi nằm sau chữ 'but': số điện thoại in trên tờ là số cũ, cần sửa. 'phone number' được nói khái quát thành 'contact information'.",
+      "full_sentence_vi": "Hỏi: Vì sao Mira gọi điện? Đáp: Để sửa thông tin liên hệ. Câu chốt: 'Những tờ giới thiệu anh in trông rất đẹp, nhưng tôi vừa nhận ra chúng tôi đã đưa anh số điện thoại cũ.'",
       "options_vi": [
-        "A. Thiếu dụng cụ (shortage = sự thiếu hụt) -> SAI: bẫy từ 'tool shed', đó chỉ là điểm hẹn",
-        "B. Diễn giả đến muộn (delayed arrival = việc đến trễ) -> ĐÚNG: 'still on the train'",
-        "C. Đổi địa điểm (venue = địa điểm tổ chức) -> SAI: 'both sessions will still be in the courtyard', vẫn ở sân trong",
-        "D. Giờ nghỉ trưa dài hơn -> SAI: 'break for lunch' chỉ là lời mở đầu, giờ in sẵn giữ nguyên"
+        "A. Yêu cầu hoàn tiền (refund = tiền hoàn lại). Sai: cô ấy không đòi tiền.",
+        "B. Sửa thông tin liên hệ (correct ở đây là động từ: sửa cho đúng). Đúng: số điện thoại in là số cũ.",
+        "C. Đặt lịch khám răng (dental = thuộc về răng). Sai: Oak Dental là nơi cô ấy làm việc.",
+        "D. Đổi địa chỉ giao hàng (delivery address). Sai: thông tin sai là số điện thoại, không phải địa chỉ."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "prompt a change ≈ cause a change",
-        "meaning": "dẫn đến / gây ra sự thay đổi (prompt ở đây là động từ, nghĩa là 'thúc đẩy, khiến cho')",
-        "example": "What prompted the program change?",
-        "trap": "Thấy 'What prompted...?' thì hiểu là 'Why...?' rồi nghe câu đứng trước 'so' hoặc sau 'because'."
+        "term": "correct contact information",
+        "meaning": "sửa lại thông tin liên hệ (số điện thoại, email, địa chỉ)",
+        "example": "She called to correct the contact information on the brochure.",
+        "trap": "Câu hỏi 'Why does ... call?': lý do thật thường nằm sau 'but', không nằm ở lời khen mở đầu."
       }
     },
     {
       "num": 2,
-      "part": "part4",
+      "part": "part3",
       "tag": "part3_4_gist_detail",
       "band": 650,
       "hide_option_text_until_submit": false,
-      "scene_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 215\" style=\"width:100%;max-width:560px;background:#ffffff;border-radius:10px;border:1px solid #cbd5e1;font-family:system-ui,-apple-system,sans-serif\"><rect width=\"560\" height=\"40\" rx=\"9\" fill=\"#0f172a\"/><text x=\"280\" y=\"25\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"14\" font-weight=\"700\">Printed Program — Afternoon Sessions</text><rect x=\"0\" y=\"40\" width=\"560\" height=\"32\" fill=\"#f1f5f9\"/><text x=\"20\" y=\"61\" fill=\"#334155\" font-size=\"13\" font-weight=\"700\">Time</text><text x=\"190\" y=\"61\" fill=\"#334155\" font-size=\"13\" font-weight=\"700\">Session</text><line x1=\"0\" y1=\"72\" x2=\"560\" y2=\"72\" stroke=\"#cbd5e1\"/><text x=\"20\" y=\"95\" fill=\"#0f172a\" font-size=\"13\">1:00 P.M.</text><text x=\"190\" y=\"95\" fill=\"#0f172a\" font-size=\"13\">Urban Farming (talk)</text><line x1=\"0\" y1=\"107\" x2=\"560\" y2=\"107\" stroke=\"#e2e8f0\"/><text x=\"20\" y=\"130\" fill=\"#0f172a\" font-size=\"13\">2:30 P.M.</text><text x=\"190\" y=\"130\" fill=\"#0f172a\" font-size=\"13\">Composting (demonstration)</text><line x1=\"0\" y1=\"142\" x2=\"560\" y2=\"142\" stroke=\"#e2e8f0\"/><text x=\"20\" y=\"165\" fill=\"#0f172a\" font-size=\"13\">3:30 P.M.</text><text x=\"190\" y=\"165\" fill=\"#0f172a\" font-size=\"13\">Tea</text><line x1=\"0\" y1=\"177\" x2=\"560\" y2=\"177\" stroke=\"#e2e8f0\"/><text x=\"20\" y=\"200\" fill=\"#0f172a\" font-size=\"13\">4:00 P.M.</text><text x=\"190\" y=\"200\" fill=\"#0f172a\" font-size=\"13\">Closing Remarks</text></svg>",
-      "prompt": "Look at the graphic. When will the urban farming talk now begin?",
+      "prompt": "Why does the man suggest using labels?",
       "options": [
-        "A. At 2:30 P.M.",
-        "B. At 1:00 P.M.",
-        "C. At 3:30 P.M.",
-        "D. At 4:00 P.M."
+        "A. To make the text larger",
+        "B. To advertise a new service",
+        "C. To use leftover supplies",
+        "D. To keep costs within budget"
       ],
-      "answer": "A",
-      "explanation_vi": "Câu chốt: 'we're swapping her talk with the composting demonstration' + 'The times printed in your program will stay the same'. Hai buổi đổi chỗ cho nhau, còn các khung giờ giữ nguyên. Vì vậy bài nói Urban Farming lấy khung giờ cũ của Composting là 2:30. Chữ 'now' trong câu hỏi báo hiệu lịch đã khác với bảng in.",
-      "full_sentence_vi": "Hỏi: Nhìn vào bảng. Bài nói về canh tác đô thị bây giờ sẽ bắt đầu lúc nào? — Lúc 2 giờ 30 chiều. Câu chốt bài nghe: 'Chúng tôi đổi chỗ bài nói của cô ấy với buổi trình diễn ủ phân hữu cơ. Các mốc giờ in trong chương trình vẫn giữ nguyên.'",
+      "answer": "D",
+      "explanation_vi": "Người đàn ông nói in lại thì 'with the rush fee that would take you over budget' (cộng phí làm gấp sẽ vượt ngân sách), rồi đề nghị dán nhãn. Vậy nhãn dán là cách để không vượt ngân sách. 'over budget' được nói ngược lại thành 'within budget'.",
+      "full_sentence_vi": "Hỏi: Vì sao người đàn ông đề nghị dùng nhãn dán? Đáp: Để giữ chi phí trong ngân sách. Câu chốt: 'Chúng tôi có thể in một đợt khác, nhưng cộng phí làm gấp thì chị sẽ vượt ngân sách. Hay là che số đó bằng nhãn in nhỏ?'",
       "options_vi": [
-        "A. 2 giờ 30 chiều -> ĐÚNG: khung giờ cũ của buổi Composting, nay dành cho Urban Farming",
-        "B. 1 giờ chiều -> SAI: bẫy lớn nhất, đây là giờ in sẵn trước khi đổi chỗ",
-        "C. 3 giờ 30 chiều -> SAI: giờ uống trà (Tea)",
-        "D. 4 giờ chiều -> SAI: giờ phát biểu bế mạc (Closing Remarks)"
+        "A. Làm chữ to hơn. Sai: không ai nói về cỡ chữ.",
+        "B. Quảng cáo dịch vụ mới (advertise = quảng cáo). Sai: chỉ cần che số cũ.",
+        "C. Tận dụng vật tư còn thừa (leftover supplies = vật tư thừa). Sai: không nhắc tới.",
+        "D. Giữ chi phí trong ngân sách (within budget = trong ngân sách). Đúng: tránh phí in gấp."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "swap A with B (Graphic Question)",
-        "meaning": "hoán đổi A và B cho nhau: A lấy giờ/chỗ của B, B lấy giờ/chỗ của A",
-        "example": "We're swapping her talk with the composting demonstration.",
-        "trap": "Nghe 'swap / switch / trade places' thì KHÔNG lấy giờ ở dòng được hỏi, mà lấy giờ ở dòng của buổi bị đổi cùng."
+        "term": "over budget / within budget",
+        "meaning": "vượt ngân sách / trong ngân sách",
+        "example": "The rush fee would take us over budget.",
+        "trap": "Mẫu 'We could ..., but ...': vế sau 'but' là lý do không chọn cách đó, cũng là đáp án cho câu hỏi Why."
       }
     },
     {
       "num": 3,
-      "part": "part4",
+      "part": "part3",
       "tag": "part3_4_gist_detail",
       "band": 650,
       "hide_option_text_until_submit": false,
-      "prompt": "What are volunteers asked to do before the demonstration?",
+      "prompt": "What will the man most likely do next?",
       "options": [
-        "A. Collect train tickets",
-        "B. Print new schedules",
-        "C. Welcome a guest at the station",
-        "D. Gather beside a storage shed"
+        "A. Attend a health fair",
+        "B. Reprint all the brochures",
+        "C. Send a design for review",
+        "D. Confirm a phone appointment"
       ],
-      "answer": "D",
-      "explanation_vi": "Câu chốt: 'If you've signed up to help with the demonstration, please meet me by the tool shed fifteen minutes before it starts'. Người 'signed up to help' chính là 'volunteers'. 'meet by the tool shed' được diễn đạt lại thành 'gather beside a storage shed'.",
-      "full_sentence_vi": "Hỏi: Tình nguyện viên được yêu cầu làm gì trước buổi trình diễn? — Tập trung bên cạnh nhà kho. Câu chốt bài nghe: 'Nếu bạn đã đăng ký giúp buổi trình diễn, vui lòng gặp tôi cạnh kho dụng cụ mười lăm phút trước khi bắt đầu.'",
+      "answer": "C",
+      "explanation_vi": "Người đàn ông nói 'I'll send you a digital preview in the next ten minutes'. 'I'll' cộng mốc thời gian gần là việc làm tiếp theo. 'digital preview' (bản xem trước) được diễn đạt lại thành 'a design for review' (mẫu để duyệt).",
+      "full_sentence_vi": "Hỏi: Người đàn ông có thể sẽ làm gì tiếp theo? Đáp: Gửi mẫu thiết kế để duyệt. Câu chốt: 'Tôi sẽ gửi chị bản xem trước trong mười phút nữa.'",
       "options_vi": [
-        "A. Thu vé tàu -> SAI: bẫy từ 'train', tàu chỉ liên quan đến diễn giả",
-        "B. In lịch mới -> SAI: bẫy từ 'printed', giờ in sẵn vẫn giữ nguyên",
-        "C. Đón khách ở nhà ga -> SAI: không ai được giao việc này",
-        "D. Tập trung cạnh nhà kho (gather = tập trung, beside = bên cạnh, shed = nhà kho nhỏ) -> ĐÚNG"
+        "A. Dự hội chợ sức khỏe (health fair). Sai: đó là việc của Mira vào thứ Bảy.",
+        "B. In lại toàn bộ tờ giới thiệu (reprint = in lại). Sai: họ đã chọn dán nhãn.",
+        "C. Gửi mẫu thiết kế để duyệt (review = xem xét). Đúng: 'send you a digital preview'.",
+        "D. Xác nhận cuộc hẹn qua điện thoại (appointment = cuộc hẹn). Sai: không có cuộc hẹn nào."
       ],
       "key_vocab": {
         "type": "collocation",
-        "term": "meet by the tool shed ≈ gather beside a storage shed",
-        "meaning": "tập trung bên cạnh kho dụng cụ (by = beside = bên cạnh; shed = nhà kho nhỏ)",
-        "example": "Please meet me by the tool shed fifteen minutes before it starts.",
-        "trap": "'by' + địa điểm nghĩa là 'bên cạnh', không phải 'bởi' hay 'trước lúc'."
+        "term": "digital preview ≈ a design for review",
+        "meaning": "bản xem trước gửi qua máy tính, tức là mẫu để khách duyệt",
+        "example": "I'll send you a digital preview in the next ten minutes.",
+        "trap": "Câu hỏi 'What will the man do next?': bám vào câu 'I'll ...' của chính người đàn ông, đừng lấy việc của người kia."
       }
     }
   ]

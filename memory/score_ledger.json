@@ -13,7 +13,7 @@
   },
   "current_evaluation": {
     "status": "OFFICIAL_ESTIMATE",
-    "listening_count": 58,
+    "listening_count": 64,
     "reading_count": 44,
     "listening_required_prelim": 12,
     "reading_required_prelim": 16,
@@ -21,10 +21,10 @@
     "reading_required_official": 20,
     "listening_parts_covered": 4,
     "reading_parts_covered": 3,
-    "listening_estimate": 325,
+    "listening_estimate": 320,
     "reading_estimate": 350,
-    "total_estimate": 675,
-    "confidence_band": "655 - 695 (±20)",
+    "total_estimate": 670,
+    "confidence_band": "650 - 690 (±20)",
     "gap_to_650": 0,
     "reason": "Điểm ước tính chính thức theo trọng số ETS, đã hiệu chỉnh độ khó câu hỏi và khấu trừ câu phân vân/đoán (?)."
   },
@@ -942,6 +942,60 @@
       "date": "2026-12-30",
       "exam_id": "L650-P4",
       "part": "part4",
+      "tag": "part3_4_gist_detail",
+      "band": 650,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "L650-P3",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 650,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "L650-P3",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 650,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "L650-P3",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 650,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "L650-P3",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 650,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "L650-P3",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 650,
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "L650-P3",
+      "part": "part3",
       "tag": "part3_4_gist_detail",
       "band": 650,
       "correct": true,
