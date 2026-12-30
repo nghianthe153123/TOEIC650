@@ -897,6 +897,19 @@
       "next_review_date": "2026-12-31",
       "created_at": "2026-12-30",
       "review_history": []
+    },
+    {
+      "id": "VOC-042",
+      "type": "vocab",
+      "term": "receipt",
+      "meaning_vi": "Từ/cấu trúc lưu trực tiếp từ Phòng Thi CBT (kiểm tra vào ngày mai)",
+      "example_toeic": "",
+      "trap_note": "",
+      "source": "user_saved",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": []
     }
   ]
 }

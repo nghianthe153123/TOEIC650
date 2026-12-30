@@ -1,6 +1,6 @@
 {
-  "exam_id": "CLONE-R5-07",
-  "title": "Đọc Part 5 — Luyện lại lỗi đề trước",
+  "exam_id": "CLONE-R5-08",
+  "title": "Đọc Part 5 — Liên từ và rút gọn V-ing/V-ed",
   "initial_tab": "exam",
   "instructions": "6 câu điền từ. Chưa chắc thì bấm Phân vân (?).",
   "time_limit_sec": 240,
@@ -10,61 +10,61 @@
     {
       "num": 1,
       "part": "part5",
-      "tag": "relative_clauses_participles",
+      "tag": "prepositions_conjunctions",
       "band": 550,
-      "prompt": "The training sessions _______ by the new manager start at nine o'clock.",
+      "prompt": "_______ the tickets were expensive, the concert sold out in one day.",
       "options": [
-        "A. organize",
-        "B. organized",
-        "C. organizing",
-        "D. organization"
+        "A. Despite",
+        "B. Although",
+        "C. Because of",
+        "D. Instead of"
       ],
       "answer": "B",
-      "explanation_vi": "Câu đã có động từ chính là 'start', nên chỗ trống chỉ bổ nghĩa cho 'training sessions'. Buổi đào tạo được quản lý tổ chức (bị động, có 'by'), nên dùng V-ed: 'sessions that are organized by' rút gọn thành 'sessions organized by'.",
-      "full_sentence_vi": "Các buổi đào tạo do quản lý mới tổ chức bắt đầu lúc chín giờ.",
+      "explanation_vi": "Sau chỗ trống là mệnh đề có chủ ngữ và động từ (the tickets were), nên cần liên từ. Trong bốn đáp án chỉ có 'Although' là liên từ. Nghĩa cũng hợp: vé đắt nhưng vẫn bán hết.",
+      "full_sentence_vi": "Mặc dù vé đắt, buổi hòa nhạc đã bán hết vé trong một ngày.",
       "options_vi": [
-        "A. organize: tổ chức (động từ chính). Sai: câu đã có động từ chính 'start'.",
-        "B. organized: được tổ chức (bị động). Đúng.",
-        "C. organizing: đang tổ chức (chủ động). Sai: buổi đào tạo không tự tổ chức, và sau chỗ trống có 'by'.",
-        "D. organization: tổ chức, công ty (danh từ). Sai từ loại.",
-        "Từ khác: training session = buổi đào tạo, manager = quản lý."
+        "A. Despite: mặc dù. Sai: đúng nghĩa nhưng chỉ đi với danh từ hoặc V-ing.",
+        "B. Although: mặc dù. Đúng: đi với mệnh đề.",
+        "C. Because of: bởi vì. Sai: đi với danh từ.",
+        "D. Instead of: thay vì. Sai: đi với danh từ hoặc V-ing.",
+        "Từ khác: expensive = đắt, concert = buổi hòa nhạc, sell out = bán hết."
       ],
       "key_vocab": {
         "type": "grammar",
-        "term": "N + V-ed + by (rút gọn mệnh đề bị động)",
-        "meaning": "danh từ + phân từ quá khứ + by: cái gì được ai làm",
-        "example": "The training sessions organized by the new manager start at nine.",
-        "trap": "Tìm động từ chính trước. Nếu câu đã có động từ chính và sau chỗ trống có 'by' thì chọn V-ed."
+        "term": "although + mệnh đề / despite + danh từ",
+        "meaning": "đều nghĩa là 'mặc dù', khác nhau ở phần đứng sau",
+        "example": "Although the tickets were expensive, the concert sold out.",
+        "trap": "Đừng chọn theo nghĩa vội. Thấy chủ ngữ + động từ phía sau thì chọn although, chỉ có danh từ thì chọn despite."
       }
     },
     {
       "num": 2,
       "part": "part5",
-      "tag": "vocab_business_collocation",
+      "tag": "relative_clauses_participles",
       "band": 550,
-      "prompt": "Because the project was delayed, the company _______ Mr. Park's contract by three months.",
+      "prompt": "The road _______ to the airport is closed this week.",
       "options": [
-        "A. extended",
-        "B. expanded",
-        "C. enlarged",
-        "D. widened"
+        "A. leading",
+        "B. leads",
+        "C. led",
+        "D. lead"
       ],
       "answer": "A",
-      "explanation_vi": "'contract' (hợp đồng) gắn với thời gian, và 'by three months' cho biết thêm bao lâu. Kéo dài về thời gian thì dùng 'extend'.",
-      "full_sentence_vi": "Vì dự án bị chậm, công ty đã gia hạn hợp đồng của ông Park thêm ba tháng.",
+      "explanation_vi": "Câu đã có động từ chính là 'is closed', nên chỗ trống không thể là động từ chính nữa. Con đường tự dẫn đến sân bay (chủ động), nên 'the road that leads to' rút gọn thành 'the road leading to'.",
+      "full_sentence_vi": "Con đường dẫn đến sân bay bị đóng trong tuần này.",
       "options_vi": [
-        "A. extended: gia hạn, kéo dài (thời gian). Đúng.",
-        "B. expanded: mở rộng (quy mô, thị trường). Sai: không đi với thời hạn hợp đồng.",
-        "C. enlarged: phóng to (ảnh, kích thước). Sai.",
-        "D. widened: nới rộng (đường, cửa). Sai: chỉ bề ngang.",
-        "Từ khác: delay = làm chậm, contract = hợp đồng."
+        "A. leading: dẫn đến (chủ động). Đúng.",
+        "B. leads: dẫn đến (động từ chính). Sai: câu đã có động từ chính 'is closed'.",
+        "C. led: được dẫn (bị động). Sai: con đường tự dẫn đi, không có 'by'.",
+        "D. lead: dẫn đến (động từ chính). Sai: câu đã có động từ chính, và 'road' là số ít.",
+        "Từ khác: airport = sân bay, closed = bị đóng."
       ],
       "key_vocab": {
-        "type": "collocation",
-        "term": "extend a contract",
-        "meaning": "gia hạn hợp đồng",
-        "example": "The company extended his contract by three months.",
-        "trap": "Có mốc thời gian như 'by three months' thì chọn extend. expand đi với quy mô, enlarge đi với kích thước."
+        "type": "grammar",
+        "term": "N + V-ing (rút gọn mệnh đề chủ động)",
+        "meaning": "danh từ + V-ing: người hoặc vật tự làm hành động đó",
+        "example": "The road leading to the airport is closed.",
+        "trap": "Bước 1: tìm động từ chính. Đã có rồi thì loại mọi đáp án là động từ chính. Bước 2: tự làm thì V-ing, được làm thì V-ed."
       }
     },
     {
@@ -72,29 +72,29 @@
       "part": "part5",
       "tag": "prepositions_conjunctions",
       "band": 550,
-      "prompt": "Visitors may take photos in the museum _______ they do not use a flash.",
+      "prompt": "The morning flight was canceled _______ heavy snow.",
       "options": [
-        "A. because of",
-        "B. as long as",
-        "C. instead of",
-        "D. in spite of"
+        "A. because",
+        "B. although",
+        "C. because of",
+        "D. as long as"
       ],
-      "answer": "B",
-      "explanation_vi": "Sau chỗ trống là mệnh đề có chủ ngữ và động từ (they do not use), nên cần liên từ. Ba đáp án có đuôi 'of' chỉ đi với danh từ hoặc V-ing. 'as long as' nghĩa là 'miễn là', giống 'provided that'.",
-      "full_sentence_vi": "Khách tham quan được chụp ảnh trong bảo tàng miễn là họ không dùng đèn flash.",
+      "answer": "C",
+      "explanation_vi": "Sau chỗ trống chỉ có cụm danh từ 'heavy snow', không có động từ. Vì vậy cần giới từ. 'because of' + danh từ nghĩa là 'vì'.",
+      "full_sentence_vi": "Chuyến bay buổi sáng đã bị hủy vì tuyết rơi dày.",
       "options_vi": [
-        "A. because of: bởi vì. Sai: đi với danh từ, không đi với mệnh đề.",
-        "B. as long as: miễn là. Đúng: đi với mệnh đề và hợp nghĩa.",
-        "C. instead of: thay vì. Sai: đi với danh từ hoặc V-ing.",
-        "D. in spite of: mặc dù. Sai: đi với danh từ hoặc V-ing.",
-        "Từ khác: visitor = khách tham quan, museum = bảo tàng."
+        "A. because: bởi vì. Sai: đúng nghĩa nhưng phải đi với mệnh đề.",
+        "B. although: mặc dù. Sai: đi với mệnh đề và sai nghĩa.",
+        "C. because of: bởi vì. Đúng: đi với danh từ.",
+        "D. as long as: miễn là. Sai: đi với mệnh đề và sai nghĩa.",
+        "Từ khác: flight = chuyến bay, cancel = hủy, heavy snow = tuyết rơi dày."
       ],
       "key_vocab": {
         "type": "grammar",
-        "term": "as long as + mệnh đề",
-        "meaning": "miễn là, với điều kiện là (giống 'provided that')",
-        "example": "You may use this room as long as you clean it afterward.",
-        "trap": "Nhìn sau chỗ trống: có chủ ngữ + động từ thì loại mọi đáp án có đuôi 'of'."
+        "term": "because + mệnh đề / because of + danh từ",
+        "meaning": "đều nghĩa là 'bởi vì', khác nhau ở phần đứng sau",
+        "example": "The flight was canceled because of heavy snow.",
+        "trap": "Phía sau không có động từ thì chọn đáp án có 'of'. Có chủ ngữ + động từ thì chọn because."
       }
     },
     {
@@ -102,29 +102,29 @@
       "part": "part5",
       "tag": "relative_clauses_participles",
       "band": 550,
-      "prompt": "Passengers _______ to Osaka should go to Gate 12 immediately.",
+      "prompt": "Employees _______ in the new building must wear an ID card.",
       "options": [
-        "A. travel",
-        "B. traveled",
-        "C. traveling",
-        "D. travels"
+        "A. work",
+        "B. worked",
+        "C. works",
+        "D. working"
       ],
-      "answer": "C",
-      "explanation_vi": "Câu đã có động từ chính là 'should go'. Hành khách tự đi (chủ động), nên rút gọn 'passengers who are traveling' thành 'passengers traveling'. Không có 'by' và chủ thể tự làm thì dùng V-ing.",
-      "full_sentence_vi": "Hành khách đi Osaka cần đến Cổng 12 ngay.",
+      "answer": "D",
+      "explanation_vi": "Câu đã có động từ chính là 'must wear'. Nhân viên tự làm việc (chủ động), nên 'employees who work' rút gọn thành 'employees working'.",
+      "full_sentence_vi": "Nhân viên làm việc trong tòa nhà mới phải đeo thẻ nhân viên.",
       "options_vi": [
-        "A. travel: đi lại (động từ chính). Sai: câu đã có động từ chính 'should go'.",
-        "B. traveled: đã đi. Sai: V-ed ở đây mang nghĩa bị động, mà hành khách tự đi.",
-        "C. traveling: đang đi (chủ động). Đúng.",
-        "D. travels: đi lại (động từ chia ngôi ba số ít). Sai: câu đã có động từ chính.",
-        "Từ khác: passenger = hành khách, gate = cổng, immediately = ngay lập tức."
+        "A. work: làm việc (động từ chính). Sai: câu đã có động từ chính 'must wear'.",
+        "B. worked: V-ed mang nghĩa bị động khi rút gọn. Sai: nhân viên tự làm việc.",
+        "C. works: làm việc (động từ chính, số ít). Sai: câu đã có động từ chính.",
+        "D. working: làm việc (chủ động). Đúng.",
+        "Từ khác: employee = nhân viên, wear = đeo, mặc, ID card = thẻ nhân viên."
       ],
       "key_vocab": {
         "type": "grammar",
         "term": "N + V-ing (rút gọn mệnh đề chủ động)",
         "meaning": "danh từ + V-ing: người hoặc vật tự làm hành động đó",
-        "example": "Passengers traveling to Osaka should go to Gate 12.",
-        "trap": "Hỏi: danh từ tự làm hay được làm? Tự làm thì V-ing, được làm (thường có 'by') thì V-ed."
+        "example": "Employees working in the new building must wear an ID card.",
+        "trap": "Thấy 'must, should, will + động từ' ở phía sau thì đó là động từ chính, chỗ trống phải là V-ing hoặc V-ed."
       }
     },
     {
@@ -132,59 +132,59 @@
       "part": "part5",
       "tag": "relative_clauses_participles",
       "band": 550,
-      "prompt": "Customers _______ packages arrive late will receive a gift card.",
+      "prompt": "The report _______ by the sales team contains several errors.",
       "options": [
-        "A. who",
-        "B. which",
-        "C. whom",
-        "D. whose"
+        "A. writing",
+        "B. written",
+        "C. writes",
+        "D. wrote"
       ],
-      "answer": "D",
-      "explanation_vi": "Ngay sau chỗ trống là danh từ 'packages', và đó là gói hàng của khách. Quan hệ sở hữu thì dùng 'whose' + danh từ.",
-      "full_sentence_vi": "Những khách hàng có gói hàng đến trễ sẽ nhận được một thẻ quà tặng.",
+      "answer": "B",
+      "explanation_vi": "Câu đã có động từ chính là 'contains'. Báo cáo được đội bán hàng viết (bị động, có 'by'), nên dùng phân từ quá khứ. Động từ 'write' bất quy tắc: write, wrote, written.",
+      "full_sentence_vi": "Bản báo cáo do đội bán hàng viết có vài lỗi sai.",
       "options_vi": [
-        "A. who: người mà (làm chủ ngữ). Sai: sau 'who' phải là động từ, ở đây là danh từ.",
-        "B. which: cái mà. Sai: 'customers' là người.",
-        "C. whom: người mà (làm tân ngữ). Sai: 'packages arrive' đã đủ, không thiếu tân ngữ.",
-        "D. whose: của người đó. Đúng: whose + danh từ 'packages'.",
-        "Từ khác: package = gói hàng, receive = nhận, gift card = thẻ quà tặng."
+        "A. writing: đang viết (chủ động). Sai: báo cáo không tự viết, và sau chỗ trống có 'by'.",
+        "B. written: được viết (bị động). Đúng.",
+        "C. writes: viết (động từ chính). Sai: câu đã có động từ chính 'contains'.",
+        "D. wrote: đã viết (quá khứ đơn, động từ chính). Sai: rút gọn bị động phải dùng cột 3 'written'.",
+        "Từ khác: sales team = đội bán hàng, contain = chứa, có, several = vài, error = lỗi."
       ],
       "key_vocab": {
         "type": "grammar",
-        "term": "whose + danh từ",
-        "meaning": "của người đó / của cái đó (chỉ sở hữu)",
-        "example": "Customers whose packages arrive late will receive a gift card.",
-        "trap": "Nhìn từ ngay sau chỗ trống: động từ thì chọn who, danh từ không có mạo từ thì chọn whose."
+        "term": "N + V-ed + by (rút gọn mệnh đề bị động)",
+        "meaning": "danh từ + phân từ quá khứ + by: cái gì được ai làm",
+        "example": "The report written by the sales team contains several errors.",
+        "trap": "Động từ bất quy tắc phải lấy cột 3: written, chosen, made, sent. Đừng chọn cột 2 như 'wrote'."
       }
     },
     {
       "num": 6,
       "part": "part5",
-      "tag": "verb_tense_voice",
-      "band": 650,
-      "prompt": "By the time the new store opens next month, the workers _______ all the shelves.",
+      "tag": "prepositions_conjunctions",
+      "band": 550,
+      "prompt": "Customers can return the shoes _______ they have the receipt.",
       "options": [
-        "A. will have installed",
-        "B. installed",
-        "C. had installed",
-        "D. have installed"
+        "A. as long as",
+        "B. despite",
+        "C. because of",
+        "D. in addition to"
       ],
       "answer": "A",
-      "explanation_vi": "'By the time' + hiện tại đơn (opens next month) là một mốc ở tương lai. Việc lắp kệ sẽ xong trước mốc đó nên dùng tương lai hoàn thành: will have + V3.",
-      "full_sentence_vi": "Khi cửa hàng mới mở cửa vào tháng sau, các công nhân sẽ lắp xong tất cả các kệ.",
+      "explanation_vi": "Sau chỗ trống là mệnh đề (they have), nên cần liên từ. 'as long as' nghĩa là 'miễn là', nêu điều kiện để được trả hàng. Ba đáp án còn lại chỉ đi với danh từ hoặc V-ing.",
+      "full_sentence_vi": "Khách hàng có thể trả lại giày miễn là họ có hóa đơn.",
       "options_vi": [
-        "A. will have installed: tương lai hoàn thành. Đúng: xong trước lúc cửa hàng mở.",
-        "B. installed: quá khứ đơn. Sai: mốc là 'next month', chưa xảy ra.",
-        "C. had installed: quá khứ hoàn thành. Sai: chỉ dùng khi sau 'By the time' là quá khứ (opened).",
-        "D. have installed: hiện tại hoàn thành. Sai: không dùng cho mốc tương lai.",
-        "Từ khác: install = lắp đặt, shelf / shelves = kệ, giá để hàng."
+        "A. as long as: miễn là. Đúng: đi với mệnh đề và hợp nghĩa.",
+        "B. despite: mặc dù. Sai: đi với danh từ hoặc V-ing.",
+        "C. because of: bởi vì. Sai: đi với danh từ.",
+        "D. in addition to: ngoài ra còn. Sai: đi với danh từ hoặc V-ing.",
+        "Từ khác: return = trả lại, receipt = hóa đơn, biên lai."
       ],
       "key_vocab": {
         "type": "grammar",
-        "term": "By the time + hiện tại đơn, will have + V3",
-        "meaning": "đến lúc việc A xảy ra thì việc B sẽ đã xong",
-        "example": "By the time the store opens, we will have installed the shelves.",
-        "trap": "Nhìn động từ sau 'By the time': opens thì 'will have + V3', opened thì 'had + V3'."
+        "term": "as long as + mệnh đề",
+        "meaning": "miễn là, với điều kiện là (giống 'provided that')",
+        "example": "Customers can return the shoes as long as they have the receipt.",
+        "trap": "Nhìn sau chỗ trống: có chủ ngữ + động từ thì loại despite và mọi đáp án có đuôi 'of' hoặc 'to'."
       }
     }
   ]

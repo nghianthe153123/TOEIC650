@@ -22,14 +22,14 @@
     "completed": true,
     "listening_completed": 58,
     "listening_required": 12,
-    "reading_completed": 56,
+    "reading_completed": 62,
     "reading_required": 16,
     "parts_covered": {
       "part1": 3,
       "part2": 24,
       "part3": 17,
       "part4": 14,
-      "part5": 46,
+      "part5": 52,
       "part6": 4,
       "part7": 6
     }
@@ -70,8 +70,8 @@
     "part5": {
       "name": "Incomplete Sentences",
       "weight_in_section": 0.3,
-      "attempts": 46,
-      "correct": 29,
+      "attempts": 52,
+      "correct": 35,
       "uncertain": 2,
       "mastery": "developing"
     },
@@ -132,19 +132,19 @@
     "prepositions_conjunctions": {
       "label": "Giới từ & Liên từ (Although/Despite...)",
       "category": "grammar",
-      "attempts": 4,
-      "correct": 2,
+      "attempts": 7,
+      "correct": 5,
       "uncertain": 0,
-      "status": "weak",
+      "status": "developing",
       "last_practiced": "2026-12-30"
     },
     "relative_clauses_participles": {
       "label": "Mệnh đề quan hệ & Rút gọn phân từ",
       "category": "grammar",
-      "attempts": 6,
-      "correct": 3,
+      "attempts": 9,
+      "correct": 6,
       "uncertain": 0,
-      "status": "weak",
+      "status": "developing",
       "last_practiced": "2026-12-30"
     },
     "gerunds_infinitives": {
@@ -236,15 +236,9 @@
     "Part 2: Câu hỏi Wh- (Who/When/Where/Why/How) (2/2)",
     "Part 7: Suy luận & Đồng nghĩa trong ngữ cảnh (2/2)"
   ],
-  "weaknesses": [
-    "Giới từ & Liên từ (Although/Despite...) (Đúng 2/4, Phân vân 0)",
-    "Mệnh đề quan hệ & Rút gọn phân từ (Đúng 3/6, Phân vân 0)"
-  ],
+  "weaknesses": [],
   "next_session_plan": {
-    "focus": "Vừa hoàn thành \"Đọc Part 5 — Luyện lại lỗi đề trước\" (4/6). Lượt tới cần giao bài tương tự củng cố: prepositions_conjunctions, relative_clauses_participles.",
-    "pending_drill_tags": [
-      "prepositions_conjunctions",
-      "relative_clauses_participles"
-    ]
+    "focus": "Vừa hoàn thành xuất sắc \"Đọc Part 5 — Liên từ và rút gọn V-ing/V-ed\" (6/6). Lượt tới nâng độ khó hoặc sang chặng tiếp theo.",
+    "pending_drill_tags": []
   }
 }

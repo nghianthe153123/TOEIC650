@@ -3,10 +3,9 @@
 - **Cập nhật lần cuối**: `2026-12-30`
 - **Mục tiêu**: **TOEIC 650+** (Listening ~345 | Reading ~305) — Giao diện Phòng Thi Tương Tác Trực Tiếp (CBT)
 - **Giai đoạn hiện tại**: `ADAPTIVE_TRAINING`
-- **Đánh giá điểm hiện tại**: **🎯 ĐIỂM ƯỚC TÍNH CÔNG TÂM: 660 / 990** (Khoảng tin cậy: `640 - 680 (±20)`)
-  - Listening: `330 / 495` (58 câu) | Reading: `330 / 495` (56 câu)
+- **Đánh giá điểm hiện tại**: **🎯 ĐIỂM ƯỚC TÍNH CÔNG TÂM: 680 / 990** (Khoảng tin cậy: `660 - 700 (±20)`)
+  - Listening: `330 / 495` (58 câu) | Reading: `350 / 495` (62 câu)
   - Khoảng cách tới mục tiêu 650: `0` điểm
-  - Đã trừ vì phong độ gần đây kém: Nghe `-0` | Đọc `-15` (hết trừ khi làm tốt trở lại)
 
 ## 🧠 Đặc điểm & Yêu cầu Giải thích của Học viên
 - Từ vựng hiện còn khá yếu và dễ hoang mang/mất bình tĩnh khi gặp từ không biết trong đề.
@@ -14,7 +13,7 @@
 
 ## 🎯 Kế hoạch & Bàn giao cho Phiên học Tiếp theo
 1. **Ôn tập SRS đến hạn hôm nay**: `0` mục cần đưa vào đề thi kiểm tra độ thuần thục.
-2. **Trọng tâm bàn giao từ phiên trước**: Vừa hoàn thành "Đọc Part 5 — Luyện lại lỗi đề trước" (4/6). Lượt tới cần giao bài tương tự củng cố: prepositions_conjunctions, relative_clauses_participles.
+2. **Trọng tâm bàn giao từ phiên trước**: Vừa hoàn thành xuất sắc "Đọc Part 5 — Liên từ và rút gọn V-ing/V-ed" (6/6). Lượt tới nâng độ khó hoặc sang chặng tiếp theo.
 
 ## 💪 Điểm mạnh đã xác nhận
 - Từ loại (N/V/Adj/Adv) (2/2)
@@ -24,8 +23,7 @@
 - Part 7: Suy luận & Đồng nghĩa trong ngữ cảnh (2/2)
 
 ## ⚠️ Điểm yếu & Lỗ hổng ưu tiên rèn luyện
-- Giới từ & Liên từ (Although/Despite...) (Đúng 2/4, Phân vân 0)
-- Mệnh đề quan hệ & Rút gọn phân từ (Đúng 3/6, Phân vân 0)
+- *(Chưa phát hiện lỗ hổng lớn — tiếp tục làm đề tương tác để phân hóa)*
 
 ## 📌 Kho Từ vựng & Ngữ pháp cần ôn (SRS Vault)
-- Tổng số mục đã lưu: `50` | Đến hạn ôn hôm nay: `0` | Đã thành thạo: `0`
+- Tổng số mục đã lưu: `51` | Đến hạn ôn hôm nay: `0` | Đã thành thạo: `0`
