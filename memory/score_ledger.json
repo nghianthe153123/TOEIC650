@@ -21,10 +21,10 @@
     "reading_required_official": 20,
     "listening_parts_covered": 4,
     "reading_parts_covered": 3,
-    "listening_estimate": 320,
+    "listening_estimate": 330,
     "reading_estimate": 345,
-    "total_estimate": 665,
-    "confidence_band": "645 - 685 (±20)",
+    "total_estimate": 675,
+    "confidence_band": "655 - 695 (±20)",
     "gap_to_650": 0,
     "recent_form_penalty": {
       "listening": 0,
@@ -1732,6 +1732,33 @@
       "tag": "part3_4_gist_detail",
       "band": 650,
       "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P3-CLONE-12",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 550,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P3-CLONE-12",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 650,
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "LIS-P3-CLONE-12",
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 650,
+      "correct": true,
       "uncertain": false
     }
   ],
