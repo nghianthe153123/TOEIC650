@@ -1,6 +1,6 @@
 {
-  "exam_id": "L550-P4",
-  "title": "Nghe Part 4 — Lời nhắn từ quản lý tòa nhà",
+  "exam_id": "LIS-P4-CLONE-03",
+  "title": "Nghe Part 4 — Lời nhắn từ câu lạc bộ thể thao",
   "initial_tab": "exam",
   "instructions": "Đọc trước 3 câu hỏi rồi bấm phát audio. Chưa chắc thì bấm Phân vân (?).",
   "time_limit_sec": 180,
@@ -8,27 +8,32 @@
     {
       "speaker": "N",
       "text": "Questions 1 through 3 refer to the following telephone message.",
+      "pause_ms": 1000
+    },
+    {
+      "speaker": "F",
+      "text": "Hello. This is a message for all members of the Sunny Sports Club.",
       "pause_ms": 900
     },
     {
       "speaker": "F",
-      "text": "Good afternoon, residents of Birch Court. This is a message from your building manager.",
-      "pause_ms": 500
+      "text": "The yoga class on Tuesday has been postponed.",
+      "pause_ms": 900
     },
     {
       "speaker": "F",
-      "text": "A technician will be here on Friday to replace a part in the east elevator. The work was originally scheduled for Thursday, but the part won't arrive until Thursday evening.",
-      "pause_ms": 500
+      "text": "The teacher is sick, so the class will be on Thursday.",
+      "pause_ms": 900
     },
     {
       "speaker": "F",
-      "text": "While the repairs are in progress, please use the elevator near the laundry room.",
-      "pause_ms": 500
+      "text": "If you want to join the class, please call us in advance.",
+      "pause_ms": 900
     },
     {
       "speaker": "F",
-      "text": "If you need help moving heavy items that day, call the front desk in advance so we can arrange assistance.",
-      "pause_ms": 500
+      "text": "We only have twenty places. Thank you.",
+      "pause_ms": 700
     }
   ],
   "passage": null,
@@ -37,62 +42,62 @@
       "num": 1,
       "part": "part4",
       "tag": "part3_4_gist_detail",
-      "band": 550,
+      "band": 450,
       "hide_option_text_until_submit": false,
       "prompt": "Who is the message intended for?",
       "options": [
-        "A. People living in a building",
-        "B. Elevator technicians",
-        "C. New managers",
-        "D. Delivery drivers"
+        "A. Yoga teachers",
+        "B. Doctors",
+        "C. Club members",
+        "D. Building residents"
       ],
-      "answer": "A",
-      "explanation_vi": "Câu hỏi lời nhắn dành cho ai thì nghe lời chào đầu tiên: 'Good afternoon, residents of Birch Court'. 'residents' (cư dân) được nói lại thành 'people living in a building'. Quản lý tòa nhà là người nói, không phải người nghe.",
-      "full_sentence_vi": "Lời nhắn dành cho ai? Những người sống trong tòa nhà. Câu chốt: 'Good afternoon, residents of Birch Court' (Xin chào cư dân tòa nhà Birch Court).",
+      "answer": "C",
+      "explanation_vi": "'intended for' nghĩa là 'dành cho'. Nghe câu chào đầu bài: 'This is a message for all members of the Sunny Sports Club'. Sau 'for' là người nhận lời nhắn: các thành viên của câu lạc bộ.",
+      "full_sentence_vi": "Lời nhắn dành cho ai? Thành viên câu lạc bộ. Câu chốt: 'This is a message for all members of the Sunny Sports Club' (Đây là lời nhắn cho tất cả thành viên Câu lạc bộ Thể thao Sunny).",
       "options_vi": [
-        "A. Những người sống trong tòa nhà. Đúng.",
-        "B. Thợ sửa thang máy. Sai: thợ là người sẽ đến sửa.",
-        "C. Quản lý mới. Sai: quản lý là người nói.",
-        "D. Tài xế giao hàng. Sai: bài chỉ nói một linh kiện sẽ được giao đến.",
-        "Từ khác: intended for = dành cho, elevator = thang máy, technician = thợ kỹ thuật."
+        "A. Giáo viên yoga. Sai: giáo viên là người bị ốm, không phải người nghe.",
+        "B. Bác sĩ. Sai: bài không nhắc đến.",
+        "C. Thành viên câu lạc bộ. Đúng.",
+        "D. Cư dân tòa nhà. Sai: đây là câu lạc bộ thể thao, không phải tòa nhà ở.",
+        "Từ khác: member = thành viên, club = câu lạc bộ."
       ],
       "key_vocab": {
-        "type": "vocab",
-        "term": "resident",
-        "meaning": "(n) cư dân, người sống ở một nơi",
-        "example": "All residents of the building must use the west entrance.",
-        "trap": "Câu hỏi 'Who is the message for?': nghe lời chào đầu bài, đừng nhầm người nói với người nghe."
+        "type": "collocation",
+        "term": "be intended for + người",
+        "meaning": "dành cho ai",
+        "example": "This message is intended for club members.",
+        "trap": "Cách nhớ: bỏ chữ 'intended' đi vẫn hiểu: 'Who is the message for?'. Nghe lời chào đầu bài."
       }
     },
     {
       "num": 2,
       "part": "part4",
       "tag": "part3_4_gist_detail",
-      "band": 550,
+      "band": 450,
       "hide_option_text_until_submit": false,
-      "prompt": "Why was the work postponed?",
+      "prompt": "Why was the class postponed?",
       "options": [
-        "A. The manager is away.",
-        "B. A required part will arrive late.",
-        "C. The laundry room is closed.",
-        "D. A technician is ill."
+        "A. The teacher is ill.",
+        "B. The club is closed.",
+        "C. The room is too small.",
+        "D. Few people joined."
       ],
-      "answer": "B",
-      "explanation_vi": "Lý do nằm sau 'but': 'The work was originally scheduled for Thursday, but the part won't arrive until Thursday evening'. 'won't arrive until' nghĩa là mãi đến lúc đó mới tới. 'part' ở đây là linh kiện.",
-      "full_sentence_vi": "Vì sao việc sửa chữa bị hoãn? Vì một linh kiện cần dùng đến muộn. Câu chốt: 'The work was originally scheduled for Thursday, but the part won't arrive until Thursday evening' (Việc sửa ban đầu được đặt lịch vào thứ Năm, nhưng đến tối thứ Năm linh kiện mới tới).",
+      "answer": "A",
+      "explanation_vi": "'postponed' nghĩa là 'bị hoãn'. Lý do đứng trước 'so': 'The teacher is sick, so the class will be on Thursday'. 'sick' và 'ill' cùng nghĩa là bị ốm.",
+      "full_sentence_vi": "Vì sao lớp học bị hoãn? Vì giáo viên bị ốm. Câu chốt: 'The teacher is sick, so the class will be on Thursday' (Giáo viên bị ốm, nên lớp học sẽ chuyển sang thứ Năm).",
       "options_vi": [
-        "A. Quản lý đi vắng. Sai: bài không nhắc đến.",
-        "B. Một linh kiện cần dùng đến muộn. Đúng.",
-        "C. Phòng giặt đóng cửa. Sai: phòng giặt chỉ dùng để chỉ vị trí thang máy khác.",
-        "D. Thợ kỹ thuật bị ốm. Sai: bài không nhắc đến.",
-        "Từ khác: postpone = hoãn lại, part = linh kiện, originally = ban đầu, replace = thay thế."
+        "A. Giáo viên bị ốm. Đúng: ill = sick.",
+        "B. Câu lạc bộ đóng cửa. Sai: bài không nhắc đến.",
+        "C. Phòng quá nhỏ. Sai: bài chỉ nói có hai mươi chỗ, không phải lý do hoãn.",
+        "D. Ít người tham gia. Sai: bài không nhắc đến.",
+        "Từ khác: sick / ill = bị ốm, class = lớp học, join = tham gia."
       ],
       "key_vocab": {
-        "type": "vocab",
-        "term": "postpone",
-        "meaning": "(v) hoãn lại, dời sang lúc sau",
-        "example": "The meeting was postponed until Friday.",
-        "trap": "Nghe 'originally scheduled for ..., but ...' thì biết lịch đã đổi. Lý do nằm ngay sau 'but'."
+        "type": "collocation",
+        "term": "sick ≈ ill",
+        "meaning": "bị ốm",
+        "example": "The teacher is ill today.",
+        "trap": "Câu hỏi Why: lý do đứng ngay trước 'so'. Đáp án hay đổi từ: sick thành ill."
       }
     },
     {
@@ -101,29 +106,29 @@
       "tag": "part3_4_gist_detail",
       "band": 550,
       "hide_option_text_until_submit": false,
-      "prompt": "What should listeners do if they need help with heavy items?",
+      "prompt": "What should listeners do if they want to join the class?",
       "options": [
-        "A. Wait by the east elevator",
-        "B. Visit the laundry room",
-        "C. Contact a supplier",
-        "D. Phone the front desk beforehand"
+        "A. Arrive early",
+        "B. Phone beforehand",
+        "C. Send an e-mail",
+        "D. Bring a friend"
       ],
-      "answer": "D",
-      "explanation_vi": "Nghe ngay sau 'If you need help': 'call the front desk in advance'. 'call' được nói lại thành 'phone' (gọi điện), 'in advance' thành 'beforehand' (trước).",
-      "full_sentence_vi": "Người nghe nên làm gì nếu cần giúp chuyển đồ nặng? Gọi trước cho quầy lễ tân. Câu chốt: 'If you need help moving heavy items that day, call the front desk in advance' (Nếu hôm đó cần giúp chuyển đồ nặng, hãy gọi trước cho quầy lễ tân).",
+      "answer": "B",
+      "explanation_vi": "Nghe ngay sau 'If you want to join the class': 'please call us in advance'. 'call' = 'phone' (gọi điện), 'in advance' = 'beforehand' (trước).",
+      "full_sentence_vi": "Người nghe nên làm gì nếu muốn tham gia lớp học? Gọi điện trước. Câu chốt: 'If you want to join the class, please call us in advance' (Nếu muốn tham gia lớp học, vui lòng gọi trước cho chúng tôi).",
       "options_vi": [
-        "A. Đợi cạnh thang máy phía đông. Sai: thang này đang sửa.",
-        "B. Đến phòng giặt. Sai: phòng giặt chỉ là mốc để tìm thang máy khác.",
-        "C. Liên hệ nhà cung cấp. Sai: bài không yêu cầu.",
-        "D. Gọi điện trước cho quầy lễ tân. Đúng.",
-        "Từ khác: heavy item = đồ nặng, front desk = quầy lễ tân, supplier = nhà cung cấp, assistance = sự giúp đỡ."
+        "A. Đến sớm. Sai: bài yêu cầu gọi trước, không phải đến sớm.",
+        "B. Gọi điện trước. Đúng: phone beforehand = call in advance.",
+        "C. Gửi email. Sai: bài nói gọi điện, không nói email.",
+        "D. Rủ một người bạn. Sai: bài không nhắc đến.",
+        "Từ khác: phone (động từ) = gọi điện, place = chỗ."
       ],
       "key_vocab": {
         "type": "collocation",
         "term": "in advance ≈ beforehand",
         "meaning": "trước, từ trước",
-        "example": "Please call the front desk in advance.",
-        "trap": "Đáp án lặp lại từ trong bài (east elevator, laundry room) hay là bẫy. Hãy bám vào câu ngay sau 'If you need ...'."
+        "example": "Please call us in advance.",
+        "trap": "Cách nhớ: beforehand có chữ 'before' = trước. call in advance = phone beforehand = gọi trước."
       }
     }
   ]

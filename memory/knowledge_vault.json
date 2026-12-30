@@ -1130,6 +1130,20 @@
       "created_at": "2026-12-30",
       "review_history": [],
       "updated_at": "2026-12-30"
+    },
+    {
+      "id": "VOC-059",
+      "type": "vocab",
+      "term": "Phone beforehand",
+      "meaning_vi": "gọi điện trước (= call in advance)",
+      "example_toeic": "Please phone beforehand if you want to join the class.",
+      "trap_note": "Cách nhớ: phone ở đây là động từ = gọi điện (giống call). beforehand có chữ 'before' = trước.",
+      "source": "user_saved",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": [],
+      "updated_at": "2026-12-30"
     }
   ]
 }

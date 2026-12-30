@@ -15,12 +15,13 @@
     "current_phase": "ADAPTIVE_TRAINING",
     "learner_notes": [
       "Từ vựng hiện còn khá yếu và dễ hoang mang/mất bình tĩnh khi gặp từ không biết trong đề.",
-      "Sau khi nộp bài (cả Reading lẫn Listening), LUÔN cần: (1) dịch nghĩa tiếng Việt đầy đủ cả câu hoàn chỉnh sau khi ghép đáp án đúng, (2) giải nghĩa các đáp án/từ khóa dễ gây hoang mang để hiểu rõ vì sao chọn và vì sao loại."
+      "Sau khi nộp bài (cả Reading lẫn Listening), LUÔN cần: (1) dịch nghĩa tiếng Việt đầy đủ cả câu hoàn chỉnh sau khi ghép đáp án đúng, (2) giải nghĩa các đáp án/từ khóa dễ gây hoang mang để hiểu rõ vì sao chọn và vì sao loại.",
+      "Phần Nghe: nghe kịp tốc độ, sai chủ yếu vì thiếu từ (học viên xác nhận 2026-12-30). Trước mỗi bài nghe, cho 5–6 từ khóa kèm nghĩa (gồm từ trong câu hỏi và đáp án, không lộ đáp án), rồi mới mở đề."
     ]
   },
   "diagnostic": {
     "completed": true,
-    "listening_completed": 67,
+    "listening_completed": 70,
     "listening_required": 12,
     "reading_completed": 83,
     "reading_required": 16,
@@ -28,7 +29,7 @@
       "part1": 3,
       "part2": 24,
       "part3": 23,
-      "part4": 17,
+      "part4": 20,
       "part5": 58,
       "part6": 12,
       "part7": 13
@@ -62,8 +63,8 @@
     "part4": {
       "name": "Talks",
       "weight_in_section": 0.3,
-      "attempts": 17,
-      "correct": 10,
+      "attempts": 20,
+      "correct": 13,
       "uncertain": 0,
       "mastery": "developing"
     },
@@ -195,8 +196,8 @@
     "part3_4_gist_detail": {
       "label": "Part 3-4: Bắt ý chính & Chi tiết Paraphrase",
       "category": "listening",
-      "attempts": 40,
-      "correct": 26,
+      "attempts": 43,
+      "correct": 29,
       "uncertain": 0,
       "status": "developing",
       "last_practiced": "2026-12-30"
@@ -239,9 +240,7 @@
   ],
   "weaknesses": [],
   "next_session_plan": {
-    "focus": "Vừa hoàn thành \"Nghe Part 4 — Lời nhắn từ quản lý tòa nhà\" (0/3). Lượt tới cần giao bài tương tự củng cố: part3_4_gist_detail.",
-    "pending_drill_tags": [
-      "part3_4_gist_detail"
-    ]
+    "focus": "Vừa hoàn thành xuất sắc \"Nghe Part 4 — Lời nhắn từ câu lạc bộ thể thao\" (3/3). Lượt tới nâng độ khó hoặc sang chặng tiếp theo.",
+    "pending_drill_tags": []
   }
 }
