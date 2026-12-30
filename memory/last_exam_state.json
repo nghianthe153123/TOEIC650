@@ -1,178 +1,168 @@
 {
-  "exam_id": "P3-3012-S2",
-  "attempt_id": "60ecdd08-a979-483f-b7a0-41c510fc14e0",
-  "opened_at": "2026-12-30T12:24:12.147Z",
+  "exam_id": "P3-3012-S3",
+  "attempt_id": "a5155b05-a991-42b1-b056-d6b98fc2aec3",
+  "opened_at": "2026-12-30T12:27:18.641Z",
   "mode": "drill",
   "source": "ai_generated",
-  "title": "Nghe câu ngắn · Ai làm việc gì (2) · 550",
+  "title": "Nghe câu ngắn · Bẫy từ nghe quen · 450",
   "initial_tab": "exam",
-  "instructions": "Từ khóa trước khi nghe • lobby – sảnh • inspect – kiểm tra kỹ • ID card – thẻ nhân viên • maintenance team – đội bảo trì • storeroom – phòng kho • break – giờ nghỉ. Mỗi câu có một đoạn nghe ngắn riêng. Đọc câu hỏi trước rồi mới bấm nghe.",
+  "instructions": "Câu 1 là câu đọc, không có âm thanh. Câu 2–4 nghe, mỗi câu một đoạn ngắn. Từ khóa • elevator – thang máy • safety officer – nhân viên an toàn • contact – liên hệ • copier – máy photocopy • supply room – phòng vật tư • document – tài liệu. Với mỗi đáp án, kiểm tra cả động từ, đừng chỉ nhìn danh từ quen.",
   "time_limit_sec": 180,
   "audio_script": [],
   "passage": null,
   "questions": [
     {
       "num": 1,
-      "part": "part3",
-      "tag": "part3_4_gist_detail",
-      "band": 550,
-      "audio_lines": [
-        {
-          "speaker": "F",
-          "text": "The lights in the lobby aren't working. Could you have Victor check them?",
-          "pause_ms": 600
-        },
-        {
-          "speaker": "M",
-          "text": "Of course. I'll call him now.",
-          "pause_ms": 500
-        }
-      ],
-      "prompt": "What will Victor probably do?",
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 450,
+      "srs_id": "VOC-074",
+      "srs_skill": "read",
+      "prompt": "\"The safety officer will inspect the elevators tomorrow.\" What will the safety officer do?",
       "options": [
-        "A. Inspect some lights",
-        "B. Call the woman",
-        "C. Paint the lobby",
-        "D. Buy some lamps"
+        "A. Buy new elevators",
+        "B. Paint the elevators",
+        "C. Look at the elevators carefully",
+        "D. Ride the elevators to the top floor"
       ],
-      "answer": "A",
-      "explanation_vi": "Have Victor check them: Victor là người kiểm tra đèn. Check được đổi thành inspect. Người nam chỉ gọi cho Victor.",
-      "full_sentence_vi": "Victor có thể sẽ làm gì? — Kiểm tra một số bóng đèn. Câu chốt: \"Đèn ở sảnh không sáng. Anh nhờ Victor kiểm tra được không?\"",
+      "answer": "C",
+      "explanation_vi": "Inspect là kiểm tra kỹ, tức là nhìn, xem xét cẩn thận (look at carefully).",
+      "full_sentence_vi": "\"Ngày mai nhân viên an toàn sẽ kiểm tra thang máy.\" Nhân viên an toàn sẽ làm gì? — Xem xét thang máy cẩn thận.",
       "options_vi": [
-        "A. Kiểm tra một số bóng đèn (Đúng)",
-        "B. Gọi cho người nữ: người nam gọi cho Victor, bẫy từ call",
-        "C. Sơn sảnh: bẫy từ lobby",
-        "D. Mua đèn: không được nhắc tới"
+        "A. Mua thang máy mới",
+        "B. Sơn thang máy",
+        "C. Xem xét thang máy cẩn thận (Đúng)",
+        "D. Đi thang máy lên tầng cao nhất"
       ],
       "key_vocab": {
         "type": "vocab",
         "term": "inspect",
         "meaning": "kiểm tra kỹ",
-        "example": "The technician will inspect the lights.",
-        "trap": "Đáp án hay đổi check thành inspect."
+        "example": "The safety officer will inspect the elevators.",
+        "trap": "Cùng nhóm nghĩa: check, examine, look at carefully."
       }
     },
     {
       "num": 2,
       "part": "part3",
       "tag": "part3_4_gist_detail",
-      "band": 550,
+      "band": 450,
       "audio_lines": [
         {
           "speaker": "M",
-          "text": "I'll welcome the new employees. Can you tell Grace to prepare the ID cards?",
+          "text": "Should I call the hotel?",
           "pause_ms": 600
         },
         {
           "speaker": "F",
-          "text": "Sure. She's in the next room.",
+          "text": "That's all right. I'll do it myself this evening.",
           "pause_ms": 500
         }
       ],
-      "prompt": "What does the man ask the woman to do?",
+      "prompt": "What will the woman do this evening?",
       "options": [
-        "A. Prepare some ID cards",
-        "B. Welcome new employees",
-        "C. Attend a training session",
-        "D. Give a message to Grace"
+        "A. Stay at a hotel",
+        "B. Contact a hotel",
+        "C. Drive the man home",
+        "D. Cancel a trip"
       ],
-      "answer": "D",
-      "explanation_vi": "Tell Grace to prepare: Grace làm thẻ, người nữ chỉ báo cho Grace. Đón nhân viên mới là việc của người nam (I'll welcome).",
-      "full_sentence_vi": "Người nam nhờ người nữ làm gì? — Nhắn lại cho Grace. Câu chốt: \"Tôi sẽ đón nhân viên mới. Chị bảo Grace chuẩn bị thẻ nhân viên được không?\"",
+      "answer": "B",
+      "explanation_vi": "I'll do it myself: người nữ tự làm. It là việc call the hotel, được đổi thành contact a hotel.",
+      "full_sentence_vi": "Người nữ sẽ làm gì tối nay? — Liên hệ với một khách sạn. Câu chốt: \"Tôi có cần gọi cho khách sạn không?\" — \"Không cần đâu. Tối nay tôi sẽ tự gọi.\"",
       "options_vi": [
-        "A. Chuẩn bị thẻ nhân viên: việc của Grace",
-        "B. Đón nhân viên mới: việc của người nam",
-        "C. Dự buổi tập huấn: không được nhắc tới",
-        "D. Nhắn lại cho Grace (Đúng)"
+        "A. Ở lại khách sạn: đúng danh từ hotel nhưng sai động từ",
+        "B. Liên hệ với một khách sạn (Đúng, call = contact)",
+        "C. Lái xe đưa người nam về: không được nhắc tới",
+        "D. Hủy chuyến đi: không được nhắc tới"
       ],
       "key_vocab": {
-        "type": "grammar",
-        "term": "tell someone to do something",
-        "meaning": "bảo hoặc báo ai làm gì",
-        "example": "Can you tell Grace to prepare the ID cards?",
-        "trap": "Người được hỏi chỉ báo lại. Người đứng sau tell mới làm việc."
+        "type": "collocation",
+        "term": "do it myself",
+        "meaning": "tự tôi làm",
+        "example": "I'll do it myself this evening.",
+        "trap": "It thay cho việc vừa nói ở câu trước, nên phải nghe cả câu trước."
       }
     },
     {
       "num": 3,
       "part": "part3",
       "tag": "part3_4_gist_detail",
-      "band": 550,
+      "band": 450,
       "audio_lines": [
         {
           "speaker": "F",
-          "text": "Did you fix the front door?",
+          "text": "The copier in the library is out of paper.",
           "pause_ms": 600
         },
         {
           "speaker": "M",
-          "text": "I had the maintenance team repair it yesterday.",
+          "text": "I'll get some from the supply room.",
           "pause_ms": 500
         }
       ],
-      "prompt": "Who repaired the front door?",
+      "prompt": "What will the man do?",
       "options": [
-        "A. The man",
-        "B. The woman",
-        "C. The maintenance team",
-        "D. The security guard"
+        "A. Repair a copier",
+        "B. Visit a library",
+        "C. Clean the supply room",
+        "D. Bring some paper"
       ],
-      "answer": "C",
-      "explanation_vi": "I had the maintenance team repair it: tôi đã nhờ đội bảo trì sửa. Had ở đây là đã nhờ, người nam không tự sửa.",
-      "full_sentence_vi": "Ai đã sửa cửa trước? — Đội bảo trì. Câu chốt: \"Hôm qua tôi đã nhờ đội bảo trì sửa nó.\"",
+      "answer": "D",
+      "explanation_vi": "Get some = lấy một ít giấy. Some thay cho paper ở câu trước. Máy chỉ hết giấy, không hỏng.",
+      "full_sentence_vi": "Người nam sẽ làm gì? — Mang giấy đến. Câu chốt: \"Máy photocopy trong thư viện hết giấy.\" — \"Tôi sẽ lấy một ít từ phòng vật tư.\"",
       "options_vi": [
-        "A. Người nam: chỉ đi nhờ, bẫy từ I had",
-        "B. Người nữ: là người hỏi",
-        "C. Đội bảo trì (Đúng)",
-        "D. Nhân viên bảo vệ: không được nhắc tới"
+        "A. Sửa máy photocopy: bẫy từ copier, máy chỉ hết giấy",
+        "B. Ghé thư viện: bẫy từ library, chỉ là nơi đặt máy",
+        "C. Dọn phòng vật tư: bẫy từ supply room, chỉ là nơi lấy giấy",
+        "D. Mang giấy đến (Đúng)"
       ],
       "key_vocab": {
-        "type": "grammar",
-        "term": "have someone do something",
-        "meaning": "nhờ hoặc giao ai làm gì",
-        "example": "I had the maintenance team repair it yesterday.",
-        "trap": "I had + người + động từ là tôi đã nhờ, không phải tôi tự làm."
+        "type": "collocation",
+        "term": "be out of paper",
+        "meaning": "hết giấy",
+        "example": "The copier is out of paper.",
+        "trap": "Out of + vật là hết, không phải hỏng như out of order."
       }
     },
     {
       "num": 4,
       "part": "part3",
       "tag": "part3_4_gist_detail",
-      "band": 550,
+      "band": 450,
       "audio_lines": [
         {
           "speaker": "M",
-          "text": "Should I ask the interns to take these boxes to the storeroom?",
+          "text": "Is the report on my desk?",
           "pause_ms": 600
         },
         {
           "speaker": "F",
-          "text": "No, they're busy. I'll do it myself after my break.",
+          "text": "Not yet. Let me finish the last page first.",
           "pause_ms": 500
         }
       ],
-      "prompt": "What will the woman do after her break?",
+      "prompt": "What will the woman do first?",
       "options": [
-        "A. Speak to the interns",
-        "B. Move some boxes",
-        "C. Order some supplies",
-        "D. Clean the storeroom"
+        "A. Complete a document",
+        "B. Clean a desk",
+        "C. Order some paper",
+        "D. Move to a new office"
       ],
-      "answer": "B",
-      "explanation_vi": "I'll do it myself: người nữ tự làm. It là việc mang thùng vào kho, được đổi thành move some boxes.",
-      "full_sentence_vi": "Người nữ sẽ làm gì sau giờ nghỉ? — Chuyển mấy cái thùng. Câu chốt: \"Không, họ đang bận. Tôi sẽ tự làm sau giờ nghỉ.\"",
+      "answer": "A",
+      "explanation_vi": "Let me finish the last page = để tôi viết xong trang cuối. Finish đổi thành complete, report đổi thành document.",
+      "full_sentence_vi": "Người nữ sẽ làm gì trước? — Hoàn thành một tài liệu. Câu chốt: \"Chưa. Để tôi làm xong trang cuối đã.\"",
       "options_vi": [
-        "A. Nói chuyện với thực tập sinh: người nữ đã từ chối cách này",
-        "B. Chuyển mấy cái thùng (Đúng)",
-        "C. Đặt vật tư: không được nhắc tới",
-        "D. Dọn phòng kho: bẫy từ storeroom"
+        "A. Hoàn thành một tài liệu (Đúng, finish = complete)",
+        "B. Dọn bàn: bẫy từ desk",
+        "C. Đặt giấy: không được nhắc tới",
+        "D. Chuyển văn phòng: không được nhắc tới"
       ],
       "key_vocab": {
-        "type": "collocation",
-        "term": "do it myself",
-        "meaning": "tự tôi làm",
-        "example": "I'll do it myself after my break.",
-        "trap": "Nghe myself là biết người nói tự làm, không nhờ ai."
+        "type": "vocab",
+        "term": "finish ≈ complete",
+        "meaning": "hoàn thành, làm xong",
+        "example": "Let me finish the last page first.",
+        "trap": "Đáp án hay đổi finish a report thành complete a document."
       }
     }
   ]

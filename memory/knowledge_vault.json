@@ -1520,7 +1520,18 @@
       "srs_stage": 1,
       "next_review_date": "2026-12-31",
       "created_at": "2026-12-30",
-      "review_history": [],
+      "review_history": [
+        {
+          "date": "2026-12-30",
+          "result": "pass_confident",
+          "new_stage": 1,
+          "due": false,
+          "confidence": null,
+          "skill": "read",
+          "helped": false,
+          "new_context": true
+        }
+      ],
       "updated_at": "2026-12-30"
     },
     {
@@ -1530,6 +1541,34 @@
       "meaning_vi": "tự tôi làm",
       "example_toeic": "I'll do it myself after my break.",
       "trap_note": "Nghe myself là biết người nói tự làm, không nhờ ai.",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": [],
+      "updated_at": "2026-12-30"
+    },
+    {
+      "id": "VOC-076",
+      "type": "collocation",
+      "term": "be out of paper",
+      "meaning_vi": "hết giấy",
+      "example_toeic": "The copier is out of paper.",
+      "trap_note": "Out of + vật là hết, không phải hỏng như out of order.",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2026-12-31",
+      "created_at": "2026-12-30",
+      "review_history": [],
+      "updated_at": "2026-12-30"
+    },
+    {
+      "id": "VOC-077",
+      "type": "vocab",
+      "term": "finish ≈ complete",
+      "meaning_vi": "hoàn thành, làm xong",
+      "example_toeic": "Let me finish the last page first.",
+      "trap_note": "Đáp án hay đổi finish a report thành complete a document.",
       "source": "mistake_auto",
       "srs_stage": 1,
       "next_review_date": "2026-12-31",

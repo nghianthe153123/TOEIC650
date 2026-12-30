@@ -26,7 +26,7 @@
         {
           "reason": "practice",
           "label": "bài học hoặc củng cố",
-          "questions": 26
+          "questions": 30
         }
       ],
       "toeic_estimate": null,
@@ -147,7 +147,7 @@
     },
     "mastery": {
       "listening": {
-        "weighted_accuracy": 67.5,
+        "weighted_accuracy": 66.9,
         "missing_parts": [],
         "few_answers": [
           "part1"
@@ -184,13 +184,13 @@
             "label": "Part 3 (hội thoại)",
             "window": 60,
             "weight": 39,
-            "correct": 37,
+            "correct": 36,
             "total": 60,
             "uncertain": 0,
-            "accuracy": 61.7,
-            "adjusted_accuracy": 61.7,
+            "accuracy": 60,
+            "adjusted_accuracy": 60,
             "stimuli": 1,
-            "unknown_stimuli": 49
+            "unknown_stimuli": 46
           },
           {
             "part": "part4",
@@ -208,7 +208,7 @@
         ]
       },
       "reading": {
-        "weighted_accuracy": 77.1,
+        "weighted_accuracy": 77.7,
         "missing_parts": [],
         "few_answers": [],
         "parts": [
@@ -217,13 +217,13 @@
             "label": "Part 5 (điền câu)",
             "window": 50,
             "weight": 30,
-            "correct": 34,
+            "correct": 35,
             "total": 50,
             "uncertain": 0,
-            "accuracy": 68,
-            "adjusted_accuracy": 68,
+            "accuracy": 70,
+            "adjusted_accuracy": 70,
             "stimuli": 0,
-            "unknown_stimuli": 35
+            "unknown_stimuli": 34
           },
           {
             "part": "part6",
@@ -259,8 +259,8 @@
         "correct": 5,
         "total": 12,
         "accuracy": 41.7,
-        "expected": 67.3,
-        "shortfall": 25.6,
+        "expected": 65.4,
+        "shortfall": 23.7,
         "warning": true
       },
       "reading": {
@@ -321,7 +321,7 @@
       },
       "unknown_skill": 29,
       "assisted_reviews": 0,
-      "early_reviews": 28
+      "early_reviews": 29
     },
     "mock": {
       "results": [],
@@ -2831,6 +2831,80 @@
       "term": "do it myself",
       "suggested_cause": null,
       "confirmed_cause": "sound"
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P3-3012-S3",
+      "attempt_id": "a5155b05-a991-42b1-b056-d6b98fc2aec3",
+      "num": 1,
+      "question_id": "Q-058671143c80",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "vocab_business_collocation",
+      "band": 450,
+      "choice": "C",
+      "answer": "C",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 64
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P3-3012-S3",
+      "attempt_id": "a5155b05-a991-42b1-b056-d6b98fc2aec3",
+      "num": 2,
+      "question_id": "Q-55f499c61c57",
+      "stimulus_id": null,
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 450,
+      "choice": "B",
+      "answer": "B",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 41
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P3-3012-S3",
+      "attempt_id": "a5155b05-a991-42b1-b056-d6b98fc2aec3",
+      "num": 3,
+      "question_id": "Q-2c1dfb81e4ee",
+      "stimulus_id": null,
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 450,
+      "choice": "C",
+      "answer": "D",
+      "correct": false,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 46,
+      "term": "be out of paper",
+      "suggested_cause": null,
+      "confirmed_cause": null
+    },
+    {
+      "date": "2026-12-30",
+      "exam_id": "P3-3012-S3",
+      "attempt_id": "a5155b05-a991-42b1-b056-d6b98fc2aec3",
+      "num": 4,
+      "question_id": "Q-c4f78990e2ef",
+      "stimulus_id": null,
+      "part": "part3",
+      "tag": "part3_4_gist_detail",
+      "band": 450,
+      "choice": "C",
+      "answer": "A",
+      "correct": false,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 22,
+      "term": "finish ≈ complete",
+      "suggested_cause": null,
+      "confirmed_cause": null
     }
   ],
   "history_snapshots": [
@@ -3879,6 +3953,41 @@
           "q2": 1,
           "q3": 1,
           "q4": 1
+        },
+        "hints": 0,
+        "transcript_views": 0
+      },
+      "mock": null,
+      "audio_incidents": [],
+      "void_questions": [],
+      "rules_version": "v2",
+      "blank_questions": []
+    },
+    {
+      "attempt_id": "a5155b05-a991-42b1-b056-d6b98fc2aec3",
+      "exam_id": "P3-3012-S3",
+      "date": "2026-12-30",
+      "title": "Nghe câu ngắn · Bẫy từ nghe quen · 450",
+      "mode": "drill",
+      "channel": "mcp",
+      "graded_by": "stored_exam",
+      "question_source": "ai_generated",
+      "started_at": "2026-12-30T12:27:18.641Z",
+      "submitted_at": "2026-12-30T12:30:28.434Z",
+      "recorded_at": "2026-12-30T12:30:28.436Z",
+      "conditions": null,
+      "timing": {
+        "total_sec": 173,
+        "active_sec": 173,
+        "stimulus_sec": 0,
+        "limit_sec": 180,
+        "timed_out": false
+      },
+      "assistance": {
+        "plays": {
+          "q2": 1,
+          "q3": 4,
+          "q4": 2
         },
         "hints": 0,
         "transcript_views": 0
