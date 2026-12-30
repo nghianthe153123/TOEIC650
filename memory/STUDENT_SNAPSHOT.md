@@ -15,7 +15,7 @@
 
 ## 🎯 Kế hoạch & Bàn giao cho Phiên học Tiếp theo
 1. **Ôn tập SRS đến hạn hôm nay**: `0` mục cần đưa vào đề thi kiểm tra độ thuần thục.
-2. **Trọng tâm bàn giao từ phiên trước**: 53 mục SRS đến hạn ngày 2026-12-31, chia nhỏ, không ôn hết trong một lượt. Thứ tự: (1) đề Part 5 gồm 5 câu có srs_id GRM-002, GRM-003, GRM-004, GRM-009, GRM-006; (2) 1 bài nghe Part 3 mức 650 có câu 'ask ... to do', cho 6 từ khóa trước, gắn srs_id VOC-070, VOC-069; (3) đề Part 5 từ vựng 5 câu VOC-050, VOC-048, VOC-039, VOC-058, VOC-049; (4) nếu còn sức: R550-P7 không gợi ý. Giữ khoảng 40-50 câu mỗi ngày. Kho ảnh Part 1 đã hết ảnh chưa dùng.
+2. **Trọng tâm bàn giao từ phiên trước**: Tiếp tục P3-3012-R1 chưa nộp, mức 550, 1 hội thoại về máy photocopy và tài liệu tập huấn, 6 từ khóa, VOC-069 GRM-010 VOC-070. Sau đó Part 5 gồm VOC-050 VOC-048 VOC-039 VOC-058 VOC-049, luyện thêm provided that và as long as, rồi R550-P7 không gợi ý. 49 mục đến hạn 31/12/2026, chia nhỏ. Part 1 mới 4 câu, cần ảnh mới. 5 mục ngữ pháp đã ôn hẹn 02/01/2027.
 
 ## 💪 Điểm mạnh đã xác nhận
 - Từ loại (N/V/Adj/Adv) (2/2 câu gần nhất)
