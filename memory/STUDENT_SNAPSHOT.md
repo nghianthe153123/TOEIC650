@@ -4,9 +4,9 @@
 - **Mục tiêu**: **TOEIC 650+** (Listening ~345 | Reading ~305) — Giao diện Phòng Thi Tương Tác Trực Tiếp (CBT)
 - **Giai đoạn hiện tại**: `ADAPTIVE_TRAINING`
 - **Đánh giá theo mô hình V2** (ba chỉ số riêng, chưa quy đổi sang thang 990):
-  - **Kiểm tra độc lập**: Chưa có dữ liệu kiểm tra độc lập. Không tính: 200 câu lượt cũ, không rõ điều kiện làm bài; 65 câu bài học hoặc củng cố.
-  - **Mức thành thạo**: Nghe: đúng 66,9% (Part 1 còn ít câu). Đọc: đúng 80,1%. Tính cả bài có gợi ý và bài làm lại, không phải điểm thi.
-  - **Khả năng ghi nhớ**: Sau 1 ngày: nhớ 17/31 lượt. Đọc nhớ 1/1, Nghe nhớ 0/1 lượt. 29 lượt cũ không rõ là đọc, nghe hay vận dụng.
+  - **Kiểm tra độc lập**: Chưa có dữ liệu kiểm tra độc lập. Không tính: 200 câu lượt cũ, không rõ điều kiện làm bài; 71 câu bài học hoặc củng cố.
+  - **Mức thành thạo**: Nghe: đúng 67,3% (Part 1 còn ít câu). Đọc: đúng 80,7%. Tính cả bài có gợi ý và bài làm lại, không phải điểm thi.
+  - **Khả năng ghi nhớ**: Sau 1 ngày: nhớ 20/35 lượt. Đọc nhớ 1/1, Nghe nhớ 0/1, Vận dụng nhớ 3/4 lượt. 29 lượt cũ không rõ là đọc, nghe hay vận dụng.
   - **Thi thử đủ 200 câu**: Chưa có đề nào.
   - **Mức bằng chứng**: Thấp, vì chủ yếu là bài luyện có hỗ trợ; 7/7 Part chưa đủ 10 câu kiểm tra độc lập, chưa có đề 200 câu nào. Chưa đối chiếu dự đoán với đề nào. Chưa dự đoán điểm TOEIC: mới có 0/5 đề vừa đối chiếu được vừa có bảng quy đổi riêng.
   - **Phong độ gần đây**: Không có cảnh báo.
@@ -19,7 +19,7 @@
 - Bẫy nghe hay mắc: (1) nhầm việc người nói tự làm (I will...) với việc nhờ người kia (Could you / Please...); (2) chọn đáp án có từ nghe thấy trong bài (lunch, printer...) mà không kiểm tra ý. Vẫn sai dù đã học từ trước (L550-P3, 2026-12-30).
 
 ## 🎯 Kế hoạch & Bàn giao cho Phiên học Tiếp theo
-1. **Ôn tập SRS đến hạn hôm nay**: `60` mục cần đưa vào đề thi kiểm tra độ thuần thục.
+1. **Ôn tập SRS đến hạn hôm nay**: `54` mục cần đưa vào đề thi kiểm tra độ thuần thục.
   - `VOC-014` **assigned room (Graphic Question)** (collocation, kiểm tra đọc): vẫn giữ nguyên ở phòng đã phân công ban đầu (tín hiệu tra thẳng đúng dòng tương ứng trên bảng biểu!).
   - `VOC-024` **strictly** (vocab, kiểm tra đọc): (adv) một cách nghiêm ngặt, chặt chẽ, tuyệt đối (từ gốc: strict = nghiêm khắc/nghiêm ngặt)
   - `VOC-028` **furniture** (vocab, kiểm tra đọc): (n - không đếm được) đồ nội thất (bàn, ghế, tủ văn phòng — không bao giờ thêm -s!)
@@ -28,18 +28,17 @@
   - `VOC-031` **strict** (vocab, kiểm tra đọc): (adj) nghiêm ngặt, chặt chẽ, khắt khe (trạng từ: strictly)
   - `VOC-032` **collaborate** (vocab, kiểm tra đọc): (v) hợp tác, phối hợp làm việc (luôn đi với 'with' người hoặc 'on' dự án)
   - `VOC-033` **proposal** (vocab, kiểm tra đọc): (n) bản đề xuất, kế hoạch đề nghị (chú ý: đuôi -al nhưng là DANH TỪ!)
-2. **Trọng tâm bàn giao từ phiên trước**: 65 mục đến hạn 31/12/2026, chia nhỏ, tối đa 40-50 câu cả ngày, dừng sau 6-7 đề mỗi buổi. Thứ tự: (1) P3-3112-A 4-5 câu ngắn: đọc VOC-083, nghe VOC-080, VOC-081, VOC-082, VOC-074, không nhắc trước các từ này; (2) Part 5 gồm 5 câu GRM-010, GRM-011, GRM-012, GRM-005, GRM-008; (3) X4-550-1 Part 4 gửi hàng, có 5-6 từ khóa; (4) X1-450-1 Part 1 vì mới có 4 câu (kho còn 34 ảnh chưa dùng); (5) X5-550-1 ở mode check để có dữ liệu kiểm tra độc lập đầu tiên, không đưa gợi ý; (6) nếu còn sức: Part 5 từ vựng VOC-050, VOC-048, VOC-039, VOC-058, VOC-049. Hội thoại vẫn giữ mức 550, chưa lên 650. Nhắc học viên bấm Chắc chắn hoặc Phân vân và chọn nguyên nhân sai.
+2. **Trọng tâm bàn giao từ phiên trước**: Học viên tạm dừng sau 2 đề, đã làm 11 câu trong ngày. Làm tiếp: (1) Part 5 gồm 5 câu giới từ/liên từ: clone provided that (đã sai, đổi bối cảnh), GRM-008, GRM-007, phân biệt despite/although, because of/because; (2) X4-550-1 Part 4 gửi hàng, có 5-6 từ khóa; (3) X1-450-1 Part 1; (4) X5-550-1 ở mode check, không gợi ý; (5) nghe lại flicker, notify, inspect, make a sign từ 01/01 bằng câu mới, chỉ phát một lần. Nhắc bấm Chắc chắn hoặc Phân vân.
 
 ## 🔧 Lỗi cần sửa trước
+- Sai 4 trong 10 câu gần nhất: Giới từ & Liên từ (Although/Despite...), "provided that + mệnh đề". Cách sửa: ngữ pháp (hệ thống gợi ý), xem lại quy tắc, làm 1–2 câu cùng cấu trúc
 - Sai 3 trong 10 câu gần nhất: Part 3-4: Bắt ý chính & Chi tiết Paraphrase, "recent photo". Cách sửa: chưa rõ nguyên nhân, kiểm tra nghe cụm này bằng một câu ngắn (VOC-083)
-- Sai 2 trong 10 câu gần nhất: Part 2: Câu trả lời gián tiếp & Bẫy đồng âm, "notify". Cách sửa: không nghe ra (học viên xác nhận), nghe lại cụm từ trong câu ngắn mới, sau đó mới nghe cả đoạn
-- Sai 2 trong 10 câu gần nhất: Part 2: Câu trả lời gián tiếp & Bẫy đồng âm, "flicker". Cách sửa: không nghe ra (học viên xác nhận), nghe lại cụm từ trong câu ngắn mới, sau đó mới nghe cả đoạn
 
 ## 💪 Điểm mạnh đã xác nhận
 - Từ loại (N/V/Adj/Adv) (2/2 câu gần nhất)
 - Thì & Chủ động/Bị động (4/5 câu gần nhất)
 - Mệnh đề quan hệ & Rút gọn phân từ (8/10 câu gần nhất)
-- Danh động từ (V-ing) & To-V (8/10 câu gần nhất)
+- Danh động từ (V-ing) & To-V (9/10 câu gần nhất)
 - Từ vựng & Cụm từ thương mại cốt lõi (8/10 câu gần nhất)
 - Part 1: Tả hành động người & Trạng thái vật (4/4 câu gần nhất)
 - Part 2: Câu hỏi Wh- (Who/When/Where/Why/How) (4/4 câu gần nhất)
@@ -52,4 +51,4 @@
 - *(Chưa phát hiện lỗ hổng lớn — tiếp tục làm đề tương tác để phân hóa)*
 
 ## 📌 Kho Từ vựng & Ngữ pháp cần ôn (SRS Vault)
-- Tổng số mục đã lưu: `96` | Đến hạn ôn hôm nay: `60` | Đã thành thạo: `0`
+- Tổng số mục đã lưu: `97` | Đến hạn ôn hôm nay: `54` | Đã thành thạo: `0`

@@ -833,12 +833,23 @@
       "term": "provided that + mệnh đề",
       "meaning_vi": "miễn là, với điều kiện là (gần nghĩa với 'if')",
       "example_toeic": "You may leave early provided that your work is finished.",
-      "trap_note": "Đáp án có đuôi 'of' (in case of, regardless of) chỉ đi với danh từ. Thấy chủ ngữ + động từ phía sau thì loại ngay.",
+      "trap_note": "Thấy chủ ngữ + động từ phía sau thì loại ngay đáp án có đuôi of.",
       "source": "mistake_auto",
       "srs_stage": 1,
-      "next_review_date": "2026-12-31",
+      "next_review_date": "2027-01-01",
       "created_at": "2026-12-30",
-      "review_history": []
+      "review_history": [
+        {
+          "date": "2026-12-31",
+          "result": "fail",
+          "new_stage": 1,
+          "due": true,
+          "confidence": null,
+          "skill": "use",
+          "helped": false,
+          "new_context": true
+        }
+      ]
     },
     {
       "id": "GRM-006",
@@ -936,15 +947,15 @@
       "id": "VOC-042",
       "type": "vocab",
       "term": "receipt",
-      "meaning_vi": "(n) biên lai, giấy xác nhận đã trả tiền",
+      "meaning_vi": "Từ/cấu trúc lưu trực tiếp từ Phòng Thi CBT (kiểm tra vào ngày mai)",
       "example_toeic": "Customers can return the shoes as long as they have the receipt.",
       "trap_note": "Chữ p không đọc: /rɪˈsiːt/. receipt là giấy đã trả tiền, invoice là giấy yêu cầu trả tiền.",
       "source": "user_saved",
       "srs_stage": 1,
-      "next_review_date": "2026-12-31",
+      "next_review_date": "2027-01-01",
       "created_at": "2026-12-30",
       "review_history": [],
-      "updated_at": "2026-12-30"
+      "updated_at": "2026-12-31"
     },
     {
       "id": "VOC-043",
@@ -1361,8 +1372,8 @@
       "example_toeic": "The supervisor asked the technician to repair the projector.",
       "trap_note": "Người đứng sau ask là người làm việc sau to.",
       "source": "mistake_auto",
-      "srs_stage": 1,
-      "next_review_date": "2026-12-31",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-03",
       "created_at": "2026-12-30",
       "review_history": [
         {
@@ -1404,6 +1415,16 @@
           "skill": "read",
           "helped": false,
           "new_context": true
+        },
+        {
+          "date": "2026-12-31",
+          "result": "pass_confident",
+          "new_stage": 2,
+          "due": true,
+          "confidence": null,
+          "skill": "use",
+          "helped": false,
+          "new_context": true
         }
       ],
       "updated_at": "2026-12-30"
@@ -1416,8 +1437,8 @@
       "example_toeic": "Please have Mark print the name tags.",
       "trap_note": "Người đứng ngay sau have là người làm việc.",
       "source": "mistake_auto",
-      "srs_stage": 1,
-      "next_review_date": "2026-12-31",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-03",
       "created_at": "2026-12-30",
       "review_history": [
         {
@@ -1439,6 +1460,16 @@
           "skill": "read",
           "helped": false,
           "new_context": true
+        },
+        {
+          "date": "2026-12-31",
+          "result": "pass_confident",
+          "new_stage": 2,
+          "due": true,
+          "confidence": null,
+          "skill": "use",
+          "helped": false,
+          "new_context": true
         }
       ],
       "updated_at": "2026-12-30"
@@ -1451,8 +1482,8 @@
       "example_toeic": "Please tell the visitors to wait at the front desk.",
       "trap_note": "Người đứng sau tell là người làm việc sau to.",
       "source": "mistake_auto",
-      "srs_stage": 1,
-      "next_review_date": "2026-12-31",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-03",
       "created_at": "2026-12-30",
       "review_history": [
         {
@@ -1460,6 +1491,16 @@
           "result": "fail",
           "new_stage": 1,
           "due": false,
+          "confidence": null,
+          "skill": "use",
+          "helped": false,
+          "new_context": true
+        },
+        {
+          "date": "2026-12-31",
+          "result": "pass_confident",
+          "new_stage": 2,
+          "due": true,
           "confidence": null,
           "skill": "use",
           "helped": false,
@@ -1472,15 +1513,15 @@
       "id": "VOC-071",
       "type": "vocab",
       "term": "caterer",
-      "meaning_vi": "đơn vị phục vụ tiệc, bên cung cấp đồ ăn cho sự kiện",
+      "meaning_vi": "Từ/cấu trúc lưu trực tiếp từ Phòng Thi CBT (kiểm tra vào ngày mai)",
       "example_toeic": "The caterer will bring lunch at noon.",
       "trap_note": "Caterer là người hoặc công ty phục vụ, không phải món ăn.",
       "source": "user_saved",
       "srs_stage": 1,
-      "next_review_date": "2026-12-31",
+      "next_review_date": "2027-01-01",
       "created_at": "2026-12-30",
       "review_history": [],
-      "updated_at": "2026-12-30"
+      "updated_at": "2026-12-31"
     },
     {
       "id": "VOC-072",
@@ -1741,6 +1782,16 @@
           "skill": "listen",
           "helped": true,
           "new_context": true
+        },
+        {
+          "date": "2026-12-31",
+          "result": "pass_confident",
+          "new_stage": 1,
+          "due": false,
+          "confidence": null,
+          "skill": "listen",
+          "helped": true,
+          "new_context": true
         }
       ]
     },
@@ -1771,6 +1822,16 @@
           "result": "fail",
           "new_stage": 1,
           "due": true,
+          "confidence": null,
+          "skill": "listen",
+          "helped": false,
+          "new_context": true
+        },
+        {
+          "date": "2026-12-31",
+          "result": "pass_confident",
+          "new_stage": 1,
+          "due": false,
           "confidence": null,
           "skill": "listen",
           "helped": false,
@@ -1815,6 +1876,20 @@
       "created_at": "2026-12-30",
       "review_history": [],
       "updated_at": "2026-12-30"
+    },
+    {
+      "id": "VOC-085",
+      "type": "vocab",
+      "term": "guard",
+      "meaning_vi": "(n) người bảo vệ, nhân viên bảo vệ (security guard); (v) canh gác",
+      "example_toeic": "The security guard told the contractors to wear their badges.",
+      "trap_note": "Security guard là người. Security là danh từ chỉ an ninh hoặc bộ phận an ninh.",
+      "source": "user_saved",
+      "srs_stage": 1,
+      "next_review_date": "2027-01-01",
+      "created_at": "2026-12-31",
+      "review_history": [],
+      "updated_at": "2026-12-31"
     }
   ]
 }

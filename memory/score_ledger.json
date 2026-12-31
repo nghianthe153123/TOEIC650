@@ -26,7 +26,7 @@
         {
           "reason": "practice",
           "label": "bài học hoặc củng cố",
-          "questions": 65
+          "questions": 71
         }
       ],
       "toeic_estimate": null,
@@ -147,7 +147,7 @@
     },
     "mastery": {
       "listening": {
-        "weighted_accuracy": 66.9,
+        "weighted_accuracy": 67.3,
         "missing_parts": [],
         "few_answers": [
           "part1"
@@ -171,11 +171,11 @@
             "label": "Part 2 (hỏi đáp)",
             "window": 50,
             "weight": 25,
-            "correct": 22,
-            "total": 32,
+            "correct": 24,
+            "total": 34,
             "uncertain": 1,
-            "accuracy": 68.8,
-            "adjusted_accuracy": 67.3,
+            "accuracy": 70.6,
+            "adjusted_accuracy": 69.3,
             "stimuli": 0,
             "unknown_stimuli": 28
           },
@@ -208,7 +208,7 @@
         ]
       },
       "reading": {
-        "weighted_accuracy": 80.1,
+        "weighted_accuracy": 80.7,
         "missing_parts": [],
         "few_answers": [],
         "parts": [
@@ -217,13 +217,13 @@
             "label": "Part 5 (điền câu)",
             "window": 50,
             "weight": 30,
-            "correct": 38,
+            "correct": 39,
             "total": 50,
             "uncertain": 0,
-            "accuracy": 76,
-            "adjusted_accuracy": 76,
+            "accuracy": 78,
+            "adjusted_accuracy": 78,
             "stimuli": 0,
-            "unknown_stimuli": 24
+            "unknown_stimuli": 20
           },
           {
             "part": "part6",
@@ -256,18 +256,18 @@
     },
     "recent_form": {
       "listening": {
-        "correct": 7,
+        "correct": 8,
         "total": 12,
-        "accuracy": 58.3,
-        "expected": 66,
-        "shortfall": 7.7,
+        "accuracy": 66.7,
+        "expected": 66.5,
+        "shortfall": 0,
         "warning": false
       },
       "reading": {
-        "correct": 10,
+        "correct": 9,
         "total": 12,
-        "accuracy": 83.3,
-        "expected": 69.4,
+        "accuracy": 75,
+        "expected": 73.1,
         "shortfall": 0,
         "warning": false
       }
@@ -276,9 +276,9 @@
       "milestones": [
         {
           "days": 1,
-          "remembered": 17,
+          "remembered": 20,
           "hesitant": 0,
-          "total": 31
+          "total": 35
         },
         {
           "days": 3,
@@ -315,13 +315,13 @@
           "total": 1
         },
         "use": {
-          "remembered": 0,
-          "total": 0
+          "remembered": 3,
+          "total": 4
         }
       },
       "unknown_skill": 29,
       "assisted_reviews": 3,
-      "early_reviews": 38
+      "early_reviews": 40
     },
     "mock": {
       "results": [],
@@ -3527,6 +3527,111 @@
       "term": "notify",
       "suggested_cause": "trap",
       "confirmed_cause": "sound"
+    },
+    {
+      "date": "2026-12-31",
+      "exam_id": "P5-3112-B",
+      "attempt_id": "e44e8746-8ebb-4681-a231-7f1179dcb6d8",
+      "num": 1,
+      "question_id": "Q-4a0c91bf6a28",
+      "stimulus_id": null,
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 550,
+      "choice": "C",
+      "answer": "C",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 61
+    },
+    {
+      "date": "2026-12-31",
+      "exam_id": "P5-3112-B",
+      "attempt_id": "e44e8746-8ebb-4681-a231-7f1179dcb6d8",
+      "num": 2,
+      "question_id": "Q-e47b0c8a3427",
+      "stimulus_id": null,
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 550,
+      "choice": "A",
+      "answer": "A",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 17
+    },
+    {
+      "date": "2026-12-31",
+      "exam_id": "P5-3112-B",
+      "attempt_id": "e44e8746-8ebb-4681-a231-7f1179dcb6d8",
+      "num": 3,
+      "question_id": "Q-ee845b77f9dd",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 550,
+      "choice": "B",
+      "answer": "B",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 20
+    },
+    {
+      "date": "2026-12-31",
+      "exam_id": "P5-3112-B",
+      "attempt_id": "e44e8746-8ebb-4681-a231-7f1179dcb6d8",
+      "num": 4,
+      "question_id": "Q-fa21b522f7c0",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 550,
+      "choice": "D",
+      "answer": "D",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 11
+    },
+    {
+      "date": "2026-12-31",
+      "exam_id": "P5-3112-B",
+      "attempt_id": "e44e8746-8ebb-4681-a231-7f1179dcb6d8",
+      "num": 5,
+      "question_id": "Q-cbae06506918",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 550,
+      "choice": "A",
+      "answer": "A",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 40
+    },
+    {
+      "date": "2026-12-31",
+      "exam_id": "P5-3112-B",
+      "attempt_id": "e44e8746-8ebb-4681-a231-7f1179dcb6d8",
+      "num": 6,
+      "question_id": "Q-8a3a81b2804f",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "prepositions_conjunctions",
+      "band": 550,
+      "choice": "A",
+      "answer": "D",
+      "correct": false,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 36,
+      "term": "provided that + mệnh đề",
+      "suggested_cause": "grammar",
+      "confirmed_cause": null
     }
   ],
   "history_snapshots": [
@@ -4908,6 +5013,40 @@
           "q3": 2,
           "q4": 4,
           "q5": 1
+        },
+        "hints": 0,
+        "transcript_views": 0
+      },
+      "mock": null,
+      "audio_incidents": [],
+      "void_questions": [],
+      "rules_version": "v2",
+      "blank_questions": []
+    },
+    {
+      "attempt_id": "e44e8746-8ebb-4681-a231-7f1179dcb6d8",
+      "exam_id": "P5-3112-B",
+      "date": "2026-12-31",
+      "title": "2 câu nghe củng cố, 4 câu ngữ pháp Part 5",
+      "mode": "drill",
+      "channel": "mcp",
+      "graded_by": "stored_exam",
+      "question_source": "ai_generated",
+      "started_at": "2026-12-31T01:18:31.436Z",
+      "submitted_at": "2026-12-31T01:21:37.203Z",
+      "recorded_at": "2026-12-31T01:21:37.206Z",
+      "conditions": null,
+      "timing": {
+        "total_sec": 185,
+        "active_sec": 185,
+        "stimulus_sec": 0,
+        "limit_sec": 240,
+        "timed_out": false
+      },
+      "assistance": {
+        "plays": {
+          "q1": 3,
+          "q2": 1
         },
         "hints": 0,
         "transcript_views": 0

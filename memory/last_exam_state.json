@@ -1,153 +1,18 @@
 {
-  "exam_id": "P3-3112-A",
-  "attempt_id": "aa4814a5-62e7-43eb-a87b-2a7fa79ed230",
-  "opened_at": "2026-12-31T01:10:35.778Z",
+  "exam_id": "P5-3112-B",
+  "attempt_id": "e44e8746-8ebb-4681-a231-7f1179dcb6d8",
+  "opened_at": "2026-12-31T01:18:31.436Z",
   "mode": "drill",
   "source": "ai_generated",
-  "title": "Ôn đầu buổi · 1 câu đọc, 4 câu nghe ngắn",
+  "title": "2 câu nghe củng cố, 4 câu ngữ pháp Part 5",
   "initial_tab": "exam",
-  "instructions": "Câu 1 đọc. Câu 2 đến 5 nghe, mỗi câu chỉ phát một lần rồi chọn lời đáp phù hợp nhất. Mỗi câu hãy chọn Chắc chắn hoặc Phân vân.",
+  "instructions": "Câu 1 và 2 nghe một lần rồi chọn lời đáp phù hợp nhất. Câu 3 đến 6 điền vào chỗ trống. Mỗi câu hãy chọn Chắc chắn hoặc Phân vân.",
   "time_limit_sec": 240,
   "audio_script": [],
   "passage": null,
   "questions": [
     {
       "num": 1,
-      "part": "part7",
-      "tag": "part7_paraphrase_inference",
-      "band": 550,
-      "srs_id": "VOC-083",
-      "srs_skill": "read",
-      "prompt": "\"To renew your gym membership card, please bring your old card and a recent photo to the front desk.\"\n\nWhat must members bring besides the old card?",
-      "options": [
-        "A. A copy of a recent bill",
-        "B. A completed application form",
-        "C. A payment for the new card",
-        "D. A picture taken not long ago"
-      ],
-      "answer": "D",
-      "explanation_vi": "A recent photo = a picture taken not long ago. Photo đổi thành picture, recent đổi thành taken not long ago. Câu A lặp lại từ recent nhưng nói về hóa đơn, không phải ảnh.",
-      "full_sentence_vi": "Để gia hạn thẻ hội viên phòng tập, vui lòng mang thẻ cũ và một tấm ảnh chụp gần đây đến quầy lễ tân. — Ngoài thẻ cũ, hội viên phải mang gì? — Một tấm ảnh chụp cách đây không lâu.",
-      "options_vi": [
-        "A. Bản sao một hóa đơn gần đây — lặp từ recent để gài bẫy, bài không nhắc hóa đơn.",
-        "B. Đơn đăng ký đã điền — bài không nhắc.",
-        "C. Tiền trả cho thẻ mới — bài không nhắc.",
-        "D. Một tấm ảnh chụp cách đây không lâu. (Đúng)"
-      ],
-      "key_vocab": {
-        "type": "vocab",
-        "term": "recent photo",
-        "meaning": "ảnh gần đây",
-        "example": "Please attach a recent photo to the form.",
-        "trap": "Đáp án hay đổi thành a picture taken not long ago hoặc a current picture."
-      }
-    },
-    {
-      "num": 2,
-      "part": "part2",
-      "tag": "part2_indirect_responses",
-      "band": 550,
-      "srs_id": "VOC-074",
-      "srs_skill": "listen",
-      "hide_option_text_until_submit": true,
-      "audio_lines": [
-        {
-          "speaker": "F",
-          "text": "Did anyone inspect the delivery truck?",
-          "pause_ms": 850
-        },
-        {
-          "speaker": "M",
-          "text": "A. I don't expect him until noon.",
-          "pause_ms": 850
-        },
-        {
-          "speaker": "M",
-          "text": "B. Yes, and it was in good condition.",
-          "pause_ms": 850
-        },
-        {
-          "speaker": "M",
-          "text": "C. A truck driver's license.",
-          "pause_ms": 850
-        }
-      ],
-      "prompt": "Mark the best response to what you hear.",
-      "options": [
-        "A. I don't expect him until noon.",
-        "B. Yes, and it was in good condition.",
-        "C. A truck driver's license."
-      ],
-      "answer": "B",
-      "explanation_vi": "Inspect là kiểm tra kỹ, nên lời đáp nêu kết quả kiểm tra: xe trong tình trạng tốt. Expect nghe gần giống inspect nhưng nghĩa là mong đợi.",
-      "full_sentence_vi": "Đã có ai kiểm tra xe tải giao hàng chưa? — Rồi, và xe vẫn trong tình trạng tốt.",
-      "options_vi": [
-        "A. Tôi nghĩ đến trưa anh ấy mới tới — bẫy âm expect / inspect.",
-        "B. Rồi, và xe vẫn trong tình trạng tốt. (Đúng)",
-        "C. Bằng lái xe tải — lặp từ truck, không trả lời câu hỏi."
-      ],
-      "key_vocab": {
-        "type": "vocab",
-        "term": "inspect",
-        "meaning": "(v) kiểm tra kỹ",
-        "example": "Did anyone inspect the delivery truck?",
-        "trap": "Dễ nghe nhầm với expect (mong đợi)."
-      }
-    },
-    {
-      "num": 3,
-      "part": "part2",
-      "tag": "part2_indirect_responses",
-      "band": 550,
-      "srs_id": "VOC-080",
-      "srs_skill": "listen",
-      "hide_option_text_until_submit": true,
-      "audio_lines": [
-        {
-          "speaker": "M",
-          "text": "Can you make a sign for the front entrance?",
-          "pause_ms": 850
-        },
-        {
-          "speaker": "F",
-          "text": "A. I signed the contract yesterday.",
-          "pause_ms": 850
-        },
-        {
-          "speaker": "F",
-          "text": "B. No, she came in through the back door.",
-          "pause_ms": 850
-        },
-        {
-          "speaker": "F",
-          "text": "C. Sure, what should it say?",
-          "pause_ms": 850
-        }
-      ],
-      "prompt": "Mark the best response to what you hear.",
-      "options": [
-        "A. I signed the contract yesterday.",
-        "B. No, she came in through the back door.",
-        "C. Sure, what should it say?"
-      ],
-      "answer": "C",
-      "explanation_vi": "Make a sign là làm tấm biển. Người đáp nhận lời rồi hỏi lại nội dung ghi trên biển: what should it say?",
-      "full_sentence_vi": "Bạn làm giúp một tấm biển đặt ở lối vào chính được không? — Được chứ, trên biển ghi gì?",
-      "options_vi": [
-        "A. Hôm qua tôi đã ký hợp đồng — bẫy: signed là ký, không phải tấm biển.",
-        "B. Không, cô ấy vào bằng cửa sau — bẫy: door gợi tới entrance.",
-        "C. Được chứ, trên biển ghi gì? (Đúng)"
-      ],
-      "key_vocab": {
-        "type": "vocab",
-        "term": "make a sign",
-        "meaning": "làm biển hiệu",
-        "example": "Can you make a sign for the front entrance?",
-        "trap": "A sign là tấm biển. Sign a contract mới là ký hợp đồng."
-      }
-    },
-    {
-      "num": 4,
       "part": "part2",
       "tag": "part2_indirect_responses",
       "band": 550,
@@ -156,50 +21,50 @@
       "hide_option_text_until_submit": true,
       "audio_lines": [
         {
+          "speaker": "M",
+          "text": "My computer screen keeps flickering.",
+          "pause_ms": 850
+        },
+        {
           "speaker": "F",
-          "text": "The light in the hallway is flickering again.",
+          "text": "A. We keep them in the closet.",
           "pause_ms": 850
         },
         {
-          "speaker": "M",
-          "text": "A. I'll call the maintenance team.",
+          "speaker": "F",
+          "text": "B. I saw that movie, too.",
           "pause_ms": 850
         },
         {
-          "speaker": "M",
-          "text": "B. No, the box isn't very heavy.",
-          "pause_ms": 850
-        },
-        {
-          "speaker": "M",
-          "text": "C. It's a long way from here.",
+          "speaker": "F",
+          "text": "C. Try using a different cable.",
           "pause_ms": 850
         }
       ],
       "prompt": "Mark the best response to what you hear.",
       "options": [
-        "A. I'll call the maintenance team.",
-        "B. No, the box isn't very heavy.",
-        "C. It's a long way from here."
+        "A. We keep them in the closet.",
+        "B. I saw that movie, too.",
+        "C. Try using a different cable."
       ],
-      "answer": "A",
-      "explanation_vi": "Câu nói báo một sự cố: đèn nhấp nháy. Lời đáp hợp lý là nêu cách xử lý, gọi đội bảo trì.",
-      "full_sentence_vi": "Đèn ở hành lang lại nhấp nháy rồi. — Để tôi gọi đội bảo trì.",
+      "answer": "C",
+      "explanation_vi": "Người nói báo màn hình bị lỗi: keeps flickering là cứ nhấp nháy liên tục. Lời đáp hợp lý là gợi ý cách sửa: đổi dây cáp.",
+      "full_sentence_vi": "Màn hình máy tính của tôi cứ nhấp nháy. — Thử dùng dây cáp khác xem.",
       "options_vi": [
-        "A. Để tôi gọi đội bảo trì. (Đúng)",
-        "B. Không, cái hộp không nặng lắm — bẫy: light còn có nghĩa là nhẹ.",
-        "C. Chỗ đó cách đây xa lắm — bẫy âm: way / hallway."
+        "A. Chúng tôi cất chúng trong tủ — bẫy lặp từ keep, ở đây nghĩa là cất giữ.",
+        "B. Tôi cũng xem phim đó rồi — bẫy: screen gợi tới màn ảnh.",
+        "C. Thử dùng dây cáp khác xem. (Đúng)"
       ],
       "key_vocab": {
         "type": "vocab",
         "term": "flicker",
         "meaning": "nhấp nháy",
-        "example": "The light in the hallway is flickering again.",
-        "trap": "Hay đi với light hoặc screen để báo thiết bị hỏng."
+        "example": "My computer screen keeps flickering.",
+        "trap": "Nghe FLI-kờ-ring, nhấn âm đầu. Hay đi với light hoặc screen để báo thiết bị hỏng."
       }
     },
     {
-      "num": 5,
+      "num": 2,
       "part": "part2",
       "tag": "part2_indirect_responses",
       "band": 550,
@@ -208,46 +73,170 @@
       "hide_option_text_until_submit": true,
       "audio_lines": [
         {
+          "speaker": "F",
+          "text": "Could you notify the hotel that we'll arrive late?",
+          "pause_ms": 850
+        },
+        {
           "speaker": "M",
-          "text": "Have the customers been notified about the delay?",
+          "text": "A. OK, I'll call them now.",
           "pause_ms": 850
         },
         {
-          "speaker": "F",
-          "text": "A. They bought two of them.",
+          "speaker": "M",
+          "text": "B. Yes, the rooms have a nice view.",
           "pause_ms": 850
         },
         {
-          "speaker": "F",
-          "text": "B. I'm e-mailing them right now.",
-          "pause_ms": 850
-        },
-        {
-          "speaker": "F",
-          "text": "C. No, it's the customs office.",
+          "speaker": "M",
+          "text": "C. The train arrived at seven.",
           "pause_ms": 850
         }
       ],
       "prompt": "Mark the best response to what you hear.",
       "options": [
-        "A. They bought two of them.",
-        "B. I'm e-mailing them right now.",
-        "C. No, it's the customs office."
+        "A. OK, I'll call them now.",
+        "B. Yes, the rooms have a nice view.",
+        "C. The train arrived at seven."
       ],
-      "answer": "B",
-      "explanation_vi": "Be notified là được thông báo. Lời đáp không nói Yes/No mà cho biết việc báo tin đang được làm: đang gửi email.",
-      "full_sentence_vi": "Khách hàng đã được thông báo về việc chậm trễ chưa? — Tôi đang gửi email cho họ ngay đây.",
+      "answer": "A",
+      "explanation_vi": "Could you notify... là lời nhờ báo tin. Người đáp nhận lời và nói cách làm: gọi điện ngay.",
+      "full_sentence_vi": "Bạn báo cho khách sạn là chúng ta sẽ đến trễ được không? — Được, tôi gọi cho họ ngay.",
       "options_vi": [
-        "A. Họ đã mua hai cái — có nhắc tới khách nhưng không nói về việc báo tin.",
-        "B. Tôi đang gửi email cho họ ngay đây. (Đúng)",
-        "C. Không, đó là văn phòng hải quan — bẫy âm: customs / customers."
+        "A. Được, tôi gọi cho họ ngay. (Đúng)",
+        "B. Có, các phòng có tầm nhìn đẹp — bẫy: rooms gợi tới hotel.",
+        "C. Tàu đã đến lúc bảy giờ — bẫy lặp từ arrive."
       ],
       "key_vocab": {
         "type": "vocab",
         "term": "notify",
         "meaning": "thông báo",
-        "example": "Have the customers been notified about the delay?",
-        "trap": "Đáp án hay đổi thành inform, let someone know hoặc e-mail."
+        "example": "Could you notify the hotel that we'll arrive late?",
+        "trap": "Nghe NÂU-tờ-fai, nhấn âm đầu. Notified thêm âm /d/ rất nhẹ ở cuối."
+      }
+    },
+    {
+      "num": 3,
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 550,
+      "srs_id": "GRM-010",
+      "srs_skill": "use",
+      "prompt": "Ms. Rivera asked the caterer _______ an extra vegetarian meal for the banquet.",
+      "options": [
+        "A. preparing",
+        "B. to prepare",
+        "C. prepared",
+        "D. prepares"
+      ],
+      "answer": "B",
+      "explanation_vi": "Cấu trúc ask + người + to + động từ nguyên mẫu. Người đứng sau ask (the caterer) là người làm việc chuẩn bị, không phải cô Rivera.",
+      "full_sentence_vi": "Cô Rivera đã nhờ bên cung cấp đồ ăn chuẩn bị thêm một suất ăn chay cho buổi tiệc.",
+      "options_vi": [
+        "A. preparing: dạng V-ing, không đi sau ask + người.",
+        "B. to prepare: chuẩn bị. (Đúng)",
+        "C. prepared: quá khứ, câu đã có động từ chính asked.",
+        "D. prepares: hiện tại, câu đã có động từ chính asked."
+      ],
+      "key_vocab": {
+        "type": "grammar",
+        "term": "ask someone to do something",
+        "meaning": "nhờ hoặc yêu cầu ai làm gì",
+        "example": "Ms. Rivera asked the caterer to prepare an extra meal.",
+        "trap": "Người đứng sau ask là người làm việc sau to."
+      }
+    },
+    {
+      "num": 4,
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 550,
+      "srs_id": "GRM-011",
+      "srs_skill": "use",
+      "prompt": "The manager will have an assistant _______ the documents before the client arrives.",
+      "options": [
+        "A. copies",
+        "B. to copy",
+        "C. copied",
+        "D. copy"
+      ],
+      "answer": "D",
+      "explanation_vi": "Cấu trúc have + người + động từ nguyên mẫu KHÔNG có to. Trợ lý là người sao chép, quản lý chỉ giao việc.",
+      "full_sentence_vi": "Quản lý sẽ giao một trợ lý sao chép tài liệu trước khi khách hàng đến.",
+      "options_vi": [
+        "A. copies: động từ chia ngôi, câu đã có động từ chính will have.",
+        "B. to copy: có to. Dùng với ask, tell, không dùng với have.",
+        "C. copied: chỉ dùng khi sau have là vật: have the documents copied.",
+        "D. copy: sao chép. (Đúng)"
+      ],
+      "key_vocab": {
+        "type": "grammar",
+        "term": "have someone do something",
+        "meaning": "nhờ hoặc giao ai làm gì",
+        "example": "The manager will have an assistant copy the documents.",
+        "trap": "Sau have + người không có to. Người đứng ngay sau have là người làm việc."
+      }
+    },
+    {
+      "num": 5,
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 550,
+      "srs_id": "GRM-012",
+      "srs_skill": "use",
+      "prompt": "The security guard told the contractors _______ their badges at all times.",
+      "options": [
+        "A. to wear",
+        "B. wear",
+        "C. wearing",
+        "D. wore"
+      ],
+      "answer": "A",
+      "explanation_vi": "Cấu trúc tell + người + to + động từ nguyên mẫu. Các nhà thầu là người đeo thẻ.",
+      "full_sentence_vi": "Nhân viên bảo vệ bảo các nhà thầu phải luôn đeo thẻ.",
+      "options_vi": [
+        "A. to wear: đeo. (Đúng)",
+        "B. wear: thiếu to. Dạng này chỉ đi với have, make, let.",
+        "C. wearing: dạng V-ing, không đi sau tell + người.",
+        "D. wore: quá khứ, câu đã có động từ chính told."
+      ],
+      "key_vocab": {
+        "type": "grammar",
+        "term": "tell someone to do something",
+        "meaning": "bảo hoặc báo ai làm gì",
+        "example": "The guard told the contractors to wear their badges.",
+        "trap": "Người đứng sau tell là người làm việc sau to."
+      }
+    },
+    {
+      "num": 6,
+      "part": "part5",
+      "tag": "prepositions_conjunctions",
+      "band": 550,
+      "srs_id": "GRM-005",
+      "srs_skill": "use",
+      "prompt": "Customers may return any item within 30 days _______ they have the original receipt.",
+      "options": [
+        "A. despite",
+        "B. unless",
+        "C. in case of",
+        "D. provided that"
+      ],
+      "answer": "D",
+      "explanation_vi": "Sau chỗ trống là they have (chủ ngữ + động từ) nên cần liên từ, loại despite và in case of. Có hóa đơn là điều kiện để được trả hàng nên chọn provided that. Unless là trừ khi, nghĩa ngược lại.",
+      "full_sentence_vi": "Khách hàng được trả lại mọi món hàng trong vòng 30 ngày, miễn là họ có hóa đơn gốc.",
+      "options_vi": [
+        "A. despite: mặc dù, chỉ đi với danh từ hoặc V-ing.",
+        "B. unless: trừ khi, thành ra có hóa đơn thì không được trả, vô lý.",
+        "C. in case of: trong trường hợp, chỉ đi với danh từ.",
+        "D. provided that: miễn là, với điều kiện là. (Đúng)"
+      ],
+      "key_vocab": {
+        "type": "grammar",
+        "term": "provided that + mệnh đề",
+        "meaning": "miễn là, với điều kiện là (gần nghĩa với 'if')",
+        "example": "You may return any item provided that you have the receipt.",
+        "trap": "Thấy chủ ngữ + động từ phía sau thì loại ngay đáp án có đuôi of."
       }
     }
   ]
