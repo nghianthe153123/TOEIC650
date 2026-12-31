@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "scoring_policy": {
     "min_listening_items": 15,
     "min_listening_parts": 3,
@@ -13,7 +13,7 @@
   },
   "current_evaluation": {
     "model": "v2",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "independent": {
       "status": "no_data",
       "message": "Chưa có dữ liệu kiểm tra độc lập",
@@ -26,7 +26,7 @@
         {
           "reason": "practice",
           "label": "bài học hoặc củng cố",
-          "questions": 60
+          "questions": 65
         }
       ],
       "toeic_estimate": null,
@@ -147,7 +147,7 @@
     },
     "mastery": {
       "listening": {
-        "weighted_accuracy": 67.5,
+        "weighted_accuracy": 66.9,
         "missing_parts": [],
         "few_answers": [
           "part1"
@@ -171,11 +171,11 @@
             "label": "Part 2 (hỏi đáp)",
             "window": 50,
             "weight": 25,
-            "correct": 20,
-            "total": 28,
+            "correct": 22,
+            "total": 32,
             "uncertain": 1,
-            "accuracy": 71.4,
-            "adjusted_accuracy": 69.8,
+            "accuracy": 68.8,
+            "adjusted_accuracy": 67.3,
             "stimuli": 0,
             "unknown_stimuli": 28
           },
@@ -208,7 +208,7 @@
         ]
       },
       "reading": {
-        "weighted_accuracy": 79.5,
+        "weighted_accuracy": 80.1,
         "missing_parts": [],
         "few_answers": [],
         "parts": [
@@ -243,11 +243,11 @@
             "label": "Part 7 (đọc hiểu)",
             "window": 60,
             "weight": 54,
-            "correct": 11,
-            "total": 13,
+            "correct": 12,
+            "total": 14,
             "uncertain": 1,
-            "accuracy": 84.6,
-            "adjusted_accuracy": 84.6,
+            "accuracy": 85.7,
+            "adjusted_accuracy": 85.7,
             "stimuli": 0,
             "unknown_stimuli": 13
           }
@@ -256,18 +256,18 @@
     },
     "recent_form": {
       "listening": {
-        "correct": 9,
+        "correct": 7,
         "total": 12,
-        "accuracy": 75,
-        "expected": 61.7,
-        "shortfall": 0,
+        "accuracy": 58.3,
+        "expected": 66,
+        "shortfall": 7.7,
         "warning": false
       },
       "reading": {
         "correct": 10,
         "total": 12,
         "accuracy": 83.3,
-        "expected": 68,
+        "expected": 69.4,
         "shortfall": 0,
         "warning": false
       }
@@ -276,9 +276,9 @@
       "milestones": [
         {
           "days": 1,
-          "remembered": 16,
+          "remembered": 17,
           "hesitant": 0,
-          "total": 29
+          "total": 31
         },
         {
           "days": 3,
@@ -307,12 +307,12 @@
       ],
       "by_skill": {
         "read": {
-          "remembered": 0,
-          "total": 0
+          "remembered": 1,
+          "total": 1
         },
         "listen": {
           "remembered": 0,
-          "total": 0
+          "total": 1
         },
         "use": {
           "remembered": 0,
@@ -320,7 +320,7 @@
         }
       },
       "unknown_skill": 29,
-      "assisted_reviews": 0,
+      "assisted_reviews": 3,
       "early_reviews": 38
     },
     "mock": {
@@ -3436,6 +3436,97 @@
       "uncertain": false,
       "confidence": null,
       "time_sec": 7
+    },
+    {
+      "date": "2026-12-31",
+      "exam_id": "P3-3112-A",
+      "attempt_id": "aa4814a5-62e7-43eb-a87b-2a7fa79ed230",
+      "num": 1,
+      "question_id": "Q-5526dc3bdce7",
+      "stimulus_id": null,
+      "part": "part7",
+      "tag": "part7_paraphrase_inference",
+      "band": 550,
+      "choice": "D",
+      "answer": "D",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 78
+    },
+    {
+      "date": "2026-12-31",
+      "exam_id": "P3-3112-A",
+      "attempt_id": "aa4814a5-62e7-43eb-a87b-2a7fa79ed230",
+      "num": 2,
+      "question_id": "Q-0a0ab444ff27",
+      "stimulus_id": null,
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 550,
+      "choice": "B",
+      "answer": "B",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 39
+    },
+    {
+      "date": "2026-12-31",
+      "exam_id": "P3-3112-A",
+      "attempt_id": "aa4814a5-62e7-43eb-a87b-2a7fa79ed230",
+      "num": 3,
+      "question_id": "Q-db5272439746",
+      "stimulus_id": null,
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 550,
+      "choice": "C",
+      "answer": "C",
+      "correct": true,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 41
+    },
+    {
+      "date": "2026-12-31",
+      "exam_id": "P3-3112-A",
+      "attempt_id": "aa4814a5-62e7-43eb-a87b-2a7fa79ed230",
+      "num": 4,
+      "question_id": "Q-0a17c01073ec",
+      "stimulus_id": null,
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 550,
+      "choice": "B",
+      "answer": "A",
+      "correct": false,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 49,
+      "term": "flicker",
+      "suggested_cause": "trap",
+      "confirmed_cause": "sound"
+    },
+    {
+      "date": "2026-12-31",
+      "exam_id": "P3-3112-A",
+      "attempt_id": "aa4814a5-62e7-43eb-a87b-2a7fa79ed230",
+      "num": 5,
+      "question_id": "Q-e2860dc14a4e",
+      "stimulus_id": null,
+      "part": "part2",
+      "tag": "part2_indirect_responses",
+      "band": 550,
+      "choice": "C",
+      "answer": "B",
+      "correct": false,
+      "uncertain": false,
+      "confidence": null,
+      "time_sec": 20,
+      "term": "notify",
+      "suggested_cause": "trap",
+      "confirmed_cause": "sound"
     }
   ],
   "history_snapshots": [
@@ -4781,6 +4872,42 @@
       "assistance": {
         "plays": {
           "shared": 3
+        },
+        "hints": 0,
+        "transcript_views": 0
+      },
+      "mock": null,
+      "audio_incidents": [],
+      "void_questions": [],
+      "rules_version": "v2",
+      "blank_questions": []
+    },
+    {
+      "attempt_id": "aa4814a5-62e7-43eb-a87b-2a7fa79ed230",
+      "exam_id": "P3-3112-A",
+      "date": "2026-12-31",
+      "title": "Ôn đầu buổi · 1 câu đọc, 4 câu nghe ngắn",
+      "mode": "drill",
+      "channel": "mcp",
+      "graded_by": "stored_exam",
+      "question_source": "ai_generated",
+      "started_at": "2026-12-31T01:10:35.778Z",
+      "submitted_at": "2026-12-31T01:14:24.201Z",
+      "recorded_at": "2026-12-31T01:14:24.204Z",
+      "conditions": null,
+      "timing": {
+        "total_sec": 227,
+        "active_sec": 227,
+        "stimulus_sec": 0,
+        "limit_sec": 240,
+        "timed_out": false
+      },
+      "assistance": {
+        "plays": {
+          "q2": 2,
+          "q3": 2,
+          "q4": 4,
+          "q5": 1
         },
         "hints": 0,
         "transcript_views": 0
