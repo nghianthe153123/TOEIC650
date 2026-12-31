@@ -718,14 +718,20 @@
       "example_toeic": "The director approved our budget proposal yesterday.",
       "trap_note": "Bẫy từ loại vàng ở Part 5: 'proposal' (bản đề xuất), 'approval' (sự phê duyệt), 'renewal' (sự gia hạn), 'arrival' (sự đến) đều là DANH TỪ chứ không phải tính từ!",
       "source": "user_saved",
-      "srs_stage": 1,
-      "next_review_date": "2026-12-31",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-03",
       "created_at": "2026-12-30",
       "review_history": [
         {
           "date": "2026-12-30",
           "result": "fail",
           "new_stage": 1
+        },
+        {
+          "date": "2026-12-31",
+          "result": "pass_confident",
+          "new_stage": 2,
+          "due": true
         }
       ]
     },
@@ -878,10 +884,17 @@
       "example_toeic": "By the time we arrived, the meeting had ended.",
       "trap_note": "Sau 'By the time' là quá khứ (arrived) thì chọn 'had + V3'. Nếu là hiện tại (arrive) thì chọn 'will have + V3'.",
       "source": "mistake_auto",
-      "srs_stage": 1,
-      "next_review_date": "2026-12-31",
+      "srs_stage": 2,
+      "next_review_date": "2027-01-03",
       "created_at": "2026-12-30",
-      "review_history": []
+      "review_history": [
+        {
+          "date": "2026-12-31",
+          "result": "pass_confident",
+          "new_stage": 2,
+          "due": true
+        }
+      ]
     },
     {
       "id": "VOC-040",
@@ -917,12 +930,19 @@
       "term": "as long as + mệnh đề",
       "meaning_vi": "miễn là, với điều kiện là (giống 'provided that')",
       "example_toeic": "You may use this room as long as you clean it afterward.",
-      "trap_note": "Nhìn sau chỗ trống: có chủ ngữ + động từ thì loại mọi đáp án có đuôi 'of'.",
+      "trap_note": "Nhìn sau chỗ trống: có chủ ngữ + động từ thì loại ngay mọi đáp án có đuôi 'of' và 'to'.",
       "source": "mistake_auto",
       "srs_stage": 1,
-      "next_review_date": "2026-12-31",
+      "next_review_date": "2027-01-01",
       "created_at": "2026-12-30",
-      "review_history": []
+      "review_history": [
+        {
+          "date": "2026-12-31",
+          "result": "fail",
+          "new_stage": 1,
+          "due": false
+        }
+      ]
     },
     {
       "id": "GRM-009",
@@ -1898,6 +1918,19 @@
       "meaning_vi": "khuyên / đề xuất làm việc gì (giống suggest + V-ing)",
       "example_toeic": "We recommend taking a photograph of each receipt.",
       "trap_note": "Rất dễ dính bẫy chọn 'to-V' do dịch theo tiếng Việt ('khuyên làm gì'). Nhớ cặp vàng TOEIC: recommend / suggest / avoid + V-ing!",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2027-01-01",
+      "created_at": "2026-12-31",
+      "review_history": []
+    },
+    {
+      "id": "GRM-014",
+      "type": "grammar",
+      "term": "suggest + V-ing",
+      "meaning_vi": "đề xuất / gợi ý làm việc gì (cùng nhóm với recommend / avoid + V-ing)",
+      "example_toeic": "Ms. Tran suggested using the express delivery option.",
+      "trap_note": "Thấy 'suggest', 'recommend', 'avoid', 'consider' + chỗ trống ngay sau -> chốt ngay V-ing!",
       "source": "mistake_auto",
       "srs_stage": 1,
       "next_review_date": "2027-01-01",

@@ -26,14 +26,14 @@
     "completed": true,
     "listening_completed": 148,
     "listening_required": 12,
-    "reading_completed": 127,
+    "reading_completed": 132,
     "reading_required": 16,
     "parts_covered": {
       "part1": 4,
       "part2": 34,
       "part3": 84,
       "part4": 26,
-      "part5": 93,
+      "part5": 98,
       "part6": 20,
       "part7": 14
     }
@@ -74,8 +74,8 @@
     "part5": {
       "name": "Incomplete Sentences",
       "weight_in_section": 0.3,
-      "attempts": 93,
-      "correct": 66,
+      "attempts": 98,
+      "correct": 69,
       "uncertain": 2,
       "mastery": "developing"
     },
@@ -100,28 +100,28 @@
     "pos_word_family": {
       "label": "Từ loại (N/V/Adj/Adv)",
       "category": "grammar",
-      "attempts": 2,
-      "correct": 2,
+      "attempts": 3,
+      "correct": 3,
       "uncertain": 0,
       "status": "solid",
-      "last_practiced": "2026-12-30",
+      "last_practiced": "2026-12-31",
       "recent": {
-        "correct": 2,
-        "total": 2,
+        "correct": 3,
+        "total": 3,
         "uncertain": 0
       }
     },
     "verb_tense_voice": {
       "label": "Thì & Chủ động/Bị động",
       "category": "grammar",
-      "attempts": 6,
-      "correct": 5,
+      "attempts": 7,
+      "correct": 6,
       "uncertain": 0,
       "status": "solid",
       "last_practiced": "2026-12-31",
       "recent": {
-        "correct": 5,
-        "total": 6,
+        "correct": 6,
+        "total": 7,
         "uncertain": 0
       }
     },
@@ -156,7 +156,7 @@
     "prepositions_conjunctions": {
       "label": "Giới từ & Liên từ (Although/Despite...)",
       "category": "grammar",
-      "attempts": 13,
+      "attempts": 14,
       "correct": 9,
       "uncertain": 0,
       "status": "developing",
@@ -184,13 +184,13 @@
     "gerunds_infinitives": {
       "label": "Danh động từ (V-ing) & To-V",
       "category": "grammar",
-      "attempts": 29,
-      "correct": 19,
+      "attempts": 31,
+      "correct": 20,
       "uncertain": 0,
-      "status": "mastered",
+      "status": "solid",
       "last_practiced": "2026-12-31",
       "recent": {
-        "correct": 9,
+        "correct": 8,
         "total": 10,
         "uncertain": 0
       }
@@ -309,10 +309,10 @@
     }
   },
   "strengths": [
-    "Từ loại (N/V/Adj/Adv) (2/2 câu gần nhất)",
-    "Thì & Chủ động/Bị động (5/6 câu gần nhất)",
+    "Từ loại (N/V/Adj/Adv) (3/3 câu gần nhất)",
+    "Thì & Chủ động/Bị động (6/7 câu gần nhất)",
     "Mệnh đề quan hệ & Rút gọn phân từ (8/10 câu gần nhất)",
-    "Danh động từ (V-ing) & To-V (9/10 câu gần nhất)",
+    "Danh động từ (V-ing) & To-V (8/10 câu gần nhất)",
     "Từ vựng & Cụm từ thương mại cốt lõi (8/10 câu gần nhất)",
     "Part 1: Tả hành động người & Trạng thái vật (4/4 câu gần nhất)",
     "Part 2: Câu hỏi Wh- (Who/When/Where/Why/How) (4/4 câu gần nhất)",
@@ -323,9 +323,10 @@
   ],
   "weaknesses": [],
   "next_session_plan": {
-    "focus": "Vừa hoàn thành \"Part 6 · Band 650 — Quản lý chi phí (XR-650-1)\" (3/4). Lượt tới cần giao bài tương tự củng cố: gerunds_infinitives.",
+    "focus": "Vừa hoàn thành \"P5-3112-D · Clone V-ing & Ôn SRS Part 5 (5 câu)\" (3/5). Lượt tới cần giao bài tương tự củng cố: gerunds_infinitives, prepositions_conjunctions.",
     "pending_drill_tags": [
-      "gerunds_infinitives"
+      "gerunds_infinitives",
+      "prepositions_conjunctions"
     ]
   }
 }

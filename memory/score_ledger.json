@@ -26,7 +26,7 @@
         {
           "reason": "practice",
           "label": "bài học hoặc củng cố",
-          "questions": 71
+          "questions": 76
         },
         {
           "reason": "unverified",
@@ -206,7 +206,7 @@
         ]
       },
       "reading": {
-        "weighted_accuracy": 80.9,
+        "weighted_accuracy": 80.3,
         "missing_parts": [],
         "few_answers": [],
         "parts": [
@@ -215,13 +215,13 @@
             "label": "Part 5 (điền câu)",
             "window": 50,
             "weight": 30,
-            "correct": 39,
+            "correct": 38,
             "total": 50,
             "uncertain": 0,
-            "accuracy": 78,
-            "adjusted_accuracy": 78,
+            "accuracy": 76,
+            "adjusted_accuracy": 76,
             "stimuli": 0,
-            "unknown_stimuli": 20
+            "unknown_stimuli": 15
           },
           {
             "part": "part6",
@@ -262,11 +262,11 @@
         "warning": false
       },
       "reading": {
-        "correct": 10,
+        "correct": 8,
         "total": 12,
-        "accuracy": 83.3,
-        "expected": 72,
-        "shortfall": 0,
+        "accuracy": 66.7,
+        "expected": 74.9,
+        "shortfall": 8.2,
         "warning": false
       }
     },
@@ -274,9 +274,9 @@
       "milestones": [
         {
           "days": 1,
-          "remembered": 22,
+          "remembered": 24,
           "hesitant": 0,
-          "total": 38
+          "total": 40
         },
         {
           "days": 3,
@@ -303,7 +303,7 @@
           "total": 0
         }
       ],
-      "early_reviews": 40
+      "early_reviews": 41
     }
   },
   "attempts": [
@@ -3644,6 +3644,81 @@
       "answer": "B",
       "correct": true,
       "uncertain": false
+    },
+    {
+      "date": "2026-12-31",
+      "exam_id": "P5-3112-D",
+      "attempt_id": "3112d-01",
+      "num": 1,
+      "question_id": "Q-df3914f52afd",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 650,
+      "choice": "A",
+      "answer": "A",
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-31",
+      "exam_id": "P5-3112-D",
+      "attempt_id": "3112d-01",
+      "num": 2,
+      "question_id": "Q-bd1b1ff5ef1e",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "gerunds_infinitives",
+      "band": 650,
+      "choice": "B",
+      "answer": "C",
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-31",
+      "exam_id": "P5-3112-D",
+      "attempt_id": "3112d-01",
+      "num": 3,
+      "question_id": "Q-d9106e4830ed",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "pos_word_family",
+      "band": 550,
+      "choice": "B",
+      "answer": "B",
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-31",
+      "exam_id": "P5-3112-D",
+      "attempt_id": "3112d-01",
+      "num": 4,
+      "question_id": "Q-354b137bff94",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "prepositions_conjunctions",
+      "band": 550,
+      "choice": "B",
+      "answer": "C",
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-31",
+      "exam_id": "P5-3112-D",
+      "attempt_id": "3112d-01",
+      "num": 5,
+      "question_id": "Q-37e68c80a1fa",
+      "stimulus_id": null,
+      "part": "part5",
+      "tag": "verb_tense_voice",
+      "band": 550,
+      "choice": "D",
+      "answer": "D",
+      "correct": true,
+      "uncertain": false
     }
   ],
   "history_snapshots": [
@@ -5081,6 +5156,22 @@
       "started_at": "2026-12-31T12:50:00.000Z",
       "submitted_at": null,
       "recorded_at": "2026-12-31T12:54:39.414Z",
+      "conditions": null,
+      "rules_version": "v2",
+      "blank_questions": []
+    },
+    {
+      "attempt_id": "3112d-01",
+      "exam_id": "P5-3112-D",
+      "date": "2026-12-31",
+      "title": "P5-3112-D · Clone V-ing & Ôn SRS Part 5 (5 câu)",
+      "mode": "drill",
+      "channel": "chat",
+      "graded_by": "provided_exam",
+      "question_source": "ai_generated",
+      "started_at": "2026-12-31T12:55:00.000Z",
+      "submitted_at": null,
+      "recorded_at": "2026-12-31T13:03:11.456Z",
       "conditions": null,
       "rules_version": "v2",
       "blank_questions": []
