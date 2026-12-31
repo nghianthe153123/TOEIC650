@@ -4,11 +4,9 @@
 - **Mục tiêu**: **TOEIC 650+** (Listening ~345 | Reading ~305) — Giao diện Phòng Thi Tương Tác Trực Tiếp (CBT)
 - **Giai đoạn hiện tại**: `ADAPTIVE_TRAINING`
 - **Đánh giá theo mô hình V2** (ba chỉ số riêng, chưa quy đổi sang thang 990):
-  - **Kiểm tra độc lập**: Chưa có dữ liệu kiểm tra độc lập. Không tính: 200 câu lượt cũ, không rõ điều kiện làm bài; 71 câu bài học hoặc củng cố.
-  - **Mức thành thạo**: Nghe: đúng 67,3% (Part 1 còn ít câu). Đọc: đúng 80,7%. Tính cả bài có gợi ý và bài làm lại, không phải điểm thi.
-  - **Khả năng ghi nhớ**: Sau 1 ngày: nhớ 20/35 lượt. Đọc nhớ 1/1, Nghe nhớ 0/1, Vận dụng nhớ 3/4 lượt. 29 lượt cũ không rõ là đọc, nghe hay vận dụng.
-  - **Thi thử đủ 200 câu**: Chưa có đề nào.
-  - **Mức bằng chứng**: Thấp, vì chủ yếu là bài luyện có hỗ trợ; 7/7 Part chưa đủ 10 câu kiểm tra độc lập, chưa có đề 200 câu nào. Chưa đối chiếu dự đoán với đề nào. Chưa dự đoán điểm TOEIC: mới có 0/5 đề vừa đối chiếu được vừa có bảng quy đổi riêng.
+  - **Kiểm tra độc lập**: Chưa có dữ liệu kiểm tra độc lập. Không tính: 200 câu lượt cũ, không rõ điều kiện làm bài; 71 câu bài học hoặc củng cố; 4 câu chưa xác minh được thời gian và hỗ trợ.
+  - **Mức thành thạo**: Nghe: đúng 67,3% (Part 1 còn ít câu). Đọc: đúng 80,9%. Tính cả bài có gợi ý và bài làm lại, không phải điểm thi.
+  - **Khả năng ghi nhớ**: Sau 1 ngày: nhớ 22/38 lượt. Chưa tách riêng đọc, nghe và vận dụng.
   - **Phong độ gần đây**: Không có cảnh báo.
   - Mô hình cũ V1 (chốt 2026-12-30): 685/990. Chỉ để xem lại lịch sử, không phải điểm hiện tại.
 
@@ -17,33 +15,30 @@
 - Sau khi nộp bài (cả Reading lẫn Listening), LUÔN cần: (1) dịch nghĩa tiếng Việt đầy đủ cả câu hoàn chỉnh sau khi ghép đáp án đúng, (2) giải nghĩa các đáp án/từ khóa dễ gây hoang mang để hiểu rõ vì sao chọn và vì sao loại.
 - Phần Nghe: nghe kịp tốc độ, sai chủ yếu vì thiếu từ (học viên xác nhận 2026-12-30). Trước mỗi bài nghe, cho 5–6 từ khóa kèm nghĩa (gồm từ trong câu hỏi và đáp án, không lộ đáp án), rồi mới mở đề.
 - Bẫy nghe hay mắc: (1) nhầm việc người nói tự làm (I will...) với việc nhờ người kia (Could you / Please...); (2) chọn đáp án có từ nghe thấy trong bài (lunch, printer...) mà không kiểm tra ý. Vẫn sai dù đã học từ trước (L550-P3, 2026-12-30).
+- Chế độ Mobile (điện thoại): không nghe được audio -> TỰ ĐỘNG chuyển sang bài Đọc (Reading Part 5, 6, 7), tạm hoãn bài Nghe (Part 1–4) đến khi dùng máy tính.
 
 ## 🎯 Kế hoạch & Bàn giao cho Phiên học Tiếp theo
 1. **Ôn tập SRS đến hạn hôm nay**: `54` mục cần đưa vào đề thi kiểm tra độ thuần thục.
-  - `VOC-014` **assigned room (Graphic Question)** (collocation, kiểm tra đọc): vẫn giữ nguyên ở phòng đã phân công ban đầu (tín hiệu tra thẳng đúng dòng tương ứng trên bảng biểu!).
-  - `VOC-024` **strictly** (vocab, kiểm tra đọc): (adv) một cách nghiêm ngặt, chặt chẽ, tuyệt đối (từ gốc: strict = nghiêm khắc/nghiêm ngặt)
-  - `VOC-028` **furniture** (vocab, kiểm tra đọc): (n - không đếm được) đồ nội thất (bàn, ghế, tủ văn phòng — không bao giờ thêm -s!)
-  - `VOC-029` **warehouse** (vocab, kiểm tra đọc): (n) nhà kho, kho chứa hàng hóa
-  - `VOC-030` **lobby** (vocab, kiểm tra đọc): (n) sảnh chờ của tòa nhà, khách sạn
-  - `VOC-031` **strict** (vocab, kiểm tra đọc): (adj) nghiêm ngặt, chặt chẽ, khắt khe (trạng từ: strictly)
-  - `VOC-032` **collaborate** (vocab, kiểm tra đọc): (v) hợp tác, phối hợp làm việc (luôn đi với 'with' người hoặc 'on' dự án)
-  - `VOC-033` **proposal** (vocab, kiểm tra đọc): (n) bản đề xuất, kế hoạch đề nghị (chú ý: đuôi -al nhưng là DANH TỪ!)
+  - `VOC-014` **assigned room (Graphic Question)** (collocation): vẫn giữ nguyên ở phòng đã phân công ban đầu (tín hiệu tra thẳng đúng dòng tương ứng trên bảng biểu!).
+  - `VOC-024` **strictly** (vocab): (adv) một cách nghiêm ngặt, chặt chẽ, tuyệt đối (từ gốc: strict = nghiêm khắc/nghiêm ngặt)
+  - `VOC-028` **furniture** (vocab): (n - không đếm được) đồ nội thất (bàn, ghế, tủ văn phòng — không bao giờ thêm -s!)
+  - `VOC-029` **warehouse** (vocab): (n) nhà kho, kho chứa hàng hóa
+  - `VOC-030` **lobby** (vocab): (n) sảnh chờ của tòa nhà, khách sạn
+  - `VOC-031` **strict** (vocab): (adj) nghiêm ngặt, chặt chẽ, khắt khe (trạng từ: strictly)
+  - `VOC-032` **collaborate** (vocab): (v) hợp tác, phối hợp làm việc (luôn đi với 'with' người hoặc 'on' dự án)
+  - `VOC-033` **proposal** (vocab): (n) bản đề xuất, kế hoạch đề nghị (chú ý: đuôi -al nhưng là DANH TỪ!)
 2. **Trọng tâm bàn giao từ phiên trước**: Học viên tạm dừng sau 2 đề, đã làm 11 câu trong ngày. Làm tiếp: (1) Part 5 gồm 5 câu giới từ/liên từ: clone provided that (đã sai, đổi bối cảnh), GRM-008, GRM-007, phân biệt despite/although, because of/because; (2) X4-550-1 Part 4 gửi hàng, có 5-6 từ khóa; (3) X1-450-1 Part 1; (4) X5-550-1 ở mode check, không gợi ý; (5) nghe lại flicker, notify, inspect, make a sign từ 01/01 bằng câu mới, chỉ phát một lần. Nhắc bấm Chắc chắn hoặc Phân vân.
-
-## 🔧 Lỗi cần sửa trước
-- Sai 4 trong 10 câu gần nhất: Giới từ & Liên từ (Although/Despite...), "provided that + mệnh đề". Cách sửa: ngữ pháp (hệ thống gợi ý), xem lại quy tắc, làm 1–2 câu cùng cấu trúc
-- Sai 3 trong 10 câu gần nhất: Part 3-4: Bắt ý chính & Chi tiết Paraphrase, "recent photo". Cách sửa: chưa rõ nguyên nhân, kiểm tra nghe cụm này bằng một câu ngắn (VOC-083)
 
 ## 💪 Điểm mạnh đã xác nhận
 - Từ loại (N/V/Adj/Adv) (2/2 câu gần nhất)
-- Thì & Chủ động/Bị động (4/5 câu gần nhất)
+- Thì & Chủ động/Bị động (5/6 câu gần nhất)
 - Mệnh đề quan hệ & Rút gọn phân từ (8/10 câu gần nhất)
 - Danh động từ (V-ing) & To-V (9/10 câu gần nhất)
 - Từ vựng & Cụm từ thương mại cốt lõi (8/10 câu gần nhất)
 - Part 1: Tả hành động người & Trạng thái vật (4/4 câu gần nhất)
 - Part 2: Câu hỏi Wh- (Who/When/Where/Why/How) (4/4 câu gần nhất)
 - Part 2: Câu trả lời gián tiếp & Bẫy đồng âm (8/10 câu gần nhất)
-- Part 6: Điền câu & Liên kết mạch văn (3/4 câu gần nhất)
+- Part 6: Điền câu & Liên kết mạch văn (4/5 câu gần nhất)
 - Part 7: Đọc quét tìm thông tin chi tiết/NOT true (6/7 câu gần nhất)
 - Part 7: Suy luận & Đồng nghĩa trong ngữ cảnh (6/7 câu gần nhất)
 
@@ -51,4 +46,4 @@
 - *(Chưa phát hiện lỗ hổng lớn — tiếp tục làm đề tương tác để phân hóa)*
 
 ## 📌 Kho Từ vựng & Ngữ pháp cần ôn (SRS Vault)
-- Tổng số mục đã lưu: `97` | Đến hạn ôn hôm nay: `54` | Đã thành thạo: `0`
+- Tổng số mục đã lưu: `98` | Đến hạn ôn hôm nay: `54` | Đã thành thạo: `0`

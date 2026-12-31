@@ -45,6 +45,10 @@ Mọi phiên chat mở trong workspace `c:\TOEIC650` là **một dòng chảy h�
    - **Câu Sai hoặc gắn cờ `🚩 Phân vân (?)`** -> Đề tương tác kế tiếp BẮT BUỘC lồng ghép **1–2 câu tương tự (Clone Drill)** cùng chủ điểm ngữ pháp/từ vựng nhưng đổi bối cảnh câu để học viên thực hành lại cho đến khi làm đúng mà không còn bấm Phân vân.
    - **Kiểm tra SRS ngày hôm sau** -> Đầu buổi học hôm sau, lấy các mục đến hạn trong `knowledge_vault.json` đưa thẳng vào câu hỏi của Đề Thi Tương Tác (gắn trường `srs_id` của mục đó vào câu hỏi để khi học viên Nộp bài, hệ thống tự động nâng bậc SRS nếu đúng tự tin, hoặc giữ lịch ôn tiếp vào ngày mai nếu sai/phân vân!).
    - **Đúng & Tự tin liên tiếp** -> Nâng dần `band` độ khó (`450 -> 550 -> 650 -> 700+`).
+4. **Chế độ Mobile — Tự động chuyển sang Bài Đọc (Auto-Reading on Mobile — BẮT BUỘC)**:
+   - Khi học viên học trên **điện thoại (mobile)** hoặc không phát được âm thanh, **TỰ ĐỘNG bỏ qua các đề Nghe (Listening Part 1–4)** và chỉ giao các đề **Đọc (Reading Part 5, Part 6, Part 7)** xen kẽ từ vựng/ngữ pháp SRS đến hạn.
+   - Tạm hoãn toàn bộ đề Nghe trong kế hoạch cho tới khi học viên quay lại máy tính hoặc chủ động yêu cầu luyện Nghe.
+   - Giao diện `<agent-embed>` ở chế độ mobile tối ưu gọn cho màn hình dọc (nút bấm rộng dễ chạm, đoạn văn Part 6/7 có nút thu gọn/mở rộng nhanh).
 
 ---
 

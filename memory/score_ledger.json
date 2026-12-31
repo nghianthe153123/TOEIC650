@@ -27,6 +27,11 @@
           "reason": "practice",
           "label": "bài học hoặc củng cố",
           "questions": 71
+        },
+        {
+          "reason": "unverified",
+          "label": "chưa xác minh được thời gian và hỗ trợ",
+          "questions": 4
         }
       ],
       "toeic_estimate": null,
@@ -48,7 +53,6 @@
             "correct": 0,
             "total": 0,
             "uncertain": 0,
-            "blank": 0,
             "accuracy": null,
             "stimuli": 0,
             "unknown_stimuli": 0
@@ -61,7 +65,6 @@
             "correct": 0,
             "total": 0,
             "uncertain": 0,
-            "blank": 0,
             "accuracy": null,
             "stimuli": 0,
             "unknown_stimuli": 0
@@ -74,7 +77,6 @@
             "correct": 0,
             "total": 0,
             "uncertain": 0,
-            "blank": 0,
             "accuracy": null,
             "stimuli": 0,
             "unknown_stimuli": 0
@@ -87,7 +89,6 @@
             "correct": 0,
             "total": 0,
             "uncertain": 0,
-            "blank": 0,
             "accuracy": null,
             "stimuli": 0,
             "unknown_stimuli": 0
@@ -111,7 +112,6 @@
             "correct": 0,
             "total": 0,
             "uncertain": 0,
-            "blank": 0,
             "accuracy": null,
             "stimuli": 0,
             "unknown_stimuli": 0
@@ -124,7 +124,6 @@
             "correct": 0,
             "total": 0,
             "uncertain": 0,
-            "blank": 0,
             "accuracy": null,
             "stimuli": 0,
             "unknown_stimuli": 0
@@ -137,7 +136,6 @@
             "correct": 0,
             "total": 0,
             "uncertain": 0,
-            "blank": 0,
             "accuracy": null,
             "stimuli": 0,
             "unknown_stimuli": 0
@@ -208,7 +206,7 @@
         ]
       },
       "reading": {
-        "weighted_accuracy": 80.7,
+        "weighted_accuracy": 80.9,
         "missing_parts": [],
         "few_answers": [],
         "parts": [
@@ -230,12 +228,12 @@
             "label": "Part 6 (điền đoạn văn)",
             "window": 32,
             "weight": 16,
-            "correct": 11,
-            "total": 16,
+            "correct": 14,
+            "total": 20,
             "uncertain": 0,
-            "accuracy": 68.8,
-            "adjusted_accuracy": 68.8,
-            "stimuli": 0,
+            "accuracy": 70,
+            "adjusted_accuracy": 70,
+            "stimuli": 1,
             "unknown_stimuli": 16
           },
           {
@@ -264,10 +262,10 @@
         "warning": false
       },
       "reading": {
-        "correct": 9,
+        "correct": 10,
         "total": 12,
-        "accuracy": 75,
-        "expected": 73.1,
+        "accuracy": 83.3,
+        "expected": 72,
         "shortfall": 0,
         "warning": false
       }
@@ -276,9 +274,9 @@
       "milestones": [
         {
           "days": 1,
-          "remembered": 20,
+          "remembered": 22,
           "hesitant": 0,
-          "total": 35
+          "total": 38
         },
         {
           "days": 3,
@@ -305,53 +303,7 @@
           "total": 0
         }
       ],
-      "by_skill": {
-        "read": {
-          "remembered": 1,
-          "total": 1
-        },
-        "listen": {
-          "remembered": 0,
-          "total": 1
-        },
-        "use": {
-          "remembered": 3,
-          "total": 4
-        }
-      },
-      "unknown_skill": 29,
-      "assisted_reviews": 3,
       "early_reviews": 40
-    },
-    "mock": {
-      "results": [],
-      "taken": 0,
-      "valid": 0,
-      "average": null,
-      "ready": false
-    },
-    "forecast": {
-      "evidence": {
-        "level": "low",
-        "label": "thấp",
-        "tests": 0,
-        "why": "chủ yếu là bài luyện có hỗ trợ; 7/7 Part chưa đủ 10 câu kiểm tra độc lập, chưa có đề 200 câu nào"
-      },
-      "summary": {
-        "tests": 0,
-        "listening": null,
-        "reading": null
-      },
-      "toeic": {
-        "enabled": false,
-        "tests": 0,
-        "needed": {
-          "tests": 5,
-          "mean_error": 5,
-          "bias": 3
-        },
-        "reason": "mới có 0/5 đề vừa đối chiếu được vừa có bảng quy đổi riêng"
-      }
     }
   },
   "attempts": [
@@ -3632,6 +3584,66 @@
       "term": "provided that + mệnh đề",
       "suggested_cause": "grammar",
       "confirmed_cause": null
+    },
+    {
+      "date": "2026-12-31",
+      "exam_id": "XR-650-1",
+      "attempt_id": "xr6501-01",
+      "num": 1,
+      "question_id": "Q-de81458be05a",
+      "stimulus_id": "S-d9aa0a79ab87",
+      "part": "part6",
+      "tag": "verb_tense_voice",
+      "band": 650,
+      "choice": "C",
+      "answer": "C",
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-31",
+      "exam_id": "XR-650-1",
+      "attempt_id": "xr6501-01",
+      "num": 2,
+      "question_id": "Q-c95fbf5f098c",
+      "stimulus_id": "S-d9aa0a79ab87",
+      "part": "part6",
+      "tag": "gerunds_infinitives",
+      "band": 650,
+      "choice": "C",
+      "answer": "A",
+      "correct": false,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-31",
+      "exam_id": "XR-650-1",
+      "attempt_id": "xr6501-01",
+      "num": 3,
+      "question_id": "Q-24569d317894",
+      "stimulus_id": "S-d9aa0a79ab87",
+      "part": "part6",
+      "tag": "prepositions_conjunctions",
+      "band": 650,
+      "choice": "D",
+      "answer": "D",
+      "correct": true,
+      "uncertain": false
+    },
+    {
+      "date": "2026-12-31",
+      "exam_id": "XR-650-1",
+      "attempt_id": "xr6501-01",
+      "num": 4,
+      "question_id": "Q-72e877678895",
+      "stimulus_id": "S-d9aa0a79ab87",
+      "part": "part6",
+      "tag": "part6_context_insertion",
+      "band": 650,
+      "choice": "B",
+      "answer": "B",
+      "correct": true,
+      "uncertain": false
     }
   ],
   "history_snapshots": [
@@ -5054,6 +5066,22 @@
       "mock": null,
       "audio_incidents": [],
       "void_questions": [],
+      "rules_version": "v2",
+      "blank_questions": []
+    },
+    {
+      "attempt_id": "xr6501-01",
+      "exam_id": "XR-650-1",
+      "date": "2026-12-31",
+      "title": "Part 6 · Band 650 — Quản lý chi phí (XR-650-1)",
+      "mode": "check",
+      "channel": "chat",
+      "graded_by": "provided_exam",
+      "question_source": "reading_extra.json",
+      "started_at": "2026-12-31T12:50:00.000Z",
+      "submitted_at": null,
+      "recorded_at": "2026-12-31T12:54:39.414Z",
+      "conditions": null,
       "rules_version": "v2",
       "blank_questions": []
     }

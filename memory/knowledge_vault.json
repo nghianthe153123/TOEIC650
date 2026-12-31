@@ -1890,6 +1890,19 @@
       "created_at": "2026-12-31",
       "review_history": [],
       "updated_at": "2026-12-31"
+    },
+    {
+      "id": "GRM-013",
+      "type": "grammar",
+      "term": "recommend + V-ing",
+      "meaning_vi": "khuyên / đề xuất làm việc gì (giống suggest + V-ing)",
+      "example_toeic": "We recommend taking a photograph of each receipt.",
+      "trap_note": "Rất dễ dính bẫy chọn 'to-V' do dịch theo tiếng Việt ('khuyên làm gì'). Nhớ cặp vàng TOEIC: recommend / suggest / avoid + V-ing!",
+      "source": "mistake_auto",
+      "srs_stage": 1,
+      "next_review_date": "2027-01-01",
+      "created_at": "2026-12-31",
+      "review_history": []
     }
   ]
 }
